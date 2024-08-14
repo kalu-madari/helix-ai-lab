@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data & Checkpoints
+data/raw/
+data/processed/
+*.h5ad
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pdb.gz
+*.fastq.gz
+*.bam
+*.vcf.gz
+
+# Notebooks & OS
+.ipynb_checkpoints/
+.DS_Store
+*.swp
+.env
+wandb/
+mlruns/
