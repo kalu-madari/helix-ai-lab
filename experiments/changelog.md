@@ -1,3 +1,6 @@
 # Experiment Changelog
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
+
+- `2024-08-14` (`core`): bootstrap helix-ai-lab workspace
+- `2024-08-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.7454`
