@@ -8,3 +8,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6919`
 - `2024-08-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6956`
 - `2024-08-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8168`
+- `2024-08-14` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.8165`
