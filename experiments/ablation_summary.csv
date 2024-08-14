@@ -2,3 +2,4 @@ run_id,date,module,config,metric,value,delta
 init-0001,2024-08-14,core,default,smoke,1.0000,0.0000
 gen-00007,2024-08-14,genomics,default,variant_f1,0.8124,+0.0001
 scr-00011,2024-08-14,scrna,default,silhouette_score,0.5440,+0.0040
+cli-00012,2024-08-14,clinical,default,c_index,0.6960,+0.0004
