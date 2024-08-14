@@ -7,3 +7,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-14` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.6903`
 - `2024-08-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6919`
 - `2024-08-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6956`
+- `2024-08-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8168`
