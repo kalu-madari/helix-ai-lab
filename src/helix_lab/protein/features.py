@@ -1,0 +1,29 @@
+"""Physicochemical amino acid sequence features."""
+
+from __future__ import annotations
+
+from typing import List
+
+KYTE_DOOLITTLE = {
+    "A": 1.8, "R": -4.5, "N": -3.5, "D": -3.5, "C": 2.5,
+    "Q": -3.5, "E": -3.5, "G": -0.4, "H": -3.2, "I": 4.5,
+    "L": 3.8, "K": -3.9, "M": 1.9, "F": 2.8, "P": -1.6,
+    "S": -0.8, "T": -0.7, "W": -0.9, "Y": -1.3, "V": 4.2,
+}
+
+
+def gravy_score(sequence: str) -> float:
+    """Grand Average of Hydropathicity (GRAVY) for an amino acid sequence."""
+    vals = [KYTE_DOOLITTLE[aa] for aa in sequence.upper() if aa in KYTE_DOOLITTLE]
+    return (sum(vals) / len(vals)) if vals else 0.0
+
+
+def sliding_hydropathy(sequence: str, window: int = 9) -> List[float]:
+    """Sliding-window Kyte-Doolittle hydropathy profile."""
+    seq = sequence.upper()
+    if window <= 0 or len(seq) < window:
+        return []
+    out: List[float] = []
+    for i in range(len(seq) - window + 1):
+        out.append(gravy_score(seq[i : i + window]))
+    return out
