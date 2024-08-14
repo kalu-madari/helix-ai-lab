@@ -1,2 +1,3 @@
 run_id,date,module,config,metric,value,delta
 init-0001,2024-08-14,core,default,smoke,1.0000,0.0000
+gen-00007,2024-08-14,genomics,default,variant_f1,0.8124,+0.0001

@@ -1,1 +1,2 @@
 {"run_id": "init-0001", "date": "2024-08-14", "module": "core", "metric": "smoke", "value": 1.0, "seed": 42, "notes": "bootstrap"}
+{"run_id": "gen-00007", "date": "2024-08-14", "module": "genomics", "metric": "variant_f1", "value": 0.8124, "seed": 101, "notes": "adjust read depth gate for amplicon hotspot panels"}
