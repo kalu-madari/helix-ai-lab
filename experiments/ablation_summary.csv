@@ -1,0 +1,2 @@
+run_id,date,module,config,metric,value,delta
+init-0001,2024-08-14,core,default,smoke,1.0000,0.0000
