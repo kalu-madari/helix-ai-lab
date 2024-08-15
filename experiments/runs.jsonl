@@ -7,3 +7,4 @@
 {"run_id": "dru-00025", "date": "2024-08-15", "module": "drug", "metric": "pearson_r_pKd", "value": 0.6812, "seed": 7, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
 {"run_id": "ima-00028", "date": "2024-08-15", "module": "imaging", "metric": "dice_score", "value": 0.7498, "seed": 2025, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "scr-00031", "date": "2024-08-15", "module": "scrna", "metric": "silhouette_score", "value": 0.5465, "seed": 1337, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
+{"run_id": "scr-00038", "date": "2024-08-15", "module": "scrna", "metric": "silhouette_score", "value": 0.5454, "seed": 2025, "notes": "adjust min_genes filter to drop empty droplets"}

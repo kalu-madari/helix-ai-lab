@@ -8,3 +8,4 @@ dru-00020,2024-08-15,drug,default,pearson_r_pKd,0.6761,-0.0039
 dru-00025,2024-08-15,drug,default,pearson_r_pKd,0.6812,+0.0000
 ima-00028,2024-08-15,imaging,default,dice_score,0.7498,+0.0044
 scr-00031,2024-08-15,scrna,default,silhouette_score,0.5465,+0.0033
+scr-00038,2024-08-15,scrna,default,silhouette_score,0.5454,-0.0011
