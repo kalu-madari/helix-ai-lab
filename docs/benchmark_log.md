@@ -3,3 +3,4 @@
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
 | 2024-08-14 | init | baseline | 0.000 | Repository bootstrap |
+| 2024-08-15 | protein | contact_precision@L | 0.6958 | refine dropout schedule on CAMEO validation split (pro-00029) |
