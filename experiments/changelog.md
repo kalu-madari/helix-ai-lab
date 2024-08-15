@@ -12,3 +12,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6925`
 - `2024-08-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.6892`
 - `2024-08-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.6888`
+- `2024-08-15` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.6928`
