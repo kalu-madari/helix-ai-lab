@@ -18,3 +18,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.6871`
 - `2024-08-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6920`
 - `2024-08-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6907`
+- `2024-08-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6913`
