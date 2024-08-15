@@ -10,3 +10,4 @@
 {"run_id": "scr-00038", "date": "2024-08-15", "module": "scrna", "metric": "silhouette_score", "value": 0.5454, "seed": 2025, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "gen-00043", "date": "2024-08-15", "module": "genomics", "metric": "variant_f1", "value": 0.8130, "seed": 2026, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "ima-00044", "date": "2024-08-15", "module": "imaging", "metric": "dice_score", "value": 0.7466, "seed": 1337, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
+{"run_id": "ima-00048", "date": "2024-08-15", "module": "imaging", "metric": "dice_score", "value": 0.7531, "seed": 2025, "notes": "update intensity clipping quantiles for stain normalization"}
