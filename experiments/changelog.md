@@ -15,3 +15,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-15` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.6928`
 - `2024-08-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6907`
 - `2024-08-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.7535`
+- `2024-08-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.6871`
