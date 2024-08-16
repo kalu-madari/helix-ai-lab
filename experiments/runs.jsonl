@@ -17,3 +17,4 @@
 {"run_id": "cli-00068", "date": "2024-08-16", "module": "clinical", "metric": "c_index", "value": 0.7115, "seed": 2024, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "ima-00069", "date": "2024-08-16", "module": "imaging", "metric": "dice_score", "value": 0.7539, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "pro-00074", "date": "2024-08-16", "module": "protein", "metric": "contact_precision@L", "value": 0.6909, "seed": 13, "notes": "adjust CA distance cutoff for long-range contact recall"}
+{"run_id": "gen-00075", "date": "2024-08-16", "module": "genomics", "metric": "variant_f1", "value": 0.8187, "seed": 7, "notes": "adjust read depth gate for amplicon hotspot panels"}

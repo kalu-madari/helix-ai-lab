@@ -18,3 +18,4 @@ cli-00064,2024-08-16,clinical,default,c_index,0.7055,+0.0002
 cli-00068,2024-08-16,clinical,default,c_index,0.7115,+0.0060
 ima-00069,2024-08-16,imaging,default,dice_score,0.7539,-0.0036
 pro-00074,2024-08-16,protein,default,contact_precision@L,0.6909,-0.0030
+gen-00075,2024-08-16,genomics,default,variant_f1,0.8187,+0.0012
