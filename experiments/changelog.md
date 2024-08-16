@@ -36,3 +36,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6879`
 - `2024-08-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6926`
 - `2024-08-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7178`
+- `2024-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7233`
