@@ -29,3 +29,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.6807`
 - `2024-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7053`
 - `2024-08-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.6940`
+- `2024-08-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.7575`
