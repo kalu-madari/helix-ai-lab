@@ -16,3 +16,4 @@ pro-00055,2024-08-16,protein,default,contact_precision@L,0.6930,-0.0027
 pro-00062,2024-08-16,protein,default,contact_precision@L,0.6989,+0.0013
 cli-00064,2024-08-16,clinical,default,c_index,0.7055,+0.0002
 cli-00068,2024-08-16,clinical,default,c_index,0.7115,+0.0060
+ima-00069,2024-08-16,imaging,default,dice_score,0.7539,-0.0036

@@ -15,3 +15,4 @@
 {"run_id": "pro-00062", "date": "2024-08-16", "module": "protein", "metric": "contact_precision@L", "value": 0.6989, "seed": 42, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "cli-00064", "date": "2024-08-16", "module": "clinical", "metric": "c_index", "value": 0.7055, "seed": 77, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "cli-00068", "date": "2024-08-16", "module": "clinical", "metric": "c_index", "value": 0.7115, "seed": 2024, "notes": "adjust Brier calibration horizon to 36-month survival"}
+{"run_id": "ima-00069", "date": "2024-08-16", "module": "imaging", "metric": "dice_score", "value": 0.7539, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
