@@ -23,3 +23,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.6953`
 - `2024-08-16` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8175`
 - `2024-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6947`
+- `2024-08-16` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.7480`
