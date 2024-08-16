@@ -32,3 +32,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.7575`
 - `2024-08-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.5578`
 - `2024-08-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.7436`
+- `2024-08-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7141`
