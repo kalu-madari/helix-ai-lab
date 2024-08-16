@@ -20,3 +20,4 @@
 {"run_id": "gen-00075", "date": "2024-08-16", "module": "genomics", "metric": "variant_f1", "value": 0.8187, "seed": 7, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "bio-00080", "date": "2024-08-16", "module": "bio_rag", "metric": "recall@10", "value": 0.7408, "seed": 2024, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "ima-00081", "date": "2024-08-16", "module": "imaging", "metric": "dice_score", "value": 0.7571, "seed": 2024, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
+{"run_id": "gen-00082", "date": "2024-08-16", "module": "genomics", "metric": "variant_f1", "value": 0.8199, "seed": 1337, "notes": "update base quality floor for nanopore polish pass"}
