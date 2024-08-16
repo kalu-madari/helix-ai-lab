@@ -25,3 +25,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6947`
 - `2024-08-16` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.7480`
 - `2024-08-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.6976`
+- `2024-08-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6987`
