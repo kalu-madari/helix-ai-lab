@@ -20,3 +20,4 @@ ima-00069,2024-08-16,imaging,default,dice_score,0.7539,-0.0036
 pro-00074,2024-08-16,protein,default,contact_precision@L,0.6909,-0.0030
 gen-00075,2024-08-16,genomics,default,variant_f1,0.8187,+0.0012
 bio-00080,2024-08-16,bio_rag,default,recall@10,0.7408,-0.0015
+ima-00081,2024-08-16,imaging,default,dice_score,0.7571,+0.0031
