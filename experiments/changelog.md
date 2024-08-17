@@ -43,3 +43,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.6896`
 - `2024-08-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7268`
 - `2024-08-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.7595`
+- `2024-08-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.6831`
