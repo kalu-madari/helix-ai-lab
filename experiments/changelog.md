@@ -38,3 +38,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7178`
 - `2024-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7233`
 - `2024-08-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8244`
+- `2024-08-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.6822`
