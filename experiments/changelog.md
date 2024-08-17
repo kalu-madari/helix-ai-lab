@@ -47,3 +47,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7277`
 - `2024-08-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8329`
 - `2024-08-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.5673`
+- `2024-08-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.5659`
