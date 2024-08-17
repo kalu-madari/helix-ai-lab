@@ -23,3 +23,4 @@
 {"run_id": "gen-00082", "date": "2024-08-16", "module": "genomics", "metric": "variant_f1", "value": 0.8199, "seed": 1337, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "pro-00092", "date": "2024-08-17", "module": "protein", "metric": "contact_precision@L", "value": 0.6896, "seed": 2024, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-00094", "date": "2024-08-17", "module": "genomics", "metric": "variant_f1", "value": 0.8292, "seed": 77, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "pro-00099", "date": "2024-08-17", "module": "protein", "metric": "contact_precision@L", "value": 0.6920, "seed": 77, "notes": "sweep learning rate decay for evoformer lite block"}
