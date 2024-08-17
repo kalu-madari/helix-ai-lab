@@ -41,3 +41,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.6822`
 - `2024-08-17` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.7383`
 - `2024-08-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.6896`
+- `2024-08-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7268`
