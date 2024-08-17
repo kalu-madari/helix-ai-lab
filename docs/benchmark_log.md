@@ -11,3 +11,4 @@
 | 2024-08-17 | drug | pearson_r_pKd | 0.6820 | optimize bitmask Tanimoto screen for virtual library pass (dru-00091) |
 | 2024-08-17 | protein | contact_precision@L | 0.6873 | sweep learning rate decay for evoformer lite block (pro-00093) |
 | 2024-08-17 | drug | pearson_r_pKd | 0.6787 | tune Morgan fingerprint radius for kinase scaffold split (dru-00097) |
+| 2024-08-17 | imaging | dice_score | 0.7561 | tighten circularity threshold for mitotic cell rejection (ima-00104) |
