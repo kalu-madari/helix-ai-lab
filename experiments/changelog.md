@@ -45,3 +45,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.7595`
 - `2024-08-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.6831`
 - `2024-08-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7277`
+- `2024-08-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8329`
