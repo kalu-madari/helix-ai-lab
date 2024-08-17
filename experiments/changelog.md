@@ -40,3 +40,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8244`
 - `2024-08-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.6822`
 - `2024-08-17` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.7383`
+- `2024-08-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.6896`
