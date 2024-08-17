@@ -10,3 +10,4 @@
 | 2024-08-16 | scrna | silhouette_score | 0.5607 | refine ambient RNA threshold on tumor microenvironment split (scr-00078) |
 | 2024-08-17 | drug | pearson_r_pKd | 0.6820 | optimize bitmask Tanimoto screen for virtual library pass (dru-00091) |
 | 2024-08-17 | protein | contact_precision@L | 0.6873 | sweep learning rate decay for evoformer lite block (pro-00093) |
+| 2024-08-17 | drug | pearson_r_pKd | 0.6787 | tune Morgan fingerprint radius for kinase scaffold split (dru-00097) |
