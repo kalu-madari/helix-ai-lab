@@ -25,3 +25,4 @@ gen-00082,2024-08-16,genomics,default,variant_f1,0.8199,+0.0012
 pro-00092,2024-08-17,protein,default,contact_precision@L,0.6896,-0.0027
 gen-00094,2024-08-17,genomics,default,variant_f1,0.8292,+0.0048
 pro-00099,2024-08-17,protein,default,contact_precision@L,0.6920,+0.0025
+cli-00115,2024-08-17,clinical,default,c_index,0.7244,-0.0033
