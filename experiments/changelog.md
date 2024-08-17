@@ -48,3 +48,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8329`
 - `2024-08-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.5673`
 - `2024-08-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.5659`
+- `2024-08-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7265`
