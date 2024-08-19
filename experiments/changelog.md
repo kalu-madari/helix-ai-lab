@@ -60,3 +60,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8433`
 - `2024-08-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7439`
 - `2024-08-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7501`
+- `2024-08-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7506`
