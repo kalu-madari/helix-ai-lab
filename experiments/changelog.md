@@ -54,3 +54,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.7559`
 - `2024-08-19` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.7565`
 - `2024-08-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7365`
+- `2024-08-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7414`
