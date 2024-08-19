@@ -33,3 +33,4 @@
 {"run_id": "pro-00158", "date": "2024-08-19", "module": "protein", "metric": "contact_precision@L", "value": 0.6947, "seed": 7, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "ima-00159", "date": "2024-08-19", "module": "imaging", "metric": "dice_score", "value": 0.7591, "seed": 2025, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "scr-00161", "date": "2024-08-19", "module": "scrna", "metric": "silhouette_score", "value": 0.5691, "seed": 2026, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
+{"run_id": "scr-00162", "date": "2024-08-19", "module": "scrna", "metric": "silhouette_score", "value": 0.5716, "seed": 2026, "notes": "update HVG selection budget for atlas integration"}
