@@ -35,3 +35,4 @@ pro-00158,2024-08-19,protein,default,contact_precision@L,0.6947,+0.0030
 ima-00159,2024-08-19,imaging,default,dice_score,0.7591,+0.0030
 scr-00161,2024-08-19,scrna,default,silhouette_score,0.5691,+0.0028
 scr-00162,2024-08-19,scrna,default,silhouette_score,0.5716,+0.0025
+cli-00165,2024-08-19,clinical,default,c_index,0.7604,+0.0034
