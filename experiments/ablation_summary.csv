@@ -27,3 +27,4 @@ gen-00094,2024-08-17,genomics,default,variant_f1,0.8292,+0.0048
 pro-00099,2024-08-17,protein,default,contact_precision@L,0.6920,+0.0025
 cli-00115,2024-08-17,clinical,default,c_index,0.7244,-0.0033
 bio-00133,2024-08-19,bio_rag,default,recall@10,0.7660,+0.0053
+dru-00134,2024-08-19,drug,default,pearson_r_pKd,0.6867,-0.0010
