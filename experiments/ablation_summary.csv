@@ -32,3 +32,4 @@ scr-00142,2024-08-19,scrna,default,silhouette_score,0.5636,+0.0007
 dru-00151,2024-08-19,drug,default,pearson_r_pKd,0.6981,+0.0030
 dru-00157,2024-08-19,drug,default,pearson_r_pKd,0.6969,-0.0012
 pro-00158,2024-08-19,protein,default,contact_precision@L,0.6947,+0.0030
+ima-00159,2024-08-19,imaging,default,dice_score,0.7591,+0.0030
