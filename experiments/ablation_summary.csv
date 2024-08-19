@@ -30,3 +30,4 @@ bio-00133,2024-08-19,bio_rag,default,recall@10,0.7660,+0.0053
 dru-00134,2024-08-19,drug,default,pearson_r_pKd,0.6867,-0.0010
 scr-00142,2024-08-19,scrna,default,silhouette_score,0.5636,+0.0007
 dru-00151,2024-08-19,drug,default,pearson_r_pKd,0.6981,+0.0030
+dru-00157,2024-08-19,drug,default,pearson_r_pKd,0.6969,-0.0012
