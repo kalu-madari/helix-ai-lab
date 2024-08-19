@@ -14,3 +14,4 @@
 | 2024-08-17 | imaging | dice_score | 0.7561 | tighten circularity threshold for mitotic cell rejection (ima-00104) |
 | 2024-08-19 | imaging | dice_score | 0.7553 | tune min cell area filter for confluent brightfield frames (ima-00126) |
 | 2024-08-19 | bio_rag | recall@10 | 0.7562 | expand MeSH synonym matching for oncology drug aliases (bio-00128) |
+| 2024-08-19 | clinical | c_index | 0.7312 | re-evaluate proportional hazards residuals after scaling (cli-00130) |
