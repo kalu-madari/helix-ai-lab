@@ -68,3 +68,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7571`
 - `2024-08-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.7778`
 - `2024-08-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.7675`
+- `2024-08-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6932`
