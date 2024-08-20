@@ -37,3 +37,4 @@
 {"run_id": "cli-00165", "date": "2024-08-19", "module": "clinical", "metric": "c_index", "value": 0.7604, "seed": 13, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "gen-00170", "date": "2024-08-20", "module": "genomics", "metric": "variant_f1", "value": 0.8419, "seed": 21, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "gen-00171", "date": "2024-08-20", "module": "genomics", "metric": "variant_f1", "value": 0.8440, "seed": 2025, "notes": "refine CpG observed/expected ratio cutoff"}
+{"run_id": "dru-00182", "date": "2024-08-20", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7083, "seed": 2024, "notes": "update Lipinski/Veber screening thresholds for macrocycles"}
