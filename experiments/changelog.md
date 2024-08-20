@@ -73,3 +73,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8506`
 - `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7598`
 - `2024-08-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7618`
+- `2024-08-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.6930`
