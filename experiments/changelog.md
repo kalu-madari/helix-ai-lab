@@ -64,3 +64,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7570`
 - `2024-08-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7608`
 - `2024-08-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7609`
+- `2024-08-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7052`
