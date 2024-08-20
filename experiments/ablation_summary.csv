@@ -37,3 +37,4 @@ scr-00161,2024-08-19,scrna,default,silhouette_score,0.5691,+0.0028
 scr-00162,2024-08-19,scrna,default,silhouette_score,0.5716,+0.0025
 cli-00165,2024-08-19,clinical,default,c_index,0.7604,+0.0034
 gen-00170,2024-08-20,genomics,default,variant_f1,0.8419,+0.0017
+gen-00171,2024-08-20,genomics,default,variant_f1,0.8440,+0.0021
