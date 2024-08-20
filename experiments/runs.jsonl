@@ -35,3 +35,4 @@
 {"run_id": "scr-00161", "date": "2024-08-19", "module": "scrna", "metric": "silhouette_score", "value": 0.5691, "seed": 2026, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "scr-00162", "date": "2024-08-19", "module": "scrna", "metric": "silhouette_score", "value": 0.5716, "seed": 2026, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "cli-00165", "date": "2024-08-19", "module": "clinical", "metric": "c_index", "value": 0.7604, "seed": 13, "notes": "update risk tertile stratification on held-out cohort"}
+{"run_id": "gen-00170", "date": "2024-08-20", "module": "genomics", "metric": "variant_f1", "value": 0.8419, "seed": 21, "notes": "tune k-mer window size for promoter methylation scan"}
