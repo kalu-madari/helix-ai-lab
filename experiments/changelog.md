@@ -71,3 +71,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6932`
 - `2024-08-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.7772`
 - `2024-08-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8506`
+- `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7598`
