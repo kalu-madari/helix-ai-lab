@@ -40,3 +40,4 @@ gen-00170,2024-08-20,genomics,default,variant_f1,0.8419,+0.0017
 gen-00171,2024-08-20,genomics,default,variant_f1,0.8440,+0.0021
 dru-00182,2024-08-20,drug,default,pearson_r_pKd,0.7083,+0.0031
 pro-00188,2024-08-20,protein,default,contact_precision@L,0.6931,-0.0020
+gen-00204,2024-08-20,genomics,default,variant_f1,0.8517,+0.0010
