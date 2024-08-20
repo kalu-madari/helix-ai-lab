@@ -17,3 +17,4 @@
 | 2024-08-19 | clinical | c_index | 0.7312 | re-evaluate proportional hazards residuals after scaling (cli-00130) |
 | 2024-08-19 | drug | pearson_r_pKd | 0.6951 | sweep batch size for DTI cross-attention baseline (dru-00146) |
 | 2024-08-20 | drug | pearson_r_pKd | 0.7062 | sweep batch size for DTI cross-attention baseline (dru-00176) |
+| 2024-08-20 | genomics | variant_f1 | 0.8449 | tune k-mer window size for promoter methylation scan (gen-00177) |
