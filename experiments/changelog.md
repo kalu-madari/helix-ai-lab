@@ -66,3 +66,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7609`
 - `2024-08-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7052`
 - `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7571`
+- `2024-08-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.7778`
