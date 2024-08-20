@@ -43,3 +43,4 @@ pro-00188,2024-08-20,protein,default,contact_precision@L,0.6931,-0.0020
 gen-00204,2024-08-20,genomics,default,variant_f1,0.8517,+0.0010
 scr-00205,2024-08-20,scrna,default,silhouette_score,0.5788,+0.0029
 bio-00207,2024-08-20,bio_rag,default,recall@10,0.7852,+0.0054
+dru-00208,2024-08-20,drug,default,pearson_r_pKd,0.7080,-0.0004

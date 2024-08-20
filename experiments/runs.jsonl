@@ -42,3 +42,4 @@
 {"run_id": "gen-00204", "date": "2024-08-20", "module": "genomics", "metric": "variant_f1", "value": 0.8517, "seed": 2025, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "scr-00205", "date": "2024-08-20", "module": "scrna", "metric": "silhouette_score", "value": 0.5788, "seed": 13, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "bio-00207", "date": "2024-08-20", "module": "bio_rag", "metric": "recall@10", "value": 0.7852, "seed": 42, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
+{"run_id": "dru-00208", "date": "2024-08-20", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7080, "seed": 2026, "notes": "calibrate learning rate on PDBbind refined set"}
