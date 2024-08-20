@@ -19,3 +19,4 @@
 | 2024-08-20 | drug | pearson_r_pKd | 0.7062 | sweep batch size for DTI cross-attention baseline (dru-00176) |
 | 2024-08-20 | genomics | variant_f1 | 0.8449 | tune k-mer window size for promoter methylation scan (gen-00177) |
 | 2024-08-20 | imaging | dice_score | 0.7670 | tighten circularity threshold for mitotic cell rejection (ima-00178) |
+| 2024-08-20 | genomics | variant_f1 | 0.8489 | tune k-mer window size for promoter methylation scan (gen-00192) |
