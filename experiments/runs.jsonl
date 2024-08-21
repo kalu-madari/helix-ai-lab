@@ -46,3 +46,4 @@
 {"run_id": "pro-00210", "date": "2024-08-20", "module": "protein", "metric": "contact_precision@L", "value": 0.6925, "seed": 77, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "pro-00213", "date": "2024-08-20", "module": "protein", "metric": "contact_precision@L", "value": 0.6935, "seed": 77, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "bio-00216", "date": "2024-08-21", "module": "bio_rag", "metric": "recall@10", "value": 0.7840, "seed": 2026, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
+{"run_id": "pro-00218", "date": "2024-08-21", "module": "protein", "metric": "contact_precision@L", "value": 0.6963, "seed": 77, "notes": "update recycle count preset for multimer evaluation"}
