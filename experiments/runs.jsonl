@@ -50,3 +50,4 @@
 {"run_id": "dru-00223", "date": "2024-08-21", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7087, "seed": 101, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
 {"run_id": "dru-00228", "date": "2024-08-21", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7136, "seed": 2026, "notes": "sweep batch size for DTI cross-attention baseline"}
 {"run_id": "cli-00230", "date": "2024-08-21", "module": "clinical", "metric": "c_index", "value": 0.7699, "seed": 7, "notes": "update risk tertile stratification on held-out cohort"}
+{"run_id": "bio-00238", "date": "2024-08-21", "module": "bio_rag", "metric": "recall@10", "value": 0.7814, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
