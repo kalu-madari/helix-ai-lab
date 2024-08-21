@@ -23,3 +23,4 @@
 | 2024-08-20 | genomics | variant_f1 | 0.8535 | adjust read depth gate for amplicon hotspot panels (gen-00212) |
 | 2024-08-21 | genomics | variant_f1 | 0.8573 | adjust read depth gate for amplicon hotspot panels (gen-00229) |
 | 2024-08-21 | imaging | dice_score | 0.7860 | tighten circularity threshold for mitotic cell rejection (ima-00232) |
+| 2024-08-21 | protein | contact_precision@L | 0.6967 | sweep learning rate decay for evoformer lite block (pro-00233) |
