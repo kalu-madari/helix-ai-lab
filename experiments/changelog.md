@@ -80,3 +80,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-21` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.7863`
 - `2024-08-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7656`
 - `2024-08-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8598`
+- `2024-08-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.6961`
