@@ -76,3 +76,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.6930`
 - `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7597`
 - `2024-08-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7577`
+- `2024-08-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7614`
