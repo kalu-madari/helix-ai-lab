@@ -21,3 +21,4 @@
 | 2024-08-20 | imaging | dice_score | 0.7670 | tighten circularity threshold for mitotic cell rejection (ima-00178) |
 | 2024-08-20 | genomics | variant_f1 | 0.8489 | tune k-mer window size for promoter methylation scan (gen-00192) |
 | 2024-08-20 | genomics | variant_f1 | 0.8535 | adjust read depth gate for amplicon hotspot panels (gen-00212) |
+| 2024-08-21 | genomics | variant_f1 | 0.8573 | adjust read depth gate for amplicon hotspot panels (gen-00229) |
