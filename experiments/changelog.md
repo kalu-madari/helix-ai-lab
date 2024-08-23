@@ -90,3 +90,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.7063`
 - `2024-08-23` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.5836`
 - `2024-08-23` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7741`
+- `2024-08-23` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.7859`
