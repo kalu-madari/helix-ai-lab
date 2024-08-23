@@ -53,3 +53,4 @@
 {"run_id": "bio-00238", "date": "2024-08-21", "module": "bio_rag", "metric": "recall@10", "value": 0.7814, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "pro-00240", "date": "2024-08-23", "module": "protein", "metric": "contact_precision@L", "value": 0.6999, "seed": 101, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "pro-00245", "date": "2024-08-23", "module": "protein", "metric": "contact_precision@L", "value": 0.7006, "seed": 7, "notes": "adjust CA distance cutoff for long-range contact recall"}
+{"run_id": "ima-00246", "date": "2024-08-23", "module": "imaging", "metric": "dice_score", "value": 0.7838, "seed": 77, "notes": "update intensity clipping quantiles for stain normalization"}
