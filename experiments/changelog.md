@@ -82,3 +82,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8598`
 - `2024-08-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.6961`
 - `2024-08-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7000`
+- `2024-08-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.5820`
