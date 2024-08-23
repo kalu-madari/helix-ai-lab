@@ -56,3 +56,4 @@ pro-00240,2024-08-23,protein,default,contact_precision@L,0.6999,-0.0001
 pro-00245,2024-08-23,protein,default,contact_precision@L,0.7006,+0.0038
 ima-00246,2024-08-23,imaging,default,dice_score,0.7838,-0.0023
 cli-00249,2024-08-23,clinical,default,c_index,0.7723,-0.0020
+dru-00250,2024-08-23,drug,default,pearson_r_pKd,0.7157,+0.0022
