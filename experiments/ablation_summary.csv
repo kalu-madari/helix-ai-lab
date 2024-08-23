@@ -52,3 +52,4 @@ dru-00223,2024-08-21,drug,default,pearson_r_pKd,0.7087,+0.0008
 dru-00228,2024-08-21,drug,default,pearson_r_pKd,0.7136,+0.0049
 cli-00230,2024-08-21,clinical,default,c_index,0.7699,+0.0043
 bio-00238,2024-08-21,bio_rag,default,recall@10,0.7814,-0.0003
+pro-00240,2024-08-23,protein,default,contact_precision@L,0.6999,-0.0001
