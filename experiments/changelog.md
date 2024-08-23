@@ -88,3 +88,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-23` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7067`
 - `2024-08-23` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.7867`
 - `2024-08-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.7063`
+- `2024-08-23` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.5836`
