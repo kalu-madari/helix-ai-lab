@@ -86,3 +86,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7742`
 - `2024-08-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6967`
 - `2024-08-23` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7067`
+- `2024-08-23` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.7867`
