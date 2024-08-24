@@ -94,3 +94,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7704`
 - `2024-08-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.5877`
 - `2024-08-24` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.7948`
+- `2024-08-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.5929`
