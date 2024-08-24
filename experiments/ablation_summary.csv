@@ -63,3 +63,4 @@ scr-00263,2024-08-23,scrna,default,silhouette_score,0.5864,+0.0028
 ima-00267,2024-08-24,imaging,default,dice_score,0.7893,+0.0026
 gen-00271,2024-08-24,genomics,default,variant_f1,0.8604,+0.0034
 bio-00283,2024-08-24,bio_rag,default,recall@10,0.7851,-0.0014
+ima-00291,2024-08-24,imaging,default,dice_score,0.7936,-0.0012
