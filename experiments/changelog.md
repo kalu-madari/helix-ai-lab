@@ -100,3 +100,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8739`
 - `2024-08-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7752`
 - `2024-08-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7077`
+- `2024-08-24` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.5903`
