@@ -59,3 +59,4 @@
 {"run_id": "pro-00253", "date": "2024-08-23", "module": "protein", "metric": "contact_precision@L", "value": 0.7040, "seed": 2025, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "dru-00255", "date": "2024-08-23", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7126, "seed": 1337, "notes": "update Lipinski/Veber screening thresholds for macrocycles"}
 {"run_id": "scr-00263", "date": "2024-08-23", "module": "scrna", "metric": "silhouette_score", "value": 0.5864, "seed": 42, "notes": "guard z-score scaling against zero-variance genes"}
+{"run_id": "ima-00267", "date": "2024-08-24", "module": "imaging", "metric": "dice_score", "value": 0.7893, "seed": 42, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
