@@ -61,3 +61,4 @@ pro-00253,2024-08-23,protein,default,contact_precision@L,0.7040,-0.0026
 dru-00255,2024-08-23,drug,default,pearson_r_pKd,0.7126,-0.0032
 scr-00263,2024-08-23,scrna,default,silhouette_score,0.5864,+0.0028
 ima-00267,2024-08-24,imaging,default,dice_score,0.7893,+0.0026
+gen-00271,2024-08-24,genomics,default,variant_f1,0.8604,+0.0034
