@@ -92,3 +92,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-23` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7741`
 - `2024-08-23` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.7859`
 - `2024-08-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7704`
+- `2024-08-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.5877`
