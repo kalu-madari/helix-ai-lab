@@ -61,3 +61,4 @@
 {"run_id": "scr-00263", "date": "2024-08-23", "module": "scrna", "metric": "silhouette_score", "value": 0.5864, "seed": 42, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "ima-00267", "date": "2024-08-24", "module": "imaging", "metric": "dice_score", "value": 0.7893, "seed": 42, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-00271", "date": "2024-08-24", "module": "genomics", "metric": "variant_f1", "value": 0.8604, "seed": 101, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "bio-00283", "date": "2024-08-24", "module": "bio_rag", "metric": "recall@10", "value": 0.7851, "seed": 7, "notes": "expand MeSH synonym matching for oncology drug aliases"}
