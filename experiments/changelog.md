@@ -98,3 +98,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-24` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8643`
 - `2024-08-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8695`
 - `2024-08-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8739`
+- `2024-08-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7752`
