@@ -65,3 +65,4 @@
 {"run_id": "ima-00291", "date": "2024-08-24", "module": "imaging", "metric": "dice_score", "value": 0.7936, "seed": 13, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "cli-00295", "date": "2024-08-25", "module": "clinical", "metric": "c_index", "value": 0.7830, "seed": 1337, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "ima-00296", "date": "2024-08-25", "module": "imaging", "metric": "dice_score", "value": 0.7982, "seed": 7, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
+{"run_id": "gen-00307", "date": "2024-08-25", "module": "genomics", "metric": "variant_f1", "value": 0.8704, "seed": 2024, "notes": "profile Smith-Waterman banding for indel flank checks"}
