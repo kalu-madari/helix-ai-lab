@@ -67,3 +67,4 @@
 {"run_id": "ima-00296", "date": "2024-08-25", "module": "imaging", "metric": "dice_score", "value": 0.7982, "seed": 7, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "gen-00307", "date": "2024-08-25", "module": "genomics", "metric": "variant_f1", "value": 0.8704, "seed": 2024, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "bio-00310", "date": "2024-08-25", "module": "bio_rag", "metric": "recall@10", "value": 0.7936, "seed": 2024, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
+{"run_id": "gen-00315", "date": "2024-08-25", "module": "genomics", "metric": "variant_f1", "value": 0.8733, "seed": 2025, "notes": "profile Smith-Waterman banding for indel flank checks"}
