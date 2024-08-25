@@ -112,3 +112,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-25` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8721`
 - `2024-08-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7196`
 - `2024-08-25` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.7910`
+- `2024-08-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7192`
