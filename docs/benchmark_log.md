@@ -25,3 +25,4 @@
 | 2024-08-21 | imaging | dice_score | 0.7860 | tighten circularity threshold for mitotic cell rejection (ima-00232) |
 | 2024-08-21 | protein | contact_precision@L | 0.6967 | sweep learning rate decay for evoformer lite block (pro-00233) |
 | 2024-08-23 | drug | pearson_r_pKd | 0.7126 | update Lipinski/Veber screening thresholds for macrocycles (dru-00258) |
+| 2024-08-25 | drug | pearson_r_pKd | 0.7125 | sweep batch size for DTI cross-attention baseline (dru-00320) |
