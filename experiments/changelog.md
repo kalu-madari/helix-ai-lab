@@ -108,3 +108,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.8712`
 - `2024-08-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.7892`
 - `2024-08-25` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7100`
+- `2024-08-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7153`
