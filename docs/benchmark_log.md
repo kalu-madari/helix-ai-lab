@@ -27,3 +27,4 @@
 | 2024-08-23 | drug | pearson_r_pKd | 0.7126 | update Lipinski/Veber screening thresholds for macrocycles (dru-00258) |
 | 2024-08-25 | drug | pearson_r_pKd | 0.7125 | sweep batch size for DTI cross-attention baseline (dru-00320) |
 | 2024-08-25 | scrna | silhouette_score | 0.6069 | update HVG selection budget for atlas integration (scr-00325) |
+| 2024-08-25 | clinical | c_index | 0.7832 | handle tied censoring timestamps in C-index numerator (cli-00332) |
