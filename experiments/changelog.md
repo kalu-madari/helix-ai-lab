@@ -104,3 +104,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-24` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.7899`
 - `2024-08-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7788`
 - `2024-08-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.7166`
+- `2024-08-25` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.7999`
