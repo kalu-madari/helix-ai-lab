@@ -81,3 +81,4 @@ bio-00361,2024-08-26,bio_rag,default,recall@10,0.8006,-0.0024
 bio-00369,2024-08-26,bio_rag,default,recall@10,0.8044,-0.0016
 bio-00371,2024-08-26,bio_rag,default,recall@10,0.8081,+0.0037
 pro-00374,2024-08-26,protein,default,contact_precision@L,0.7274,+0.0026
+scr-00378,2024-08-26,scrna,default,silhouette_score,0.6200,+0.0058
