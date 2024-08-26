@@ -114,3 +114,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-25` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.7910`
 - `2024-08-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7192`
 - `2024-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7792`
+- `2024-08-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7858`
