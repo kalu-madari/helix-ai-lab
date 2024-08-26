@@ -121,3 +121,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6117`
 - `2024-08-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6118`
 - `2024-08-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6131`
+- `2024-08-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7138`
