@@ -125,3 +125,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-26` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7827`
 - `2024-08-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7825`
 - `2024-08-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6111`
+- `2024-08-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7165`
