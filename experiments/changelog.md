@@ -115,3 +115,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7192`
 - `2024-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7792`
 - `2024-08-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7858`
+- `2024-08-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7858`
