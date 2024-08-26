@@ -29,3 +29,4 @@
 | 2024-08-25 | scrna | silhouette_score | 0.6069 | update HVG selection budget for atlas integration (scr-00325) |
 | 2024-08-25 | clinical | c_index | 0.7832 | handle tied censoring timestamps in C-index numerator (cli-00332) |
 | 2024-08-25 | clinical | c_index | 0.7856 | handle tied censoring timestamps in C-index numerator (cli-00338) |
+| 2024-08-26 | genomics | variant_f1 | 0.8792 | profile Smith-Waterman banding for indel flank checks (gen-00346) |
