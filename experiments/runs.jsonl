@@ -78,3 +78,4 @@
 {"run_id": "cli-00341", "date": "2024-08-26", "module": "clinical", "metric": "c_index", "value": 0.7825, "seed": 2026, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "bio-00361", "date": "2024-08-26", "module": "bio_rag", "metric": "recall@10", "value": 0.8006, "seed": 13, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "bio-00369", "date": "2024-08-26", "module": "bio_rag", "metric": "recall@10", "value": 0.8044, "seed": 1337, "notes": "benchmark token chunking latency on baseline corpus"}
+{"run_id": "bio-00371", "date": "2024-08-26", "module": "bio_rag", "metric": "recall@10", "value": 0.8081, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
