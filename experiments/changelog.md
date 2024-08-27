@@ -141,3 +141,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8699`
 - `2024-08-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7823`
 - `2024-08-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.6259`
+- `2024-08-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7449`
