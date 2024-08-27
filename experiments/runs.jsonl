@@ -83,3 +83,4 @@
 {"run_id": "scr-00378", "date": "2024-08-26", "module": "scrna", "metric": "silhouette_score", "value": 0.6200, "seed": 101, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "bio-00381", "date": "2024-08-26", "module": "bio_rag", "metric": "recall@10", "value": 0.8091, "seed": 2024, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "dru-00384", "date": "2024-08-26", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7196, "seed": 101, "notes": "calibrate learning rate on PDBbind refined set"}
+{"run_id": "pro-00392", "date": "2024-08-27", "module": "protein", "metric": "contact_precision@L", "value": 0.7372, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
