@@ -88,3 +88,4 @@ pro-00392,2024-08-27,protein,default,contact_precision@L,0.7372,+0.0024
 scr-00396,2024-08-27,scrna,default,silhouette_score,0.6191,-0.0007
 scr-00401,2024-08-27,scrna,default,silhouette_score,0.6233,+0.0042
 ima-00406,2024-08-27,imaging,default,dice_score,0.8028,+0.0053
+dru-00408,2024-08-27,drug,default,pearson_r_pKd,0.7298,-0.0003
