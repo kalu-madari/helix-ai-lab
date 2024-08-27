@@ -135,3 +135,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-27` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7215`
 - `2024-08-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7259`
 - `2024-08-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7828`
+- `2024-08-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8007`
