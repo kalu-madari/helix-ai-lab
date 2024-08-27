@@ -138,3 +138,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8007`
 - `2024-08-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7301`
 - `2024-08-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7424`
+- `2024-08-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8699`
