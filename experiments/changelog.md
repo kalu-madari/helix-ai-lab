@@ -132,3 +132,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6195`
 - `2024-08-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7211`
 - `2024-08-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7349`
+- `2024-08-27` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7215`
