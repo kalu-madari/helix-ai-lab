@@ -86,3 +86,4 @@
 {"run_id": "pro-00392", "date": "2024-08-27", "module": "protein", "metric": "contact_precision@L", "value": 0.7372, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "scr-00396", "date": "2024-08-27", "module": "scrna", "metric": "silhouette_score", "value": 0.6191, "seed": 2026, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "scr-00401", "date": "2024-08-27", "module": "scrna", "metric": "silhouette_score", "value": 0.6233, "seed": 1337, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
+{"run_id": "ima-00406", "date": "2024-08-27", "module": "imaging", "metric": "dice_score", "value": 0.8028, "seed": 7, "notes": "tighten circularity threshold for mitotic cell rejection"}
