@@ -147,3 +147,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-28` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7371`
 - `2024-08-28` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8690`
 - `2024-08-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8090`
+- `2024-08-28` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7418`
