@@ -92,3 +92,4 @@
 {"run_id": "bio-00420", "date": "2024-08-28", "module": "bio_rag", "metric": "recall@10", "value": 0.8086, "seed": 1337, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "ima-00425", "date": "2024-08-28", "module": "imaging", "metric": "dice_score", "value": 0.8083, "seed": 7, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "scr-00427", "date": "2024-08-28", "module": "scrna", "metric": "silhouette_score", "value": 0.6245, "seed": 13, "notes": "adjust min_genes filter to drop empty droplets"}
+{"run_id": "pro-00429", "date": "2024-08-28", "module": "protein", "metric": "contact_precision@L", "value": 0.7472, "seed": 21, "notes": "update recycle count preset for multimer evaluation"}
