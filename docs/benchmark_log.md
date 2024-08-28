@@ -32,3 +32,4 @@
 | 2024-08-26 | genomics | variant_f1 | 0.8792 | profile Smith-Waterman banding for indel flank checks (gen-00346) |
 | 2024-08-26 | protein | contact_precision@L | 0.7325 | calibrate pLDDT confidence threshold for disordered loops (pro-00385) |
 | 2024-08-27 | clinical | c_index | 0.7832 | refine minimum cohort size check for subgroup analysis (cli-00391) |
+| 2024-08-28 | bio_rag | recall@10 | 0.8069 | expand MeSH synonym matching for oncology drug aliases (bio-00417) |
