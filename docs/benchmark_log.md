@@ -34,3 +34,4 @@
 | 2024-08-27 | clinical | c_index | 0.7832 | refine minimum cohort size check for subgroup analysis (cli-00391) |
 | 2024-08-28 | bio_rag | recall@10 | 0.8069 | expand MeSH synonym matching for oncology drug aliases (bio-00417) |
 | 2024-08-28 | clinical | c_index | 0.7875 | refine minimum cohort size check for subgroup analysis (cli-00419) |
+| 2024-08-28 | bio_rag | recall@10 | 0.8128 | expand MeSH synonym matching for oncology drug aliases (bio-00457) |
