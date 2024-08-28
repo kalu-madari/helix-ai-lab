@@ -96,3 +96,4 @@ scr-00427,2024-08-28,scrna,default,silhouette_score,0.6245,-0.0014
 pro-00429,2024-08-28,protein,default,contact_precision@L,0.7472,+0.0051
 dru-00430,2024-08-28,drug,default,pearson_r_pKd,0.7379,+0.0008
 pro-00435,2024-08-28,protein,default,contact_precision@L,0.7463,-0.0009
+gen-00437,2024-08-28,genomics,default,variant_f1,0.8684,-0.0006
