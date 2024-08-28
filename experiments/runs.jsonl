@@ -98,3 +98,4 @@
 {"run_id": "gen-00437", "date": "2024-08-28", "module": "genomics", "metric": "variant_f1", "value": 0.8684, "seed": 2026, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "bio-00443", "date": "2024-08-28", "module": "bio_rag", "metric": "recall@10", "value": 0.8109, "seed": 21, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "ima-00444", "date": "2024-08-28", "module": "imaging", "metric": "dice_score", "value": 0.8105, "seed": 13, "notes": "update intensity clipping quantiles for stain normalization"}
+{"run_id": "scr-00447", "date": "2024-08-28", "module": "scrna", "metric": "silhouette_score", "value": 0.6351, "seed": 77, "notes": "update HVG selection budget for atlas integration"}

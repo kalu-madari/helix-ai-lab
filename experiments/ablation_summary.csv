@@ -99,3 +99,4 @@ pro-00435,2024-08-28,protein,default,contact_precision@L,0.7463,-0.0009
 gen-00437,2024-08-28,genomics,default,variant_f1,0.8684,-0.0006
 bio-00443,2024-08-28,bio_rag,default,recall@10,0.8109,+0.0013
 ima-00444,2024-08-28,imaging,default,dice_score,0.8105,-0.0035
+scr-00447,2024-08-28,scrna,default,silhouette_score,0.6351,-0.0005
