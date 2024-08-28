@@ -103,3 +103,4 @@
 {"run_id": "pro-00452", "date": "2024-08-28", "module": "protein", "metric": "contact_precision@L", "value": 0.7464, "seed": 1337, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "gen-00454", "date": "2024-08-28", "module": "genomics", "metric": "variant_f1", "value": 0.8694, "seed": 42, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "bio-00456", "date": "2024-08-28", "module": "bio_rag", "metric": "recall@10", "value": 0.8130, "seed": 42, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
+{"run_id": "ima-00459", "date": "2024-08-28", "module": "imaging", "metric": "dice_score", "value": 0.8050, "seed": 77, "notes": "tighten circularity threshold for mitotic cell rejection"}
