@@ -33,3 +33,4 @@
 | 2024-08-26 | protein | contact_precision@L | 0.7325 | calibrate pLDDT confidence threshold for disordered loops (pro-00385) |
 | 2024-08-27 | clinical | c_index | 0.7832 | refine minimum cohort size check for subgroup analysis (cli-00391) |
 | 2024-08-28 | bio_rag | recall@10 | 0.8069 | expand MeSH synonym matching for oncology drug aliases (bio-00417) |
+| 2024-08-28 | clinical | c_index | 0.7875 | refine minimum cohort size check for subgroup analysis (cli-00419) |
