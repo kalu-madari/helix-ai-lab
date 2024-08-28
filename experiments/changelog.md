@@ -153,3 +153,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6313`
 - `2024-08-28` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.6357`
 - `2024-08-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7906`
+- `2024-08-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8139`
