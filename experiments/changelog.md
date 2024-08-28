@@ -155,3 +155,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7906`
 - `2024-08-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8139`
 - `2024-08-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7924`
+- `2024-08-28` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6394`
