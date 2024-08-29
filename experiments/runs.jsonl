@@ -105,3 +105,4 @@
 {"run_id": "bio-00456", "date": "2024-08-28", "module": "bio_rag", "metric": "recall@10", "value": 0.8130, "seed": 42, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "ima-00459", "date": "2024-08-28", "module": "imaging", "metric": "dice_score", "value": 0.8050, "seed": 77, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "gen-00475", "date": "2024-08-29", "module": "genomics", "metric": "variant_f1", "value": 0.8736, "seed": 42, "notes": "adjust read depth gate for amplicon hotspot panels"}
+{"run_id": "scr-00478", "date": "2024-08-29", "module": "scrna", "metric": "silhouette_score", "value": 0.6359, "seed": 77, "notes": "guard z-score scaling against zero-variance genes"}
