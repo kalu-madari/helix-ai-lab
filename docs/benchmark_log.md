@@ -39,3 +39,4 @@
 | 2024-08-29 | drug | pearson_r_pKd | 0.7443 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00467) |
 | 2024-08-29 | imaging | dice_score | 0.7991 | tighten circularity threshold for mitotic cell rejection (ima-00470) |
 | 2024-08-29 | genomics | variant_f1 | 0.8719 | refine CpG observed/expected ratio cutoff (gen-00472) |
+| 2024-08-29 | protein | contact_precision@L | 0.7522 | refine dropout schedule on CAMEO validation split (pro-00473) |
