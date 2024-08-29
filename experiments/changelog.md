@@ -163,3 +163,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-29` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6343`
 - `2024-08-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8730`
 - `2024-08-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7461`
+- `2024-08-29` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8002`
