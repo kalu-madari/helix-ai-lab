@@ -167,3 +167,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8043`
 - `2024-08-29` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6335`
 - `2024-08-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8042`
+- `2024-08-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.7519`
