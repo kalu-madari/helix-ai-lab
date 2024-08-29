@@ -160,3 +160,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8102`
 - `2024-08-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8009`
 - `2024-08-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8152`
+- `2024-08-29` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6343`
