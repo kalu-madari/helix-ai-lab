@@ -37,3 +37,4 @@
 | 2024-08-28 | bio_rag | recall@10 | 0.8128 | expand MeSH synonym matching for oncology drug aliases (bio-00457) |
 | 2024-08-29 | imaging | dice_score | 0.8029 | adjust tile overlap to eliminate boundary segmentation seams (ima-00465) |
 | 2024-08-29 | drug | pearson_r_pKd | 0.7443 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00467) |
+| 2024-08-29 | imaging | dice_score | 0.7991 | tighten circularity threshold for mitotic cell rejection (ima-00470) |
