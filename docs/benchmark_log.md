@@ -35,3 +35,4 @@
 | 2024-08-28 | bio_rag | recall@10 | 0.8069 | expand MeSH synonym matching for oncology drug aliases (bio-00417) |
 | 2024-08-28 | clinical | c_index | 0.7875 | refine minimum cohort size check for subgroup analysis (cli-00419) |
 | 2024-08-28 | bio_rag | recall@10 | 0.8128 | expand MeSH synonym matching for oncology drug aliases (bio-00457) |
+| 2024-08-29 | imaging | dice_score | 0.8029 | adjust tile overlap to eliminate boundary segmentation seams (ima-00465) |
