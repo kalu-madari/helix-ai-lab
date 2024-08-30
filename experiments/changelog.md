@@ -179,3 +179,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8168`
 - `2024-08-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8796`
 - `2024-08-30` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8299`
+- `2024-08-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8790`
