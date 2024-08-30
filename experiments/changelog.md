@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-14` (`core`): bootstrap helix-ai-lab workspace
 - `2024-08-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.7454`
 - `2024-08-14` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.6903`
 - `2024-08-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6919`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8790`
 - `2024-08-30` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.6435`
 - `2024-08-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8222`
+- `2024-08-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8256`
