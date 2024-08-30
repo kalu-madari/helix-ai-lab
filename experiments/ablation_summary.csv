@@ -110,3 +110,4 @@ scr-00478,2024-08-29,scrna,default,silhouette_score,0.6359,+0.0016
 gen-00479,2024-08-29,genomics,default,variant_f1,0.8790,+0.0054
 gen-00486,2024-08-29,genomics,default,variant_f1,0.8814,+0.0044
 cli-00488,2024-08-29,clinical,default,c_index,0.8016,-0.0026
+bio-00491,2024-08-30,bio_rag,default,recall@10,0.8249,+0.0052
