@@ -180,3 +180,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8796`
 - `2024-08-30` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8299`
 - `2024-08-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8790`
+- `2024-08-30` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.6435`
