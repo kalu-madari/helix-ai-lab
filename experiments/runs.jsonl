@@ -111,3 +111,4 @@
 {"run_id": "cli-00488", "date": "2024-08-29", "module": "clinical", "metric": "c_index", "value": 0.8016, "seed": 21, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "bio-00491", "date": "2024-08-30", "module": "bio_rag", "metric": "recall@10", "value": 0.8249, "seed": 13, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "bio-00502", "date": "2024-08-30", "module": "bio_rag", "metric": "recall@10", "value": 0.8273, "seed": 42, "notes": "expand MeSH synonym matching for oncology drug aliases"}
+{"run_id": "pro-00504", "date": "2024-08-30", "module": "protein", "metric": "contact_precision@L", "value": 0.7586, "seed": 21, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
