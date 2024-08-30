@@ -43,3 +43,4 @@
 | 2024-08-30 | imaging | dice_score | 0.8002 | benchmark 256px vs 384px patch throughput on WSI crops (ima-00499) |
 | 2024-08-30 | clinical | c_index | 0.8088 | refine minimum cohort size check for subgroup analysis (cli-00501) |
 | 2024-08-30 | protein | contact_precision@L | 0.7603 | sweep learning rate decay for evoformer lite block (pro-00513) |
+| 2024-08-30 | bio_rag | recall@10 | 0.8321 | tune BM25 k1/b saturation params for PubMed abstracts (bio-00515) |
