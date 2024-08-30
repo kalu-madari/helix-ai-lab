@@ -169,3 +169,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8042`
 - `2024-08-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.7519`
 - `2024-08-30` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.8218`
+- `2024-08-30` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8791`
