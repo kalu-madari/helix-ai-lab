@@ -176,3 +176,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8121`
 - `2024-08-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6386`
 - `2024-08-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.7981`
+- `2024-08-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8168`
