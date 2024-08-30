@@ -40,3 +40,4 @@
 | 2024-08-29 | imaging | dice_score | 0.7991 | tighten circularity threshold for mitotic cell rejection (ima-00470) |
 | 2024-08-29 | genomics | variant_f1 | 0.8719 | refine CpG observed/expected ratio cutoff (gen-00472) |
 | 2024-08-29 | protein | contact_precision@L | 0.7522 | refine dropout schedule on CAMEO validation split (pro-00473) |
+| 2024-08-30 | imaging | dice_score | 0.8002 | benchmark 256px vs 384px patch throughput on WSI crops (ima-00499) |
