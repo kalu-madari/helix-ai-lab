@@ -46,3 +46,4 @@
 | 2024-08-30 | bio_rag | recall@10 | 0.8321 | tune BM25 k1/b saturation params for PubMed abstracts (bio-00515) |
 | 2024-08-31 | genomics | variant_f1 | 0.8856 | refine CpG observed/expected ratio cutoff (gen-00531) |
 | 2024-08-31 | drug | pearson_r_pKd | 0.7418 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00550) |
+| 2024-08-31 | drug | pearson_r_pKd | 0.7418 | sweep batch size for DTI cross-attention baseline (dru-00556) |
