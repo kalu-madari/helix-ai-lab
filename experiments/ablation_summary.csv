@@ -118,3 +118,4 @@ scr-00510,2024-08-30,scrna,default,silhouette_score,0.6355,-0.0031
 bio-00524,2024-08-30,bio_rag,default,recall@10,0.8318,+0.0019
 bio-00527,2024-08-31,bio_rag,default,recall@10,0.8312,-0.0006
 cli-00528,2024-08-31,clinical,default,c_index,0.8228,-0.0028
+scr-00533,2024-08-31,scrna,default,silhouette_score,0.6429,-0.0006
