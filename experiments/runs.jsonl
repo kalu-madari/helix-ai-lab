@@ -116,3 +116,4 @@
 {"run_id": "scr-00510", "date": "2024-08-30", "module": "scrna", "metric": "silhouette_score", "value": 0.6355, "seed": 77, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "bio-00524", "date": "2024-08-30", "module": "bio_rag", "metric": "recall@10", "value": 0.8318, "seed": 21, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "bio-00527", "date": "2024-08-31", "module": "bio_rag", "metric": "recall@10", "value": 0.8312, "seed": 2025, "notes": "refine top-k cutoff for citation grounding verifier"}
+{"run_id": "cli-00528", "date": "2024-08-31", "module": "clinical", "metric": "c_index", "value": 0.8228, "seed": 42, "notes": "handle tied censoring timestamps in C-index numerator"}
