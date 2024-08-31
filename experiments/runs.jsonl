@@ -115,3 +115,4 @@
 {"run_id": "ima-00509", "date": "2024-08-30", "module": "imaging", "metric": "dice_score", "value": 0.8000, "seed": 2025, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "scr-00510", "date": "2024-08-30", "module": "scrna", "metric": "silhouette_score", "value": 0.6355, "seed": 77, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "bio-00524", "date": "2024-08-30", "module": "bio_rag", "metric": "recall@10", "value": 0.8318, "seed": 21, "notes": "benchmark token chunking latency on baseline corpus"}
+{"run_id": "bio-00527", "date": "2024-08-31", "module": "bio_rag", "metric": "recall@10", "value": 0.8312, "seed": 2025, "notes": "refine top-k cutoff for citation grounding verifier"}

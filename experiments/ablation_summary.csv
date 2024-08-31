@@ -116,3 +116,4 @@ pro-00504,2024-08-30,protein,default,contact_precision@L,0.7586,-0.0024
 ima-00509,2024-08-30,imaging,default,dice_score,0.8000,-0.0036
 scr-00510,2024-08-30,scrna,default,silhouette_score,0.6355,-0.0031
 bio-00524,2024-08-30,bio_rag,default,recall@10,0.8318,+0.0019
+bio-00527,2024-08-31,bio_rag,default,recall@10,0.8312,-0.0006
