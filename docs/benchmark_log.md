@@ -44,3 +44,4 @@
 | 2024-08-30 | clinical | c_index | 0.8088 | refine minimum cohort size check for subgroup analysis (cli-00501) |
 | 2024-08-30 | protein | contact_precision@L | 0.7603 | sweep learning rate decay for evoformer lite block (pro-00513) |
 | 2024-08-30 | bio_rag | recall@10 | 0.8321 | tune BM25 k1/b saturation params for PubMed abstracts (bio-00515) |
+| 2024-08-31 | genomics | variant_f1 | 0.8856 | refine CpG observed/expected ratio cutoff (gen-00531) |
