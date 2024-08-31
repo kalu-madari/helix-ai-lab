@@ -122,3 +122,4 @@ scr-00533,2024-08-31,scrna,default,silhouette_score,0.6429,-0.0006
 dru-00537,2024-08-31,drug,default,pearson_r_pKd,0.7449,-0.0003
 bio-00540,2024-08-31,bio_rag,default,recall@10,0.8333,+0.0020
 dru-00544,2024-08-31,drug,default,pearson_r_pKd,0.7464,+0.0015
+dru-00545,2024-08-31,drug,default,pearson_r_pKd,0.7454,-0.0010
