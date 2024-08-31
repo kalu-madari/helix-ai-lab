@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-14` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.6903`
 - `2024-08-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6919`
 - `2024-08-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.6956`
 - `2024-08-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8168`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8222`
 - `2024-08-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8256`
 - `2024-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8282`
+- `2024-08-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8820`
