@@ -125,3 +125,4 @@
 {"run_id": "cli-00549", "date": "2024-08-31", "module": "clinical", "metric": "c_index", "value": 0.8345, "seed": 13, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "bio-00566", "date": "2024-09-01", "module": "bio_rag", "metric": "recall@10", "value": 0.8341, "seed": 2024, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "pro-00568", "date": "2024-09-01", "module": "protein", "metric": "contact_precision@L", "value": 0.7635, "seed": 77, "notes": "tune MSA depth ceiling for orphan target families"}
+{"run_id": "bio-00575", "date": "2024-09-01", "module": "bio_rag", "metric": "recall@10", "value": 0.8394, "seed": 21, "notes": "benchmark token chunking latency on baseline corpus"}
