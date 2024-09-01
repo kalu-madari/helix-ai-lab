@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.6807`
 - `2024-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7053`
 - `2024-08-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.6940`
 - `2024-08-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.7575`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7483`
 - `2024-09-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8409`
 - `2024-09-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8370`
+- `2024-09-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8155`
