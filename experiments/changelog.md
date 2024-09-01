@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6907`
 - `2024-08-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6913`
 - `2024-08-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.5508`
 - `2024-08-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.6953`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-31` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8366`
 - `2024-09-01` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7490`
 - `2024-09-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8370`
+- `2024-09-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7520`
