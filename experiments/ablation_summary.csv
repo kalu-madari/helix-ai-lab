@@ -129,3 +129,4 @@ pro-00568,2024-09-01,protein,default,contact_precision@L,0.7635,+0.0049
 bio-00575,2024-09-01,bio_rag,default,recall@10,0.8394,-0.0000
 gen-00576,2024-09-01,genomics,default,variant_f1,0.8790,+0.0017
 pro-00582,2024-09-01,protein,default,contact_precision@L,0.7696,+0.0032
+bio-00591,2024-09-01,bio_rag,default,recall@10,0.8441,+0.0025
