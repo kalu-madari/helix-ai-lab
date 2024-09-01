@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-16` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8175`
 - `2024-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6947`
 - `2024-08-16` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.7480`
 - `2024-08-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.6976`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.7670`
 - `2024-09-01` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7490`
 - `2024-09-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8409`
+- `2024-09-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7530`
