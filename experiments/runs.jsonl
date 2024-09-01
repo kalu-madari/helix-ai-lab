@@ -127,3 +127,4 @@
 {"run_id": "pro-00568", "date": "2024-09-01", "module": "protein", "metric": "contact_precision@L", "value": 0.7635, "seed": 77, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "bio-00575", "date": "2024-09-01", "module": "bio_rag", "metric": "recall@10", "value": 0.8394, "seed": 21, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "gen-00576", "date": "2024-09-01", "module": "genomics", "metric": "variant_f1", "value": 0.8790, "seed": 2025, "notes": "profile Smith-Waterman banding for indel flank checks"}
+{"run_id": "pro-00582", "date": "2024-09-01", "module": "protein", "metric": "contact_precision@L", "value": 0.7696, "seed": 1337, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
