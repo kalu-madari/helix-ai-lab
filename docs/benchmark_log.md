@@ -50,3 +50,4 @@
 | 2024-09-01 | drug | pearson_r_pKd | 0.7444 | calibrate learning rate on PDBbind refined set (dru-00565) |
 | 2024-09-01 | bio_rag | recall@10 | 0.8379 | update hybrid rerank alpha blending MeSH + lexical score (bio-00567) |
 | 2024-09-01 | genomics | variant_f1 | 0.8773 | update base quality floor for nanopore polish pass (gen-00574) |
+| 2024-09-01 | clinical | c_index | 0.8418 | tune L2 penalty for high-dimensional gene signature Cox model (cli-00603) |
