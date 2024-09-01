@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.6871`
 - `2024-08-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6920`
 - `2024-08-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6907`
 - `2024-08-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6913`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-08-31` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8823`
 - `2024-08-31` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8153`
 - `2024-08-31` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8366`
+- `2024-09-01` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7490`
