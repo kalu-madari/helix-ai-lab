@@ -127,3 +127,4 @@ cli-00549,2024-08-31,clinical,default,c_index,0.8345,+0.0031
 bio-00566,2024-09-01,bio_rag,default,recall@10,0.8341,-0.0000
 pro-00568,2024-09-01,protein,default,contact_precision@L,0.7635,+0.0049
 bio-00575,2024-09-01,bio_rag,default,recall@10,0.8394,-0.0000
+gen-00576,2024-09-01,genomics,default,variant_f1,0.8790,+0.0017
