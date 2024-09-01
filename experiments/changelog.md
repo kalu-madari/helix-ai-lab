@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.5508`
 - `2024-08-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.6953`
 - `2024-08-16` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8175`
 - `2024-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.6947`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8370`
 - `2024-09-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7520`
 - `2024-09-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.7670`
+- `2024-09-01` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7490`
