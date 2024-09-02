@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7233`
 - `2024-08-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8244`
 - `2024-08-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.6822`
 - `2024-08-17` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.7383`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8765`
 - `2024-09-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8361`
 - `2024-09-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6488`
+- `2024-09-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8353`
