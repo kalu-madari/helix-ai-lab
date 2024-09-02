@@ -135,3 +135,4 @@ cli-00602,2024-09-01,clinical,default,c_index,0.8384,+0.0022
 dru-00604,2024-09-02,drug,default,pearson_r_pKd,0.7549,+0.0046
 cli-00608,2024-09-02,clinical,default,c_index,0.8391,-0.0026
 ima-00615,2024-09-02,imaging,default,dice_score,0.8177,-0.0033
+pro-00626,2024-09-02,protein,default,contact_precision@L,0.7738,+0.0001
