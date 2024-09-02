@@ -55,3 +55,4 @@
 | 2024-09-02 | clinical | c_index | 0.8338 | adjust Brier calibration horizon to 36-month survival (cli-00620) |
 | 2024-09-02 | scrna | silhouette_score | 0.6536 | guard z-score scaling against zero-variance genes (scr-00621) |
 | 2024-09-02 | bio_rag | recall@10 | 0.8511 | update hybrid rerank alpha blending MeSH + lexical score (bio-00623) |
+| 2024-09-02 | genomics | variant_f1 | 0.8814 | refine CpG observed/expected ratio cutoff (gen-00624) |
