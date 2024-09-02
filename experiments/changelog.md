@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7141`
 - `2024-08-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6879`
 - `2024-08-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6926`
 - `2024-08-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7178`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8206`
 - `2024-09-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8723`
 - `2024-09-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8467`
+- `2024-09-02` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7571`
