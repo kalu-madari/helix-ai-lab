@@ -54,3 +54,4 @@
 | 2024-09-02 | scrna | silhouette_score | 0.6503 | tighten mitochondrial fraction cutoff for PBMC batches (scr-00611) |
 | 2024-09-02 | clinical | c_index | 0.8338 | adjust Brier calibration horizon to 36-month survival (cli-00620) |
 | 2024-09-02 | scrna | silhouette_score | 0.6536 | guard z-score scaling against zero-variance genes (scr-00621) |
+| 2024-09-02 | bio_rag | recall@10 | 0.8511 | update hybrid rerank alpha blending MeSH + lexical score (bio-00623) |
