@@ -133,3 +133,4 @@ bio-00591,2024-09-01,bio_rag,default,recall@10,0.8441,+0.0025
 dru-00593,2024-09-01,drug,default,pearson_r_pKd,0.7503,+0.0020
 cli-00602,2024-09-01,clinical,default,c_index,0.8384,+0.0022
 dru-00604,2024-09-02,drug,default,pearson_r_pKd,0.7549,+0.0046
+cli-00608,2024-09-02,clinical,default,c_index,0.8391,-0.0026
