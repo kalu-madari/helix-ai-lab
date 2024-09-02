@@ -51,3 +51,4 @@
 | 2024-09-01 | bio_rag | recall@10 | 0.8379 | update hybrid rerank alpha blending MeSH + lexical score (bio-00567) |
 | 2024-09-01 | genomics | variant_f1 | 0.8773 | update base quality floor for nanopore polish pass (gen-00574) |
 | 2024-09-01 | clinical | c_index | 0.8418 | tune L2 penalty for high-dimensional gene signature Cox model (cli-00603) |
+| 2024-09-02 | scrna | silhouette_score | 0.6503 | tighten mitochondrial fraction cutoff for PBMC batches (scr-00611) |
