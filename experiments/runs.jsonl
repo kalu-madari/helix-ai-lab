@@ -136,3 +136,4 @@
 {"run_id": "ima-00615", "date": "2024-09-02", "module": "imaging", "metric": "dice_score", "value": 0.8177, "seed": 42, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "pro-00626", "date": "2024-09-02", "module": "protein", "metric": "contact_precision@L", "value": 0.7738, "seed": 2025, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-00629", "date": "2024-09-02", "module": "imaging", "metric": "dice_score", "value": 0.8286, "seed": 77, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
+{"run_id": "scr-00632", "date": "2024-09-02", "module": "scrna", "metric": "silhouette_score", "value": 0.6561, "seed": 2025, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
