@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.7575`
 - `2024-08-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.5578`
 - `2024-08-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.7436`
 - `2024-08-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7141`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8155`
 - `2024-09-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8362`
 - `2024-09-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8186`
+- `2024-09-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8206`
