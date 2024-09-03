@@ -138,3 +138,4 @@ ima-00615,2024-09-02,imaging,default,dice_score,0.8177,-0.0033
 pro-00626,2024-09-02,protein,default,contact_precision@L,0.7738,+0.0001
 ima-00629,2024-09-02,imaging,default,dice_score,0.8286,+0.0038
 scr-00632,2024-09-02,scrna,default,silhouette_score,0.6561,+0.0025
+cli-00634,2024-09-03,clinical,default,c_index,0.8384,+0.0032

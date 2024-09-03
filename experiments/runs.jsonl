@@ -137,3 +137,4 @@
 {"run_id": "pro-00626", "date": "2024-09-02", "module": "protein", "metric": "contact_precision@L", "value": 0.7738, "seed": 2025, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-00629", "date": "2024-09-02", "module": "imaging", "metric": "dice_score", "value": 0.8286, "seed": 77, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "scr-00632", "date": "2024-09-02", "module": "scrna", "metric": "silhouette_score", "value": 0.6561, "seed": 2025, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
+{"run_id": "cli-00634", "date": "2024-09-03", "module": "clinical", "metric": "c_index", "value": 0.8384, "seed": 77, "notes": "refine minimum cohort size check for subgroup analysis"}
