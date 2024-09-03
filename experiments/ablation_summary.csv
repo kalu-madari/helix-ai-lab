@@ -141,3 +141,4 @@ scr-00632,2024-09-02,scrna,default,silhouette_score,0.6561,+0.0025
 cli-00634,2024-09-03,clinical,default,c_index,0.8384,+0.0032
 ima-00636,2024-09-03,imaging,default,dice_score,0.8357,+0.0038
 ima-00638,2024-09-03,imaging,default,dice_score,0.8413,+0.0056
+cli-00640,2024-09-03,clinical,default,c_index,0.8405,+0.0021

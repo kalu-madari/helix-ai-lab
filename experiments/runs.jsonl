@@ -140,3 +140,4 @@
 {"run_id": "cli-00634", "date": "2024-09-03", "module": "clinical", "metric": "c_index", "value": 0.8384, "seed": 77, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "ima-00636", "date": "2024-09-03", "module": "imaging", "metric": "dice_score", "value": 0.8357, "seed": 2026, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "ima-00638", "date": "2024-09-03", "module": "imaging", "metric": "dice_score", "value": 0.8413, "seed": 77, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
+{"run_id": "cli-00640", "date": "2024-09-03", "module": "clinical", "metric": "c_index", "value": 0.8405, "seed": 77, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
