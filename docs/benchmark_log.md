@@ -57,3 +57,4 @@
 | 2024-09-02 | bio_rag | recall@10 | 0.8511 | update hybrid rerank alpha blending MeSH + lexical score (bio-00623) |
 | 2024-09-02 | genomics | variant_f1 | 0.8814 | refine CpG observed/expected ratio cutoff (gen-00624) |
 | 2024-09-03 | protein | contact_precision@L | 0.7806 | calibrate pLDDT confidence threshold for disordered loops (pro-00658) |
+| 2024-09-03 | protein | contact_precision@L | 0.7768 | adjust CA distance cutoff for long-range contact recall (pro-00666) |
