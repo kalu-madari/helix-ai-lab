@@ -150,3 +150,4 @@ dru-00649,2024-09-03,drug,default,pearson_r_pKd,0.7496,+0.0017
 scr-00659,2024-09-03,scrna,default,silhouette_score,0.6616,-0.0013
 scr-00664,2024-09-03,scrna,default,silhouette_score,0.6623,+0.0007
 scr-00665,2024-09-03,scrna,default,silhouette_score,0.6655,+0.0033
+gen-00671,2024-09-03,genomics,default,variant_f1,0.8832,+0.0021
