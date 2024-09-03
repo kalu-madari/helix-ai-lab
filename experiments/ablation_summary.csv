@@ -148,3 +148,4 @@ pro-00646,2024-09-03,protein,default,contact_precision@L,0.7787,+0.0048
 scr-00648,2024-09-03,scrna,default,silhouette_score,0.6587,-0.0009
 dru-00649,2024-09-03,drug,default,pearson_r_pKd,0.7496,+0.0017
 scr-00659,2024-09-03,scrna,default,silhouette_score,0.6616,-0.0013
+scr-00664,2024-09-03,scrna,default,silhouette_score,0.6623,+0.0007
