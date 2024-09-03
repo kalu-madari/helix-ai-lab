@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8385`
 - `2024-08-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.7559`
 - `2024-08-19` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.7565`
 - `2024-08-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7365`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-03` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8850`
 - `2024-09-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7569`
 - `2024-09-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6657`
+- `2024-09-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7809`
