@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7268`
 - `2024-08-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.7595`
 - `2024-08-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.6831`
 - `2024-08-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7277`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8489`
 - `2024-09-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8304`
 - `2024-09-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6559`
+- `2024-09-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6595`
