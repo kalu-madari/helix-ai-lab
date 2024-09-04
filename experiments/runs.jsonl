@@ -150,3 +150,4 @@
 {"run_id": "scr-00664", "date": "2024-09-03", "module": "scrna", "metric": "silhouette_score", "value": 0.6623, "seed": 77, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "scr-00665", "date": "2024-09-03", "module": "scrna", "metric": "silhouette_score", "value": 0.6655, "seed": 2024, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "gen-00671", "date": "2024-09-03", "module": "genomics", "metric": "variant_f1", "value": 0.8832, "seed": 42, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
+{"run_id": "pro-00678", "date": "2024-09-04", "module": "protein", "metric": "contact_precision@L", "value": 0.7840, "seed": 7, "notes": "adjust CA distance cutoff for long-range contact recall"}
