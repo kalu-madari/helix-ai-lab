@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7052`
 - `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7571`
 - `2024-08-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.7778`
 - `2024-08-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.7675`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-04` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8480`
 - `2024-09-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8939`
 - `2024-09-04` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8465`
+- `2024-09-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8527`
