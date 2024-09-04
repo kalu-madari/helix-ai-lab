@@ -154,3 +154,4 @@ gen-00671,2024-09-03,genomics,default,variant_f1,0.8832,+0.0021
 pro-00678,2024-09-04,protein,default,contact_precision@L,0.7840,+0.0030
 gen-00683,2024-09-04,genomics,default,variant_f1,0.8815,+0.0023
 bio-00691,2024-09-04,bio_rag,default,recall@10,0.8504,+0.0026
+scr-00695,2024-09-04,scrna,default,silhouette_score,0.6652,-0.0029
