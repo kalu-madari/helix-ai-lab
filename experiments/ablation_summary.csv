@@ -157,3 +157,4 @@ bio-00691,2024-09-04,bio_rag,default,recall@10,0.8504,+0.0026
 scr-00695,2024-09-04,scrna,default,silhouette_score,0.6652,-0.0029
 gen-00701,2024-09-04,genomics,default,variant_f1,0.8914,+0.0048
 bio-00705,2024-09-04,bio_rag,default,recall@10,0.8511,+0.0019
+gen-00706,2024-09-04,genomics,default,variant_f1,0.8946,+0.0032
