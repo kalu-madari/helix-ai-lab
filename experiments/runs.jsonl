@@ -152,3 +152,4 @@
 {"run_id": "gen-00671", "date": "2024-09-03", "module": "genomics", "metric": "variant_f1", "value": 0.8832, "seed": 42, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "pro-00678", "date": "2024-09-04", "module": "protein", "metric": "contact_precision@L", "value": 0.7840, "seed": 7, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-00683", "date": "2024-09-04", "module": "genomics", "metric": "variant_f1", "value": 0.8815, "seed": 1337, "notes": "profile Smith-Waterman banding for indel flank checks"}
+{"run_id": "bio-00691", "date": "2024-09-04", "module": "bio_rag", "metric": "recall@10", "value": 0.8504, "seed": 1337, "notes": "refine top-k cutoff for citation grounding verifier"}
