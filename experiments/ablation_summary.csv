@@ -159,3 +159,4 @@ gen-00701,2024-09-04,genomics,default,variant_f1,0.8914,+0.0048
 bio-00705,2024-09-04,bio_rag,default,recall@10,0.8511,+0.0019
 gen-00706,2024-09-04,genomics,default,variant_f1,0.8946,+0.0032
 ima-00710,2024-09-04,imaging,default,dice_score,0.8483,+0.0003
+dru-00714,2024-09-04,drug,default,pearson_r_pKd,0.7625,+0.0051
