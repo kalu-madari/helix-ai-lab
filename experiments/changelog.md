@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7571`
 - `2024-08-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.7778`
 - `2024-08-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.7675`
 - `2024-08-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6932`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8939`
 - `2024-09-04` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8465`
 - `2024-09-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8527`
+- `2024-09-04` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8543`
