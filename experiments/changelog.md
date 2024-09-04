@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8433`
 - `2024-08-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7439`
 - `2024-08-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7501`
 - `2024-08-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7506`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8442`
 - `2024-09-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7576`
 - `2024-09-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8449`
+- `2024-09-04` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8442`
