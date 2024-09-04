@@ -59,3 +59,4 @@
 | 2024-09-03 | protein | contact_precision@L | 0.7806 | calibrate pLDDT confidence threshold for disordered loops (pro-00658) |
 | 2024-09-03 | protein | contact_precision@L | 0.7768 | adjust CA distance cutoff for long-range contact recall (pro-00666) |
 | 2024-09-04 | genomics | variant_f1 | 0.8792 | profile Smith-Waterman banding for indel flank checks (gen-00677) |
+| 2024-09-04 | protein | contact_precision@L | 0.7883 | adjust CA distance cutoff for long-range contact recall (pro-00679) |
