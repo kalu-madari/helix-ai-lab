@@ -61,3 +61,4 @@
 | 2024-09-04 | genomics | variant_f1 | 0.8792 | profile Smith-Waterman banding for indel flank checks (gen-00677) |
 | 2024-09-04 | protein | contact_precision@L | 0.7883 | adjust CA distance cutoff for long-range contact recall (pro-00679) |
 | 2024-09-04 | protein | contact_precision@L | 0.7861 | adjust CA distance cutoff for long-range contact recall (pro-00687) |
+| 2024-09-04 | scrna | silhouette_score | 0.6676 | adjust min_genes filter to drop empty droplets (scr-00708) |
