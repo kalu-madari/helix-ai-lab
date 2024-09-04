@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7414`
 - `2024-08-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.6926`
 - `2024-08-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7463`
 - `2024-08-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8433`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8458`
 - `2024-09-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8424`
 - `2024-09-04` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7880`
+- `2024-09-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8442`
