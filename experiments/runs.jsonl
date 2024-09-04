@@ -155,3 +155,4 @@
 {"run_id": "bio-00691", "date": "2024-09-04", "module": "bio_rag", "metric": "recall@10", "value": 0.8504, "seed": 1337, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "scr-00695", "date": "2024-09-04", "module": "scrna", "metric": "silhouette_score", "value": 0.6652, "seed": 42, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "gen-00701", "date": "2024-09-04", "module": "genomics", "metric": "variant_f1", "value": 0.8914, "seed": 21, "notes": "adjust read depth gate for amplicon hotspot panels"}
+{"run_id": "bio-00705", "date": "2024-09-04", "module": "bio_rag", "metric": "recall@10", "value": 0.8511, "seed": 77, "notes": "adjust abstract chunk overlap for method-section context"}
