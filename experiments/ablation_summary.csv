@@ -162,3 +162,4 @@ ima-00710,2024-09-04,imaging,default,dice_score,0.8483,+0.0003
 dru-00714,2024-09-04,drug,default,pearson_r_pKd,0.7625,+0.0051
 scr-00718,2024-09-04,scrna,default,silhouette_score,0.6638,-0.0010
 ima-00720,2024-09-04,imaging,default,dice_score,0.8456,+0.0013
+scr-00721,2024-09-04,scrna,default,silhouette_score,0.6642,+0.0004
