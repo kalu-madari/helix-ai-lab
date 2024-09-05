@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7597`
 - `2024-08-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7577`
 - `2024-08-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7614`
 - `2024-08-21` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.7863`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-05` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6688`
 - `2024-09-05` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.8593`
 - `2024-09-05` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6712`
+- `2024-09-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8067`
