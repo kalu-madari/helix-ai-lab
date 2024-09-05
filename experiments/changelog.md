@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7618`
 - `2024-08-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.6930`
 - `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7597`
 - `2024-08-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7577`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-05` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.8980`
 - `2024-09-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.8588`
 - `2024-09-05` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6688`
+- `2024-09-05` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.8593`
