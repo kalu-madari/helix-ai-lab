@@ -170,3 +170,4 @@ gen-00727,2024-09-05,genomics,default,variant_f1,0.8934,+0.0015
 bio-00728,2024-09-05,bio_rag,default,recall@10,0.8508,+0.0008
 gen-00732,2024-09-05,genomics,default,variant_f1,0.8944,-0.0036
 dru-00736,2024-09-05,drug,default,pearson_r_pKd,0.7601,-0.0004
+pro-00739,2024-09-05,protein,default,contact_precision@L,0.7932,+0.0055
