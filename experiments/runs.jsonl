@@ -162,3 +162,4 @@
 {"run_id": "scr-00718", "date": "2024-09-04", "module": "scrna", "metric": "silhouette_score", "value": 0.6638, "seed": 1337, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "ima-00720", "date": "2024-09-04", "module": "imaging", "metric": "dice_score", "value": 0.8456, "seed": 77, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "scr-00721", "date": "2024-09-04", "module": "scrna", "metric": "silhouette_score", "value": 0.6642, "seed": 1337, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
+{"run_id": "ima-00722", "date": "2024-09-05", "module": "imaging", "metric": "dice_score", "value": 0.8435, "seed": 42, "notes": "update intensity clipping quantiles for stain normalization"}
