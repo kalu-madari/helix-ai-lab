@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8506`
 - `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7598`
 - `2024-08-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7618`
 - `2024-08-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.6930`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7605`
 - `2024-09-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8539`
 - `2024-09-05` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.8980`
+- `2024-09-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.8588`
