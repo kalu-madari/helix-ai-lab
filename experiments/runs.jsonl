@@ -166,3 +166,4 @@
 {"run_id": "cli-00723", "date": "2024-09-05", "module": "clinical", "metric": "c_index", "value": 0.8545, "seed": 2024, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "gen-00726", "date": "2024-09-05", "module": "genomics", "metric": "variant_f1", "value": 0.8919, "seed": 7, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "gen-00727", "date": "2024-09-05", "module": "genomics", "metric": "variant_f1", "value": 0.8934, "seed": 42, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "bio-00728", "date": "2024-09-05", "module": "bio_rag", "metric": "recall@10", "value": 0.8508, "seed": 2025, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}

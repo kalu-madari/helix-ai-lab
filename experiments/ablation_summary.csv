@@ -167,3 +167,4 @@ ima-00722,2024-09-05,imaging,default,dice_score,0.8435,-0.0021
 cli-00723,2024-09-05,clinical,default,c_index,0.8545,+0.0002
 gen-00726,2024-09-05,genomics,default,variant_f1,0.8919,-0.0032
 gen-00727,2024-09-05,genomics,default,variant_f1,0.8934,+0.0015
+bio-00728,2024-09-05,bio_rag,default,recall@10,0.8508,+0.0008
