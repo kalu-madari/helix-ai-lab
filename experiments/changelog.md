@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6932`
 - `2024-08-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.7772`
 - `2024-08-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8506`
 - `2024-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7598`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-04` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8543`
 - `2024-09-05` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8483`
 - `2024-09-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7605`
+- `2024-09-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8539`
