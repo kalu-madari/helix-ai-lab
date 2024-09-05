@@ -165,3 +165,4 @@
 {"run_id": "ima-00722", "date": "2024-09-05", "module": "imaging", "metric": "dice_score", "value": 0.8435, "seed": 42, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "cli-00723", "date": "2024-09-05", "module": "clinical", "metric": "c_index", "value": 0.8545, "seed": 2024, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "gen-00726", "date": "2024-09-05", "module": "genomics", "metric": "variant_f1", "value": 0.8919, "seed": 7, "notes": "profile Smith-Waterman banding for indel flank checks"}
+{"run_id": "gen-00727", "date": "2024-09-05", "module": "genomics", "metric": "variant_f1", "value": 0.8934, "seed": 42, "notes": "tune k-mer window size for promoter methylation scan"}
