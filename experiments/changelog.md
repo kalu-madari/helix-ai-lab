@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.7656`
 - `2024-08-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8598`
 - `2024-08-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.6961`
 - `2024-08-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7000`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8543`
 - `2024-09-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8958`
 - `2024-09-06` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6764`
+- `2024-09-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8516`
