@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-23` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7067`
 - `2024-08-23` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.7867`
 - `2024-08-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.7063`
 - `2024-08-23` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.5836`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-06` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8694`
 - `2024-09-06` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.8256`
 - `2024-09-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.8516`
+- `2024-09-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8505`
