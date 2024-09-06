@@ -171,3 +171,4 @@
 {"run_id": "dru-00736", "date": "2024-09-05", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7601, "seed": 77, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
 {"run_id": "pro-00739", "date": "2024-09-05", "module": "protein", "metric": "contact_precision@L", "value": 0.7932, "seed": 21, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "dru-00749", "date": "2024-09-05", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7566, "seed": 1337, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
+{"run_id": "pro-00752", "date": "2024-09-06", "module": "protein", "metric": "contact_precision@L", "value": 0.8102, "seed": 2026, "notes": "adjust CA distance cutoff for long-range contact recall"}
