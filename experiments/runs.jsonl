@@ -173,3 +173,4 @@
 {"run_id": "dru-00749", "date": "2024-09-05", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7566, "seed": 1337, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
 {"run_id": "pro-00752", "date": "2024-09-06", "module": "protein", "metric": "contact_precision@L", "value": 0.8102, "seed": 2026, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "pro-00756", "date": "2024-09-06", "module": "protein", "metric": "contact_precision@L", "value": 0.8176, "seed": 7, "notes": "refine dropout schedule on CAMEO validation split"}
+{"run_id": "gen-00772", "date": "2024-09-06", "module": "genomics", "metric": "variant_f1", "value": 0.8948, "seed": 77, "notes": "adjust read depth gate for amplicon hotspot panels"}
