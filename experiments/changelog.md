@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7000`
 - `2024-08-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.5820`
 - `2024-08-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7742`
 - `2024-08-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.6967`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8516`
 - `2024-09-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8492`
 - `2024-09-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7598`
+- `2024-09-06` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8967`
