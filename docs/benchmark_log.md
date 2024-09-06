@@ -65,3 +65,4 @@
 | 2024-09-05 | scrna | silhouette_score | 0.6715 | guard z-score scaling against zero-variance genes (scr-00744) |
 | 2024-09-06 | imaging | dice_score | 0.8474 | refine Otsu histogram bins for low-contrast nuclei (ima-00751) |
 | 2024-09-06 | drug | pearson_r_pKd | 0.7604 | update Lipinski/Veber screening thresholds for macrocycles (dru-00755) |
+| 2024-09-06 | drug | pearson_r_pKd | 0.7594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00774) |
