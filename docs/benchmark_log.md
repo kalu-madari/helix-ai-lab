@@ -63,3 +63,4 @@
 | 2024-09-04 | protein | contact_precision@L | 0.7861 | adjust CA distance cutoff for long-range contact recall (pro-00687) |
 | 2024-09-04 | scrna | silhouette_score | 0.6676 | adjust min_genes filter to drop empty droplets (scr-00708) |
 | 2024-09-05 | scrna | silhouette_score | 0.6715 | guard z-score scaling against zero-variance genes (scr-00744) |
+| 2024-09-06 | imaging | dice_score | 0.8474 | refine Otsu histogram bins for low-contrast nuclei (ima-00751) |
