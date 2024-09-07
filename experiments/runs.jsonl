@@ -182,3 +182,4 @@
 {"run_id": "scr-00792", "date": "2024-09-07", "module": "scrna", "metric": "silhouette_score", "value": 0.6850, "seed": 42, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "pro-00798", "date": "2024-09-07", "module": "protein", "metric": "contact_precision@L", "value": 0.8289, "seed": 2025, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "pro-00800", "date": "2024-09-07", "module": "protein", "metric": "contact_precision@L", "value": 0.8317, "seed": 2026, "notes": "adjust CA distance cutoff for long-range contact recall"}
+{"run_id": "scr-00806", "date": "2024-09-07", "module": "scrna", "metric": "silhouette_score", "value": 0.6919, "seed": 101, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
