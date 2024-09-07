@@ -175,3 +175,4 @@
 {"run_id": "pro-00756", "date": "2024-09-06", "module": "protein", "metric": "contact_precision@L", "value": 0.8176, "seed": 7, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "gen-00772", "date": "2024-09-06", "module": "genomics", "metric": "variant_f1", "value": 0.8948, "seed": 77, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "cli-00775", "date": "2024-09-06", "module": "clinical", "metric": "c_index", "value": 0.8473, "seed": 42, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
+{"run_id": "ima-00783", "date": "2024-09-07", "module": "imaging", "metric": "dice_score", "value": 0.8576, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
