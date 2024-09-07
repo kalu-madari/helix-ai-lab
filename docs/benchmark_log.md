@@ -68,3 +68,4 @@
 | 2024-09-06 | drug | pearson_r_pKd | 0.7594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00774) |
 | 2024-09-07 | clinical | c_index | 0.8479 | re-evaluate proportional hazards residuals after scaling (cli-00779) |
 | 2024-09-07 | bio_rag | recall@10 | 0.8708 | update hybrid rerank alpha blending MeSH + lexical score (bio-00784) |
+| 2024-09-07 | drug | pearson_r_pKd | 0.7669 | update Lipinski/Veber screening thresholds for macrocycles (dru-00793) |
