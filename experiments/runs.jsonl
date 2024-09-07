@@ -179,3 +179,4 @@
 {"run_id": "bio-00786", "date": "2024-09-07", "module": "bio_rag", "metric": "recall@10", "value": 0.8698, "seed": 42, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "dru-00788", "date": "2024-09-07", "module": "drug", "metric": "pearson_r_pKd", "value": 0.7607, "seed": 101, "notes": "update Lipinski/Veber screening thresholds for macrocycles"}
 {"run_id": "bio-00789", "date": "2024-09-07", "module": "bio_rag", "metric": "recall@10", "value": 0.8724, "seed": 101, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
+{"run_id": "scr-00792", "date": "2024-09-07", "module": "scrna", "metric": "silhouette_score", "value": 0.6850, "seed": 42, "notes": "update HVG selection budget for atlas integration"}
