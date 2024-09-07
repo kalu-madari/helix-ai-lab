@@ -182,3 +182,4 @@ dru-00788,2024-09-07,drug,default,pearson_r_pKd,0.7607,+0.0041
 bio-00789,2024-09-07,bio_rag,default,recall@10,0.8724,+0.0026
 scr-00792,2024-09-07,scrna,default,silhouette_score,0.6850,+0.0044
 pro-00798,2024-09-07,protein,default,contact_precision@L,0.8289,+0.0024
+pro-00800,2024-09-07,protein,default,contact_precision@L,0.8317,+0.0028
