@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.7892`
 - `2024-08-25` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7100`
 - `2024-08-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7153`
 - `2024-08-25` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8721`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8595`
 - `2024-09-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8588`
 - `2024-09-08` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6975`
+- `2024-09-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.8695`
