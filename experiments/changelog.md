@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-24` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8643`
 - `2024-08-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8695`
 - `2024-08-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8739`
 - `2024-08-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7752`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8501`
 - `2024-09-07` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8668`
 - `2024-09-07` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.8383`
+- `2024-09-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6902`
