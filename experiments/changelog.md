@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-25` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.7910`
 - `2024-08-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7192`
 - `2024-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7792`
 - `2024-08-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7858`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9000`
 - `2024-09-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8565`
 - `2024-09-08` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8691`
+- `2024-09-08` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7730`
