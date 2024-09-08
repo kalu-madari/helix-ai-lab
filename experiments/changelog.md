@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.7166`
 - `2024-08-25` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.7999`
 - `2024-08-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.8712`
 - `2024-08-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.7892`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.8690`
 - `2024-09-08` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6975`
 - `2024-09-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8562`
+- `2024-09-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8595`
