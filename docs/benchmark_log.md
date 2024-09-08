@@ -70,3 +70,4 @@
 | 2024-09-07 | bio_rag | recall@10 | 0.8708 | update hybrid rerank alpha blending MeSH + lexical score (bio-00784) |
 | 2024-09-07 | drug | pearson_r_pKd | 0.7669 | update Lipinski/Veber screening thresholds for macrocycles (dru-00793) |
 | 2024-09-07 | scrna | silhouette_score | 0.6919 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-00804) |
+| 2024-09-08 | genomics | variant_f1 | 0.8983 | refine CpG observed/expected ratio cutoff (gen-00827) |
