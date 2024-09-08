@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-24` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.5903`
 - `2024-08-24` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.7899`
 - `2024-08-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7788`
 - `2024-08-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.7166`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-08` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.6925`
 - `2024-09-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8542`
 - `2024-09-08` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7714`
+- `2024-09-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.8690`
