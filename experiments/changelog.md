@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6131`
 - `2024-08-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7138`
 - `2024-08-26` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7827`
 - `2024-08-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7825`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8552`
 - `2024-09-09` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8679`
 - `2024-09-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7730`
+- `2024-09-09` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.8691`
