@@ -188,3 +188,4 @@
 {"run_id": "pro-00844", "date": "2024-09-08", "module": "protein", "metric": "contact_precision@L", "value": 0.8387, "seed": 7, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "bio-00851", "date": "2024-09-09", "module": "bio_rag", "metric": "recall@10", "value": 0.8692, "seed": 42, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "cli-00855", "date": "2024-09-09", "module": "clinical", "metric": "c_index", "value": 0.8581, "seed": 101, "notes": "refine minimum cohort size check for subgroup analysis"}
+{"run_id": "gen-00860", "date": "2024-09-09", "module": "genomics", "metric": "variant_f1", "value": 0.9029, "seed": 2025, "notes": "tune k-mer window size for promoter methylation scan"}
