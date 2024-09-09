@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7858`
 - `2024-08-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7858`
 - `2024-08-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7837`
 - `2024-08-26` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.7923`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-08` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7730`
 - `2024-09-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8593`
 - `2024-09-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6976`
+- `2024-09-09` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8384`
