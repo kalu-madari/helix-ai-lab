@@ -193,3 +193,4 @@ gen-00860,2024-09-09,genomics,default,variant_f1,0.9029,-0.0023
 ima-00865,2024-09-09,imaging,default,dice_score,0.8682,-0.0012
 gen-00868,2024-09-09,genomics,default,variant_f1,0.9077,+0.0018
 bio-00869,2024-09-09,bio_rag,default,recall@10,0.8668,-0.0038
+ima-00882,2024-09-09,imaging,default,dice_score,0.8693,+0.0011
