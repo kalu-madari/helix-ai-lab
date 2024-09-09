@@ -188,3 +188,4 @@ cli-00819,2024-09-08,clinical,default,c_index,0.8540,-0.0002
 dru-00822,2024-09-08,drug,default,pearson_r_pKd,0.7743,+0.0029
 pro-00844,2024-09-08,protein,default,contact_precision@L,0.8387,-0.0037
 bio-00851,2024-09-09,bio_rag,default,recall@10,0.8692,-0.0003
+cli-00855,2024-09-09,clinical,default,c_index,0.8581,+0.0023
