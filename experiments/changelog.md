@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-26` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.7923`
 - `2024-08-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6117`
 - `2024-08-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6118`
 - `2024-08-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6131`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-09` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8384`
 - `2024-09-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8558`
 - `2024-09-09` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9040`
+- `2024-09-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8552`
