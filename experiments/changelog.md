@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6111`
 - `2024-08-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7165`
 - `2024-08-26` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.8074`
 - `2024-08-26` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7258`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-09` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9059`
 - `2024-09-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8573`
 - `2024-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8582`
+- `2024-09-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8625`
