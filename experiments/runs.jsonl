@@ -199,3 +199,4 @@
 {"run_id": "bio-00894", "date": "2024-09-10", "module": "bio_rag", "metric": "recall@10", "value": 0.8719, "seed": 13, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "bio-00896", "date": "2024-09-10", "module": "bio_rag", "metric": "recall@10", "value": 0.8756, "seed": 13, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "ima-00898", "date": "2024-09-10", "module": "imaging", "metric": "dice_score", "value": 0.8734, "seed": 1337, "notes": "tighten circularity threshold for mitotic cell rejection"}
+{"run_id": "gen-00901", "date": "2024-09-10", "module": "genomics", "metric": "variant_f1", "value": 0.9114, "seed": 7, "notes": "update base quality floor for nanopore polish pass"}
