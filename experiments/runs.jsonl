@@ -194,3 +194,4 @@
 {"run_id": "bio-00869", "date": "2024-09-09", "module": "bio_rag", "metric": "recall@10", "value": 0.8668, "seed": 101, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "ima-00882", "date": "2024-09-09", "module": "imaging", "metric": "dice_score", "value": 0.8693, "seed": 1337, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "ima-00883", "date": "2024-09-10", "module": "imaging", "metric": "dice_score", "value": 0.8676, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
+{"run_id": "gen-00887", "date": "2024-09-10", "module": "genomics", "metric": "variant_f1", "value": 0.9125, "seed": 2026, "notes": "tune k-mer window size for promoter methylation scan"}
