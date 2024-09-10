@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-26` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7258`
 - `2024-08-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.7805`
 - `2024-08-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6195`
 - `2024-08-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7211`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8625`
 - `2024-09-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7749`
 - `2024-09-10` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9096`
+- `2024-09-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8689`
