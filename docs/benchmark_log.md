@@ -74,3 +74,4 @@
 | 2024-09-08 | imaging | dice_score | 0.8706 | adjust tile overlap to eliminate boundary segmentation seams (ima-00841) |
 | 2024-09-09 | genomics | variant_f1 | 0.9063 | update base quality floor for nanopore polish pass (gen-00848) |
 | 2024-09-09 | bio_rag | recall@10 | 0.8745 | expand MeSH synonym matching for oncology drug aliases (bio-00878) |
+| 2024-09-10 | imaging | dice_score | 0.8714 | update intensity clipping quantiles for stain normalization (ima-00905) |
