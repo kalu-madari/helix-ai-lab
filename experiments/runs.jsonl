@@ -213,3 +213,4 @@
 {"run_id": "bio-00928", "date": "2024-09-11", "module": "bio_rag", "metric": "recall@10", "value": 0.8758, "seed": 42, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "cli-00943", "date": "2024-09-11", "module": "clinical", "metric": "c_index", "value": 0.8561, "seed": 7, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "pro-00945", "date": "2024-09-11", "module": "protein", "metric": "contact_precision@L", "value": 0.8605, "seed": 77, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
+{"run_id": "ima-00947", "date": "2024-09-11", "module": "imaging", "metric": "dice_score", "value": 0.8795, "seed": 13, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
