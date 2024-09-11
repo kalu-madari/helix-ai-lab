@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7349`
 - `2024-08-27` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7215`
 - `2024-08-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7259`
 - `2024-08-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7828`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7778`
 - `2024-09-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8590`
 - `2024-09-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8747`
+- `2024-09-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8757`
