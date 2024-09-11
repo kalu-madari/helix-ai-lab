@@ -76,3 +76,4 @@
 | 2024-09-09 | bio_rag | recall@10 | 0.8745 | expand MeSH synonym matching for oncology drug aliases (bio-00878) |
 | 2024-09-10 | imaging | dice_score | 0.8714 | update intensity clipping quantiles for stain normalization (ima-00905) |
 | 2024-09-11 | drug | pearson_r_pKd | 0.7797 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00911) |
+| 2024-09-11 | bio_rag | recall@10 | 0.8795 | tune BM25 k1/b saturation params for PubMed abstracts (bio-00940) |
