@@ -203,3 +203,4 @@
 {"run_id": "bio-00904", "date": "2024-09-10", "module": "bio_rag", "metric": "recall@10", "value": 0.8708, "seed": 2024, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "ima-00907", "date": "2024-09-10", "module": "imaging", "metric": "dice_score", "value": 0.8697, "seed": 7, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "scr-00910", "date": "2024-09-11", "module": "scrna", "metric": "silhouette_score", "value": 0.6954, "seed": 2026, "notes": "guard z-score scaling against zero-variance genes"}
+{"run_id": "ima-00912", "date": "2024-09-11", "module": "imaging", "metric": "dice_score", "value": 0.8807, "seed": 2026, "notes": "update intensity clipping quantiles for stain normalization"}
