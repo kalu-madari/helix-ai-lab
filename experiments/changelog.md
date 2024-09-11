@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7301`
 - `2024-08-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7424`
 - `2024-08-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8699`
 - `2024-08-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.7823`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6967`
 - `2024-09-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7797`
 - `2024-09-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9116`
+- `2024-09-11` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.8482`
