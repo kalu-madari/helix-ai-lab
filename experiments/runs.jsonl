@@ -204,3 +204,4 @@
 {"run_id": "ima-00907", "date": "2024-09-10", "module": "imaging", "metric": "dice_score", "value": 0.8697, "seed": 7, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "scr-00910", "date": "2024-09-11", "module": "scrna", "metric": "silhouette_score", "value": 0.6954, "seed": 2026, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "ima-00912", "date": "2024-09-11", "module": "imaging", "metric": "dice_score", "value": 0.8807, "seed": 2026, "notes": "update intensity clipping quantiles for stain normalization"}
+{"run_id": "ima-00915", "date": "2024-09-11", "module": "imaging", "metric": "dice_score", "value": 0.8817, "seed": 21, "notes": "tune min cell area filter for confluent brightfield frames"}
