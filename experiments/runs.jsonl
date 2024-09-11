@@ -211,3 +211,4 @@
 {"run_id": "ima-00925", "date": "2024-09-11", "module": "imaging", "metric": "dice_score", "value": 0.8839, "seed": 101, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "gen-00926", "date": "2024-09-11", "module": "genomics", "metric": "variant_f1", "value": 0.9150, "seed": 77, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "bio-00928", "date": "2024-09-11", "module": "bio_rag", "metric": "recall@10", "value": 0.8758, "seed": 42, "notes": "expand MeSH synonym matching for oncology drug aliases"}
+{"run_id": "cli-00943", "date": "2024-09-11", "module": "clinical", "metric": "c_index", "value": 0.8561, "seed": 7, "notes": "refine minimum cohort size check for subgroup analysis"}
