@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.6259`
 - `2024-08-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7449`
 - `2024-08-28` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8079`
 - `2024-08-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7903`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8558`
 - `2024-09-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7831`
 - `2024-09-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8569`
+- `2024-09-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.8816`
