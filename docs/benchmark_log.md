@@ -75,3 +75,4 @@
 | 2024-09-09 | genomics | variant_f1 | 0.9063 | update base quality floor for nanopore polish pass (gen-00848) |
 | 2024-09-09 | bio_rag | recall@10 | 0.8745 | expand MeSH synonym matching for oncology drug aliases (bio-00878) |
 | 2024-09-10 | imaging | dice_score | 0.8714 | update intensity clipping quantiles for stain normalization (ima-00905) |
+| 2024-09-11 | drug | pearson_r_pKd | 0.7797 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00911) |
