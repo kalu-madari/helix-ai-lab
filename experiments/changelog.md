@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-28` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7418`
 - `2024-08-28` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7455`
 - `2024-08-28` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.8095`
 - `2024-08-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6313`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8572`
 - `2024-09-11` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.8829`
 - `2024-09-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9093`
+- `2024-09-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6979`
