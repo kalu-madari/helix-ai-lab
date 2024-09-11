@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7828`
 - `2024-08-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8007`
 - `2024-08-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7301`
 - `2024-08-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7424`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8757`
 - `2024-09-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9120`
 - `2024-09-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6967`
+- `2024-09-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7797`
