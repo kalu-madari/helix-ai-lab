@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7994`
 - `2024-08-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8102`
 - `2024-08-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8009`
 - `2024-08-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8152`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8637`
 - `2024-09-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8684`
 - `2024-09-12` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9102`
+- `2024-09-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.8887`
