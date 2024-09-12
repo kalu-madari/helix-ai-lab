@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6313`
 - `2024-08-28` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.6357`
 - `2024-08-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7906`
 - `2024-08-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8139`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6979`
 - `2024-09-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9069`
 - `2024-09-12` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8698`
+- `2024-09-12` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8782`
