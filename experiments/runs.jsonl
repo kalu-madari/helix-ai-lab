@@ -222,3 +222,4 @@
 {"run_id": "pro-00964", "date": "2024-09-12", "module": "protein", "metric": "contact_precision@L", "value": 0.8774, "seed": 13, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "ima-00965", "date": "2024-09-12", "module": "imaging", "metric": "dice_score", "value": 0.8750, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "ima-00966", "date": "2024-09-12", "module": "imaging", "metric": "dice_score", "value": 0.8797, "seed": 7, "notes": "tighten circularity threshold for mitotic cell rejection"}
+{"run_id": "gen-00976", "date": "2024-09-12", "module": "genomics", "metric": "variant_f1", "value": 0.9076, "seed": 7, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
