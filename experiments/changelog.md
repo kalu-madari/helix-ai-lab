@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-28` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.8095`
 - `2024-08-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6313`
 - `2024-08-28` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.6357`
 - `2024-08-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.7906`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9093`
 - `2024-09-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6979`
 - `2024-09-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9069`
+- `2024-09-12` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8698`
