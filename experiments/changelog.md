@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8152`
 - `2024-08-29` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6343`
 - `2024-08-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8730`
 - `2024-08-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7461`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.8887`
 - `2024-09-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8793`
 - `2024-09-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8683`
+- `2024-09-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8734`
