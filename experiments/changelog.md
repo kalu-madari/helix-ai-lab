@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8139`
 - `2024-08-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.7924`
 - `2024-08-28` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6394`
 - `2024-08-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.7994`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-12` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8782`
 - `2024-09-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7826`
 - `2024-09-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7870`
+- `2024-09-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8637`
