@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7461`
 - `2024-08-29` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8002`
 - `2024-08-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8043`
 - `2024-08-29` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6335`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8734`
 - `2024-09-12` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.8793`
 - `2024-09-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8777`
+- `2024-09-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9124`
