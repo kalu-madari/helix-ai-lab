@@ -219,3 +219,4 @@
 {"run_id": "cli-00958", "date": "2024-09-12", "module": "clinical", "metric": "c_index", "value": 0.8610, "seed": 101, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "scr-00960", "date": "2024-09-12", "module": "scrna", "metric": "silhouette_score", "value": 0.7005, "seed": 2025, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "pro-00961", "date": "2024-09-12", "module": "protein", "metric": "contact_precision@L", "value": 0.8727, "seed": 21, "notes": "tune MSA depth ceiling for orphan target families"}
+{"run_id": "pro-00964", "date": "2024-09-12", "module": "protein", "metric": "contact_precision@L", "value": 0.8774, "seed": 13, "notes": "tune MSA depth ceiling for orphan target families"}
