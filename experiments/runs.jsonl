@@ -215,3 +215,4 @@
 {"run_id": "pro-00945", "date": "2024-09-11", "module": "protein", "metric": "contact_precision@L", "value": 0.8605, "seed": 77, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "ima-00947", "date": "2024-09-11", "module": "imaging", "metric": "dice_score", "value": 0.8795, "seed": 13, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "pro-00955", "date": "2024-09-11", "module": "protein", "metric": "contact_precision@L", "value": 0.8657, "seed": 42, "notes": "refine dropout schedule on CAMEO validation split"}
+{"run_id": "ima-00957", "date": "2024-09-12", "module": "imaging", "metric": "dice_score", "value": 0.8783, "seed": 2026, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
