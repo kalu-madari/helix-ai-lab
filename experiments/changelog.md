@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8043`
 - `2024-08-29` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6335`
 - `2024-08-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8042`
 - `2024-08-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.7519`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8777`
 - `2024-09-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9124`
 - `2024-09-12` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.8879`
+- `2024-09-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7975`
