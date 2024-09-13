@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-30` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.8218`
 - `2024-08-30` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8791`
 - `2024-08-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8045`
 - `2024-08-30` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.7610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9133`
 - `2024-09-12` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8892`
 - `2024-09-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9097`
+- `2024-09-13` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.8822`
