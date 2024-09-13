@@ -234,3 +234,4 @@
 {"run_id": "pro-01010", "date": "2024-09-13", "module": "protein", "metric": "contact_precision@L", "value": 0.8837, "seed": 7, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-01014", "date": "2024-09-13", "module": "imaging", "metric": "dice_score", "value": 0.8856, "seed": 101, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "pro-01017", "date": "2024-09-13", "module": "protein", "metric": "contact_precision@L", "value": 0.8857, "seed": 1337, "notes": "sweep learning rate decay for evoformer lite block"}
+{"run_id": "gen-01019", "date": "2024-09-13", "module": "genomics", "metric": "variant_f1", "value": 0.9075, "seed": 13, "notes": "update base quality floor for nanopore polish pass"}
