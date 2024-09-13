@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8045`
 - `2024-08-30` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.7610`
 - `2024-08-30` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.7574`
 - `2024-08-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8121`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9097`
 - `2024-09-13` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.8822`
 - `2024-09-13` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7974`
+- `2024-09-13` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9101`
