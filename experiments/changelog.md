@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-30` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.7574`
 - `2024-08-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8121`
 - `2024-08-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6386`
 - `2024-08-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.7981`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-13` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7974`
 - `2024-09-13` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9101`
 - `2024-09-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9141`
+- `2024-09-15` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8827`
