@@ -241,3 +241,4 @@
 {"run_id": "ima-01038", "date": "2024-09-15", "module": "imaging", "metric": "dice_score", "value": 0.8812, "seed": 21, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "ima-01040", "date": "2024-09-15", "module": "imaging", "metric": "dice_score", "value": 0.8818, "seed": 1337, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "bio-01041", "date": "2024-09-15", "module": "bio_rag", "metric": "recall@10", "value": 0.8917, "seed": 1337, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
+{"run_id": "pro-01047", "date": "2024-09-15", "module": "protein", "metric": "contact_precision@L", "value": 0.8889, "seed": 21, "notes": "sweep learning rate decay for evoformer lite block"}
