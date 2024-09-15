@@ -236,3 +236,4 @@
 {"run_id": "pro-01017", "date": "2024-09-13", "module": "protein", "metric": "contact_precision@L", "value": 0.8857, "seed": 1337, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "gen-01019", "date": "2024-09-13", "module": "genomics", "metric": "variant_f1", "value": 0.9075, "seed": 13, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "cli-01027", "date": "2024-09-15", "module": "clinical", "metric": "c_index", "value": 0.8799, "seed": 21, "notes": "adjust Brier calibration horizon to 36-month survival"}
+{"run_id": "scr-01030", "date": "2024-09-15", "module": "scrna", "metric": "silhouette_score", "value": 0.7101, "seed": 2026, "notes": "adjust min_genes filter to drop empty droplets"}
