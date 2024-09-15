@@ -79,3 +79,4 @@
 | 2024-09-11 | bio_rag | recall@10 | 0.8795 | tune BM25 k1/b saturation params for PubMed abstracts (bio-00940) |
 | 2024-09-12 | clinical | c_index | 0.8648 | tune L2 penalty for high-dimensional gene signature Cox model (cli-00970) |
 | 2024-09-12 | genomics | variant_f1 | 0.9095 | profile Smith-Waterman banding for indel flank checks (gen-00978) |
+| 2024-09-15 | protein | contact_precision@L | 0.8880 | refine dropout schedule on CAMEO validation split (pro-01048) |
