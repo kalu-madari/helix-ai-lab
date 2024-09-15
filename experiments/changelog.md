@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.7981`
 - `2024-08-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8168`
 - `2024-08-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.8796`
 - `2024-08-30` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8299`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-15` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8827`
 - `2024-09-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9156`
 - `2024-09-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8827`
+- `2024-09-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8816`
