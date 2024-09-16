@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8282`
 - `2024-08-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8820`
 - `2024-08-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7454`
 - `2024-08-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7452`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9106`
 - `2024-09-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8840`
 - `2024-09-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8891`
+- `2024-09-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8890`
