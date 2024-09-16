@@ -247,3 +247,4 @@
 {"run_id": "bio-01057", "date": "2024-09-16", "module": "bio_rag", "metric": "recall@10", "value": 0.8941, "seed": 1337, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "scr-01058", "date": "2024-09-16", "module": "scrna", "metric": "silhouette_score", "value": 0.7146, "seed": 7, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "ima-01059", "date": "2024-09-16", "module": "imaging", "metric": "dice_score", "value": 0.8845, "seed": 42, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
+{"run_id": "bio-01063", "date": "2024-09-16", "module": "bio_rag", "metric": "recall@10", "value": 0.8918, "seed": 77, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
