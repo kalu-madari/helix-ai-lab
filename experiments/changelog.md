@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7454`
 - `2024-08-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7452`
 - `2024-08-31` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8107`
 - `2024-08-31` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8309`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8891`
 - `2024-09-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8890`
 - `2024-09-16` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8931`
+- `2024-09-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8869`
