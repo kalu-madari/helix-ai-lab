@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8256`
 - `2024-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8282`
 - `2024-08-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8820`
 - `2024-08-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7454`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8808`
 - `2024-09-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9106`
 - `2024-09-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8840`
+- `2024-09-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8891`
