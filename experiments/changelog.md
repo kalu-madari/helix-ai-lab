@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-30` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.6435`
 - `2024-08-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8222`
 - `2024-08-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8256`
 - `2024-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8282`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8837`
 - `2024-09-15` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8825`
 - `2024-09-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8808`
+- `2024-09-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9106`
