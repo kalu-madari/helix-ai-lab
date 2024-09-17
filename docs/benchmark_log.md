@@ -84,3 +84,4 @@
 | 2024-09-16 | clinical | c_index | 0.8837 | handle tied censoring timestamps in C-index numerator (cli-01070) |
 | 2024-09-17 | protein | contact_precision@L | 0.8778 | calibrate pLDDT confidence threshold for disordered loops (pro-01082) |
 | 2024-09-17 | protein | contact_precision@L | 0.8874 | refine dropout schedule on CAMEO validation split (pro-01088) |
+| 2024-09-17 | protein | contact_precision@L | 0.8825 | calibrate pLDDT confidence threshold for disordered loops (pro-01094) |
