@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-01` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7490`
 - `2024-09-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8370`
 - `2024-09-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7520`
 - `2024-09-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.7670`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8992`
 - `2024-09-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.8920`
 - `2024-09-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8879`
+- `2024-09-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9083`
