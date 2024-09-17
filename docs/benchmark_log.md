@@ -89,3 +89,4 @@
 | 2024-09-17 | imaging | dice_score | 0.8965 | benchmark 256px vs 384px patch throughput on WSI crops (ima-01097) |
 | 2024-09-17 | protein | contact_precision@L | 0.8961 | update recycle count preset for multimer evaluation (pro-01106) |
 | 2024-09-17 | clinical | c_index | 0.8933 | tune L2 penalty for high-dimensional gene signature Cox model (cli-01112) |
+| 2024-09-17 | imaging | dice_score | 0.9142 | adjust tile overlap to eliminate boundary segmentation seams (ima-01115) |
