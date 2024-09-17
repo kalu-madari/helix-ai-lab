@@ -86,3 +86,4 @@
 | 2024-09-17 | protein | contact_precision@L | 0.8874 | refine dropout schedule on CAMEO validation split (pro-01088) |
 | 2024-09-17 | protein | contact_precision@L | 0.8825 | calibrate pLDDT confidence threshold for disordered loops (pro-01094) |
 | 2024-09-17 | protein | contact_precision@L | 0.8882 | sweep learning rate decay for evoformer lite block (pro-01096) |
+| 2024-09-17 | imaging | dice_score | 0.8965 | benchmark 256px vs 384px patch throughput on WSI crops (ima-01097) |
