@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-08-31` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8309`
 - `2024-08-31` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8095`
 - `2024-08-31` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8314`
 - `2024-08-31` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6496`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8869`
 - `2024-09-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8906`
 - `2024-09-16` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8816`
+- `2024-09-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9065`
