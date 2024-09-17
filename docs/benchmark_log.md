@@ -82,3 +82,4 @@
 | 2024-09-15 | protein | contact_precision@L | 0.8880 | refine dropout schedule on CAMEO validation split (pro-01048) |
 | 2024-09-15 | bio_rag | recall@10 | 0.8970 | expand MeSH synonym matching for oncology drug aliases (bio-01051) |
 | 2024-09-16 | clinical | c_index | 0.8837 | handle tied censoring timestamps in C-index numerator (cli-01070) |
+| 2024-09-17 | protein | contact_precision@L | 0.8778 | calibrate pLDDT confidence threshold for disordered loops (pro-01082) |
