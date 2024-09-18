@@ -1,4 +1,3 @@
-{"run_id": "pro-00055", "date": "2024-08-16", "module": "protein", "metric": "contact_precision@L", "value": 0.6930, "seed": 2024, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "pro-00062", "date": "2024-08-16", "module": "protein", "metric": "contact_precision@L", "value": 0.6989, "seed": 42, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "cli-00064", "date": "2024-08-16", "module": "clinical", "metric": "c_index", "value": 0.7055, "seed": 77, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "cli-00068", "date": "2024-08-16", "module": "clinical", "metric": "c_index", "value": 0.7115, "seed": 2024, "notes": "adjust Brier calibration horizon to 36-month survival"}
@@ -248,3 +247,4 @@
 {"run_id": "dru-01137", "date": "2024-09-18", "module": "drug", "metric": "pearson_r_pKd", "value": 0.8069, "seed": 2024, "notes": "calibrate learning rate on PDBbind refined set"}
 {"run_id": "ima-01138", "date": "2024-09-18", "module": "imaging", "metric": "dice_score", "value": 0.9167, "seed": 2025, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "scr-01140", "date": "2024-09-18", "module": "scrna", "metric": "silhouette_score", "value": 0.7155, "seed": 1337, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
+{"run_id": "bio-01142", "date": "2024-09-18", "module": "bio_rag", "metric": "recall@10", "value": 0.9082, "seed": 77, "notes": "refine top-k cutoff for citation grounding verifier"}
