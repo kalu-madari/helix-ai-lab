@@ -91,3 +91,4 @@
 | 2024-09-17 | clinical | c_index | 0.8933 | tune L2 penalty for high-dimensional gene signature Cox model (cli-01112) |
 | 2024-09-17 | imaging | dice_score | 0.9142 | adjust tile overlap to eliminate boundary segmentation seams (ima-01115) |
 | 2024-09-17 | scrna | silhouette_score | 0.7182 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-01118) |
+| 2024-09-18 | genomics | variant_f1 | 0.9296 | tighten strand bias ceiling for low-VAF somatic calls (gen-01145) |
