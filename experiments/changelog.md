@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8723`
 - `2024-09-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8467`
 - `2024-09-02` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7571`
 - `2024-09-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8765`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8961`
 - `2024-09-18` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.8977`
 - `2024-09-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9007`
+- `2024-09-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8135`
