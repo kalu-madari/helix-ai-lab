@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8370`
 - `2024-09-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8155`
 - `2024-09-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8362`
 - `2024-09-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8186`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9063`
 - `2024-09-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8912`
 - `2024-09-18` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8988`
+- `2024-09-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9162`
