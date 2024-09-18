@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7530`
 - `2024-09-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.6495`
 - `2024-09-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7483`
 - `2024-09-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8409`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9145`
 - `2024-09-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8934`
 - `2024-09-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8924`
+- `2024-09-18` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8071`
