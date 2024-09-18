@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8362`
 - `2024-09-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8186`
 - `2024-09-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8206`
 - `2024-09-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8723`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-18` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8988`
 - `2024-09-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9162`
 - `2024-09-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.8985`
+- `2024-09-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8961`
