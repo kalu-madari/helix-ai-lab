@@ -1,4 +1,3 @@
-{"run_id": "pro-00074", "date": "2024-08-16", "module": "protein", "metric": "contact_precision@L", "value": 0.6909, "seed": 13, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-00075", "date": "2024-08-16", "module": "genomics", "metric": "variant_f1", "value": 0.8187, "seed": 7, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "bio-00080", "date": "2024-08-16", "module": "bio_rag", "metric": "recall@10", "value": 0.7408, "seed": 2024, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "ima-00081", "date": "2024-08-16", "module": "imaging", "metric": "dice_score", "value": 0.7571, "seed": 2024, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-01152", "date": "2024-09-18", "module": "clinical", "metric": "c_index", "value": 0.9001, "seed": 2025, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "pro-01153", "date": "2024-09-18", "module": "protein", "metric": "contact_precision@L", "value": 0.8959, "seed": 2026, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "bio-01154", "date": "2024-09-19", "module": "bio_rag", "metric": "recall@10", "value": 0.9084, "seed": 101, "notes": "benchmark token chunking latency on baseline corpus"}
+{"run_id": "scr-01162", "date": "2024-09-19", "module": "scrna", "metric": "silhouette_score", "value": 0.7140, "seed": 13, "notes": "adjust min_genes filter to drop empty droplets"}
