@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8420`
 - `2024-09-03` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8416`
 - `2024-09-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.8465`
 - `2024-09-03` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8850`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9192`
 - `2024-09-19` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9053`
 - `2024-09-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9231`
+- `2024-09-19` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8089`
