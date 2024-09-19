@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8353`
 - `2024-09-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7479`
 - `2024-09-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8489`
 - `2024-09-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8304`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-19` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9338`
 - `2024-09-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9164`
 - `2024-09-19` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.8976`
+- `2024-09-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9039`
