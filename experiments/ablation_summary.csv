@@ -1,5 +1,4 @@
 run_id,date,module,config,metric,value,delta
-gen-00307,2024-08-25,genomics,default,variant_f1,0.8704,-0.0037
 bio-00310,2024-08-25,bio_rag,default,recall@10,0.7936,+0.0044
 gen-00315,2024-08-25,genomics,default,variant_f1,0.8733,+0.0012
 scr-00316,2024-08-25,scrna,default,silhouette_score,0.6003,+0.0004
@@ -199,3 +198,4 @@ bio-01142,2024-09-18,bio_rag,default,recall@10,0.9082,+0.0019
 ima-01143,2024-09-18,imaging,default,dice_score,0.9148,-0.0019
 cli-01152,2024-09-18,clinical,default,c_index,0.9001,+0.0010
 pro-01153,2024-09-18,protein,default,contact_precision@L,0.8959,-0.0016
+bio-01154,2024-09-19,bio_rag,default,recall@10,0.9084,+0.0002
