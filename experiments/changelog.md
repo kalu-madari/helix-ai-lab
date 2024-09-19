@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.8465`
 - `2024-09-03` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8850`
 - `2024-09-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7569`
 - `2024-09-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6657`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9231`
 - `2024-09-19` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8089`
 - `2024-09-19` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9049`
+- `2024-09-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9174`
