@@ -94,3 +94,4 @@
 | 2024-09-18 | genomics | variant_f1 | 0.9296 | tighten strand bias ceiling for low-VAF somatic calls (gen-01145) |
 | 2024-09-19 | clinical | c_index | 0.9094 | handle tied censoring timestamps in C-index numerator (cli-01168) |
 | 2024-09-19 | clinical | c_index | 0.9183 | tune L2 penalty for high-dimensional gene signature Cox model (cli-01179) |
+| 2024-09-19 | protein | contact_precision@L | 0.8960 | sweep learning rate decay for evoformer lite block (pro-01186) |
