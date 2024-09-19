@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-02` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7571`
 - `2024-09-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.8765`
 - `2024-09-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8361`
 - `2024-09-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6488`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9007`
 - `2024-09-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8135`
 - `2024-09-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8991`
+- `2024-09-19` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7154`
