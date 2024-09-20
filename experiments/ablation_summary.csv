@@ -1,5 +1,4 @@
 run_id,date,module,config,metric,value,delta
-cli-00341,2024-08-26,clinical,default,c_index,0.7825,-0.0031
 bio-00361,2024-08-26,bio_rag,default,recall@10,0.8006,-0.0024
 bio-00369,2024-08-26,bio_rag,default,recall@10,0.8044,-0.0016
 bio-00371,2024-08-26,bio_rag,default,recall@10,0.8081,+0.0037
@@ -199,3 +198,4 @@ cli-01192,2024-09-19,clinical,default,c_index,0.9159,-0.0033
 cli-01194,2024-09-19,clinical,default,c_index,0.9199,+0.0040
 gen-01195,2024-09-19,genomics,default,variant_f1,0.9432,+0.0009
 bio-01200,2024-09-20,bio_rag,default,recall@10,0.9011,-0.0039
+cli-01205,2024-09-20,clinical,default,c_index,0.9231,+0.0032
