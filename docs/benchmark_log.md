@@ -95,3 +95,4 @@
 | 2024-09-19 | clinical | c_index | 0.9094 | handle tied censoring timestamps in C-index numerator (cli-01168) |
 | 2024-09-19 | clinical | c_index | 0.9183 | tune L2 penalty for high-dimensional gene signature Cox model (cli-01179) |
 | 2024-09-19 | protein | contact_precision@L | 0.8960 | sweep learning rate decay for evoformer lite block (pro-01186) |
+| 2024-09-20 | bio_rag | recall@10 | 0.9034 | refine top-k cutoff for citation grounding verifier (bio-01223) |
