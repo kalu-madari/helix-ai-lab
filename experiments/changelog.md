@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8424`
 - `2024-09-04` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7880`
 - `2024-09-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8442`
 - `2024-09-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7576`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8083`
 - `2024-09-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9276`
 - `2024-09-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7346`
+- `2024-09-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7337`
