@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7569`
 - `2024-09-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6657`
 - `2024-09-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7809`
 - `2024-09-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8458`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-19` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9049`
 - `2024-09-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9174`
 - `2024-09-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7265`
+- `2024-09-20` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.7252`
