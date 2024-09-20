@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.7809`
 - `2024-09-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8458`
 - `2024-09-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8424`
 - `2024-09-04` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.7880`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7265`
 - `2024-09-20` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.7252`
 - `2024-09-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8083`
+- `2024-09-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9276`
