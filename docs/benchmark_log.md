@@ -97,3 +97,4 @@
 | 2024-09-19 | protein | contact_precision@L | 0.8960 | sweep learning rate decay for evoformer lite block (pro-01186) |
 | 2024-09-20 | bio_rag | recall@10 | 0.9034 | refine top-k cutoff for citation grounding verifier (bio-01223) |
 | 2024-09-20 | scrna | silhouette_score | 0.7375 | tighten mitochondrial fraction cutoff for PBMC batches (scr-01227) |
+| 2024-09-21 | bio_rag | recall@10 | 0.9004 | adjust abstract chunk overlap for method-section context (bio-01252) |
