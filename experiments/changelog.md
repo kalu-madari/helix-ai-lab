@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-05` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8483`
 - `2024-09-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7605`
 - `2024-09-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8539`
 - `2024-09-05` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.8980`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9299`
 - `2024-09-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7475`
 - `2024-09-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9391`
+- `2024-09-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9473`
