@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8527`
 - `2024-09-04` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.8480`
 - `2024-09-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8939`
 - `2024-09-04` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8465`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9334`
 - `2024-09-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.7473`
 - `2024-09-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9364`
+- `2024-09-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7464`
