@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.8539`
 - `2024-09-05` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.8980`
 - `2024-09-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.8588`
 - `2024-09-05` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6688`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9391`
 - `2024-09-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9473`
 - `2024-09-22` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9283`
+- `2024-09-22` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8175`
