@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-05` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.8593`
 - `2024-09-05` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6712`
 - `2024-09-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8067`
 - `2024-09-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8543`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9274`
 - `2024-09-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8146`
 - `2024-09-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9469`
+- `2024-09-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9327`
