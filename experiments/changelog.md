@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8527`
 - `2024-09-04` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8543`
 - `2024-09-05` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8483`
 - `2024-09-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7605`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-22` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9292`
 - `2024-09-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9337`
 - `2024-09-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9299`
+- `2024-09-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7475`
