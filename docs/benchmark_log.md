@@ -101,3 +101,4 @@
 | 2024-09-22 | scrna | silhouette_score | 0.7507 | refine ambient RNA threshold on tumor microenvironment split (scr-01264) |
 | 2024-09-22 | bio_rag | recall@10 | 0.9029 | expand MeSH synonym matching for oncology drug aliases (bio-01271) |
 | 2024-09-22 | clinical | c_index | 0.9431 | refine minimum cohort size check for subgroup analysis (cli-01274) |
+| 2024-09-24 | bio_rag | recall@10 | 0.9032 | adjust abstract chunk overlap for method-section context (bio-01298) |
