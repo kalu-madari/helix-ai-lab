@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.8958`
 - `2024-09-06` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.6764`
 - `2024-09-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8516`
 - `2024-09-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8492`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9076`
 - `2024-09-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9127`
 - `2024-09-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9506`
+- `2024-09-24` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9284`
