@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7598`
 - `2024-09-06` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.8967`
 - `2024-09-06` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8694`
 - `2024-09-06` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.8256`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9489`
 - `2024-09-24` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7471`
 - `2024-09-24` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8081`
+- `2024-09-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9494`
