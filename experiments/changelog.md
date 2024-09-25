@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-08` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.6925`
 - `2024-09-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8542`
 - `2024-09-08` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7714`
 - `2024-09-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.8690`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9576`
 - `2024-09-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9304`
 - `2024-09-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9387`
+- `2024-09-25` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9310`
