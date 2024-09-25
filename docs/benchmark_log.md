@@ -107,3 +107,4 @@
 | 2024-09-25 | drug | pearson_r_pKd | 0.7866 | sweep batch size for DTI cross-attention baseline (dru-01353) |
 | 2024-09-25 | bio_rag | recall@10 | 0.9043 | benchmark token chunking latency on baseline corpus (bio-01356) |
 | 2024-09-25 | bio_rag | recall@10 | 0.9028 | refine top-k cutoff for citation grounding verifier (bio-01366) |
+| 2024-09-25 | scrna | silhouette_score | 0.7474 | refine ambient RNA threshold on tumor microenvironment split (scr-01370) |
