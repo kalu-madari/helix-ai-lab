@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-07` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.8383`
 - `2024-09-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6902`
 - `2024-09-08` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8404`
 - `2024-09-08` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.6925`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9375`
 - `2024-09-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9155`
 - `2024-09-25` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7878`
+- `2024-09-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9576`
