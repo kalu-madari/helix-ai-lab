@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-07` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6899`
 - `2024-09-07` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.8942`
 - `2024-09-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8501`
 - `2024-09-07` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8668`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9591`
 - `2024-09-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8998`
 - `2024-09-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.8967`
+- `2024-09-25` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7916`
