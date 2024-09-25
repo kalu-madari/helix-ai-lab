@@ -104,3 +104,4 @@
 | 2024-09-24 | bio_rag | recall@10 | 0.9032 | adjust abstract chunk overlap for method-section context (bio-01298) |
 | 2024-09-24 | genomics | variant_f1 | 0.9406 | adjust read depth gate for amplicon hotspot panels (gen-01323) |
 | 2024-09-25 | scrna | silhouette_score | 0.7464 | refine ambient RNA threshold on tumor microenvironment split (scr-01344) |
+| 2024-09-25 | drug | pearson_r_pKd | 0.7866 | sweep batch size for DTI cross-attention baseline (dru-01353) |
