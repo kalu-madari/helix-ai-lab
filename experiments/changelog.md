@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.8695`
 - `2024-09-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6946`
 - `2024-09-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9000`
 - `2024-09-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8565`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7905`
 - `2024-09-26` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9431`
 - `2024-09-26` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9282`
+- `2024-09-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9627`
