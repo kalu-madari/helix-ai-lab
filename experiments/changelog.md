@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.6976`
 - `2024-09-09` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8384`
 - `2024-09-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8558`
 - `2024-09-09` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9040`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-27` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9441`
 - `2024-09-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9295`
 - `2024-09-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9278`
+- `2024-09-27` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7454`
