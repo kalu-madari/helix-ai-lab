@@ -112,3 +112,4 @@
 | 2024-09-27 | scrna | silhouette_score | 0.7473 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-01398) |
 | 2024-09-27 | protein | contact_precision@L | 0.9256 | update recycle count preset for multimer evaluation (pro-01407) |
 | 2024-09-27 | drug | pearson_r_pKd | 0.7902 | calibrate learning rate on PDBbind refined set (dru-01409) |
+| 2024-09-27 | protein | contact_precision@L | 0.9248 | refine dropout schedule on CAMEO validation split (pro-01412) |
