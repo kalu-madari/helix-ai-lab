@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-09` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9040`
 - `2024-09-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8552`
 - `2024-09-09` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8679`
 - `2024-09-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7730`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-27` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7454`
 - `2024-09-27` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9614`
 - `2024-09-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9267`
+- `2024-09-27` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9241`
