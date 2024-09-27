@@ -110,3 +110,4 @@
 | 2024-09-25 | scrna | silhouette_score | 0.7474 | refine ambient RNA threshold on tumor microenvironment split (scr-01370) |
 | 2024-09-27 | imaging | dice_score | 0.9295 | refine Otsu histogram bins for low-contrast nuclei (ima-01397) |
 | 2024-09-27 | scrna | silhouette_score | 0.7473 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-01398) |
+| 2024-09-27 | protein | contact_precision@L | 0.9256 | update recycle count preset for multimer evaluation (pro-01407) |
