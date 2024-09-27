@@ -109,3 +109,4 @@
 | 2024-09-25 | bio_rag | recall@10 | 0.9028 | refine top-k cutoff for citation grounding verifier (bio-01366) |
 | 2024-09-25 | scrna | silhouette_score | 0.7474 | refine ambient RNA threshold on tumor microenvironment split (scr-01370) |
 | 2024-09-27 | imaging | dice_score | 0.9295 | refine Otsu histogram bins for low-contrast nuclei (ima-01397) |
+| 2024-09-27 | scrna | silhouette_score | 0.7473 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-01398) |
