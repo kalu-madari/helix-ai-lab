@@ -117,3 +117,4 @@
 | 2024-09-27 | scrna | silhouette_score | 0.7518 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-01438) |
 | 2024-09-28 | imaging | dice_score | 0.9246 | refine Otsu histogram bins for low-contrast nuclei (ima-01455) |
 | 2024-09-28 | clinical | c_index | 0.9606 | re-evaluate proportional hazards residuals after scaling (cli-01459) |
+| 2024-09-28 | bio_rag | recall@10 | 0.9097 | adjust abstract chunk overlap for method-section context (bio-01460) |
