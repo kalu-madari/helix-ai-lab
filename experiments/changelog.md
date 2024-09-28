@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7778`
 - `2024-09-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8590`
 - `2024-09-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8747`
 - `2024-09-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8757`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9617`
 - `2024-09-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9594`
 - `2024-09-28` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9078`
+- `2024-09-28` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9613`
