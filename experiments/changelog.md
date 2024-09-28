@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8625`
 - `2024-09-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7749`
 - `2024-09-10` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9096`
 - `2024-09-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8689`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-27` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7473`
 - `2024-09-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8015`
 - `2024-09-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7538`
+- `2024-09-28` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9062`
