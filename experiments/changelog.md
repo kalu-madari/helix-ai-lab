@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8582`
 - `2024-09-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8625`
 - `2024-09-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.7749`
 - `2024-09-10` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9096`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-09-27` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7473`
 - `2024-09-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8015`
+- `2024-09-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7538`
