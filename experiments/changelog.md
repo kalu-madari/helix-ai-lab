@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7831`
 - `2024-09-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8569`
 - `2024-09-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.8816`
 - `2024-09-11` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8573`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8035`
 - `2024-09-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9646`
 - `2024-09-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9141`
+- `2024-09-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9633`
