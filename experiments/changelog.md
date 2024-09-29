@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.8747`
 - `2024-09-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8757`
 - `2024-09-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9120`
 - `2024-09-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.6967`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-28` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9078`
 - `2024-09-28` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9613`
 - `2024-09-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9108`
+- `2024-09-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9128`
