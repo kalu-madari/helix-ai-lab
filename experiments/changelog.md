@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7797`
 - `2024-09-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9116`
 - `2024-09-11` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.8482`
 - `2024-09-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8558`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9624`
 - `2024-09-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.8057`
 - `2024-09-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9594`
+- `2024-09-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9611`
