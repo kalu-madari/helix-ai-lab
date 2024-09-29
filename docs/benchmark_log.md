@@ -119,3 +119,4 @@
 | 2024-09-28 | clinical | c_index | 0.9606 | re-evaluate proportional hazards residuals after scaling (cli-01459) |
 | 2024-09-28 | bio_rag | recall@10 | 0.9097 | adjust abstract chunk overlap for method-section context (bio-01460) |
 | 2024-09-28 | imaging | dice_score | 0.9337 | tighten circularity threshold for mitotic cell rejection (ima-01465) |
+| 2024-09-29 | protein | contact_precision@L | 0.9374 | refine dropout schedule on CAMEO validation split (pro-01473) |
