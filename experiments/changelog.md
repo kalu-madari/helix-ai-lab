@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8540`
 - `2024-09-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8572`
 - `2024-09-11` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.8829`
 - `2024-09-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9093`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9338`
 - `2024-09-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-09-29` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9347`
+- `2024-09-29` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9360`
