@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-12` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9102`
 - `2024-09-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.8887`
 - `2024-09-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8793`
 - `2024-09-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8683`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-30` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9331`
 - `2024-09-30` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8039`
 - `2024-09-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8033`
+- `2024-09-30` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8057`
