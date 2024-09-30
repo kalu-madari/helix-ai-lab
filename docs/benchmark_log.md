@@ -121,3 +121,4 @@
 | 2024-09-28 | imaging | dice_score | 0.9337 | tighten circularity threshold for mitotic cell rejection (ima-01465) |
 | 2024-09-29 | protein | contact_precision@L | 0.9374 | refine dropout schedule on CAMEO validation split (pro-01473) |
 | 2024-09-29 | drug | pearson_r_pKd | 0.8021 | update Lipinski/Veber screening thresholds for macrocycles (dru-01501) |
+| 2024-09-30 | genomics | variant_f1 | 0.9616 | refine CpG observed/expected ratio cutoff (gen-01520) |
