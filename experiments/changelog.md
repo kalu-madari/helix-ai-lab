@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9093`
 - `2024-09-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.6979`
 - `2024-09-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9069`
 - `2024-09-12` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8698`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-29` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9360`
 - `2024-09-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9614`
 - `2024-09-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8030`
+- `2024-09-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
