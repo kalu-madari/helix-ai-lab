@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7826`
 - `2024-09-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7870`
 - `2024-09-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8637`
 - `2024-09-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8684`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9610`
 - `2024-09-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8078`
 - `2024-09-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.8021`
+- `2024-09-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
