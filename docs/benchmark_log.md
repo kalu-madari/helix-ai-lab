@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-15 | clinical | c_index | 0.6912 | handle tied censoring timestamps in C-index numerator (cli-00039) |
 | 2024-08-15 | bio_rag | recall@10 | 0.7477 | update hybrid rerank alpha blending MeSH + lexical score (bio-00040) |
 | 2024-08-16 | scrna | silhouette_score | 0.5607 | refine ambient RNA threshold on tumor microenvironment split (scr-00078) |
 | 2024-08-17 | drug | pearson_r_pKd | 0.6820 | optimize bitmask Tanimoto screen for virtual library pass (dru-00091) |
@@ -122,3 +121,4 @@
 | 2024-09-30 | bio_rag | recall@10 | 0.9079 | adjust abstract chunk overlap for method-section context (bio-01524) |
 | 2024-09-30 | scrna | silhouette_score | 0.7582 | refine ambient RNA threshold on tumor microenvironment split (scr-01530) |
 | 2024-09-30 | genomics | variant_f1 | 0.9645 | refine CpG observed/expected ratio cutoff (gen-01546) |
+| 2024-10-02 | protein | contact_precision@L | 0.9291 | sweep learning rate decay for evoformer lite block (pro-01550) |
