@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-12` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8892`
 - `2024-09-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9097`
 - `2024-09-13` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.8822`
 - `2024-09-13` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7974`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9638`
 - `2024-10-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
 - `2024-10-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9607`
+- `2024-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9216`
