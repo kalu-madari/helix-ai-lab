@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8734`
 - `2024-09-12` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.8793`
 - `2024-09-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8777`
 - `2024-09-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9124`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-09-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7549`
 - `2024-09-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7529`
 - `2024-10-02` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9285`
+- `2024-10-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9250`
