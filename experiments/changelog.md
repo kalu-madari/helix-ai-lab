@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7975`
 - `2024-09-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9133`
 - `2024-09-12` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8892`
 - `2024-09-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9097`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.7483`
 - `2024-10-02` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9213`
 - `2024-10-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9638`
+- `2024-10-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
