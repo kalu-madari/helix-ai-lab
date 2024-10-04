@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8816`
 - `2024-09-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8001`
 - `2024-09-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8837`
 - `2024-09-15` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8825`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9229`
 - `2024-10-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9267`
 - `2024-10-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2024-10-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9400`
