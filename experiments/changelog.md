@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-15` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8825`
 - `2024-09-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8808`
 - `2024-09-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9106`
 - `2024-09-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8840`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9400`
 - `2024-10-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
 - `2024-10-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9263`
+- `2024-10-04` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9077`
