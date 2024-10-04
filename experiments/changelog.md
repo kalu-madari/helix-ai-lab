@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9097`
 - `2024-09-13` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.8822`
 - `2024-09-13` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7974`
 - `2024-09-13` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9101`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
 - `2024-10-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9607`
 - `2024-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9216`
+- `2024-10-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9574`
