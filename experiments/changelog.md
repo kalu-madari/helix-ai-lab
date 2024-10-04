@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-13` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.7974`
 - `2024-09-13` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9101`
 - `2024-09-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9141`
 - `2024-09-15` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8827`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9216`
 - `2024-10-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9574`
 - `2024-10-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9199`
+- `2024-10-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9121`
