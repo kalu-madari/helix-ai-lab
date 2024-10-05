@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8891`
 - `2024-09-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8890`
 - `2024-09-16` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8931`
 - `2024-09-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8869`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8231`
 - `2024-10-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
 - `2024-10-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9402`
+- `2024-10-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.8247`
