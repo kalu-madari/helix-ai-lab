@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-16` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8931`
 - `2024-09-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.8869`
 - `2024-09-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8906`
 - `2024-09-16` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8816`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9402`
 - `2024-10-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.8247`
 - `2024-10-05` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2024-10-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
