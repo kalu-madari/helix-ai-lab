@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9106`
 - `2024-09-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8840`
 - `2024-09-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.8891`
 - `2024-09-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.8890`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9263`
 - `2024-10-04` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9077`
 - `2024-10-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8231`
+- `2024-10-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
