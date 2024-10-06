@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9063`
 - `2024-09-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.8912`
 - `2024-09-18` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8988`
 - `2024-09-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9162`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-06` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7388`
 - `2024-10-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7442`
 - `2024-10-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9638`
+- `2024-10-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
