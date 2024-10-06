@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-17 | imaging | dice_score | 0.7561 | tighten circularity threshold for mitotic cell rejection (ima-00104) |
 | 2024-08-19 | imaging | dice_score | 0.7553 | tune min cell area filter for confluent brightfield frames (ima-00126) |
 | 2024-08-19 | bio_rag | recall@10 | 0.7562 | expand MeSH synonym matching for oncology drug aliases (bio-00128) |
 | 2024-08-19 | clinical | c_index | 0.7312 | re-evaluate proportional hazards residuals after scaling (cli-00130) |
@@ -122,3 +121,4 @@
 | 2024-10-04 | clinical | c_index | 0.9610 | refine minimum cohort size check for subgroup analysis (cli-01598) |
 | 2024-10-04 | bio_rag | recall@10 | 0.9086 | update hybrid rerank alpha blending MeSH + lexical score (bio-01624) |
 | 2024-10-05 | protein | contact_precision@L | 0.9343 | adjust CA distance cutoff for long-range contact recall (pro-01648) |
+| 2024-10-06 | bio_rag | recall@10 | 0.9195 | expand MeSH synonym matching for oncology drug aliases (bio-01689) |
