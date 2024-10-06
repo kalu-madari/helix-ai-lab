@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8934`
 - `2024-09-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8924`
 - `2024-09-18` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8071`
 - `2024-09-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9063`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-10-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9624`
 - `2024-10-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8308`
+- `2024-10-06` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7388`
