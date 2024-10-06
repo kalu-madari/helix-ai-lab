@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.8992`
 - `2024-09-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.8920`
 - `2024-09-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.8879`
 - `2024-09-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9083`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9136`
 - `2024-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
 - `2024-10-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8338`
+- `2024-10-06` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9309`
