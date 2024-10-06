@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9060`
 - `2024-09-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.8921`
 - `2024-09-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9145`
 - `2024-09-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.8934`
@@ -181,4 +180,5 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-06` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9309`
 - `2024-10-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9641`
 - `2024-10-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2024-10-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-10-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
