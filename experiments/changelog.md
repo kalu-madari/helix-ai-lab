@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9065`
 - `2024-09-17` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.8861`
 - `2024-09-17` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.8834`
 - `2024-09-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.8965`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-10-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8326`
 - `2024-10-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9613`
+- `2024-10-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7463`
