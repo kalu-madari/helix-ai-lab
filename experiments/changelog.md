@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-18` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.8988`
 - `2024-09-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9162`
 - `2024-09-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.8985`
 - `2024-09-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.8961`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9638`
 - `2024-10-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-10-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9220`
+- `2024-10-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8301`
