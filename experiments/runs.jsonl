@@ -1,4 +1,3 @@
-{"run_id": "scr-00664", "date": "2024-09-03", "module": "scrna", "metric": "silhouette_score", "value": 0.6623, "seed": 77, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "scr-00665", "date": "2024-09-03", "module": "scrna", "metric": "silhouette_score", "value": 0.6655, "seed": 2024, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "gen-00671", "date": "2024-09-03", "module": "genomics", "metric": "variant_f1", "value": 0.8832, "seed": 42, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "pro-00678", "date": "2024-09-04", "module": "protein", "metric": "contact_precision@L", "value": 0.7840, "seed": 7, "notes": "adjust CA distance cutoff for long-range contact recall"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-01709", "date": "2024-10-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9255, "seed": 7, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "gen-01712", "date": "2024-10-07", "module": "genomics", "metric": "variant_f1", "value": 0.9564, "seed": 13, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "gen-01716", "date": "2024-10-07", "module": "genomics", "metric": "variant_f1", "value": 0.9585, "seed": 77, "notes": "update base quality floor for nanopore polish pass"}
+{"run_id": "cli-01717", "date": "2024-10-07", "module": "clinical", "metric": "c_index", "value": 0.9634, "seed": 42, "notes": "adjust Brier calibration horizon to 36-month survival"}
