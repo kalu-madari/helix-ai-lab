@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-19 | bio_rag | recall@10 | 0.7562 | expand MeSH synonym matching for oncology drug aliases (bio-00128) |
 | 2024-08-19 | clinical | c_index | 0.7312 | re-evaluate proportional hazards residuals after scaling (cli-00130) |
 | 2024-08-19 | drug | pearson_r_pKd | 0.6951 | sweep batch size for DTI cross-attention baseline (dru-00146) |
 | 2024-08-20 | drug | pearson_r_pKd | 0.7062 | sweep batch size for DTI cross-attention baseline (dru-00176) |
@@ -122,3 +121,4 @@
 | 2024-10-05 | protein | contact_precision@L | 0.9343 | adjust CA distance cutoff for long-range contact recall (pro-01648) |
 | 2024-10-06 | bio_rag | recall@10 | 0.9195 | expand MeSH synonym matching for oncology drug aliases (bio-01689) |
 | 2024-10-06 | imaging | dice_score | 0.9453 | tune min cell area filter for confluent brightfield frames (ima-01692) |
+| 2024-10-07 | drug | pearson_r_pKd | 0.8319 | update Lipinski/Veber screening thresholds for macrocycles (dru-01714) |
