@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-19 | drug | pearson_r_pKd | 0.6951 | sweep batch size for DTI cross-attention baseline (dru-00146) |
 | 2024-08-20 | drug | pearson_r_pKd | 0.7062 | sweep batch size for DTI cross-attention baseline (dru-00176) |
 | 2024-08-20 | genomics | variant_f1 | 0.8449 | tune k-mer window size for promoter methylation scan (gen-00177) |
 | 2024-08-20 | imaging | dice_score | 0.7670 | tighten circularity threshold for mitotic cell rejection (ima-00178) |
@@ -122,3 +121,4 @@
 | 2024-10-06 | imaging | dice_score | 0.9453 | tune min cell area filter for confluent brightfield frames (ima-01692) |
 | 2024-10-07 | drug | pearson_r_pKd | 0.8319 | update Lipinski/Veber screening thresholds for macrocycles (dru-01714) |
 | 2024-10-07 | imaging | dice_score | 0.9454 | benchmark 256px vs 384px patch throughput on WSI crops (ima-01718) |
+| 2024-10-07 | genomics | variant_f1 | 0.9522 | adjust read depth gate for amplicon hotspot panels (gen-01723) |
