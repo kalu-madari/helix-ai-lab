@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9164`
 - `2024-09-19` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.8976`
 - `2024-09-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9039`
 - `2024-09-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7208`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-07` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9280`
 - `2024-10-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-10-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
+- `2024-10-08` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9538`
