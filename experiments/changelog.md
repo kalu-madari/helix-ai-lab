@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-20` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.7358`
 - `2024-09-21` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9246`
 - `2024-09-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7408`
 - `2024-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9334`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9646`
 - `2024-10-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8384`
 - `2024-10-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9618`
+- `2024-10-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
