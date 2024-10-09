@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9276`
 - `2024-09-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7346`
 - `2024-09-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7337`
 - `2024-09-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9305`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9532`
 - `2024-10-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9621`
 - `2024-10-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7414`
+- `2024-10-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9603`
