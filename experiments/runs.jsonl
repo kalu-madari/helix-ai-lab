@@ -1,4 +1,3 @@
-{"run_id": "ima-00720", "date": "2024-09-04", "module": "imaging", "metric": "dice_score", "value": 0.8456, "seed": 77, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "scr-00721", "date": "2024-09-04", "module": "scrna", "metric": "silhouette_score", "value": 0.6642, "seed": 1337, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "ima-00722", "date": "2024-09-05", "module": "imaging", "metric": "dice_score", "value": 0.8435, "seed": 42, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "cli-00723", "date": "2024-09-05", "module": "clinical", "metric": "c_index", "value": 0.8545, "seed": 2024, "notes": "refine minimum cohort size check for subgroup analysis"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-01764", "date": "2024-10-09", "module": "clinical", "metric": "c_index", "value": 0.9646, "seed": 101, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "gen-01771", "date": "2024-10-09", "module": "genomics", "metric": "variant_f1", "value": 0.9584, "seed": 2026, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "bio-01773", "date": "2024-10-09", "module": "bio_rag", "metric": "recall@10", "value": 0.9234, "seed": 77, "notes": "expand MeSH synonym matching for oncology drug aliases"}
+{"run_id": "gen-01778", "date": "2024-10-09", "module": "genomics", "metric": "variant_f1", "value": 0.9606, "seed": 77, "notes": "refine CpG observed/expected ratio cutoff"}
