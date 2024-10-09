@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7337`
 - `2024-09-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9305`
 - `2024-09-20` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.7358`
 - `2024-09-21` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9246`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7414`
 - `2024-10-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9603`
 - `2024-10-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9646`
+- `2024-10-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8384`
