@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7408`
 - `2024-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9334`
 - `2024-09-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.7473`
 - `2024-09-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9364`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9618`
 - `2024-10-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
 - `2024-10-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9573`
+- `2024-10-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9582`
