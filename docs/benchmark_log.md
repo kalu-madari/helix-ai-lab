@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-21 | protein | contact_precision@L | 0.6967 | sweep learning rate decay for evoformer lite block (pro-00233) |
 | 2024-08-23 | drug | pearson_r_pKd | 0.7126 | update Lipinski/Veber screening thresholds for macrocycles (dru-00258) |
 | 2024-08-25 | drug | pearson_r_pKd | 0.7125 | sweep batch size for DTI cross-attention baseline (dru-00320) |
 | 2024-08-25 | scrna | silhouette_score | 0.6069 | update HVG selection budget for atlas integration (scr-00325) |
@@ -122,3 +121,4 @@
 | 2024-10-10 | drug | pearson_r_pKd | 0.8394 | update Lipinski/Veber screening thresholds for macrocycles (dru-01811) |
 | 2024-10-10 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-01814) |
 | 2024-10-10 | genomics | variant_f1 | 0.9633 | tighten strand bias ceiling for low-VAF somatic calls (gen-01819) |
+| 2024-10-10 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-01820) |
