@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-20 | genomics | variant_f1 | 0.8535 | adjust read depth gate for amplicon hotspot panels (gen-00212) |
 | 2024-08-21 | genomics | variant_f1 | 0.8573 | adjust read depth gate for amplicon hotspot panels (gen-00229) |
 | 2024-08-21 | imaging | dice_score | 0.7860 | tighten circularity threshold for mitotic cell rejection (ima-00232) |
 | 2024-08-21 | protein | contact_precision@L | 0.6967 | sweep learning rate decay for evoformer lite block (pro-00233) |
@@ -122,3 +121,4 @@
 | 2024-10-09 | drug | pearson_r_pKd | 0.8327 | adjust Huber delta for noisy BindingDB IC50 labels (dru-01765) |
 | 2024-10-09 | imaging | dice_score | 0.9464 | refine Otsu histogram bins for low-contrast nuclei (ima-01772) |
 | 2024-10-09 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-01780) |
+| 2024-10-10 | drug | pearson_r_pKd | 0.8394 | update Lipinski/Veber screening thresholds for macrocycles (dru-01811) |
