@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-22` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8175`
 - `2024-09-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9274`
 - `2024-09-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8146`
 - `2024-09-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9469`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9602`
 - `2024-10-10` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2024-10-10` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2024-10-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7410`
