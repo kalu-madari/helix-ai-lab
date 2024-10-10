@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9337`
 - `2024-09-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9299`
 - `2024-09-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7475`
 - `2024-09-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9391`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-10` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2024-10-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9620`
 - `2024-10-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9595`
+- `2024-10-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8371`
