@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9469`
 - `2024-09-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9327`
 - `2024-09-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9076`
 - `2024-09-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9127`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7410`
 - `2024-10-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9402`
 - `2024-10-10` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.7405`
+- `2024-10-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
