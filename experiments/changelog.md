@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7475`
 - `2024-09-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9391`
 - `2024-09-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9473`
 - `2024-09-22` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9283`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9595`
 - `2024-10-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8371`
 - `2024-10-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9511`
+- `2024-10-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9589`
