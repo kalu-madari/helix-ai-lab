@@ -1,5 +1,4 @@
 run_id,date,module,config,metric,value,delta
-ima-00965,2024-09-12,imaging,default,dice_score,0.8750,-0.0032
 ima-00966,2024-09-12,imaging,default,dice_score,0.8797,+0.0047
 gen-00976,2024-09-12,genomics,default,variant_f1,0.9076,-0.0025
 gen-00980,2024-09-12,genomics,default,variant_f1,0.9141,+0.0045
@@ -199,3 +198,4 @@ ima-01795,2024-10-10,imaging,default,dice_score,0.9450,-0.0012
 pro-01799,2024-10-10,protein,default,contact_precision@L,0.9488,-0.0028
 cli-01802,2024-10-10,clinical,default,c_index,0.9576,-0.0040
 gen-01806,2024-10-10,genomics,default,variant_f1,0.9650,+0.0030
+ima-01809,2024-10-10,imaging,default,dice_score,0.9436,-0.0014
