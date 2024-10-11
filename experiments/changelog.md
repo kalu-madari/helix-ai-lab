@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9076`
 - `2024-09-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9127`
 - `2024-09-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9506`
 - `2024-09-24` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9284`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-10` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.7405`
 - `2024-10-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
 - `2024-10-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2024-10-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8444`
