@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-24` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9284`
 - `2024-09-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9489`
 - `2024-09-24` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7471`
 - `2024-09-24` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8081`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8444`
 - `2024-10-11` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7435`
 - `2024-10-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8512`
+- `2024-10-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8634`
