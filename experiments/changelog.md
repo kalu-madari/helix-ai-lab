@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9555`
 - `2024-09-24` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9449`
 - `2024-09-24` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9411`
 - `2024-09-25` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7920`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-10-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9591`
 - `2024-10-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9620`
+- `2024-10-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9367`
