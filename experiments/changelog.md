@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-25` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.7920`
 - `2024-09-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9591`
 - `2024-09-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.8998`
 - `2024-09-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.8967`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9367`
 - `2024-10-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9415`
 - `2024-10-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9617`
+- `2024-10-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9555`
