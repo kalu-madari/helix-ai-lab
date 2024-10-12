@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-25 | drug | pearson_r_pKd | 0.7125 | sweep batch size for DTI cross-attention baseline (dru-00320) |
 | 2024-08-25 | scrna | silhouette_score | 0.6069 | update HVG selection budget for atlas integration (scr-00325) |
 | 2024-08-25 | clinical | c_index | 0.7832 | handle tied censoring timestamps in C-index numerator (cli-00332) |
 | 2024-08-25 | clinical | c_index | 0.7856 | handle tied censoring timestamps in C-index numerator (cli-00338) |
@@ -122,3 +121,4 @@
 | 2024-10-10 | genomics | variant_f1 | 0.9633 | tighten strand bias ceiling for low-VAF somatic calls (gen-01819) |
 | 2024-10-10 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-01820) |
 | 2024-10-11 | drug | pearson_r_pKd | 0.8589 | optimize bitmask Tanimoto screen for virtual library pass (dru-01852) |
+| 2024-10-12 | genomics | variant_f1 | 0.9584 | refine CpG observed/expected ratio cutoff (gen-01874) |
