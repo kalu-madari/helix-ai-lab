@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.8967`
 - `2024-09-25` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.7916`
 - `2024-09-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9375`
 - `2024-09-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9155`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9555`
 - `2024-10-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9385`
 - `2024-10-12` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9555`
+- `2024-10-12` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9398`
