@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9492`
 - `2024-09-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9545`
 - `2024-09-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9555`
 - `2024-09-24` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9449`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9594`
 - `2024-10-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.8568`
 - `2024-10-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2024-10-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9591`
