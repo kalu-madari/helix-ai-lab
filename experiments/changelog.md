@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9576`
 - `2024-09-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9304`
 - `2024-09-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9387`
 - `2024-09-25` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9310`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-10-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9362`
 - `2024-10-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2024-10-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7488`
