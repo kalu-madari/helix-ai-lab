@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-25 | clinical | c_index | 0.7832 | handle tied censoring timestamps in C-index numerator (cli-00332) |
 | 2024-08-25 | clinical | c_index | 0.7856 | handle tied censoring timestamps in C-index numerator (cli-00338) |
 | 2024-08-26 | genomics | variant_f1 | 0.8792 | profile Smith-Waterman banding for indel flank checks (gen-00346) |
 | 2024-08-26 | protein | contact_precision@L | 0.7325 | calibrate pLDDT confidence threshold for disordered loops (pro-00385) |
@@ -122,3 +121,4 @@
 | 2024-10-11 | drug | pearson_r_pKd | 0.8589 | optimize bitmask Tanimoto screen for virtual library pass (dru-01852) |
 | 2024-10-12 | genomics | variant_f1 | 0.9584 | refine CpG observed/expected ratio cutoff (gen-01874) |
 | 2024-10-12 | protein | contact_precision@L | 0.9592 | sweep learning rate decay for evoformer lite block (pro-01875) |
+| 2024-10-13 | scrna | silhouette_score | 0.7496 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-01907) |
