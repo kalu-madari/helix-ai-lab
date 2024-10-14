@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7444`
 - `2024-09-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.7474`
 - `2024-09-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9155`
 - `2024-09-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.7905`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7492`
 - `2024-10-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7538`
 - `2024-10-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9438`
+- `2024-10-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9633`
