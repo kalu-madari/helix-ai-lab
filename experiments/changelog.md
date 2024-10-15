@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9278`
 - `2024-09-27` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7454`
 - `2024-09-27` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9614`
 - `2024-09-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9267`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9635`
 - `2024-10-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8807`
 - `2024-10-15` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8821`
+- `2024-10-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
