@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-27` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9614`
 - `2024-09-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9267`
 - `2024-09-27` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9241`
 - `2024-09-27` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-15` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8821`
 - `2024-10-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-10-15` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9529`
+- `2024-10-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
