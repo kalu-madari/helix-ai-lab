@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9615`
 - `2024-09-27` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.7926`
 - `2024-09-27` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9441`
 - `2024-09-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9295`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-14` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9490`
 - `2024-10-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9535`
 - `2024-10-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2024-10-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
