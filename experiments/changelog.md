@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-27` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9241`
 - `2024-09-27` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9641`
 - `2024-09-27` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9249`
 - `2024-09-27` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-15` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9529`
 - `2024-10-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2024-10-15` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.7696`
+- `2024-10-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9644`
