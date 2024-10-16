@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-28 | bio_rag | recall@10 | 0.8069 | expand MeSH synonym matching for oncology drug aliases (bio-00417) |
 | 2024-08-28 | clinical | c_index | 0.7875 | refine minimum cohort size check for subgroup analysis (cli-00419) |
 | 2024-08-28 | bio_rag | recall@10 | 0.8128 | expand MeSH synonym matching for oncology drug aliases (bio-00457) |
 | 2024-08-29 | imaging | dice_score | 0.8029 | adjust tile overlap to eliminate boundary segmentation seams (ima-00465) |
@@ -122,3 +121,4 @@
 | 2024-10-14 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-01947) |
 | 2024-10-15 | genomics | variant_f1 | 0.9626 | tune k-mer window size for promoter methylation scan (gen-01957) |
 | 2024-10-16 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-01982) |
+| 2024-10-16 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-01986) |
