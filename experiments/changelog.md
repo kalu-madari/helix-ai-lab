@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.8057`
 - `2024-09-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9594`
 - `2024-09-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9611`
 - `2024-09-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8035`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9619`
 - `2024-10-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9405`
 - `2024-10-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7739`
+- `2024-10-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
