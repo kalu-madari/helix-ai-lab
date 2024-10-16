@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-29 | drug | pearson_r_pKd | 0.7443 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00467) |
 | 2024-08-29 | imaging | dice_score | 0.7991 | tighten circularity threshold for mitotic cell rejection (ima-00470) |
 | 2024-08-29 | genomics | variant_f1 | 0.8719 | refine CpG observed/expected ratio cutoff (gen-00472) |
 | 2024-08-29 | protein | contact_precision@L | 0.7522 | refine dropout schedule on CAMEO validation split (pro-00473) |
@@ -122,3 +121,4 @@
 | 2024-10-16 | drug | pearson_r_pKd | 0.8841 | update Lipinski/Veber screening thresholds for macrocycles (dru-02000) |
 | 2024-10-16 | genomics | variant_f1 | 0.9619 | tune k-mer window size for promoter methylation scan (gen-02003) |
 | 2024-10-16 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-02007) |
+| 2024-10-16 | bio_rag | recall@10 | 0.9389 | update hybrid rerank alpha blending MeSH + lexical score (bio-02011) |
