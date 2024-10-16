@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-27 | clinical | c_index | 0.7832 | refine minimum cohort size check for subgroup analysis (cli-00391) |
 | 2024-08-28 | bio_rag | recall@10 | 0.8069 | expand MeSH synonym matching for oncology drug aliases (bio-00417) |
 | 2024-08-28 | clinical | c_index | 0.7875 | refine minimum cohort size check for subgroup analysis (cli-00419) |
 | 2024-08-28 | bio_rag | recall@10 | 0.8128 | expand MeSH synonym matching for oncology drug aliases (bio-00457) |
@@ -122,3 +121,4 @@
 | 2024-10-13 | bio_rag | recall@10 | 0.9410 | update hybrid rerank alpha blending MeSH + lexical score (bio-01912) |
 | 2024-10-14 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-01947) |
 | 2024-10-15 | genomics | variant_f1 | 0.9626 | tune k-mer window size for promoter methylation scan (gen-01957) |
+| 2024-10-16 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-01982) |
