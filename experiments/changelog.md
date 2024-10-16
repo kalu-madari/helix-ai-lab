@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9594`
 - `2024-09-28` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9078`
 - `2024-09-28` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9613`
 - `2024-09-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9108`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-16` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9567`
 - `2024-10-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8901`
 - `2024-10-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9598`
+- `2024-10-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
