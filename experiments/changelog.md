@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-09-29` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9347`
 - `2024-09-29` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9360`
 - `2024-09-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9462`
 - `2024-10-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9595`
 - `2024-10-17` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8936`
+- `2024-10-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8954`
