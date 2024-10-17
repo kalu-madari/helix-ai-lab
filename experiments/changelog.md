@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9633`
 - `2024-09-29` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9338`
 - `2024-09-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9338`
 - `2024-09-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-17` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9435`
 - `2024-10-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.8932`
 - `2024-10-17` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
+- `2024-10-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9462`
