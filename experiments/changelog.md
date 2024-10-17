@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8035`
 - `2024-09-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9646`
 - `2024-09-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9141`
 - `2024-09-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2024-10-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9610`
 - `2024-10-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7761`
+- `2024-10-17` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9435`
