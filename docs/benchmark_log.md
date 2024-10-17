@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-29 | protein | contact_precision@L | 0.7522 | refine dropout schedule on CAMEO validation split (pro-00473) |
 | 2024-08-30 | imaging | dice_score | 0.8002 | benchmark 256px vs 384px patch throughput on WSI crops (ima-00499) |
 | 2024-08-30 | clinical | c_index | 0.8088 | refine minimum cohort size check for subgroup analysis (cli-00501) |
 | 2024-08-30 | protein | contact_precision@L | 0.7603 | sweep learning rate decay for evoformer lite block (pro-00513) |
@@ -122,3 +121,4 @@
 | 2024-10-16 | bio_rag | recall@10 | 0.9389 | update hybrid rerank alpha blending MeSH + lexical score (bio-02011) |
 | 2024-10-17 | scrna | silhouette_score | 0.7742 | adjust min_genes filter to drop empty droplets (scr-02047) |
 | 2024-10-17 | drug | pearson_r_pKd | 0.8929 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02055) |
+| 2024-10-17 | scrna | silhouette_score | 0.7723 | adjust min_genes filter to drop empty droplets (scr-02066) |
