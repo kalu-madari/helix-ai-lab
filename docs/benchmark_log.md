@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-31 | drug | pearson_r_pKd | 0.7418 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00550) |
 | 2024-08-31 | drug | pearson_r_pKd | 0.7418 | sweep batch size for DTI cross-attention baseline (dru-00556) |
 | 2024-09-01 | drug | pearson_r_pKd | 0.7444 | calibrate learning rate on PDBbind refined set (dru-00565) |
 | 2024-09-01 | bio_rag | recall@10 | 0.8379 | update hybrid rerank alpha blending MeSH + lexical score (bio-00567) |
@@ -122,3 +121,4 @@
 | 2024-10-18 | protein | contact_precision@L | 0.9603 | adjust CA distance cutoff for long-range contact recall (pro-02081) |
 | 2024-10-18 | protein | contact_precision@L | 0.9644 | calibrate pLDDT confidence threshold for disordered loops (pro-02082) |
 | 2024-10-18 | protein | contact_precision@L | 0.9626 | adjust CA distance cutoff for long-range contact recall (pro-02084) |
+| 2024-10-18 | bio_rag | recall@10 | 0.9528 | adjust abstract chunk overlap for method-section context (bio-02090) |
