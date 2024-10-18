@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-30 | clinical | c_index | 0.8088 | refine minimum cohort size check for subgroup analysis (cli-00501) |
 | 2024-08-30 | protein | contact_precision@L | 0.7603 | sweep learning rate decay for evoformer lite block (pro-00513) |
 | 2024-08-30 | bio_rag | recall@10 | 0.8321 | tune BM25 k1/b saturation params for PubMed abstracts (bio-00515) |
 | 2024-08-31 | genomics | variant_f1 | 0.8856 | refine CpG observed/expected ratio cutoff (gen-00531) |
@@ -122,3 +121,4 @@
 | 2024-10-17 | drug | pearson_r_pKd | 0.8929 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02055) |
 | 2024-10-17 | scrna | silhouette_score | 0.7723 | adjust min_genes filter to drop empty droplets (scr-02066) |
 | 2024-10-18 | protein | contact_precision@L | 0.9604 | sweep learning rate decay for evoformer lite block (pro-02076) |
+| 2024-10-18 | imaging | dice_score | 0.9640 | tighten circularity threshold for mitotic cell rejection (ima-02077) |
