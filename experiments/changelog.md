@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9612`
 - `2024-09-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9610`
 - `2024-09-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8078`
 - `2024-09-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.8021`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9629`
 - `2024-10-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9514`
 - `2024-10-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
+- `2024-10-18` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9644`
