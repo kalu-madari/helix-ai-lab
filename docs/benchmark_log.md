@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-08-30 | bio_rag | recall@10 | 0.8321 | tune BM25 k1/b saturation params for PubMed abstracts (bio-00515) |
 | 2024-08-31 | genomics | variant_f1 | 0.8856 | refine CpG observed/expected ratio cutoff (gen-00531) |
 | 2024-08-31 | drug | pearson_r_pKd | 0.7418 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00550) |
 | 2024-08-31 | drug | pearson_r_pKd | 0.7418 | sweep batch size for DTI cross-attention baseline (dru-00556) |
@@ -122,3 +121,4 @@
 | 2024-10-18 | protein | contact_precision@L | 0.9604 | sweep learning rate decay for evoformer lite block (pro-02076) |
 | 2024-10-18 | imaging | dice_score | 0.9640 | tighten circularity threshold for mitotic cell rejection (ima-02077) |
 | 2024-10-18 | protein | contact_precision@L | 0.9603 | adjust CA distance cutoff for long-range contact recall (pro-02081) |
+| 2024-10-18 | protein | contact_precision@L | 0.9644 | calibrate pLDDT confidence threshold for disordered loops (pro-02082) |
