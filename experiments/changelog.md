@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
 - `2024-10-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9607`
 - `2024-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9216`
 - `2024-10-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
 - `2024-10-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9055`
 - `2024-10-19` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2024-10-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9635`
