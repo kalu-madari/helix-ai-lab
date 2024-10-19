@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9638`
 - `2024-10-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
 - `2024-10-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9607`
 - `2024-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9216`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9629`
 - `2024-10-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
 - `2024-10-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9055`
+- `2024-10-19` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
