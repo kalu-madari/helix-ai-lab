@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.7483`
 - `2024-10-02` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9213`
 - `2024-10-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9638`
 - `2024-10-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2024-10-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9041`
 - `2024-10-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9629`
+- `2024-10-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
