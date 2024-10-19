@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-09-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7529`
 - `2024-10-02` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9285`
 - `2024-10-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9250`
 - `2024-10-02` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8126`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9572`
 - `2024-10-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7930`
 - `2024-10-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9533`
+- `2024-10-19` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9634`
