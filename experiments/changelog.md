@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9574`
 - `2024-10-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9199`
 - `2024-10-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9121`
 - `2024-10-04` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8185`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9635`
 - `2024-10-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9546`
 - `2024-10-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9579`
+- `2024-10-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9632`
