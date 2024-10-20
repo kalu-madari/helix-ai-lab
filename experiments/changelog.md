@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-04` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9631`
 - `2024-10-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9229`
 - `2024-10-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9267`
 - `2024-10-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-19` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9623`
 - `2024-10-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9631`
 - `2024-10-19` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7889`
+- `2024-10-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9615`
