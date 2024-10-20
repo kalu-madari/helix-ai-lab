@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-01 | clinical | c_index | 0.8418 | tune L2 penalty for high-dimensional gene signature Cox model (cli-00603) |
 | 2024-09-02 | scrna | silhouette_score | 0.6503 | tighten mitochondrial fraction cutoff for PBMC batches (scr-00611) |
 | 2024-09-02 | clinical | c_index | 0.8338 | adjust Brier calibration horizon to 36-month survival (cli-00620) |
 | 2024-09-02 | scrna | silhouette_score | 0.6536 | guard z-score scaling against zero-variance genes (scr-00621) |
@@ -122,3 +121,4 @@
 | 2024-10-18 | clinical | c_index | 0.9609 | update risk tertile stratification on held-out cohort (cli-02107) |
 | 2024-10-19 | protein | contact_precision@L | 0.9591 | refine dropout schedule on CAMEO validation split (pro-02142) |
 | 2024-10-19 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-02152) |
+| 2024-10-20 | drug | pearson_r_pKd | 0.8985 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02166) |
