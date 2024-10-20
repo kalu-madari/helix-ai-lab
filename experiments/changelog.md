@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
 - `2024-10-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9263`
 - `2024-10-04` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9077`
 - `2024-10-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8231`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-20` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7998`
 - `2024-10-20` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9573`
 - `2024-10-20` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9641`
+- `2024-10-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8101`
