@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-10-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9400`
 - `2024-10-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
 - `2024-10-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9263`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9615`
 - `2024-10-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.7943`
 - `2024-10-20` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7998`
+- `2024-10-20` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9573`
