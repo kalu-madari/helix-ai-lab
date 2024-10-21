@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9136`
 - `2024-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
 - `2024-10-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8338`
 - `2024-10-06` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9309`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9627`
 - `2024-10-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9006`
 - `2024-10-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8098`
+- `2024-10-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
