@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-10-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8326`
 - `2024-10-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9613`
 - `2024-10-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7463`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.8083`
 - `2024-10-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9596`
 - `2024-10-21` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9633`
+- `2024-10-21` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9597`
