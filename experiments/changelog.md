@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9613`
 - `2024-10-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7463`
 - `2024-10-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9136`
 - `2024-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-21` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9633`
 - `2024-10-21` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9597`
 - `2024-10-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9627`
+- `2024-10-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9006`
