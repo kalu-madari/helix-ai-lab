@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8338`
 - `2024-10-06` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9309`
 - `2024-10-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9641`
 - `2024-10-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8098`
 - `2024-10-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2024-10-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9616`
+- `2024-10-21` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9541`
