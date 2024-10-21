@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-02 | scrna | silhouette_score | 0.6536 | guard z-score scaling against zero-variance genes (scr-00621) |
 | 2024-09-02 | bio_rag | recall@10 | 0.8511 | update hybrid rerank alpha blending MeSH + lexical score (bio-00623) |
 | 2024-09-02 | genomics | variant_f1 | 0.8814 | refine CpG observed/expected ratio cutoff (gen-00624) |
 | 2024-09-03 | protein | contact_precision@L | 0.7806 | calibrate pLDDT confidence threshold for disordered loops (pro-00658) |
@@ -122,3 +121,4 @@
 | 2024-10-20 | drug | pearson_r_pKd | 0.8985 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02166) |
 | 2024-10-20 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-02169) |
 | 2024-10-21 | scrna | silhouette_score | 0.8090 | guard z-score scaling against zero-variance genes (scr-02196) |
+| 2024-10-21 | genomics | variant_f1 | 0.9625 | update base quality floor for nanopore polish pass (gen-02199) |
