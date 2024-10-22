@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8301`
 - `2024-10-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.7427`
 - `2024-10-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9539`
 - `2024-10-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9524`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9618`
 - `2024-10-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
 - `2024-10-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9475`
+- `2024-10-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9604`
