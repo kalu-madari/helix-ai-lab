@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9624`
 - `2024-10-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8308`
 - `2024-10-06` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7388`
 - `2024-10-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7442`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9591`
 - `2024-10-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9600`
 - `2024-10-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2024-10-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
