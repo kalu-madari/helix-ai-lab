@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-06` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7388`
 - `2024-10-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7442`
 - `2024-10-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9638`
 - `2024-10-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2024-10-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-10-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9627`
+- `2024-10-22` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9644`
