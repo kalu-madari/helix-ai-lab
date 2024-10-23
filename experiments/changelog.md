@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.7427`
 - `2024-10-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9539`
 - `2024-10-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9524`
 - `2024-10-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
 - `2024-10-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9475`
 - `2024-10-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9604`
+- `2024-10-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
