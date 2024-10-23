@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-04 | genomics | variant_f1 | 0.8792 | profile Smith-Waterman banding for indel flank checks (gen-00677) |
 | 2024-09-04 | protein | contact_precision@L | 0.7883 | adjust CA distance cutoff for long-range contact recall (pro-00679) |
 | 2024-09-04 | protein | contact_precision@L | 0.7861 | adjust CA distance cutoff for long-range contact recall (pro-00687) |
 | 2024-09-04 | scrna | silhouette_score | 0.6676 | adjust min_genes filter to drop empty droplets (scr-00708) |
@@ -122,3 +121,4 @@
 | 2024-10-21 | bio_rag | recall@10 | 0.9613 | tune BM25 k1/b saturation params for PubMed abstracts (bio-02219) |
 | 2024-10-21 | scrna | silhouette_score | 0.8099 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-02221) |
 | 2024-10-22 | scrna | silhouette_score | 0.8094 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02232) |
+| 2024-10-23 | protein | contact_precision@L | 0.9562 | adjust CA distance cutoff for long-range contact recall (pro-02280) |
