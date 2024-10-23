@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-10-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9539`
 - `2024-10-07` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9280`
 - `2024-10-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8184`
 - `2024-10-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8219`
 - `2024-10-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9524`
+- `2024-10-23` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9075`
