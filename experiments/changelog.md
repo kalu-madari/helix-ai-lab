@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-08` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9186`
 - `2024-10-08` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9507`
 - `2024-10-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9426`
 - `2024-10-08` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9186`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9559`
 - `2024-10-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9546`
 - `2024-10-24` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9105`
+- `2024-10-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9588`
