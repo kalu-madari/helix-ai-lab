@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-09` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9512`
 - `2024-10-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9532`
 - `2024-10-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9621`
 - `2024-10-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7414`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2024-10-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9598`
 - `2024-10-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9624`
+- `2024-10-25` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9601`
