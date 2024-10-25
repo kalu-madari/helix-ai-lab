@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9507`
 - `2024-10-08` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9537`
 - `2024-10-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9614`
 - `2024-10-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9563`
 - `2024-10-24` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9585`
 - `2024-10-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9574`
+- `2024-10-25` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9611`
