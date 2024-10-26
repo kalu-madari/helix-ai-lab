@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9582`
 - `2024-10-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
 - `2024-10-10` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.8378`
 - `2024-10-10` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-26` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2024-10-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
 - `2024-10-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9603`
+- `2024-10-26` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9637`
