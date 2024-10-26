@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8384`
 - `2024-10-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9618`
 - `2024-10-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
 - `2024-10-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9573`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9633`
 - `2024-10-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-10-26` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.8317`
+- `2024-10-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8293`
