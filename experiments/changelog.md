@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
 - `2024-10-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9573`
 - `2024-10-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9582`
 - `2024-10-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-26` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.8317`
 - `2024-10-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8293`
 - `2024-10-26` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2024-10-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
