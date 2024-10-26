@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-04 | scrna | silhouette_score | 0.6676 | adjust min_genes filter to drop empty droplets (scr-00708) |
 | 2024-09-05 | scrna | silhouette_score | 0.6715 | guard z-score scaling against zero-variance genes (scr-00744) |
 | 2024-09-06 | imaging | dice_score | 0.8474 | refine Otsu histogram bins for low-contrast nuclei (ima-00751) |
 | 2024-09-06 | drug | pearson_r_pKd | 0.7604 | update Lipinski/Veber screening thresholds for macrocycles (dru-00755) |
@@ -122,3 +121,4 @@
 | 2024-10-23 | protein | contact_precision@L | 0.9562 | adjust CA distance cutoff for long-range contact recall (pro-02280) |
 | 2024-10-23 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-02289) |
 | 2024-10-25 | clinical | c_index | 0.9605 | refine minimum cohort size check for subgroup analysis (cli-02336) |
+| 2024-10-26 | genomics | variant_f1 | 0.9615 | refine CpG observed/expected ratio cutoff (gen-02363) |
