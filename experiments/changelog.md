@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7414`
 - `2024-10-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9603`
 - `2024-10-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9646`
 - `2024-10-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8384`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-25` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9601`
 - `2024-10-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9092`
 - `2024-10-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9632`
+- `2024-10-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9633`
