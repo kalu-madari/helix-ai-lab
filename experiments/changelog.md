@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-10` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.7405`
 - `2024-10-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
 - `2024-10-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2024-10-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8444`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2024-10-27` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2024-10-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8369`
+- `2024-10-27` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
