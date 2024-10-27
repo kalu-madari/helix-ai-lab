@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-10` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2024-10-10` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2024-10-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.7410`
 - `2024-10-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9402`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9628`
 - `2024-10-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2024-10-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
+- `2024-10-27` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
