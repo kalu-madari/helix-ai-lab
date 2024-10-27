@@ -1,4 +1,3 @@
-{"run_id": "bio-01368", "date": "2024-09-25", "module": "bio_rag", "metric": "recall@10", "value": 0.9025, "seed": 7, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "pro-01369", "date": "2024-09-25", "module": "protein", "metric": "contact_precision@L", "value": 0.9215, "seed": 21, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "scr-01378", "date": "2024-09-26", "module": "scrna", "metric": "silhouette_score", "value": 0.7499, "seed": 42, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "cli-01379", "date": "2024-09-26", "module": "clinical", "metric": "c_index", "value": 0.9594, "seed": 2026, "notes": "adjust Brier calibration horizon to 36-month survival"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-02397", "date": "2024-10-27", "module": "clinical", "metric": "c_index", "value": 0.9564, "seed": 1337, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "scr-02399", "date": "2024-10-27", "module": "scrna", "metric": "silhouette_score", "value": 0.8315, "seed": 13, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "cli-02400", "date": "2024-10-27", "module": "clinical", "metric": "c_index", "value": 0.9532, "seed": 101, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
+{"run_id": "bio-02411", "date": "2024-10-27", "module": "bio_rag", "metric": "recall@10", "value": 0.9618, "seed": 21, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
