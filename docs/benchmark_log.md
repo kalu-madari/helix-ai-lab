@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-06 | drug | pearson_r_pKd | 0.7594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00774) |
 | 2024-09-07 | clinical | c_index | 0.8479 | re-evaluate proportional hazards residuals after scaling (cli-00779) |
 | 2024-09-07 | bio_rag | recall@10 | 0.8708 | update hybrid rerank alpha blending MeSH + lexical score (bio-00784) |
 | 2024-09-07 | drug | pearson_r_pKd | 0.7669 | update Lipinski/Veber screening thresholds for macrocycles (dru-00793) |
@@ -122,3 +121,4 @@
 | 2024-10-26 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-02372) |
 | 2024-10-26 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-02379) |
 | 2024-10-26 | imaging | dice_score | 0.9619 | refine Otsu histogram bins for low-contrast nuclei (ima-02389) |
+| 2024-10-27 | protein | contact_precision@L | 0.9639 | tune MSA depth ceiling for orphan target families (pro-02402) |
