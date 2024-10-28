@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8444`
 - `2024-10-11` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7435`
 - `2024-10-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.8512`
 - `2024-10-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-27` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2024-10-27` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8364`
 - `2024-10-28` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8386`
+- `2024-10-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9499`
