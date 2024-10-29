@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-07 | scrna | silhouette_score | 0.6919 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-00804) |
 | 2024-09-08 | genomics | variant_f1 | 0.8983 | refine CpG observed/expected ratio cutoff (gen-00827) |
 | 2024-09-08 | imaging | dice_score | 0.8706 | adjust tile overlap to eliminate boundary segmentation seams (ima-00841) |
 | 2024-09-09 | genomics | variant_f1 | 0.9063 | update base quality floor for nanopore polish pass (gen-00848) |
@@ -122,3 +121,4 @@
 | 2024-10-28 | drug | pearson_r_pKd | 0.9061 | calibrate learning rate on PDBbind refined set (dru-02445) |
 | 2024-10-28 | genomics | variant_f1 | 0.9609 | tune k-mer window size for promoter methylation scan (gen-02451) |
 | 2024-10-29 | genomics | variant_f1 | 0.9619 | tighten strand bias ceiling for low-VAF somatic calls (gen-02484) |
+| 2024-10-29 | drug | pearson_r_pKd | 0.9120 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02491) |
