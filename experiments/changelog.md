@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-10-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7488`
 - `2024-10-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9614`
 - `2024-10-13` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9491`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-29` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.8264`
 - `2024-10-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9479`
 - `2024-10-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9496`
+- `2024-10-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9545`
