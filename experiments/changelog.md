@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9385`
 - `2024-10-12` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9555`
 - `2024-10-12` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9398`
 - `2024-10-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9487`
 - `2024-10-29` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9111`
 - `2024-10-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9121`
+- `2024-10-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9097`
