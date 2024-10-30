@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9438`
 - `2024-10-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9633`
 - `2024-10-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9612`
 - `2024-10-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8314`
 - `2024-10-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9645`
 - `2024-10-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8327`
+- `2024-10-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9214`
