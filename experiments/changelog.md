@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7492`
 - `2024-10-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.7538`
 - `2024-10-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9438`
 - `2024-10-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9626`
 - `2024-10-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9636`
 - `2024-10-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8314`
+- `2024-10-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9645`
