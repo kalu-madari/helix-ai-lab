@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9535`
 - `2024-10-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2024-10-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
 - `2024-10-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-31` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9624`
 - `2024-10-31` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9609`
 - `2024-10-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9559`
+- `2024-10-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9613`
