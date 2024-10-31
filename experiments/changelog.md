@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2024-10-14` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9490`
 - `2024-10-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9535`
 - `2024-10-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-10-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9607`
 - `2024-10-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8409`
 - `2024-10-31` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9624`
+- `2024-10-31` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9609`
