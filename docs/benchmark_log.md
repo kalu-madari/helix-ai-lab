@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-10 | imaging | dice_score | 0.8714 | update intensity clipping quantiles for stain normalization (ima-00905) |
 | 2024-09-11 | drug | pearson_r_pKd | 0.7797 | adjust Huber delta for noisy BindingDB IC50 labels (dru-00911) |
 | 2024-09-11 | bio_rag | recall@10 | 0.8795 | tune BM25 k1/b saturation params for PubMed abstracts (bio-00940) |
 | 2024-09-12 | clinical | c_index | 0.8648 | tune L2 penalty for high-dimensional gene signature Cox model (cli-00970) |
@@ -122,3 +121,4 @@
 | 2024-10-31 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-02529) |
 | 2024-10-31 | clinical | c_index | 0.9547 | re-evaluate proportional hazards residuals after scaling (cli-02531) |
 | 2024-10-31 | scrna | silhouette_score | 0.8388 | guard z-score scaling against zero-variance genes (scr-02536) |
+| 2024-10-31 | genomics | variant_f1 | 0.9619 | tighten strand bias ceiling for low-VAF somatic calls (gen-02544) |
