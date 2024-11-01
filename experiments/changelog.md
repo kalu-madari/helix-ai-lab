@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-10-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2024-10-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.8873`
 - `2024-10-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9643`
 - `2024-11-01` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2024-11-01` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9571`
+- `2024-11-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8544`
