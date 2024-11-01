@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-11 | bio_rag | recall@10 | 0.8795 | tune BM25 k1/b saturation params for PubMed abstracts (bio-00940) |
 | 2024-09-12 | clinical | c_index | 0.8648 | tune L2 penalty for high-dimensional gene signature Cox model (cli-00970) |
 | 2024-09-12 | genomics | variant_f1 | 0.9095 | profile Smith-Waterman banding for indel flank checks (gen-00978) |
 | 2024-09-15 | protein | contact_precision@L | 0.8880 | refine dropout schedule on CAMEO validation split (pro-01048) |
@@ -122,3 +121,4 @@
 | 2024-10-31 | scrna | silhouette_score | 0.8388 | guard z-score scaling against zero-variance genes (scr-02536) |
 | 2024-10-31 | genomics | variant_f1 | 0.9619 | tighten strand bias ceiling for low-VAF somatic calls (gen-02544) |
 | 2024-10-31 | bio_rag | recall@10 | 0.9642 | benchmark token chunking latency on baseline corpus (bio-02557) |
+| 2024-11-01 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-02568) |
