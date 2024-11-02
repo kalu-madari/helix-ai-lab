@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.7739`
 - `2024-10-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2024-10-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9610`
 - `2024-10-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7761`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-11-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
 - `2024-11-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.8480`
+- `2024-11-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
