@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.7761`
 - `2024-10-17` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9435`
 - `2024-10-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.8932`
 - `2024-10-17` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-11-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9330`
 - `2024-11-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8532`
+- `2024-11-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
