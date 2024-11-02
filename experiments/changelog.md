@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.8874`
 - `2024-10-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2024-10-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9619`
 - `2024-10-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9405`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2024-11-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8473`
 - `2024-11-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9321`
+- `2024-11-02` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
