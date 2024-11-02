@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-16 | clinical | c_index | 0.8837 | handle tied censoring timestamps in C-index numerator (cli-01070) |
 | 2024-09-17 | protein | contact_precision@L | 0.8778 | calibrate pLDDT confidence threshold for disordered loops (pro-01082) |
 | 2024-09-17 | protein | contact_precision@L | 0.8874 | refine dropout schedule on CAMEO validation split (pro-01088) |
 | 2024-09-17 | protein | contact_precision@L | 0.8825 | calibrate pLDDT confidence threshold for disordered loops (pro-01094) |
@@ -122,3 +121,4 @@
 | 2024-11-02 | scrna | silhouette_score | 0.8484 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02604) |
 | 2024-11-02 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-02606) |
 | 2024-11-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-02612) |
+| 2024-11-02 | scrna | silhouette_score | 0.8482 | guard z-score scaling against zero-variance genes (scr-02621) |
