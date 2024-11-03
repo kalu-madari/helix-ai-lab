@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.8954`
 - `2024-10-17` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8950`
 - `2024-10-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-10-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9230`
 - `2024-11-03` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2024-11-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9635`
