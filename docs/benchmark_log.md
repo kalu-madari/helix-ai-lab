@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-17 | protein | contact_precision@L | 0.8825 | calibrate pLDDT confidence threshold for disordered loops (pro-01094) |
 | 2024-09-17 | protein | contact_precision@L | 0.8882 | sweep learning rate decay for evoformer lite block (pro-01096) |
 | 2024-09-17 | imaging | dice_score | 0.8965 | benchmark 256px vs 384px patch throughput on WSI crops (ima-01097) |
 | 2024-09-17 | protein | contact_precision@L | 0.8961 | update recycle count preset for multimer evaluation (pro-01106) |
@@ -122,3 +121,4 @@
 | 2024-11-02 | scrna | silhouette_score | 0.8482 | guard z-score scaling against zero-variance genes (scr-02621) |
 | 2024-11-03 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-02636) |
 | 2024-11-03 | bio_rag | recall@10 | 0.9621 | tune BM25 k1/b saturation params for PubMed abstracts (bio-02654) |
+| 2024-11-03 | protein | contact_precision@L | 0.9638 | update recycle count preset for multimer evaluation (pro-02660) |
