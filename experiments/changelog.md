@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-10-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9629`
 - `2024-10-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9514`
 - `2024-10-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2024-11-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9635`
 - `2024-11-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8595`
+- `2024-11-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9625`
