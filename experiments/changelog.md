@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-18` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9644`
 - `2024-10-18` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9607`
 - `2024-10-18` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9586`
 - `2024-10-18` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-11-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8670`
 - `2024-11-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.8711`
+- `2024-11-03` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9635`
