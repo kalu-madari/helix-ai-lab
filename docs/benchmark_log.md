@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-17 | protein | contact_precision@L | 0.8874 | refine dropout schedule on CAMEO validation split (pro-01088) |
 | 2024-09-17 | protein | contact_precision@L | 0.8825 | calibrate pLDDT confidence threshold for disordered loops (pro-01094) |
 | 2024-09-17 | protein | contact_precision@L | 0.8882 | sweep learning rate decay for evoformer lite block (pro-01096) |
 | 2024-09-17 | imaging | dice_score | 0.8965 | benchmark 256px vs 384px patch throughput on WSI crops (ima-01097) |
@@ -122,3 +121,4 @@
 | 2024-11-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-02612) |
 | 2024-11-02 | scrna | silhouette_score | 0.8482 | guard z-score scaling against zero-variance genes (scr-02621) |
 | 2024-11-03 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-02636) |
+| 2024-11-03 | bio_rag | recall@10 | 0.9621 | tune BM25 k1/b saturation params for PubMed abstracts (bio-02654) |
