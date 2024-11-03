@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-17` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
 - `2024-10-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9462`
 - `2024-10-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9595`
 - `2024-10-17` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.8936`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-11-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9645`
 - `2024-11-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9234`
+- `2024-11-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9639`
