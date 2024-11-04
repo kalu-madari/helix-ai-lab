@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-18` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9607`
 - `2024-10-18` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9586`
 - `2024-10-18` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9614`
 - `2024-10-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9598`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8670`
 - `2024-11-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.8711`
 - `2024-11-03` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9635`
+- `2024-11-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
