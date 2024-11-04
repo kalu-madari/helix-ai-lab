@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9598`
 - `2024-10-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9031`
 - `2024-10-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9609`
 - `2024-10-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9572`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2024-11-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2024-11-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2024-11-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
