@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-17 | protein | contact_precision@L | 0.8882 | sweep learning rate decay for evoformer lite block (pro-01096) |
 | 2024-09-17 | imaging | dice_score | 0.8965 | benchmark 256px vs 384px patch throughput on WSI crops (ima-01097) |
 | 2024-09-17 | protein | contact_precision@L | 0.8961 | update recycle count preset for multimer evaluation (pro-01106) |
 | 2024-09-17 | clinical | c_index | 0.8933 | tune L2 penalty for high-dimensional gene signature Cox model (cli-01112) |
@@ -122,3 +121,4 @@
 | 2024-11-03 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-02636) |
 | 2024-11-03 | bio_rag | recall@10 | 0.9621 | tune BM25 k1/b saturation params for PubMed abstracts (bio-02654) |
 | 2024-11-03 | protein | contact_precision@L | 0.9638 | update recycle count preset for multimer evaluation (pro-02660) |
+| 2024-11-04 | drug | pearson_r_pKd | 0.9217 | calibrate learning rate on PDBbind refined set (dru-02673) |
