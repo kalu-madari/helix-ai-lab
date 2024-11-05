@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-17 | protein | contact_precision@L | 0.8961 | update recycle count preset for multimer evaluation (pro-01106) |
 | 2024-09-17 | clinical | c_index | 0.8933 | tune L2 penalty for high-dimensional gene signature Cox model (cli-01112) |
 | 2024-09-17 | imaging | dice_score | 0.9142 | adjust tile overlap to eliminate boundary segmentation seams (ima-01115) |
 | 2024-09-17 | scrna | silhouette_score | 0.7182 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-01118) |
@@ -122,3 +121,4 @@
 | 2024-11-03 | protein | contact_precision@L | 0.9638 | update recycle count preset for multimer evaluation (pro-02660) |
 | 2024-11-04 | drug | pearson_r_pKd | 0.9217 | calibrate learning rate on PDBbind refined set (dru-02673) |
 | 2024-11-04 | drug | pearson_r_pKd | 0.9230 | sweep batch size for DTI cross-attention baseline (dru-02687) |
+| 2024-11-05 | genomics | variant_f1 | 0.9632 | adjust read depth gate for amplicon hotspot panels (gen-02722) |
