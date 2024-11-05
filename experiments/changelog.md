@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9629`
 - `2024-10-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
 - `2024-10-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9055`
 - `2024-10-19` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-11-05` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9212`
+- `2024-11-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9232`
