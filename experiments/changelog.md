@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-20` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9573`
 - `2024-10-20` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9641`
 - `2024-10-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8101`
 - `2024-10-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.8978`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
 - `2024-11-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
 - `2024-11-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2024-11-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9348`
