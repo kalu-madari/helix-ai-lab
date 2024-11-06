@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8101`
 - `2024-10-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.8978`
 - `2024-10-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9518`
 - `2024-10-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-11-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9348`
 - `2024-11-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9384`
+- `2024-11-06` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9628`
