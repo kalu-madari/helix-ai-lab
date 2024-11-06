@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9596`
 - `2024-10-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9604`
 - `2024-10-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.8083`
 - `2024-10-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2024-11-06` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.8828`
 - `2024-11-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2024-11-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9444`
