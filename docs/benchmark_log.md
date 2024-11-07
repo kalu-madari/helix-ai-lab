@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-19 | clinical | c_index | 0.9183 | tune L2 penalty for high-dimensional gene signature Cox model (cli-01179) |
 | 2024-09-19 | protein | contact_precision@L | 0.8960 | sweep learning rate decay for evoformer lite block (pro-01186) |
 | 2024-09-20 | bio_rag | recall@10 | 0.9034 | refine top-k cutoff for citation grounding verifier (bio-01223) |
 | 2024-09-20 | scrna | silhouette_score | 0.7375 | tighten mitochondrial fraction cutoff for PBMC batches (scr-01227) |
@@ -122,3 +121,4 @@
 | 2024-11-06 | genomics | variant_f1 | 0.9635 | adjust read depth gate for amplicon hotspot panels (gen-02753) |
 | 2024-11-06 | imaging | dice_score | 0.9620 | benchmark 256px vs 384px patch throughput on WSI crops (ima-02761) |
 | 2024-11-06 | protein | contact_precision@L | 0.9613 | tune MSA depth ceiling for orphan target families (pro-02766) |
+| 2024-11-07 | genomics | variant_f1 | 0.9606 | refine CpG observed/expected ratio cutoff (gen-02802) |
