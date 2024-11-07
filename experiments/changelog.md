@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9627`
 - `2024-10-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9006`
 - `2024-10-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8098`
 - `2024-10-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9622`
 - `2024-11-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9432`
 - `2024-11-07` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8839`
+- `2024-11-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8895`
