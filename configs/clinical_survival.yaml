@@ -4,4 +4,4 @@ brier_horizon_months: 48.0
 n_risk_strata: 4
 l2_penalty: 0.005
 min_cohort_size: 50
-seed: 2024
+seed: 1337
