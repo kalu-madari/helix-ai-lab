@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2024-10-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9616`
 - `2024-10-21` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9541`
 - `2024-10-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9517`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8895`
 - `2024-11-07` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9596`
 - `2024-11-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9606`
+- `2024-11-07` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9577`
