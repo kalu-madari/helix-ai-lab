@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-21` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9541`
 - `2024-10-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9517`
 - `2024-10-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9622`
 - `2024-10-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9591`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9606`
 - `2024-11-07` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9577`
 - `2024-11-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9626`
+- `2024-11-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9623`
