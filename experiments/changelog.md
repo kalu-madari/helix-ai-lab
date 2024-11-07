@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9622`
 - `2024-10-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9591`
 - `2024-10-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9600`
 - `2024-10-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9626`
 - `2024-11-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9623`
 - `2024-11-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
+- `2024-11-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9565`
