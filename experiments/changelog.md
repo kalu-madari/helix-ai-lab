@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-22` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9644`
 - `2024-10-22` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8116`
 - `2024-10-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9618`
 - `2024-10-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8948`
 - `2024-11-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8941`
 - `2024-11-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9416`
+- `2024-11-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
