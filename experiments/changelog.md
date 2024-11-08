@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2024-10-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8184`
 - `2024-10-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8219`
 - `2024-10-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9524`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2024-11-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9637`
 - `2024-11-08` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8916`
+- `2024-11-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
