@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9475`
 - `2024-10-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9604`
 - `2024-10-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2024-10-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8184`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-08` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9625`
 - `2024-11-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2024-11-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9637`
