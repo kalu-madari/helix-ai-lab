@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
 - `2024-10-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9475`
 - `2024-10-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9604`
 - `2024-10-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
 - `2024-11-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-08` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9625`
+- `2024-11-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
