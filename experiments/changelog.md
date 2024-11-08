@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8231`
 - `2024-10-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9559`
 - `2024-10-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9546`
 - `2024-10-24` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9105`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8916`
 - `2024-11-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2024-11-08` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9612`
+- `2024-11-08` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8933`
