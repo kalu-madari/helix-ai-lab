@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-20 | scrna | silhouette_score | 0.7375 | tighten mitochondrial fraction cutoff for PBMC batches (scr-01227) |
 | 2024-09-21 | bio_rag | recall@10 | 0.9004 | adjust abstract chunk overlap for method-section context (bio-01252) |
 | 2024-09-22 | scrna | silhouette_score | 0.7507 | refine ambient RNA threshold on tumor microenvironment split (scr-01264) |
 | 2024-09-22 | bio_rag | recall@10 | 0.9029 | expand MeSH synonym matching for oncology drug aliases (bio-01271) |
@@ -122,3 +121,4 @@
 | 2024-11-07 | genomics | variant_f1 | 0.9606 | refine CpG observed/expected ratio cutoff (gen-02802) |
 | 2024-11-07 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-02805) |
 | 2024-11-08 | drug | pearson_r_pKd | 0.9529 | calibrate learning rate on PDBbind refined set (dru-02834) |
+| 2024-11-10 | scrna | silhouette_score | 0.9044 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02849) |
