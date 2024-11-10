@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9546`
 - `2024-10-24` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9105`
 - `2024-10-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9588`
 - `2024-10-24` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-08` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9612`
 - `2024-11-08` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8933`
 - `2024-11-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9648`
+- `2024-11-10` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8984`
