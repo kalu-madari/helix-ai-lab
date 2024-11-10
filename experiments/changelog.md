@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-24` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9585`
 - `2024-10-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9574`
 - `2024-10-25` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9611`
 - `2024-10-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9613`
 - `2024-11-10` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9612`
 - `2024-11-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2024-11-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9620`
