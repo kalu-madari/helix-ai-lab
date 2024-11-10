@@ -1,4 +1,3 @@
-{"run_id": "ima-01795", "date": "2024-10-10", "module": "imaging", "metric": "dice_score", "value": 0.9450, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "pro-01799", "date": "2024-10-10", "module": "protein", "metric": "contact_precision@L", "value": 0.9488, "seed": 101, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "cli-01802", "date": "2024-10-10", "module": "clinical", "metric": "c_index", "value": 0.9576, "seed": 42, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "gen-01806", "date": "2024-10-10", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 42, "notes": "profile Smith-Waterman banding for indel flank checks"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-02858", "date": "2024-11-10", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 1337, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "bio-02859", "date": "2024-11-10", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2026, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "pro-02860", "date": "2024-11-10", "module": "protein", "metric": "contact_precision@L", "value": 0.9620, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
+{"run_id": "cli-02861", "date": "2024-11-10", "module": "clinical", "metric": "c_index", "value": 0.9642, "seed": 1337, "notes": "re-evaluate proportional hazards residuals after scaling"}
