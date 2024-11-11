@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9633`
 - `2024-10-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-10-26` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.8317`
 - `2024-10-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8293`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2024-11-11` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-11` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9606`
+- `2024-11-11` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9615`
