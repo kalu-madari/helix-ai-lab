@@ -1,4 +1,3 @@
-{"run_id": "pro-01822", "date": "2024-10-10", "module": "protein", "metric": "contact_precision@L", "value": 0.9622, "seed": 21, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "bio-01829", "date": "2024-10-10", "module": "bio_rag", "metric": "recall@10", "value": 0.9334, "seed": 7, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "cli-01832", "date": "2024-10-11", "module": "clinical", "metric": "c_index", "value": 0.9622, "seed": 1337, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "ima-01834", "date": "2024-10-11", "module": "imaging", "metric": "dice_score", "value": 0.9425, "seed": 2024, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-02876", "date": "2024-11-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2025, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "bio-02881", "date": "2024-11-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9645, "seed": 2025, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "gen-02882", "date": "2024-11-11", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2024, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
+{"run_id": "pro-02883", "date": "2024-11-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9646, "seed": 2026, "notes": "tune MSA depth ceiling for orphan target families"}
