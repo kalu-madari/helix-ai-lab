@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-24 | bio_rag | recall@10 | 0.9032 | adjust abstract chunk overlap for method-section context (bio-01298) |
 | 2024-09-24 | genomics | variant_f1 | 0.9406 | adjust read depth gate for amplicon hotspot panels (gen-01323) |
 | 2024-09-25 | scrna | silhouette_score | 0.7464 | refine ambient RNA threshold on tumor microenvironment split (scr-01344) |
 | 2024-09-25 | drug | pearson_r_pKd | 0.7866 | sweep batch size for DTI cross-attention baseline (dru-01353) |
@@ -122,3 +121,4 @@
 | 2024-11-10 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-02866) |
 | 2024-11-11 | drug | pearson_r_pKd | 0.9561 | sweep batch size for DTI cross-attention baseline (dru-02871) |
 | 2024-11-12 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-02904) |
+| 2024-11-12 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-02905) |
