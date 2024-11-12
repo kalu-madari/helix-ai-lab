@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
 - `2024-10-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9603`
 - `2024-10-26` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9637`
 - `2024-10-26` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9589`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9637`
 - `2024-11-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9582`
 - `2024-11-11` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9093`
+- `2024-11-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
