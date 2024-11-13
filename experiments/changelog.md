@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9628`
 - `2024-10-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2024-10-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2024-10-27` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-11-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
 - `2024-11-12` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9601`
+- `2024-11-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9595`
