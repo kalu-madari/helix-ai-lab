@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-25 | scrna | silhouette_score | 0.7464 | refine ambient RNA threshold on tumor microenvironment split (scr-01344) |
 | 2024-09-25 | drug | pearson_r_pKd | 0.7866 | sweep batch size for DTI cross-attention baseline (dru-01353) |
 | 2024-09-25 | bio_rag | recall@10 | 0.9043 | benchmark token chunking latency on baseline corpus (bio-01356) |
 | 2024-09-25 | bio_rag | recall@10 | 0.9028 | refine top-k cutoff for citation grounding verifier (bio-01366) |
@@ -122,3 +121,4 @@
 | 2024-11-12 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-02904) |
 | 2024-11-12 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-02905) |
 | 2024-11-12 | scrna | silhouette_score | 0.9065 | update HVG selection budget for atlas integration (scr-02908) |
+| 2024-11-13 | bio_rag | recall@10 | 0.9639 | update hybrid rerank alpha blending MeSH + lexical score (bio-02927) |
