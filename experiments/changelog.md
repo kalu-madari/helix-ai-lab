@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-27` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2024-10-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2024-10-27` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2024-10-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8369`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9595`
 - `2024-11-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2024-11-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
