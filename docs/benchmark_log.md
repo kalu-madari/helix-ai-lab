@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-25 | bio_rag | recall@10 | 0.9043 | benchmark token chunking latency on baseline corpus (bio-01356) |
 | 2024-09-25 | bio_rag | recall@10 | 0.9028 | refine top-k cutoff for citation grounding verifier (bio-01366) |
 | 2024-09-25 | scrna | silhouette_score | 0.7474 | refine ambient RNA threshold on tumor microenvironment split (scr-01370) |
 | 2024-09-27 | imaging | dice_score | 0.9295 | refine Otsu histogram bins for low-contrast nuclei (ima-01397) |
@@ -122,3 +121,4 @@
 | 2024-11-12 | scrna | silhouette_score | 0.9065 | update HVG selection budget for atlas integration (scr-02908) |
 | 2024-11-13 | bio_rag | recall@10 | 0.9639 | update hybrid rerank alpha blending MeSH + lexical score (bio-02927) |
 | 2024-11-13 | genomics | variant_f1 | 0.9586 | refine CpG observed/expected ratio cutoff (gen-02928) |
+| 2024-11-14 | protein | contact_precision@L | 0.9602 | sweep learning rate decay for evoformer lite block (pro-02965) |
