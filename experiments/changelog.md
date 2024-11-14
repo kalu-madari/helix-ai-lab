@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-27` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8364`
 - `2024-10-28` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8386`
 - `2024-10-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9499`
 - `2024-10-28` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9577`
 - `2024-11-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9147`
 - `2024-11-14` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9614`
+- `2024-11-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9177`
