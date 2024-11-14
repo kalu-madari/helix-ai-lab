@@ -1,4 +1,3 @@
-{"run_id": "bio-01891", "date": "2024-10-13", "module": "bio_rag", "metric": "recall@10", "value": 0.9354, "seed": 101, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "ima-01897", "date": "2024-10-13", "module": "imaging", "metric": "dice_score", "value": 0.9376, "seed": 77, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "scr-01902", "date": "2024-10-13", "module": "scrna", "metric": "silhouette_score", "value": 0.7444, "seed": 42, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "bio-01909", "date": "2024-10-13", "module": "bio_rag", "metric": "recall@10", "value": 0.9414, "seed": 21, "notes": "benchmark token chunking latency on baseline corpus"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-02947", "date": "2024-11-13", "module": "scrna", "metric": "silhouette_score", "value": 0.9154, "seed": 1337, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "cli-02948", "date": "2024-11-14", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2025, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "gen-02949", "date": "2024-11-14", "module": "genomics", "metric": "variant_f1", "value": 0.9562, "seed": 42, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "dru-02957", "date": "2024-11-14", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9475, "seed": 7, "notes": "tune Morgan fingerprint radius for kinase scaffold split"}
