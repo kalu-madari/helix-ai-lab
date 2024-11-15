@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9510`
 - `2024-10-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2024-10-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9050`
 - `2024-10-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9582`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-14` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9649`
 - `2024-11-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9588`
 - `2024-11-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9626`
+- `2024-11-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
