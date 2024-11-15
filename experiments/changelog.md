@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9050`
 - `2024-10-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9582`
 - `2024-10-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9507`
 - `2024-10-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9509`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9626`
 - `2024-11-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
 - `2024-11-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9189`
+- `2024-11-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9631`
