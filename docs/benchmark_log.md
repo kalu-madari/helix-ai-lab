@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-27 | protein | contact_precision@L | 0.9256 | update recycle count preset for multimer evaluation (pro-01407) |
 | 2024-09-27 | drug | pearson_r_pKd | 0.7902 | calibrate learning rate on PDBbind refined set (dru-01409) |
 | 2024-09-27 | protein | contact_precision@L | 0.9248 | refine dropout schedule on CAMEO validation split (pro-01412) |
 | 2024-09-27 | bio_rag | recall@10 | 0.9009 | refine top-k cutoff for citation grounding verifier (bio-01425) |
@@ -122,3 +121,4 @@
 | 2024-11-15 | drug | pearson_r_pKd | 0.9462 | calibrate learning rate on PDBbind refined set (dru-03016) |
 | 2024-11-15 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-03022) |
 | 2024-11-15 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-03025) |
+| 2024-11-15 | genomics | variant_f1 | 0.9530 | refine CpG observed/expected ratio cutoff (gen-03026) |
