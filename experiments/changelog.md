@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9121`
 - `2024-10-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9097`
 - `2024-10-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9508`
 - `2024-10-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9575`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-11-15` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2024-11-15` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
+- `2024-11-15` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9423`
