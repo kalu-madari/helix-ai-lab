@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9582`
 - `2024-10-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9507`
 - `2024-10-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9509`
 - `2024-10-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
 - `2024-11-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9189`
 - `2024-11-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9631`
+- `2024-11-15` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
