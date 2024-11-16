@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-27 | protein | contact_precision@L | 0.9248 | refine dropout schedule on CAMEO validation split (pro-01412) |
 | 2024-09-27 | bio_rag | recall@10 | 0.9009 | refine top-k cutoff for citation grounding verifier (bio-01425) |
 | 2024-09-27 | scrna | silhouette_score | 0.7518 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-01438) |
 | 2024-09-28 | imaging | dice_score | 0.9246 | refine Otsu histogram bins for low-contrast nuclei (ima-01455) |
@@ -122,3 +121,4 @@
 | 2024-11-15 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-03025) |
 | 2024-11-15 | genomics | variant_f1 | 0.9530 | refine CpG observed/expected ratio cutoff (gen-03026) |
 | 2024-11-16 | drug | pearson_r_pKd | 0.9443 | update Lipinski/Veber screening thresholds for macrocycles (dru-03029) |
+| 2024-11-16 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-03048) |
