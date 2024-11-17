@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9636`
 - `2024-10-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8314`
 - `2024-10-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9645`
 - `2024-10-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8327`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9207`
 - `2024-11-16` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9486`
 - `2024-11-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2024-11-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
