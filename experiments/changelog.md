@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-31` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-10-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9607`
 - `2024-10-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8409`
 - `2024-10-31` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-17` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2024-11-17` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9561`
 - `2024-11-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
+- `2024-11-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9522`
