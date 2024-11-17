@@ -1,4 +1,3 @@
-{"run_id": "scr-02028", "date": "2024-10-17", "module": "scrna", "metric": "silhouette_score", "value": 0.7741, "seed": 2026, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "scr-02029", "date": "2024-10-17", "module": "scrna", "metric": "silhouette_score", "value": 0.7736, "seed": 21, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "ima-02030", "date": "2024-10-17", "module": "imaging", "metric": "dice_score", "value": 0.9591, "seed": 2025, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "cli-02032", "date": "2024-10-17", "module": "clinical", "metric": "c_index", "value": 0.9607, "seed": 7, "notes": "re-evaluate proportional hazards residuals after scaling"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-03056", "date": "2024-11-17", "module": "clinical", "metric": "c_index", "value": 0.9626, "seed": 2026, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "gen-03062", "date": "2024-11-17", "module": "genomics", "metric": "variant_f1", "value": 0.9478, "seed": 101, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "cli-03064", "date": "2024-11-17", "module": "clinical", "metric": "c_index", "value": 0.9629, "seed": 101, "notes": "adjust Brier calibration horizon to 36-month survival"}
+{"run_id": "scr-03073", "date": "2024-11-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9190, "seed": 77, "notes": "adjust min_genes filter to drop empty droplets"}
