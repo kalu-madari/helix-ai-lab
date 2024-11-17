@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8409`
 - `2024-10-31` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9624`
 - `2024-10-31` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9609`
 - `2024-10-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9559`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-11-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9522`
 - `2024-11-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9634`
+- `2024-11-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9445`
