@@ -1,4 +1,3 @@
-{"run_id": "bio-02013", "date": "2024-10-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9370, "seed": 42, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "gen-02014", "date": "2024-10-16", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 77, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "scr-02028", "date": "2024-10-17", "module": "scrna", "metric": "silhouette_score", "value": 0.7741, "seed": 2026, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "scr-02029", "date": "2024-10-17", "module": "scrna", "metric": "silhouette_score", "value": 0.7736, "seed": 21, "notes": "adjust min_genes filter to drop empty droplets"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-03047", "date": "2024-11-16", "module": "scrna", "metric": "silhouette_score", "value": 0.9204, "seed": 13, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "scr-03054", "date": "2024-11-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9194, "seed": 21, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "cli-03056", "date": "2024-11-17", "module": "clinical", "metric": "c_index", "value": 0.9626, "seed": 2026, "notes": "re-evaluate proportional hazards residuals after scaling"}
+{"run_id": "gen-03062", "date": "2024-11-17", "module": "genomics", "metric": "variant_f1", "value": 0.9478, "seed": 101, "notes": "refine CpG observed/expected ratio cutoff"}
