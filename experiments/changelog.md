@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-10-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9559`
 - `2024-10-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9613`
 - `2024-10-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9261`
 - `2024-10-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9284`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9445`
 - `2024-11-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2024-11-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2024-11-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9582`
