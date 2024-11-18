@@ -1,5 +1,4 @@
 run_id,date,module,config,metric,value,delta
-ima-02266,2024-10-23,imaging,default,dice_score,0.9650,+0.0004
 scr-02267,2024-10-23,scrna,default,silhouette_score,0.8122,-0.0004
 ima-02274,2024-10-23,imaging,default,dice_score,0.9650,+0.0000
 dru-02281,2024-10-23,drug,default,pearson_r_pKd,0.9076,+0.0038
@@ -199,3 +198,4 @@ cli-03086,2024-11-18,clinical,default,c_index,0.9650,+0.0021
 dru-03087,2024-11-18,drug,default,pearson_r_pKd,0.9650,+0.0000
 dru-03102,2024-11-18,drug,default,pearson_r_pKd,0.9650,+0.0000
 cli-03104,2024-11-18,clinical,default,c_index,0.9614,-0.0036
+ima-03105,2024-11-18,imaging,default,dice_score,0.9613,-0.0012
