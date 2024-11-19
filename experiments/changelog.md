@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-01` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9571`
 - `2024-11-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8544`
 - `2024-11-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9313`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9259`
 - `2024-11-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9280`
 - `2024-11-19` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9323`
+- `2024-11-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9316`
