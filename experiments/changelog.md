@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-01` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-11-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9345`
 - `2024-11-01` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.8529`
 - `2024-11-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8522`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9637`
 - `2024-11-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2024-11-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9625`
