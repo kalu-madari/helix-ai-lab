@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-01` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.8529`
 - `2024-11-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8522`
 - `2024-11-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9644`
 - `2024-11-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2024-11-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9625`
 - `2024-11-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9605`
+- `2024-11-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9607`
