@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2024-11-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8473`
 - `2024-11-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9321`
 - `2024-11-02` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-20` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9604`
 - `2024-11-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9648`
 - `2024-11-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9585`
+- `2024-11-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9564`
