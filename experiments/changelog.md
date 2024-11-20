@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9321`
 - `2024-11-02` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2024-11-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-11-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9585`
 - `2024-11-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9564`
 - `2024-11-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9266`
+- `2024-11-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9607`
