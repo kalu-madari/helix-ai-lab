@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-29 | drug | pearson_r_pKd | 0.8021 | update Lipinski/Veber screening thresholds for macrocycles (dru-01501) |
 | 2024-09-30 | genomics | variant_f1 | 0.9616 | refine CpG observed/expected ratio cutoff (gen-01520) |
 | 2024-09-30 | bio_rag | recall@10 | 0.9079 | adjust abstract chunk overlap for method-section context (bio-01524) |
 | 2024-09-30 | scrna | silhouette_score | 0.7582 | refine ambient RNA threshold on tumor microenvironment split (scr-01530) |
@@ -122,3 +121,4 @@
 | 2024-11-19 | genomics | variant_f1 | 0.9570 | tune k-mer window size for promoter methylation scan (gen-03132) |
 | 2024-11-20 | scrna | silhouette_score | 0.9324 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-03165) |
 | 2024-11-20 | protein | contact_precision@L | 0.9625 | tune MSA depth ceiling for orphan target families (pro-03167) |
+| 2024-11-20 | scrna | silhouette_score | 0.9425 | refine ambient RNA threshold on tumor microenvironment split (scr-03170) |
