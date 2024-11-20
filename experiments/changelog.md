@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9313`
 - `2024-11-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2024-11-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-19` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9323`
 - `2024-11-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9316`
 - `2024-11-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9607`
+- `2024-11-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9604`
