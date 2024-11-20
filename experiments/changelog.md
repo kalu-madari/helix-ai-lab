@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.8480`
 - `2024-11-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-11-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9330`
 - `2024-11-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8532`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-20` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9583`
 - `2024-11-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9588`
 - `2024-11-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9533`
+- `2024-11-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9549`
