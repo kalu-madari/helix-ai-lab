@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-09-30 | scrna | silhouette_score | 0.7582 | refine ambient RNA threshold on tumor microenvironment split (scr-01530) |
 | 2024-09-30 | genomics | variant_f1 | 0.9645 | refine CpG observed/expected ratio cutoff (gen-01546) |
 | 2024-10-02 | protein | contact_precision@L | 0.9291 | sweep learning rate decay for evoformer lite block (pro-01550) |
 | 2024-10-02 | protein | contact_precision@L | 0.9302 | adjust CA distance cutoff for long-range contact recall (pro-01552) |
@@ -122,3 +121,4 @@
 | 2024-11-20 | scrna | silhouette_score | 0.9425 | refine ambient RNA threshold on tumor microenvironment split (scr-03170) |
 | 2024-11-21 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-03188) |
 | 2024-11-21 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-03189) |
+| 2024-11-21 | scrna | silhouette_score | 0.9449 | refine ambient RNA threshold on tumor microenvironment split (scr-03195) |
