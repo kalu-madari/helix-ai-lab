@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8595`
 - `2024-11-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9625`
 - `2024-11-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-11-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8670`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9620`
 - `2024-11-22` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9490`
 - `2024-11-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2024-11-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
