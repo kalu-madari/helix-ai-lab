@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-11-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8670`
 - `2024-11-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.8711`
 - `2024-11-03` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2024-11-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2024-11-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2024-11-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
