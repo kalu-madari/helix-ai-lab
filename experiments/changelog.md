@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2024-11-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2024-11-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2024-11-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-22` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2024-11-22` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2024-11-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9484`
+- `2024-11-22` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
