@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2024-11-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9635`
 - `2024-11-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8595`
 - `2024-11-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9554`
 - `2024-11-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9615`
 - `2024-11-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9620`
+- `2024-11-22` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9490`
