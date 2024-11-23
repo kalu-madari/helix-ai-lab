@@ -1,4 +1,3 @@
-{"run_id": "cli-02245", "date": "2024-10-22", "module": "clinical", "metric": "c_index", "value": 0.9619, "seed": 101, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "ima-02264", "date": "2024-10-22", "module": "imaging", "metric": "dice_score", "value": 0.9646, "seed": 2024, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "ima-02266", "date": "2024-10-23", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 13, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "scr-02267", "date": "2024-10-23", "module": "scrna", "metric": "silhouette_score", "value": 0.8122, "seed": 1337, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-03260", "date": "2024-11-23", "module": "clinical", "metric": "c_index", "value": 0.9610, "seed": 101, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "pro-03272", "date": "2024-11-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 42, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "pro-03275", "date": "2024-11-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2024, "notes": "sweep learning rate decay for evoformer lite block"}
+{"run_id": "gen-03278", "date": "2024-11-23", "module": "genomics", "metric": "variant_f1", "value": 0.9637, "seed": 21, "notes": "adjust read depth gate for amplicon hotspot panels"}
