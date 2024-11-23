@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-04` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9192`
 - `2024-11-04` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9610`
 - `2024-11-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9197`
 - `2024-11-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9634`
 - `2024-11-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2024-11-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9627`
+- `2024-11-23` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9635`
