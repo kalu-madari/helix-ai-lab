@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-02 | protein | contact_precision@L | 0.9302 | adjust CA distance cutoff for long-range contact recall (pro-01552) |
 | 2024-10-02 | protein | contact_precision@L | 0.9258 | tune MSA depth ceiling for orphan target families (pro-01589) |
 | 2024-10-04 | clinical | c_index | 0.9610 | refine minimum cohort size check for subgroup analysis (cli-01598) |
 | 2024-10-04 | bio_rag | recall@10 | 0.9086 | update hybrid rerank alpha blending MeSH + lexical score (bio-01624) |
@@ -122,3 +121,4 @@
 | 2024-11-21 | scrna | silhouette_score | 0.9449 | refine ambient RNA threshold on tumor microenvironment split (scr-03195) |
 | 2024-11-21 | genomics | variant_f1 | 0.9629 | adjust read depth gate for amplicon hotspot panels (gen-03200) |
 | 2024-11-23 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-03247) |
+| 2024-11-23 | bio_rag | recall@10 | 0.9636 | expand MeSH synonym matching for oncology drug aliases (bio-03250) |
