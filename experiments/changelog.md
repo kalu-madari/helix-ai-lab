@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9625`
 - `2024-11-05` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9593`
 - `2024-11-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-23` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9635`
 - `2024-11-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2024-11-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2024-11-23` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
