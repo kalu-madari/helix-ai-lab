@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9648`
 - `2024-11-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
 - `2024-11-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
 - `2024-11-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-24` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9567`
 - `2024-11-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9467`
 - `2024-11-24` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
+- `2024-11-24` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9532`
