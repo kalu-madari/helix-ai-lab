@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9594`
 - `2024-11-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-11-05` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8751`
 - `2024-11-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9592`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9435`
 - `2024-11-24` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9578`
 - `2024-11-24` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
+- `2024-11-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9614`
