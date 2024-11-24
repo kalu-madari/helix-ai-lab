@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9232`
 - `2024-11-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9635`
 - `2024-11-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-23` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9541`
 - `2024-11-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9449`
 - `2024-11-23` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2024-11-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9435`
