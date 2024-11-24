@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9595`
 - `2024-11-05` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9612`
 - `2024-11-06` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9225`
 - `2024-11-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-24` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9631`
 - `2024-11-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9632`
 - `2024-11-24` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9613`
+- `2024-11-24` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9567`
