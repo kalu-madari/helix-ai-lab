@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-05 | protein | contact_precision@L | 0.9343 | adjust CA distance cutoff for long-range contact recall (pro-01648) |
 | 2024-10-06 | bio_rag | recall@10 | 0.9195 | expand MeSH synonym matching for oncology drug aliases (bio-01689) |
 | 2024-10-06 | imaging | dice_score | 0.9453 | tune min cell area filter for confluent brightfield frames (ima-01692) |
 | 2024-10-07 | drug | pearson_r_pKd | 0.8319 | update Lipinski/Veber screening thresholds for macrocycles (dru-01714) |
@@ -122,3 +121,4 @@
 | 2024-11-24 | imaging | dice_score | 0.9590 | tune min cell area filter for confluent brightfield frames (ima-03293) |
 | 2024-11-24 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-03294) |
 | 2024-11-24 | protein | contact_precision@L | 0.9647 | refine dropout schedule on CAMEO validation split (pro-03303) |
+| 2024-11-24 | bio_rag | recall@10 | 0.9647 | update hybrid rerank alpha blending MeSH + lexical score (bio-03314) |
