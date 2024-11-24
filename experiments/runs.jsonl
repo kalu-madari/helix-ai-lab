@@ -1,4 +1,3 @@
-{"run_id": "cli-02295", "date": "2024-10-23", "module": "clinical", "metric": "c_index", "value": 0.9575, "seed": 77, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "pro-02296", "date": "2024-10-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9517, "seed": 2025, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "bio-02297", "date": "2024-10-23", "module": "bio_rag", "metric": "recall@10", "value": 0.9579, "seed": 101, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "pro-02303", "date": "2024-10-24", "module": "protein", "metric": "contact_precision@L", "value": 0.9569, "seed": 77, "notes": "update recycle count preset for multimer evaluation"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-03302", "date": "2024-11-24", "module": "clinical", "metric": "c_index", "value": 0.9605, "seed": 77, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "cli-03304", "date": "2024-11-24", "module": "clinical", "metric": "c_index", "value": 0.9623, "seed": 2026, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "cli-03306", "date": "2024-11-24", "module": "clinical", "metric": "c_index", "value": 0.9601, "seed": 2026, "notes": "refine minimum cohort size check for subgroup analysis"}
+{"run_id": "bio-03307", "date": "2024-11-24", "module": "bio_rag", "metric": "recall@10", "value": 0.9618, "seed": 13, "notes": "expand MeSH synonym matching for oncology drug aliases"}
