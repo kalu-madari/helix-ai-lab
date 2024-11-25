@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9444`
 - `2024-11-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9593`
 - `2024-11-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9622`
 - `2024-11-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9575`
 - `2024-11-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9648`
+- `2024-11-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9562`
