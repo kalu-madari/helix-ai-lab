@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-06 | imaging | dice_score | 0.9453 | tune min cell area filter for confluent brightfield frames (ima-01692) |
 | 2024-10-07 | drug | pearson_r_pKd | 0.8319 | update Lipinski/Veber screening thresholds for macrocycles (dru-01714) |
 | 2024-10-07 | imaging | dice_score | 0.9454 | benchmark 256px vs 384px patch throughput on WSI crops (ima-01718) |
 | 2024-10-07 | genomics | variant_f1 | 0.9522 | adjust read depth gate for amplicon hotspot panels (gen-01723) |
@@ -122,3 +121,4 @@
 | 2024-11-24 | protein | contact_precision@L | 0.9647 | refine dropout schedule on CAMEO validation split (pro-03303) |
 | 2024-11-24 | bio_rag | recall@10 | 0.9647 | update hybrid rerank alpha blending MeSH + lexical score (bio-03314) |
 | 2024-11-25 | bio_rag | recall@10 | 0.9647 | update hybrid rerank alpha blending MeSH + lexical score (bio-03328) |
+| 2024-11-25 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-03340) |
