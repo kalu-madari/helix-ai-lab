@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9593`
 - `2024-11-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9622`
 - `2024-11-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9432`
 - `2024-11-07` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8839`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9648`
 - `2024-11-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9562`
 - `2024-11-25` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9636`
+- `2024-11-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
