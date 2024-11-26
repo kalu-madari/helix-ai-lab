@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-07 | genomics | variant_f1 | 0.9522 | adjust read depth gate for amplicon hotspot panels (gen-01723) |
 | 2024-10-08 | clinical | c_index | 0.9620 | tune L2 penalty for high-dimensional gene signature Cox model (cli-01737) |
 | 2024-10-09 | drug | pearson_r_pKd | 0.8327 | adjust Huber delta for noisy BindingDB IC50 labels (dru-01765) |
 | 2024-10-09 | imaging | dice_score | 0.9464 | refine Otsu histogram bins for low-contrast nuclei (ima-01772) |
@@ -122,3 +121,4 @@
 | 2024-11-25 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-03340) |
 | 2024-11-25 | drug | pearson_r_pKd | 0.9582 | sweep batch size for DTI cross-attention baseline (dru-03343) |
 | 2024-11-26 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-03350) |
+| 2024-11-26 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-03356) |
