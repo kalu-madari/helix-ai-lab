@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-07` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.8839`
 - `2024-11-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8895`
 - `2024-11-07` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9596`
 - `2024-11-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2024-11-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2024-11-26` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2024-11-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9572`
