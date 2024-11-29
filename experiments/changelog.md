@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8948`
 - `2024-11-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.8941`
 - `2024-11-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9416`
 - `2024-11-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-29` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9605`
 - `2024-11-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9529`
 - `2024-11-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9561`
+- `2024-11-29` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9523`
