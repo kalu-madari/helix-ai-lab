@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-08` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9625`
 - `2024-11-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2024-11-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-29` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9515`
 - `2024-11-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9533`
 - `2024-11-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9508`
+- `2024-11-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9647`
