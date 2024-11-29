@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9565`
 - `2024-11-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-11-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9607`
 - `2024-11-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.8948`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9546`
 - `2024-11-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2024-11-26` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9539`
+- `2024-11-29` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9605`
