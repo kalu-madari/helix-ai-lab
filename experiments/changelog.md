@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-08` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9555`
 - `2024-11-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.8916`
 - `2024-11-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2024-11-08` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-11-30` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9631`
 - `2024-11-30` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-11-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9470`
+- `2024-11-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9524`
