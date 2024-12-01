@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-12 | genomics | variant_f1 | 0.9584 | refine CpG observed/expected ratio cutoff (gen-01874) |
 | 2024-10-12 | protein | contact_precision@L | 0.9592 | sweep learning rate decay for evoformer lite block (pro-01875) |
 | 2024-10-13 | scrna | silhouette_score | 0.7496 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-01907) |
 | 2024-10-13 | bio_rag | recall@10 | 0.9410 | update hybrid rerank alpha blending MeSH + lexical score (bio-01912) |
@@ -122,3 +121,4 @@
 | 2024-11-30 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-03434) |
 | 2024-12-01 | clinical | c_index | 0.9503 | update risk tertile stratification on held-out cohort (cli-03448) |
 | 2024-12-01 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-03453) |
+| 2024-12-01 | genomics | variant_f1 | 0.9622 | tighten strand bias ceiling for low-VAF somatic calls (gen-03465) |
