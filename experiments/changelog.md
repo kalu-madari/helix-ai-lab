@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2024-11-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9633`
 - `2024-11-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2024-11-11` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9649`
 - `2024-12-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9602`
 - `2024-12-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9586`
+- `2024-12-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9595`
