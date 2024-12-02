@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9637`
 - `2024-11-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9582`
 - `2024-11-11` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9093`
 - `2024-11-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9626`
 - `2024-12-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9557`
 - `2024-12-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9626`
+- `2024-12-02` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9572`
