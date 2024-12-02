@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-13 | bio_rag | recall@10 | 0.9410 | update hybrid rerank alpha blending MeSH + lexical score (bio-01912) |
 | 2024-10-14 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-01947) |
 | 2024-10-15 | genomics | variant_f1 | 0.9626 | tune k-mer window size for promoter methylation scan (gen-01957) |
 | 2024-10-16 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-01982) |
@@ -122,3 +121,4 @@
 | 2024-12-01 | genomics | variant_f1 | 0.9622 | tighten strand bias ceiling for low-VAF somatic calls (gen-03465) |
 | 2024-12-02 | protein | contact_precision@L | 0.9619 | tune MSA depth ceiling for orphan target families (pro-03470) |
 | 2024-12-02 | genomics | variant_f1 | 0.9641 | tighten strand bias ceiling for low-VAF somatic calls (gen-03486) |
+| 2024-12-02 | protein | contact_precision@L | 0.9615 | calibrate pLDDT confidence threshold for disordered loops (pro-03500) |
