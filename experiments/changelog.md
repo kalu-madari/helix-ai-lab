@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9640`
 - `2024-11-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-11-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
 - `2024-11-12` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-03` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9608`
 - `2024-12-03` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9647`
 - `2024-12-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2024-12-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
