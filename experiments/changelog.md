@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
 - `2024-11-12` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9601`
 - `2024-11-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9595`
 - `2024-11-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-12-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2024-12-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9641`
+- `2024-12-03` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
