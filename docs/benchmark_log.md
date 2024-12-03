@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-16 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-01986) |
 | 2024-10-16 | drug | pearson_r_pKd | 0.8841 | update Lipinski/Veber screening thresholds for macrocycles (dru-02000) |
 | 2024-10-16 | genomics | variant_f1 | 0.9619 | tune k-mer window size for promoter methylation scan (gen-02003) |
 | 2024-10-16 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-02007) |
@@ -122,3 +121,4 @@
 | 2024-12-03 | imaging | dice_score | 0.9619 | tighten circularity threshold for mitotic cell rejection (ima-03518) |
 | 2024-12-03 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-03529) |
 | 2024-12-03 | genomics | variant_f1 | 0.9570 | refine CpG observed/expected ratio cutoff (gen-03540) |
+| 2024-12-03 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-03544) |
