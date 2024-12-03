@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9595`
 - `2024-11-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-11-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9641`
 - `2024-12-03` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2024-12-03` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9625`
+- `2024-12-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
