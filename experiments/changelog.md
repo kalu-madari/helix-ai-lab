@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-11-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2024-11-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9577`
 - `2024-11-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9147`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2024-12-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9628`
 - `2024-12-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2024-12-03` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9606`
