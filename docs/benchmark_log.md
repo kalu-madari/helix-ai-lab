@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-16 | bio_rag | recall@10 | 0.9389 | update hybrid rerank alpha blending MeSH + lexical score (bio-02011) |
 | 2024-10-17 | scrna | silhouette_score | 0.7742 | adjust min_genes filter to drop empty droplets (scr-02047) |
 | 2024-10-17 | drug | pearson_r_pKd | 0.8929 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02055) |
 | 2024-10-17 | scrna | silhouette_score | 0.7723 | adjust min_genes filter to drop empty droplets (scr-02066) |
@@ -122,3 +121,4 @@
 | 2024-12-04 | protein | contact_precision@L | 0.9598 | tune MSA depth ceiling for orphan target families (pro-03562) |
 | 2024-12-06 | genomics | variant_f1 | 0.9613 | refine CpG observed/expected ratio cutoff (gen-03577) |
 | 2024-12-06 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-03598) |
+| 2024-12-06 | bio_rag | recall@10 | 0.9622 | refine top-k cutoff for citation grounding verifier (bio-03599) |
