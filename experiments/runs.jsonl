@@ -1,4 +1,3 @@
-{"run_id": "scr-02596", "date": "2024-11-01", "module": "scrna", "metric": "silhouette_score", "value": 0.8531, "seed": 2024, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "ima-02599", "date": "2024-11-02", "module": "imaging", "metric": "dice_score", "value": 0.9602, "seed": 2024, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "scr-02608", "date": "2024-11-02", "module": "scrna", "metric": "silhouette_score", "value": 0.8503, "seed": 42, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "pro-02617", "date": "2024-11-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 1337, "notes": "sweep learning rate decay for evoformer lite block"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-03601", "date": "2024-12-06", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 1337, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "gen-03602", "date": "2024-12-06", "module": "genomics", "metric": "variant_f1", "value": 0.9615, "seed": 2026, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "cli-03607", "date": "2024-12-06", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 13, "notes": "update risk tertile stratification on held-out cohort"}
+{"run_id": "bio-03610", "date": "2024-12-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9623, "seed": 2026, "notes": "expand MeSH synonym matching for oncology drug aliases"}
