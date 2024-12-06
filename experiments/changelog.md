@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9189`
 - `2024-11-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9631`
 - `2024-11-15` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2024-11-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9197`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9605`
 - `2024-12-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-12-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2024-12-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9626`
