@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-15` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2024-11-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9197`
 - `2024-11-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9427`
 - `2024-11-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2024-12-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9626`
 - `2024-12-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2024-12-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9639`
