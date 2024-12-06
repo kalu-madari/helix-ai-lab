@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9588`
 - `2024-11-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9626`
 - `2024-11-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
 - `2024-11-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9189`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9620`
 - `2024-12-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9642`
 - `2024-12-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2024-12-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9605`
