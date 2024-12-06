@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9427`
 - `2024-11-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-11-15` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2024-11-15` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-12-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9639`
 - `2024-12-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
+- `2024-12-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9635`
