@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-16 | genomics | variant_f1 | 0.9619 | tune k-mer window size for promoter methylation scan (gen-02003) |
 | 2024-10-16 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-02007) |
 | 2024-10-16 | bio_rag | recall@10 | 0.9389 | update hybrid rerank alpha blending MeSH + lexical score (bio-02011) |
 | 2024-10-17 | scrna | silhouette_score | 0.7742 | adjust min_genes filter to drop empty droplets (scr-02047) |
@@ -122,3 +121,4 @@
 | 2024-12-03 | genomics | variant_f1 | 0.9570 | refine CpG observed/expected ratio cutoff (gen-03540) |
 | 2024-12-03 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-03544) |
 | 2024-12-04 | protein | contact_precision@L | 0.9598 | tune MSA depth ceiling for orphan target families (pro-03562) |
+| 2024-12-06 | genomics | variant_f1 | 0.9613 | refine CpG observed/expected ratio cutoff (gen-03577) |
