@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-15` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9208`
 - `2024-11-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9649`
 - `2024-11-16` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2024-11-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9632`
 - `2024-12-06` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9638`
 - `2024-12-06` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9525`
+- `2024-12-07` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9491`
