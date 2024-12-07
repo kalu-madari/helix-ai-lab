@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-11-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9522`
 - `2024-11-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9634`
 - `2024-11-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9445`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2024-12-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9552`
 - `2024-12-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9633`
+- `2024-12-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9556`
