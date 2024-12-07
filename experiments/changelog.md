@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2024-11-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9534`
 - `2024-11-17` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2024-11-17` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9561`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-07` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9548`
 - `2024-12-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2024-12-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2024-12-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
