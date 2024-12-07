@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-17 | drug | pearson_r_pKd | 0.8929 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02055) |
 | 2024-10-17 | scrna | silhouette_score | 0.7723 | adjust min_genes filter to drop empty droplets (scr-02066) |
 | 2024-10-18 | protein | contact_precision@L | 0.9604 | sweep learning rate decay for evoformer lite block (pro-02076) |
 | 2024-10-18 | imaging | dice_score | 0.9640 | tighten circularity threshold for mitotic cell rejection (ima-02077) |
@@ -122,3 +121,4 @@
 | 2024-12-06 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-03598) |
 | 2024-12-06 | bio_rag | recall@10 | 0.9622 | refine top-k cutoff for citation grounding verifier (bio-03599) |
 | 2024-12-07 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-03635) |
+| 2024-12-07 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-03651) |
