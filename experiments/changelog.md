@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2024-11-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9625`
 - `2024-11-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9605`
 - `2024-11-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9604`
 - `2024-12-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2024-12-08` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9544`
+- `2024-12-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9603`
