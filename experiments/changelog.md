@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-18` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9240`
 - `2024-11-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9625`
 - `2024-11-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-11-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9618`
 - `2024-12-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9589`
 - `2024-12-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9646`
+- `2024-12-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9584`
