@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2024-11-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-11-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9582`
 - `2024-11-18` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9240`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
 - `2024-12-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9563`
 - `2024-12-08` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9535`
+- `2024-12-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9618`
