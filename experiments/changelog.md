@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9634`
 - `2024-11-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9445`
 - `2024-11-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2024-11-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9633`
 - `2024-12-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9556`
 - `2024-12-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
+- `2024-12-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9563`
