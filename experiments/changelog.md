@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9607`
 - `2024-11-19` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9218`
 - `2024-11-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9259`
 - `2024-11-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9280`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9603`
 - `2024-12-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
 - `2024-12-09` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9597`
+- `2024-12-09` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
