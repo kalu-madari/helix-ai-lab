@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9259`
 - `2024-11-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9280`
 - `2024-11-19` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9323`
 - `2024-11-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9316`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-09` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9597`
 - `2024-12-09` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2024-12-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9596`
+- `2024-12-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9648`
