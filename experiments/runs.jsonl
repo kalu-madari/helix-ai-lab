@@ -1,4 +1,3 @@
-{"run_id": "cli-02751", "date": "2024-11-06", "module": "clinical", "metric": "c_index", "value": 0.9631, "seed": 2025, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "dru-02757", "date": "2024-11-06", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9419, "seed": 13, "notes": "calibrate learning rate on PDBbind refined set"}
 {"run_id": "cli-02760", "date": "2024-11-06", "module": "clinical", "metric": "c_index", "value": 0.9640, "seed": 42, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "bio-02777", "date": "2024-11-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9594, "seed": 77, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
@@ -248,3 +247,4 @@
 {"run_id": "dru-03711", "date": "2024-12-10", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 7, "notes": "sweep batch size for DTI cross-attention baseline"}
 {"run_id": "scr-03712", "date": "2024-12-10", "module": "scrna", "metric": "silhouette_score", "value": 0.9625, "seed": 1337, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "dru-03715", "date": "2024-12-10", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 2025, "notes": "tune Morgan fingerprint radius for kinase scaffold split"}
+{"run_id": "cli-03718", "date": "2024-12-10", "module": "clinical", "metric": "c_index", "value": 0.9569, "seed": 101, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
