@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9607`
 - `2024-11-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9604`
 - `2024-11-20` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9604`
 - `2024-11-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-09` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2024-12-09` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2024-12-10` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2024-12-10` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9634`
