@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9266`
 - `2024-11-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9607`
 - `2024-11-20` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9583`
 - `2024-11-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9588`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-10` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2024-12-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2024-12-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9624`
+- `2024-12-10` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9624`
