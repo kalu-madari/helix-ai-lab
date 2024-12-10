@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-18 | protein | contact_precision@L | 0.9603 | adjust CA distance cutoff for long-range contact recall (pro-02081) |
 | 2024-10-18 | protein | contact_precision@L | 0.9644 | calibrate pLDDT confidence threshold for disordered loops (pro-02082) |
 | 2024-10-18 | protein | contact_precision@L | 0.9626 | adjust CA distance cutoff for long-range contact recall (pro-02084) |
 | 2024-10-18 | bio_rag | recall@10 | 0.9528 | adjust abstract chunk overlap for method-section context (bio-02090) |
@@ -122,3 +121,4 @@
 | 2024-12-08 | scrna | silhouette_score | 0.9631 | guard z-score scaling against zero-variance genes (scr-03655) |
 | 2024-12-08 | imaging | dice_score | 0.9619 | refine Otsu histogram bins for low-contrast nuclei (ima-03677) |
 | 2024-12-09 | imaging | dice_score | 0.9587 | tune min cell area filter for confluent brightfield frames (ima-03690) |
+| 2024-12-10 | scrna | silhouette_score | 0.9591 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-03729) |
