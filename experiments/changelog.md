@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9533`
 - `2024-11-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9549`
 - `2024-11-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9581`
 - `2024-11-20` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9619`
 - `2024-12-10` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9642`
 - `2024-12-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9602`
+- `2024-12-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
