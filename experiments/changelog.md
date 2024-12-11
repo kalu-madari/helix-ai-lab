@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9554`
 - `2024-11-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9615`
 - `2024-11-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9620`
 - `2024-11-22` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9490`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-11` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2024-12-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9621`
 - `2024-12-11` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9615`
+- `2024-12-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9645`
