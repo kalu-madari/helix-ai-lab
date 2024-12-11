@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-22` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9490`
 - `2024-11-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2024-11-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2024-11-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9645`
 - `2024-12-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9546`
 - `2024-12-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9648`
+- `2024-12-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
