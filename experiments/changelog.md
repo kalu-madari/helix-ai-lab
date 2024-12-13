@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2024-11-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9627`
 - `2024-11-23` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9635`
 - `2024-11-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9632`
 - `2024-12-12` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9613`
 - `2024-12-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
+- `2024-12-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
