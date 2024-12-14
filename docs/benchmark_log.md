@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-19 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-02152) |
 | 2024-10-20 | drug | pearson_r_pKd | 0.8985 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02166) |
 | 2024-10-20 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-02169) |
 | 2024-10-21 | scrna | silhouette_score | 0.8090 | guard z-score scaling against zero-variance genes (scr-02196) |
@@ -122,3 +121,4 @@
 | 2024-12-14 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-03817) |
 | 2024-12-14 | scrna | silhouette_score | 0.9623 | tighten mitochondrial fraction cutoff for PBMC batches (scr-03821) |
 | 2024-12-14 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-03823) |
+| 2024-12-14 | protein | contact_precision@L | 0.9542 | refine dropout schedule on CAMEO validation split (pro-03825) |
