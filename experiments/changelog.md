@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9435`
 - `2024-11-24` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9578`
 - `2024-11-24` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-11-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9595`
 - `2024-12-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-12-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9566`
+- `2024-12-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9648`
