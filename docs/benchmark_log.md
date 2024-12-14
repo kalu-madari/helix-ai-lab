@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-20 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-02169) |
 | 2024-10-21 | scrna | silhouette_score | 0.8090 | guard z-score scaling against zero-variance genes (scr-02196) |
 | 2024-10-21 | genomics | variant_f1 | 0.9625 | update base quality floor for nanopore polish pass (gen-02199) |
 | 2024-10-21 | bio_rag | recall@10 | 0.9649 | adjust abstract chunk overlap for method-section context (bio-02211) |
@@ -122,3 +121,4 @@
 | 2024-12-14 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-03823) |
 | 2024-12-14 | protein | contact_precision@L | 0.9542 | refine dropout schedule on CAMEO validation split (pro-03825) |
 | 2024-12-14 | scrna | silhouette_score | 0.9640 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-03834) |
+| 2024-12-14 | clinical | c_index | 0.9643 | handle tied censoring timestamps in C-index numerator (cli-03852) |
