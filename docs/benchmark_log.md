@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-18 | imaging | dice_score | 0.9628 | refine Otsu histogram bins for low-contrast nuclei (ima-02094) |
 | 2024-10-18 | clinical | c_index | 0.9609 | update risk tertile stratification on held-out cohort (cli-02107) |
 | 2024-10-19 | protein | contact_precision@L | 0.9591 | refine dropout schedule on CAMEO validation split (pro-02142) |
 | 2024-10-19 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-02152) |
@@ -122,3 +121,4 @@
 | 2024-12-11 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-03743) |
 | 2024-12-11 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-03755) |
 | 2024-12-13 | scrna | silhouette_score | 0.9634 | update HVG selection budget for atlas integration (scr-03793) |
+| 2024-12-14 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-03817) |
