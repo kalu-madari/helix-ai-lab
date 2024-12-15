@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9562`
 - `2024-11-25` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9636`
 - `2024-11-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2024-11-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-15` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9644`
 - `2024-12-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9605`
 - `2024-12-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9627`
+- `2024-12-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9625`
