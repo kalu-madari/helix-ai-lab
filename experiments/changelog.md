@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9557`
 - `2024-11-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9545`
 - `2024-11-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9632`
 - `2024-11-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9621`
 - `2024-12-15` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2024-12-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
+- `2024-12-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9631`
