@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-24` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2024-11-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2024-11-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2024-11-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9557`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-15` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2024-12-15` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2024-12-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
+- `2024-12-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9621`
