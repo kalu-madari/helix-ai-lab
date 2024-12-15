@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9632`
 - `2024-11-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9622`
 - `2024-11-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9575`
 - `2024-11-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
 - `2024-12-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9631`
 - `2024-12-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2024-12-15` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9584`
