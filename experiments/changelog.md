@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-24` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9613`
 - `2024-11-24` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9567`
 - `2024-11-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9467`
 - `2024-11-24` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9633`
 - `2024-12-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9612`
 - `2024-12-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2024-12-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9628`
