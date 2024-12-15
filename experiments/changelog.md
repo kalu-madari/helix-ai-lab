@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9622`
 - `2024-11-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9575`
 - `2024-11-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9648`
 - `2024-11-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9562`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9631`
 - `2024-12-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2024-12-15` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9584`
+- `2024-12-15` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9644`
