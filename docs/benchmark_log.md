@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-21 | genomics | variant_f1 | 0.9625 | update base quality floor for nanopore polish pass (gen-02199) |
 | 2024-10-21 | bio_rag | recall@10 | 0.9649 | adjust abstract chunk overlap for method-section context (bio-02211) |
 | 2024-10-21 | bio_rag | recall@10 | 0.9613 | tune BM25 k1/b saturation params for PubMed abstracts (bio-02219) |
 | 2024-10-21 | scrna | silhouette_score | 0.8099 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-02221) |
@@ -122,3 +121,4 @@
 | 2024-12-14 | scrna | silhouette_score | 0.9640 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-03834) |
 | 2024-12-14 | clinical | c_index | 0.9643 | handle tied censoring timestamps in C-index numerator (cli-03852) |
 | 2024-12-16 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-03913) |
+| 2024-12-16 | protein | contact_precision@L | 0.9625 | sweep learning rate decay for evoformer lite block (pro-03914) |
