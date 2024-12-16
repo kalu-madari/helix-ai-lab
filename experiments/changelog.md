@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2024-11-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2024-11-26` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2024-11-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9572`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9627`
 - `2024-12-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9625`
 - `2024-12-16` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2024-12-16` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9583`
