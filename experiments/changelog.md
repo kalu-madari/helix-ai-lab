@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-26` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9620`
 - `2024-11-26` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2024-11-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9546`
 - `2024-11-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-16` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9578`
 - `2024-12-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-12-16` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9593`
+- `2024-12-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9596`
