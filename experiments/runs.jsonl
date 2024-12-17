@@ -1,4 +1,3 @@
-{"run_id": "gen-02980", "date": "2024-11-14", "module": "genomics", "metric": "variant_f1", "value": 0.9607, "seed": 1337, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "gen-02981", "date": "2024-11-14", "module": "genomics", "metric": "variant_f1", "value": 0.9646, "seed": 77, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "ima-02984", "date": "2024-11-15", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "pro-02987", "date": "2024-11-15", "module": "protein", "metric": "contact_precision@L", "value": 0.9587, "seed": 7, "notes": "adjust CA distance cutoff for long-range contact recall"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-03910", "date": "2024-12-16", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 21, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "scr-03923", "date": "2024-12-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9598, "seed": 13, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "bio-03926", "date": "2024-12-17", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 77, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
+{"run_id": "cli-03931", "date": "2024-12-17", "module": "clinical", "metric": "c_index", "value": 0.9618, "seed": 1337, "notes": "handle tied censoring timestamps in C-index numerator"}
