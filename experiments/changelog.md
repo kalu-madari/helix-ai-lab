@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-11-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9635`
 - `2024-11-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9630`
 - `2024-11-30` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9551`
 - `2024-11-30` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9631`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9627`
 - `2024-12-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-12-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9641`
+- `2024-12-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
