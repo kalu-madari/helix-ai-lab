@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-23 | protein | contact_precision@L | 0.9562 | adjust CA distance cutoff for long-range contact recall (pro-02280) |
 | 2024-10-23 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-02289) |
 | 2024-10-25 | clinical | c_index | 0.9605 | refine minimum cohort size check for subgroup analysis (cli-02336) |
 | 2024-10-26 | genomics | variant_f1 | 0.9615 | refine CpG observed/expected ratio cutoff (gen-02363) |
@@ -122,3 +121,4 @@
 | 2024-12-19 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-03963) |
 | 2024-12-19 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-03965) |
 | 2024-12-19 | bio_rag | recall@10 | 0.9619 | benchmark token chunking latency on baseline corpus (bio-03973) |
+| 2024-12-19 | protein | contact_precision@L | 0.9649 | update recycle count preset for multimer evaluation (pro-03981) |
