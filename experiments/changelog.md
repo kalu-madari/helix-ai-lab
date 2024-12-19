@@ -3,7 +3,6 @@
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
 - `2024-12-02` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
-- `2024-12-02` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2024-12-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2024-12-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9649`
 - `2024-12-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9623`
 - `2024-12-19` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9621`
 - `2024-12-19` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9605`
+- `2024-12-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9625`
