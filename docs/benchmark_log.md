@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-21 | scrna | silhouette_score | 0.8099 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-02221) |
 | 2024-10-22 | scrna | silhouette_score | 0.8094 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02232) |
 | 2024-10-23 | protein | contact_precision@L | 0.9562 | adjust CA distance cutoff for long-range contact recall (pro-02280) |
 | 2024-10-23 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-02289) |
@@ -122,3 +121,4 @@
 | 2024-12-16 | protein | contact_precision@L | 0.9625 | sweep learning rate decay for evoformer lite block (pro-03914) |
 | 2024-12-17 | imaging | dice_score | 0.9625 | tighten circularity threshold for mitotic cell rejection (ima-03946) |
 | 2024-12-19 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-03963) |
+| 2024-12-19 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-03965) |
