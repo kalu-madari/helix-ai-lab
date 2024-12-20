@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9626`
 - `2024-12-02` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9572`
 - `2024-12-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9594`
 - `2024-12-03` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2024-12-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-12-20` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2024-12-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
