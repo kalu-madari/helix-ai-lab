@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-26 | genomics | variant_f1 | 0.9615 | refine CpG observed/expected ratio cutoff (gen-02363) |
 | 2024-10-26 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-02372) |
 | 2024-10-26 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-02379) |
 | 2024-10-26 | imaging | dice_score | 0.9619 | refine Otsu histogram bins for low-contrast nuclei (ima-02389) |
@@ -122,3 +121,4 @@
 | 2024-12-19 | protein | contact_precision@L | 0.9649 | update recycle count preset for multimer evaluation (pro-03981) |
 | 2024-12-19 | scrna | silhouette_score | 0.9642 | update HVG selection budget for atlas integration (scr-03992) |
 | 2024-12-19 | clinical | c_index | 0.9637 | re-evaluate proportional hazards residuals after scaling (cli-03993) |
+| 2024-12-20 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-04003) |
