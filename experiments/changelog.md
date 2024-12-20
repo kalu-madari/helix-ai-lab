@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-02` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2024-12-02` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9593`
 - `2024-12-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9637`
 - `2024-12-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-20` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9645`
 - `2024-12-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9645`
 - `2024-12-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9643`
+- `2024-12-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9631`
