@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9586`
 - `2024-12-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9595`
 - `2024-12-02` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2024-12-02` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-19` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2024-12-20` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9634`
 - `2024-12-20` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9645`
+- `2024-12-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9645`
