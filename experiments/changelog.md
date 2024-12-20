@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-02` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9593`
 - `2024-12-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9637`
 - `2024-12-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9626`
 - `2024-12-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9557`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9645`
 - `2024-12-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9643`
 - `2024-12-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9631`
+- `2024-12-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
