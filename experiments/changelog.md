@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9637`
 - `2024-12-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9626`
 - `2024-12-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9557`
 - `2024-12-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9643`
 - `2024-12-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9631`
 - `2024-12-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
+- `2024-12-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
