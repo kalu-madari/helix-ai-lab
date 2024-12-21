@@ -1,4 +1,3 @@
-{"run_id": "gen-03133", "date": "2024-11-19", "module": "genomics", "metric": "variant_f1", "value": 0.9591, "seed": 2025, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "gen-03134", "date": "2024-11-19", "module": "genomics", "metric": "variant_f1", "value": 0.9620, "seed": 2024, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "ima-03135", "date": "2024-11-19", "module": "imaging", "metric": "dice_score", "value": 0.9619, "seed": 2026, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "scr-03139", "date": "2024-11-20", "module": "scrna", "metric": "silhouette_score", "value": 0.9302, "seed": 7, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-04072", "date": "2024-12-21", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 101, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "cli-04078", "date": "2024-12-21", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2026, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "scr-04080", "date": "2024-12-21", "module": "scrna", "metric": "silhouette_score", "value": 0.9649, "seed": 7, "notes": "adjust min_genes filter to drop empty droplets"}
+{"run_id": "ima-04081", "date": "2024-12-21", "module": "imaging", "metric": "dice_score", "value": 0.9646, "seed": 21, "notes": "tune min cell area filter for confluent brightfield frames"}
