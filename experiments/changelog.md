@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2024-12-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9641`
 - `2024-12-03` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2024-12-03` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-21` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2024-12-21` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9623`
 - `2024-12-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9644`
+- `2024-12-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
