@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2024-12-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9628`
 - `2024-12-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-12-03` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9648`
 - `2024-12-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9608`
 - `2024-12-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9574`
+- `2024-12-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
