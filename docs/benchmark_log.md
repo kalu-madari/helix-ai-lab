@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-28 | genomics | variant_f1 | 0.9609 | tune k-mer window size for promoter methylation scan (gen-02451) |
 | 2024-10-29 | genomics | variant_f1 | 0.9619 | tighten strand bias ceiling for low-VAF somatic calls (gen-02484) |
 | 2024-10-29 | drug | pearson_r_pKd | 0.9120 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02491) |
 | 2024-10-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-02498) |
@@ -122,3 +121,4 @@
 | 2024-12-20 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-04020) |
 | 2024-12-20 | scrna | silhouette_score | 0.9549 | adjust min_genes filter to drop empty droplets (scr-04039) |
 | 2024-12-21 | scrna | silhouette_score | 0.9642 | adjust min_genes filter to drop empty droplets (scr-04044) |
+| 2024-12-21 | scrna | silhouette_score | 0.9648 | adjust min_genes filter to drop empty droplets (scr-04060) |
