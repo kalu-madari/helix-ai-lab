@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-02498) |
 | 2024-10-31 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-02529) |
 | 2024-10-31 | clinical | c_index | 0.9547 | re-evaluate proportional hazards residuals after scaling (cli-02531) |
 | 2024-10-31 | scrna | silhouette_score | 0.8388 | guard z-score scaling against zero-variance genes (scr-02536) |
@@ -122,3 +121,4 @@
 | 2024-12-21 | scrna | silhouette_score | 0.9648 | adjust min_genes filter to drop empty droplets (scr-04060) |
 | 2024-12-21 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-04082) |
 | 2024-12-22 | scrna | silhouette_score | 0.9620 | update HVG selection budget for atlas integration (scr-04087) |
+| 2024-12-22 | imaging | dice_score | 0.9633 | benchmark 256px vs 384px patch throughput on WSI crops (ima-04090) |
