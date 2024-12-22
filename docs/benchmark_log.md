@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-31 | genomics | variant_f1 | 0.9619 | tighten strand bias ceiling for low-VAF somatic calls (gen-02544) |
 | 2024-10-31 | bio_rag | recall@10 | 0.9642 | benchmark token chunking latency on baseline corpus (bio-02557) |
 | 2024-11-01 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-02568) |
 | 2024-11-01 | drug | pearson_r_pKd | 0.9325 | tune Morgan fingerprint radius for kinase scaffold split (dru-02585) |
@@ -122,3 +121,4 @@
 | 2024-12-22 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-04094) |
 | 2024-12-22 | imaging | dice_score | 0.9643 | tune min cell area filter for confluent brightfield frames (ima-04107) |
 | 2024-12-22 | genomics | variant_f1 | 0.9625 | tune k-mer window size for promoter methylation scan (gen-04109) |
+| 2024-12-22 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-04112) |
