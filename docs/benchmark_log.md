@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-31 | clinical | c_index | 0.9547 | re-evaluate proportional hazards residuals after scaling (cli-02531) |
 | 2024-10-31 | scrna | silhouette_score | 0.8388 | guard z-score scaling against zero-variance genes (scr-02536) |
 | 2024-10-31 | genomics | variant_f1 | 0.9619 | tighten strand bias ceiling for low-VAF somatic calls (gen-02544) |
 | 2024-10-31 | bio_rag | recall@10 | 0.9642 | benchmark token chunking latency on baseline corpus (bio-02557) |
@@ -122,3 +121,4 @@
 | 2024-12-22 | scrna | silhouette_score | 0.9620 | update HVG selection budget for atlas integration (scr-04087) |
 | 2024-12-22 | imaging | dice_score | 0.9633 | benchmark 256px vs 384px patch throughput on WSI crops (ima-04090) |
 | 2024-12-22 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-04094) |
+| 2024-12-22 | imaging | dice_score | 0.9643 | tune min cell area filter for confluent brightfield frames (ima-04107) |
