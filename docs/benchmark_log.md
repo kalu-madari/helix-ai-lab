@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-10-29 | drug | pearson_r_pKd | 0.9120 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02491) |
 | 2024-10-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-02498) |
 | 2024-10-31 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-02529) |
 | 2024-10-31 | clinical | c_index | 0.9547 | re-evaluate proportional hazards residuals after scaling (cli-02531) |
@@ -122,3 +121,4 @@
 | 2024-12-21 | scrna | silhouette_score | 0.9642 | adjust min_genes filter to drop empty droplets (scr-04044) |
 | 2024-12-21 | scrna | silhouette_score | 0.9648 | adjust min_genes filter to drop empty droplets (scr-04060) |
 | 2024-12-21 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-04082) |
+| 2024-12-22 | scrna | silhouette_score | 0.9620 | update HVG selection budget for atlas integration (scr-04087) |
