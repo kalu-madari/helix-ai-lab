@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9647`
 - `2024-12-04` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9601`
 - `2024-12-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9645`
 - `2024-12-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-12-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9618`
 - `2024-12-22` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9638`
+- `2024-12-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9639`
