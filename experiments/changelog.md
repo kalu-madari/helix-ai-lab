@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9645`
 - `2024-12-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9602`
 - `2024-12-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9620`
 - `2024-12-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-22` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9638`
 - `2024-12-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9639`
 - `2024-12-22` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2024-12-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
