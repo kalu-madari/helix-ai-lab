@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-12-03` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9606`
 - `2024-12-03` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9616`
 - `2024-12-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9574`
 - `2024-12-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2024-12-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2024-12-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
