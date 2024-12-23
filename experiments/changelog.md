@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-12-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9605`
 - `2024-12-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-12-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9615`
 - `2024-12-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9603`
 - `2024-12-22` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9602`
+- `2024-12-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
