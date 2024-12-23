@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-01 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-02568) |
 | 2024-11-01 | drug | pearson_r_pKd | 0.9325 | tune Morgan fingerprint radius for kinase scaffold split (dru-02585) |
 | 2024-11-02 | scrna | silhouette_score | 0.8484 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02604) |
 | 2024-11-02 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-02606) |
@@ -122,3 +121,4 @@
 | 2024-12-22 | genomics | variant_f1 | 0.9625 | tune k-mer window size for promoter methylation scan (gen-04109) |
 | 2024-12-22 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-04112) |
 | 2024-12-22 | drug | pearson_r_pKd | 0.9582 | sweep batch size for DTI cross-attention baseline (dru-04113) |
+| 2024-12-23 | bio_rag | recall@10 | 0.9578 | benchmark token chunking latency on baseline corpus (bio-04128) |
