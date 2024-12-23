@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-12-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2024-12-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9626`
 - `2024-12-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-22` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9602`
 - `2024-12-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2024-12-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9639`
+- `2024-12-23` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9633`
