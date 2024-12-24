@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-06` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9638`
 - `2024-12-06` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9525`
 - `2024-12-07` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9491`
 - `2024-12-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9603`
 - `2024-12-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9636`
 - `2024-12-24` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
+- `2024-12-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9635`
