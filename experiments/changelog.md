@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
 - `2024-12-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9563`
 - `2024-12-08` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9535`
 - `2024-12-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9618`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-24` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2024-12-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9603`
 - `2024-12-24` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2024-12-24` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
