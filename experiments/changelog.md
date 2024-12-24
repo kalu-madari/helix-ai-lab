@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9599`
 - `2024-12-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9616`
 - `2024-12-07` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9548`
 - `2024-12-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-24` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2024-12-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9606`
 - `2024-12-24` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
+- `2024-12-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9577`
