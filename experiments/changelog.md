@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-07` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9491`
 - `2024-12-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9616`
 - `2024-12-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9599`
 - `2024-12-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-24` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-12-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9635`
 - `2024-12-24` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
+- `2024-12-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9606`
