@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2024-12-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2024-12-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9552`
 - `2024-12-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-24` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9640`
 - `2024-12-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9596`
 - `2024-12-24` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2024-12-24` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9632`
