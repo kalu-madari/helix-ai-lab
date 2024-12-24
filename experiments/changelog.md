@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9633`
 - `2024-12-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9556`
 - `2024-12-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
 - `2024-12-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9563`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-24` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9632`
 - `2024-12-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9584`
 - `2024-12-24` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2024-12-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9603`
