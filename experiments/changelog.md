@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9646`
 - `2024-12-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9584`
 - `2024-12-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9604`
 - `2024-12-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9648`
 - `2024-12-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9614`
 - `2024-12-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9625`
+- `2024-12-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9600`
