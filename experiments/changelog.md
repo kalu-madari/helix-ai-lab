@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9604`
 - `2024-12-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2024-12-08` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9544`
 - `2024-12-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9603`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9625`
 - `2024-12-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9600`
 - `2024-12-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9615`
+- `2024-12-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9601`
