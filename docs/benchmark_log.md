@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-03 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-02636) |
 | 2024-11-03 | bio_rag | recall@10 | 0.9621 | tune BM25 k1/b saturation params for PubMed abstracts (bio-02654) |
 | 2024-11-03 | protein | contact_precision@L | 0.9638 | update recycle count preset for multimer evaluation (pro-02660) |
 | 2024-11-04 | drug | pearson_r_pKd | 0.9217 | calibrate learning rate on PDBbind refined set (dru-02673) |
@@ -122,3 +121,4 @@
 | 2024-12-25 | scrna | silhouette_score | 0.9575 | update HVG selection budget for atlas integration (scr-04192) |
 | 2024-12-25 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-04193) |
 | 2024-12-25 | imaging | dice_score | 0.9629 | refine Otsu histogram bins for low-contrast nuclei (ima-04199) |
+| 2024-12-25 | imaging | dice_score | 0.9644 | refine Otsu histogram bins for low-contrast nuclei (ima-04205) |
