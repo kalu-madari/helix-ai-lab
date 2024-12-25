@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-02612) |
 | 2024-11-02 | scrna | silhouette_score | 0.8482 | guard z-score scaling against zero-variance genes (scr-02621) |
 | 2024-11-03 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-02636) |
 | 2024-11-03 | bio_rag | recall@10 | 0.9621 | tune BM25 k1/b saturation params for PubMed abstracts (bio-02654) |
@@ -122,3 +121,4 @@
 | 2024-12-24 | bio_rag | recall@10 | 0.9585 | refine top-k cutoff for citation grounding verifier (bio-04156) |
 | 2024-12-24 | clinical | c_index | 0.9623 | adjust Brier calibration horizon to 36-month survival (cli-04173) |
 | 2024-12-25 | scrna | silhouette_score | 0.9575 | update HVG selection budget for atlas integration (scr-04192) |
+| 2024-12-25 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-04193) |
