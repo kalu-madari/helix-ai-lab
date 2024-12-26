@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-04 | drug | pearson_r_pKd | 0.9230 | sweep batch size for DTI cross-attention baseline (dru-02687) |
 | 2024-11-05 | genomics | variant_f1 | 0.9632 | adjust read depth gate for amplicon hotspot panels (gen-02722) |
 | 2024-11-06 | scrna | silhouette_score | 0.8809 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02740) |
 | 2024-11-06 | drug | pearson_r_pKd | 0.9372 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02745) |
@@ -122,3 +121,4 @@
 | 2024-12-25 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-04212) |
 | 2024-12-26 | protein | contact_precision@L | 0.9631 | tune MSA depth ceiling for orphan target families (pro-04222) |
 | 2024-12-26 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-04223) |
+| 2024-12-26 | clinical | c_index | 0.9626 | update risk tertile stratification on held-out cohort (cli-04231) |
