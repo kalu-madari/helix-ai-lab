@@ -1,4 +1,3 @@
-{"run_id": "cli-03243", "date": "2024-11-23", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2024, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "gen-03244", "date": "2024-11-23", "module": "genomics", "metric": "variant_f1", "value": 0.9646, "seed": 13, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "cli-03246", "date": "2024-11-23", "module": "clinical", "metric": "c_index", "value": 0.9624, "seed": 101, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "ima-03259", "date": "2024-11-23", "module": "imaging", "metric": "dice_score", "value": 0.9599, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-04213", "date": "2024-12-25", "module": "bio_rag", "metric": "recall@10", "value": 0.9588, "seed": 42, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "pro-04220", "date": "2024-12-26", "module": "protein", "metric": "contact_precision@L", "value": 0.9617, "seed": 101, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-04229", "date": "2024-12-26", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2024, "notes": "tighten circularity threshold for mitotic cell rejection"}
+{"run_id": "ima-04234", "date": "2024-12-26", "module": "imaging", "metric": "dice_score", "value": 0.9641, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
