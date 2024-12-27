@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-06 | scrna | silhouette_score | 0.8809 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02740) |
 | 2024-11-06 | drug | pearson_r_pKd | 0.9372 | adjust Huber delta for noisy BindingDB IC50 labels (dru-02745) |
 | 2024-11-06 | genomics | variant_f1 | 0.9635 | adjust read depth gate for amplicon hotspot panels (gen-02753) |
 | 2024-11-06 | imaging | dice_score | 0.9620 | benchmark 256px vs 384px patch throughput on WSI crops (ima-02761) |
@@ -122,3 +121,4 @@
 | 2024-12-26 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-04223) |
 | 2024-12-26 | clinical | c_index | 0.9626 | update risk tertile stratification on held-out cohort (cli-04231) |
 | 2024-12-27 | protein | contact_precision@L | 0.9644 | refine dropout schedule on CAMEO validation split (pro-04241) |
+| 2024-12-27 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-04242) |
