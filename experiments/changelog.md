@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9588`
 - `2024-12-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9624`
 - `2024-12-11` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2024-12-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2024-12-27` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2024-12-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9632`
+- `2024-12-28` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9642`
