@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-06 | genomics | variant_f1 | 0.9635 | adjust read depth gate for amplicon hotspot panels (gen-02753) |
 | 2024-11-06 | imaging | dice_score | 0.9620 | benchmark 256px vs 384px patch throughput on WSI crops (ima-02761) |
 | 2024-11-06 | protein | contact_precision@L | 0.9613 | tune MSA depth ceiling for orphan target families (pro-02766) |
 | 2024-11-07 | genomics | variant_f1 | 0.9606 | refine CpG observed/expected ratio cutoff (gen-02802) |
@@ -122,3 +121,4 @@
 | 2024-12-27 | protein | contact_precision@L | 0.9644 | refine dropout schedule on CAMEO validation split (pro-04241) |
 | 2024-12-27 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-04242) |
 | 2024-12-28 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-04277) |
+| 2024-12-28 | imaging | dice_score | 0.9522 | tighten circularity threshold for mitotic cell rejection (ima-04283) |
