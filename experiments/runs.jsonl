@@ -1,4 +1,3 @@
-{"run_id": "pro-03297", "date": "2024-11-24", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 42, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "cli-03298", "date": "2024-11-24", "module": "clinical", "metric": "c_index", "value": 0.9645, "seed": 101, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "pro-03299", "date": "2024-11-24", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2025, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "cli-03302", "date": "2024-11-24", "module": "clinical", "metric": "c_index", "value": 0.9605, "seed": 77, "notes": "re-evaluate proportional hazards residuals after scaling"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-04278", "date": "2024-12-28", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2024, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-04280", "date": "2024-12-28", "module": "imaging", "metric": "dice_score", "value": 0.9588, "seed": 42, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "bio-04286", "date": "2024-12-28", "module": "bio_rag", "metric": "recall@10", "value": 0.9648, "seed": 2025, "notes": "benchmark token chunking latency on baseline corpus"}
+{"run_id": "pro-04289", "date": "2024-12-28", "module": "protein", "metric": "contact_precision@L", "value": 0.9647, "seed": 2026, "notes": "refine dropout schedule on CAMEO validation split"}
