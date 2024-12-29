@@ -1,4 +1,3 @@
-{"run_id": "cli-03302", "date": "2024-11-24", "module": "clinical", "metric": "c_index", "value": 0.9605, "seed": 77, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "cli-03304", "date": "2024-11-24", "module": "clinical", "metric": "c_index", "value": 0.9623, "seed": 2026, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "cli-03306", "date": "2024-11-24", "module": "clinical", "metric": "c_index", "value": 0.9601, "seed": 2026, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "bio-03307", "date": "2024-11-24", "module": "bio_rag", "metric": "recall@10", "value": 0.9618, "seed": 13, "notes": "expand MeSH synonym matching for oncology drug aliases"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-04289", "date": "2024-12-28", "module": "protein", "metric": "contact_precision@L", "value": 0.9647, "seed": 2026, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "cli-04290", "date": "2024-12-28", "module": "clinical", "metric": "c_index", "value": 0.9616, "seed": 1337, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "gen-04294", "date": "2024-12-28", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 101, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
+{"run_id": "pro-04298", "date": "2024-12-29", "module": "protein", "metric": "contact_precision@L", "value": 0.9618, "seed": 13, "notes": "tune MSA depth ceiling for orphan target families"}
