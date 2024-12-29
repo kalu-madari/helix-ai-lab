@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-06 | protein | contact_precision@L | 0.9613 | tune MSA depth ceiling for orphan target families (pro-02766) |
 | 2024-11-07 | genomics | variant_f1 | 0.9606 | refine CpG observed/expected ratio cutoff (gen-02802) |
 | 2024-11-07 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-02805) |
 | 2024-11-08 | drug | pearson_r_pKd | 0.9529 | calibrate learning rate on PDBbind refined set (dru-02834) |
@@ -122,3 +121,4 @@
 | 2024-12-28 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-04277) |
 | 2024-12-28 | imaging | dice_score | 0.9522 | tighten circularity threshold for mitotic cell rejection (ima-04283) |
 | 2024-12-28 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-04297) |
+| 2024-12-29 | bio_rag | recall@10 | 0.9612 | refine top-k cutoff for citation grounding verifier (bio-04301) |
