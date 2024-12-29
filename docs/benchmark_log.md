@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-08 | drug | pearson_r_pKd | 0.9529 | calibrate learning rate on PDBbind refined set (dru-02834) |
 | 2024-11-10 | scrna | silhouette_score | 0.9044 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02849) |
 | 2024-11-10 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-02851) |
 | 2024-11-10 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-02866) |
@@ -122,3 +121,4 @@
 | 2024-12-29 | bio_rag | recall@10 | 0.9612 | refine top-k cutoff for citation grounding verifier (bio-04301) |
 | 2024-12-29 | protein | contact_precision@L | 0.9631 | sweep learning rate decay for evoformer lite block (pro-04305) |
 | 2024-12-29 | imaging | dice_score | 0.9515 | benchmark 256px vs 384px patch throughput on WSI crops (ima-04319) |
+| 2024-12-29 | imaging | dice_score | 0.9503 | tighten circularity threshold for mitotic cell rejection (ima-04320) |
