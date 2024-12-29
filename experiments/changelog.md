@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-12` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2024-12-12` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9648`
 - `2024-12-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9632`
 - `2024-12-12` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9537`
 - `2024-12-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2024-12-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2024-12-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9600`
