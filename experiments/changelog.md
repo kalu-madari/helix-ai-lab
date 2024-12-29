@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-12-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2024-12-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9623`
 - `2024-12-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9648`
 - `2024-12-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9608`
 - `2024-12-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9601`
+- `2024-12-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9586`
