@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-10 | scrna | silhouette_score | 0.9044 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02849) |
 | 2024-11-10 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-02851) |
 | 2024-11-10 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-02866) |
 | 2024-11-11 | drug | pearson_r_pKd | 0.9561 | sweep batch size for DTI cross-attention baseline (dru-02871) |
@@ -122,3 +121,4 @@
 | 2024-12-29 | protein | contact_precision@L | 0.9631 | sweep learning rate decay for evoformer lite block (pro-04305) |
 | 2024-12-29 | imaging | dice_score | 0.9515 | benchmark 256px vs 384px patch throughput on WSI crops (ima-04319) |
 | 2024-12-29 | imaging | dice_score | 0.9503 | tighten circularity threshold for mitotic cell rejection (ima-04320) |
+| 2024-12-30 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-04339) |
