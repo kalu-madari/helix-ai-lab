@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
 - `2024-12-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9621`
 - `2024-12-15` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2024-12-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-31` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9530`
 - `2024-12-31` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-12-31` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2024-12-31` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9510`
