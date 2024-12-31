@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-15` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2024-12-15` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2024-12-15` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2024-12-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9634`
 - `2024-12-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-12-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2024-12-31` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9530`
