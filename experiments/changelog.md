@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-15` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9584`
 - `2024-12-15` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9644`
 - `2024-12-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9605`
 - `2024-12-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9546`
 - `2025-01-02` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9555`
 - `2025-01-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-01-02` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
