@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
 - `2024-12-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9631`
 - `2024-12-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2024-12-15` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2024-12-31` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9510`
 - `2024-12-31` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-12-31` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9643`
+- `2025-01-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9546`
