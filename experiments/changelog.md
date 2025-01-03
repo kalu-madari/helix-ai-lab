@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-12-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9641`
 - `2024-12-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2024-12-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-03` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9620`
 - `2025-01-03` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9553`
 - `2025-01-03` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9625`
+- `2025-01-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9601`
