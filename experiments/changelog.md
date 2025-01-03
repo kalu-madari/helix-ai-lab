@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2024-12-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9646`
 - `2024-12-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9627`
 - `2024-12-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9545`
 - `2025-01-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9574`
 - `2025-01-03` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9622`
+- `2025-01-03` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9620`
