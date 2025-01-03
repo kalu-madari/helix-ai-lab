@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2024-12-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9619`
 - `2024-12-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2024-12-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9577`
 - `2025-01-03` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9614`
 - `2025-01-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9545`
+- `2025-01-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9574`
