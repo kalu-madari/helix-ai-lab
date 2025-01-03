@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-13 | genomics | variant_f1 | 0.9586 | refine CpG observed/expected ratio cutoff (gen-02928) |
 | 2024-11-14 | protein | contact_precision@L | 0.9602 | sweep learning rate decay for evoformer lite block (pro-02965) |
 | 2024-11-15 | scrna | silhouette_score | 0.9154 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02992) |
 | 2024-11-15 | drug | pearson_r_pKd | 0.9462 | calibrate learning rate on PDBbind refined set (dru-03016) |
@@ -122,3 +121,4 @@
 | 2025-01-03 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-04447) |
 | 2025-01-03 | imaging | dice_score | 0.9648 | tighten circularity threshold for mitotic cell rejection (ima-04456) |
 | 2025-01-03 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-04458) |
+| 2025-01-03 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-04462) |
