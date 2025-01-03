@@ -7,7 +7,7 @@ import re
 from collections import Counter
 from typing import List, Sequence, Tuple
 
-BM25_K1 = 1.2
+BM25_K1 = 1.8
 BM25_B = 0.75
 WORD_RE = re.compile(r"[a-z0-9]+")
 
