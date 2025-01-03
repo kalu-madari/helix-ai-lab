@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
 - `2024-12-17` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9625`
 - `2024-12-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9640`
 - `2024-12-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9601`
 - `2025-01-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-01-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9600`
+- `2025-01-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9608`
