@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-12-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9627`
 - `2024-12-17` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9616`
 - `2024-12-17` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9608`
 - `2025-01-04` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9645`
 - `2025-01-04` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9613`
+- `2025-01-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9613`
