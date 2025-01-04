@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-15 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-03022) |
 | 2024-11-15 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-03025) |
 | 2024-11-15 | genomics | variant_f1 | 0.9530 | refine CpG observed/expected ratio cutoff (gen-03026) |
 | 2024-11-16 | drug | pearson_r_pKd | 0.9443 | update Lipinski/Veber screening thresholds for macrocycles (dru-03029) |
@@ -122,3 +121,4 @@
 | 2025-01-04 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-04471) |
 | 2025-01-04 | imaging | dice_score | 0.9623 | update intensity clipping quantiles for stain normalization (ima-04475) |
 | 2025-01-04 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-04476) |
+| 2025-01-04 | bio_rag | recall@10 | 0.9633 | benchmark token chunking latency on baseline corpus (bio-04479) |
