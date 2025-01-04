@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-17` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9621`
 - `2024-12-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9643`
 - `2024-12-19` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9630`
 - `2024-12-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9613`
 - `2025-01-04` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-01-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9599`
+- `2025-01-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9627`
