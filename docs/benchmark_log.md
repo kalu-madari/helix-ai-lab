@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-15 | scrna | silhouette_score | 0.9154 | tighten mitochondrial fraction cutoff for PBMC batches (scr-02992) |
 | 2024-11-15 | drug | pearson_r_pKd | 0.9462 | calibrate learning rate on PDBbind refined set (dru-03016) |
 | 2024-11-15 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-03022) |
 | 2024-11-15 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-03025) |
@@ -122,3 +121,4 @@
 | 2025-01-03 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-04458) |
 | 2025-01-03 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-04462) |
 | 2025-01-04 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-04471) |
+| 2025-01-04 | imaging | dice_score | 0.9623 | update intensity clipping quantiles for stain normalization (ima-04475) |
