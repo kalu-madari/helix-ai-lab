@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-15 | genomics | variant_f1 | 0.9530 | refine CpG observed/expected ratio cutoff (gen-03026) |
 | 2024-11-16 | drug | pearson_r_pKd | 0.9443 | update Lipinski/Veber screening thresholds for macrocycles (dru-03029) |
 | 2024-11-16 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-03048) |
 | 2024-11-16 | imaging | dice_score | 0.9566 | tighten circularity threshold for mitotic cell rejection (ima-03050) |
@@ -122,3 +121,4 @@
 | 2025-01-04 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-04476) |
 | 2025-01-04 | bio_rag | recall@10 | 0.9633 | benchmark token chunking latency on baseline corpus (bio-04479) |
 | 2025-01-04 | scrna | silhouette_score | 0.9623 | update HVG selection budget for atlas integration (scr-04489) |
+| 2025-01-05 | scrna | silhouette_score | 0.9614 | update HVG selection budget for atlas integration (scr-04501) |
