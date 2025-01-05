@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2024-12-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9607`
 - `2024-12-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9623`
 - `2024-12-19` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-05` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9595`
 - `2025-01-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9594`
 - `2025-01-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2025-01-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
