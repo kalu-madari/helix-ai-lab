@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9636`
 - `2024-12-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2024-12-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2024-12-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9627`
 - `2025-01-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-01-05` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9595`
+- `2025-01-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9594`
