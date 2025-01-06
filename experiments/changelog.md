@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2024-12-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2024-12-20` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2024-12-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-06` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9539`
 - `2025-01-06` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9633`
 - `2025-01-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9619`
+- `2025-01-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9592`
