@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9631`
 - `2024-12-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
 - `2024-12-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2024-12-20` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9558`
 - `2025-01-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-01-06` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9539`
+- `2025-01-06` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9633`
