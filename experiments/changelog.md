@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9645`
 - `2024-12-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9643`
 - `2024-12-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9631`
 - `2024-12-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9642`
 - `2025-01-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
 - `2025-01-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9558`
+- `2025-01-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
