@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-16 | imaging | dice_score | 0.9566 | tighten circularity threshold for mitotic cell rejection (ima-03050) |
 | 2024-11-17 | drug | pearson_r_pKd | 0.9599 | tune Morgan fingerprint radius for kinase scaffold split (dru-03060) |
 | 2024-11-17 | scrna | silhouette_score | 0.9181 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-03067) |
 | 2024-11-19 | genomics | variant_f1 | 0.9521 | tighten strand bias ceiling for low-VAF somatic calls (gen-03111) |
@@ -122,3 +121,4 @@
 | 2025-01-05 | scrna | silhouette_score | 0.9614 | update HVG selection budget for atlas integration (scr-04501) |
 | 2025-01-07 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-04567) |
 | 2025-01-07 | clinical | c_index | 0.9620 | handle tied censoring timestamps in C-index numerator (cli-04568) |
+| 2025-01-07 | drug | pearson_r_pKd | 0.9635 | sweep batch size for DTI cross-attention baseline (dru-04578) |
