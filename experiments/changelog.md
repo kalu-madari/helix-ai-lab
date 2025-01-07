@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2024-12-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2024-12-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2024-12-21` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9592`
 - `2025-01-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-01-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2025-01-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
