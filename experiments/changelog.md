@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-12-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9648`
 - `2024-12-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9608`
 - `2024-12-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
 - `2025-01-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9590`
 - `2025-01-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9462`
+- `2025-01-07` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
