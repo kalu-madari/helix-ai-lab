@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9574`
 - `2024-12-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2024-12-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-12-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-07` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-01-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
 - `2025-01-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
+- `2025-01-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
