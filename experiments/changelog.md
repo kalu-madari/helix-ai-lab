@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-12-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-12-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9618`
 - `2024-12-22` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
 - `2025-01-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-01-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
+- `2025-01-08` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9545`
