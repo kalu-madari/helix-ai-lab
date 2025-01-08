@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-19 | genomics | variant_f1 | 0.9521 | tighten strand bias ceiling for low-VAF somatic calls (gen-03111) |
 | 2024-11-19 | genomics | variant_f1 | 0.9570 | tune k-mer window size for promoter methylation scan (gen-03132) |
 | 2024-11-20 | scrna | silhouette_score | 0.9324 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-03165) |
 | 2024-11-20 | protein | contact_precision@L | 0.9625 | tune MSA depth ceiling for orphan target families (pro-03167) |
@@ -122,3 +121,4 @@
 | 2025-01-07 | drug | pearson_r_pKd | 0.9635 | sweep batch size for DTI cross-attention baseline (dru-04578) |
 | 2025-01-08 | bio_rag | recall@10 | 0.9638 | tune BM25 k1/b saturation params for PubMed abstracts (bio-04606) |
 | 2025-01-08 | clinical | c_index | 0.9638 | adjust Brier calibration horizon to 36-month survival (cli-04616) |
+| 2025-01-08 | protein | contact_precision@L | 0.9531 | sweep learning rate decay for evoformer lite block (pro-04623) |
