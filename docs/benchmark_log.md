@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-19 | genomics | variant_f1 | 0.9570 | tune k-mer window size for promoter methylation scan (gen-03132) |
 | 2024-11-20 | scrna | silhouette_score | 0.9324 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-03165) |
 | 2024-11-20 | protein | contact_precision@L | 0.9625 | tune MSA depth ceiling for orphan target families (pro-03167) |
 | 2024-11-20 | scrna | silhouette_score | 0.9425 | refine ambient RNA threshold on tumor microenvironment split (scr-03170) |
@@ -122,3 +121,4 @@
 | 2025-01-08 | bio_rag | recall@10 | 0.9638 | tune BM25 k1/b saturation params for PubMed abstracts (bio-04606) |
 | 2025-01-08 | clinical | c_index | 0.9638 | adjust Brier calibration horizon to 36-month survival (cli-04616) |
 | 2025-01-08 | protein | contact_precision@L | 0.9531 | sweep learning rate decay for evoformer lite block (pro-04623) |
+| 2025-01-09 | imaging | dice_score | 0.9624 | refine Otsu histogram bins for low-contrast nuclei (ima-04629) |
