@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2024-12-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9615`
 - `2024-12-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9603`
 - `2024-12-22` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9592`
 - `2025-01-08` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-01-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9451`
+- `2025-01-09` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
