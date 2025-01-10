@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-24` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-12-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9635`
 - `2024-12-24` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2024-12-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9588`
 - `2025-01-10` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9565`
 - `2025-01-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9630`
+- `2025-01-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9641`
