@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9636`
 - `2024-12-24` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2024-12-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9635`
 - `2024-12-24` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-10` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9570`
 - `2025-01-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9588`
 - `2025-01-10` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9565`
+- `2025-01-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9630`
