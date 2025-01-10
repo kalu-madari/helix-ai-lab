@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2024-12-23` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2024-12-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9603`
 - `2024-12-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9426`
 - `2025-01-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
 - `2025-01-10` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9646`
+- `2025-01-10` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9570`
