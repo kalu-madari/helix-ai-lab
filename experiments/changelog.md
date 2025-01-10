@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9628`
 - `2024-12-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2024-12-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9641`
 - `2024-12-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-09` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9637`
 - `2025-01-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9636`
 - `2025-01-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2025-01-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9426`
