@@ -7,5 +7,5 @@ max_hbd: 5
 max_hba: 10
 huber_delta: 0.8
 learning_rate: 0.0003
-batch_size: 32
-seed: 77
+batch_size: 64
+seed: 101
