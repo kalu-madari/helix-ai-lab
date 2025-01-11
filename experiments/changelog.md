@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9577`
 - `2024-12-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9576`
 - `2024-12-24` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9640`
 - `2024-12-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-11` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9610`
 - `2025-01-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9567`
 - `2025-01-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9643`
+- `2025-01-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9433`
