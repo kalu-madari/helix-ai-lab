@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-21 | scrna | silhouette_score | 0.9449 | refine ambient RNA threshold on tumor microenvironment split (scr-03195) |
 | 2024-11-21 | genomics | variant_f1 | 0.9629 | adjust read depth gate for amplicon hotspot panels (gen-03200) |
 | 2024-11-23 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-03247) |
 | 2024-11-23 | bio_rag | recall@10 | 0.9636 | expand MeSH synonym matching for oncology drug aliases (bio-03250) |
@@ -122,3 +121,4 @@
 | 2025-01-10 | scrna | silhouette_score | 0.9625 | guard z-score scaling against zero-variance genes (scr-04681) |
 | 2025-01-10 | drug | pearson_r_pKd | 0.9635 | update Lipinski/Veber screening thresholds for macrocycles (dru-04686) |
 | 2025-01-11 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-04700) |
+| 2025-01-13 | bio_rag | recall@10 | 0.9628 | refine top-k cutoff for citation grounding verifier (bio-04752) |
