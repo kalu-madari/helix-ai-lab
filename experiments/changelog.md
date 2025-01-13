@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-26` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2024-12-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9638`
 - `2024-12-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2024-12-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-13` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9520`
 - `2025-01-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9480`
 - `2025-01-13` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9583`
+- `2025-01-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9621`
