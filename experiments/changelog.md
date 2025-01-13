@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2024-12-26` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9558`
 - `2024-12-26` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2024-12-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-01-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-01-13` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9520`
+- `2025-01-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9480`
