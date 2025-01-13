@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-25` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9648`
 - `2024-12-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9568`
 - `2024-12-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2024-12-26` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9558`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-13` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9592`
 - `2025-01-13` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9625`
 - `2025-01-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-01-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
