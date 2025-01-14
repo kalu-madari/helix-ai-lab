@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-12-27` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2024-12-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2024-12-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9596`
 - `2025-01-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9540`
 - `2025-01-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9526`
+- `2025-01-14` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9621`
