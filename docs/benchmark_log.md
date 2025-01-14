@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-23 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-03247) |
 | 2024-11-23 | bio_rag | recall@10 | 0.9636 | expand MeSH synonym matching for oncology drug aliases (bio-03250) |
 | 2024-11-24 | imaging | dice_score | 0.9590 | tune min cell area filter for confluent brightfield frames (ima-03293) |
 | 2024-11-24 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-03294) |
@@ -122,3 +121,4 @@
 | 2025-01-11 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-04700) |
 | 2025-01-13 | bio_rag | recall@10 | 0.9628 | refine top-k cutoff for citation grounding verifier (bio-04752) |
 | 2025-01-13 | genomics | variant_f1 | 0.9483 | adjust read depth gate for amplicon hotspot panels (gen-04755) |
+| 2025-01-14 | clinical | c_index | 0.9634 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04779) |
