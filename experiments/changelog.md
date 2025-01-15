@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-12-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2024-12-27` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2024-12-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9627`
 - `2025-01-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9605`
 - `2025-01-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9632`
+- `2025-01-15` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
