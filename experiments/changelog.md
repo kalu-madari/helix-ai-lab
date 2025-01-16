@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9618`
 - `2024-12-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9614`
 - `2024-12-28` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2024-12-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9635`
 - `2025-01-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9547`
 - `2025-01-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9637`
+- `2025-01-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
