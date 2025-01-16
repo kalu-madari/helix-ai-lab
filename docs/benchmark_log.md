@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-24 | imaging | dice_score | 0.9590 | tune min cell area filter for confluent brightfield frames (ima-03293) |
 | 2024-11-24 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-03294) |
 | 2024-11-24 | protein | contact_precision@L | 0.9647 | refine dropout schedule on CAMEO validation split (pro-03303) |
 | 2024-11-24 | bio_rag | recall@10 | 0.9647 | update hybrid rerank alpha blending MeSH + lexical score (bio-03314) |
@@ -122,3 +121,4 @@
 | 2025-01-13 | genomics | variant_f1 | 0.9483 | adjust read depth gate for amplicon hotspot panels (gen-04755) |
 | 2025-01-14 | clinical | c_index | 0.9634 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04779) |
 | 2025-01-15 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-04818) |
+| 2025-01-16 | bio_rag | recall@10 | 0.9588 | tune BM25 k1/b saturation params for PubMed abstracts (bio-04829) |
