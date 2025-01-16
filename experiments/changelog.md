@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-28` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2024-12-28` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9618`
 - `2024-12-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9618`
 - `2024-12-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-01-16` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9629`
 - `2025-01-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9635`
+- `2025-01-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9547`
