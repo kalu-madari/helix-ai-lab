@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2024-12-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9600`
 - `2024-12-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9648`
 - `2024-12-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9641`
 - `2025-01-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9607`
 - `2025-01-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9614`
+- `2025-01-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
