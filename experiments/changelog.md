@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9586`
 - `2024-12-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2024-12-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-12-30` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9581`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9628`
 - `2025-01-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-01-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2025-01-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9601`
