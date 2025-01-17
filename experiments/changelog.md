@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-12-30` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9581`
 - `2024-12-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-12-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-01-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9601`
 - `2025-01-17` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9574`
+- `2025-01-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9596`
