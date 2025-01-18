@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-24 | bio_rag | recall@10 | 0.9647 | update hybrid rerank alpha blending MeSH + lexical score (bio-03314) |
 | 2024-11-25 | bio_rag | recall@10 | 0.9647 | update hybrid rerank alpha blending MeSH + lexical score (bio-03328) |
 | 2024-11-25 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-03340) |
 | 2024-11-25 | drug | pearson_r_pKd | 0.9582 | sweep batch size for DTI cross-attention baseline (dru-03343) |
@@ -122,3 +121,4 @@
 | 2025-01-16 | bio_rag | recall@10 | 0.9588 | tune BM25 k1/b saturation params for PubMed abstracts (bio-04829) |
 | 2025-01-16 | genomics | variant_f1 | 0.9510 | tune k-mer window size for promoter methylation scan (gen-04832) |
 | 2025-01-18 | scrna | silhouette_score | 0.9614 | update HVG selection budget for atlas integration (scr-04913) |
+| 2025-01-18 | scrna | silhouette_score | 0.9629 | update HVG selection budget for atlas integration (scr-04919) |
