@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-24 | protein | contact_precision@L | 0.9647 | refine dropout schedule on CAMEO validation split (pro-03303) |
 | 2024-11-24 | bio_rag | recall@10 | 0.9647 | update hybrid rerank alpha blending MeSH + lexical score (bio-03314) |
 | 2024-11-25 | bio_rag | recall@10 | 0.9647 | update hybrid rerank alpha blending MeSH + lexical score (bio-03328) |
 | 2024-11-25 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-03340) |
@@ -122,3 +121,4 @@
 | 2025-01-15 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-04818) |
 | 2025-01-16 | bio_rag | recall@10 | 0.9588 | tune BM25 k1/b saturation params for PubMed abstracts (bio-04829) |
 | 2025-01-16 | genomics | variant_f1 | 0.9510 | tune k-mer window size for promoter methylation scan (gen-04832) |
+| 2025-01-18 | scrna | silhouette_score | 0.9614 | update HVG selection budget for atlas integration (scr-04913) |
