@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2024-12-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2024-12-31` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9530`
 - `2024-12-31` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-18` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-01-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9595`
 - `2025-01-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-01-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
