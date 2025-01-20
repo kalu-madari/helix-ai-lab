@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-03393) |
 | 2024-11-29 | clinical | c_index | 0.9489 | handle tied censoring timestamps in C-index numerator (cli-03396) |
 | 2024-11-29 | genomics | variant_f1 | 0.9629 | adjust read depth gate for amplicon hotspot panels (gen-03397) |
 | 2024-11-30 | protein | contact_precision@L | 0.9510 | calibrate pLDDT confidence threshold for disordered loops (pro-03413) |
@@ -122,3 +121,4 @@
 | 2025-01-20 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04945) |
 | 2025-01-20 | scrna | silhouette_score | 0.9553 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-04947) |
 | 2025-01-20 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-04954) |
+| 2025-01-20 | scrna | silhouette_score | 0.9574 | tighten mitochondrial fraction cutoff for PBMC batches (scr-04961) |
