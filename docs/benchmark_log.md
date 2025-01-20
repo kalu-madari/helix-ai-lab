@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-25 | drug | pearson_r_pKd | 0.9582 | sweep batch size for DTI cross-attention baseline (dru-03343) |
 | 2024-11-26 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-03350) |
 | 2024-11-26 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-03356) |
 | 2024-11-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-03393) |
@@ -122,3 +121,4 @@
 | 2025-01-18 | scrna | silhouette_score | 0.9629 | update HVG selection budget for atlas integration (scr-04919) |
 | 2025-01-18 | scrna | silhouette_score | 0.9620 | adjust min_genes filter to drop empty droplets (scr-04927) |
 | 2025-01-20 | clinical | c_index | 0.9602 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04944) |
+| 2025-01-20 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04945) |
