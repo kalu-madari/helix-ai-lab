@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2024-12-31` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2024-12-31` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2024-12-31` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9510`
 - `2024-12-31` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-01-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9605`
 - `2025-01-20` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9568`
+- `2025-01-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
