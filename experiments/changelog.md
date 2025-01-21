@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-01-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9488`
 - `2025-01-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9614`
 - `2025-01-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-21` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-01-21` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9617`
 - `2025-01-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9585`
+- `2025-01-21` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
