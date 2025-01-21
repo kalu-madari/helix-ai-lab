@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-02` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-01-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-01-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9626`
 - `2025-01-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-01-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-01-21` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2025-01-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9601`
