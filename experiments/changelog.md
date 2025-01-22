@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9547`
 - `2025-01-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9620`
 - `2025-01-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-01-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9577`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-21` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9637`
 - `2025-01-21` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9638`
 - `2025-01-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9622`
+- `2025-01-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9640`
