@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-30 | protein | contact_precision@L | 0.9510 | calibrate pLDDT confidence threshold for disordered loops (pro-03413) |
 | 2024-11-30 | bio_rag | recall@10 | 0.9623 | adjust abstract chunk overlap for method-section context (bio-03424) |
 | 2024-11-30 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-03430) |
 | 2024-11-30 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-03434) |
@@ -122,3 +121,4 @@
 | 2025-01-20 | scrna | silhouette_score | 0.9574 | tighten mitochondrial fraction cutoff for PBMC batches (scr-04961) |
 | 2025-01-21 | genomics | variant_f1 | 0.9624 | update base quality floor for nanopore polish pass (gen-04978) |
 | 2025-01-22 | drug | pearson_r_pKd | 0.9570 | sweep batch size for DTI cross-attention baseline (dru-05010) |
+| 2025-01-22 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-05016) |
