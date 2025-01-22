@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-03` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9625`
 - `2025-01-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9601`
 - `2025-01-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-01-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-22` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-01-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9614`
 - `2025-01-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9620`
+- `2025-01-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9585`
