@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9577`
 - `2025-01-03` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9614`
 - `2025-01-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9545`
 - `2025-01-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9640`
 - `2025-01-22` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9545`
 - `2025-01-22` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9524`
+- `2025-01-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
