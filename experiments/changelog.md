@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9627`
 - `2025-01-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-01-05` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9595`
 - `2025-01-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9620`
 - `2025-01-24` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9637`
 - `2025-01-24` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9476`
+- `2025-01-24` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
