@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-11-30 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-03430) |
 | 2024-11-30 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-03434) |
 | 2024-12-01 | clinical | c_index | 0.9503 | update risk tertile stratification on held-out cohort (cli-03448) |
 | 2024-12-01 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-03453) |
@@ -122,3 +121,4 @@
 | 2025-01-22 | drug | pearson_r_pKd | 0.9570 | sweep batch size for DTI cross-attention baseline (dru-05010) |
 | 2025-01-22 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-05016) |
 | 2025-01-22 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-05030) |
+| 2025-01-24 | genomics | variant_f1 | 0.9569 | refine CpG observed/expected ratio cutoff (gen-05072) |
