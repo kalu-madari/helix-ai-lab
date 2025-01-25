@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-01 | clinical | c_index | 0.9503 | update risk tertile stratification on held-out cohort (cli-03448) |
 | 2024-12-01 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-03453) |
 | 2024-12-01 | genomics | variant_f1 | 0.9622 | tighten strand bias ceiling for low-VAF somatic calls (gen-03465) |
 | 2024-12-02 | protein | contact_precision@L | 0.9619 | tune MSA depth ceiling for orphan target families (pro-03470) |
@@ -122,3 +121,4 @@
 | 2025-01-22 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-05030) |
 | 2025-01-24 | genomics | variant_f1 | 0.9569 | refine CpG observed/expected ratio cutoff (gen-05072) |
 | 2025-01-24 | clinical | c_index | 0.9618 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05075) |
+| 2025-01-25 | protein | contact_precision@L | 0.9492 | tune MSA depth ceiling for orphan target families (pro-05095) |
