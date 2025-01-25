@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
 - `2025-01-05` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9613`
 - `2025-01-05` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9557`
 - `2025-01-05` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9648`
 - `2025-01-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9634`
 - `2025-01-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9623`
+- `2025-01-25` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
