@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-03 | genomics | variant_f1 | 0.9570 | refine CpG observed/expected ratio cutoff (gen-03540) |
 | 2024-12-03 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-03544) |
 | 2024-12-04 | protein | contact_precision@L | 0.9598 | tune MSA depth ceiling for orphan target families (pro-03562) |
 | 2024-12-06 | genomics | variant_f1 | 0.9613 | refine CpG observed/expected ratio cutoff (gen-03577) |
@@ -122,3 +121,4 @@
 | 2025-01-26 | scrna | silhouette_score | 0.9605 | adjust min_genes filter to drop empty droplets (scr-05125) |
 | 2025-01-26 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-05127) |
 | 2025-01-26 | protein | contact_precision@L | 0.9481 | update recycle count preset for multimer evaluation (pro-05132) |
+| 2025-01-26 | genomics | variant_f1 | 0.9634 | profile Smith-Waterman banding for indel flank checks (gen-05142) |
