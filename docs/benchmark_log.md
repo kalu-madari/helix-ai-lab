@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-03 | imaging | dice_score | 0.9619 | tighten circularity threshold for mitotic cell rejection (ima-03518) |
 | 2024-12-03 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-03529) |
 | 2024-12-03 | genomics | variant_f1 | 0.9570 | refine CpG observed/expected ratio cutoff (gen-03540) |
 | 2024-12-03 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-03544) |
@@ -122,3 +121,4 @@
 | 2025-01-25 | imaging | dice_score | 0.9620 | adjust tile overlap to eliminate boundary segmentation seams (ima-05107) |
 | 2025-01-26 | imaging | dice_score | 0.9594 | adjust tile overlap to eliminate boundary segmentation seams (ima-05118) |
 | 2025-01-26 | scrna | silhouette_score | 0.9605 | adjust min_genes filter to drop empty droplets (scr-05125) |
+| 2025-01-26 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-05127) |
