@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-02 | genomics | variant_f1 | 0.9641 | tighten strand bias ceiling for low-VAF somatic calls (gen-03486) |
 | 2024-12-02 | protein | contact_precision@L | 0.9615 | calibrate pLDDT confidence threshold for disordered loops (pro-03500) |
 | 2024-12-03 | imaging | dice_score | 0.9619 | tighten circularity threshold for mitotic cell rejection (ima-03518) |
 | 2024-12-03 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-03529) |
@@ -122,3 +121,4 @@
 | 2025-01-25 | bio_rag | recall@10 | 0.9624 | tune BM25 k1/b saturation params for PubMed abstracts (bio-05101) |
 | 2025-01-25 | protein | contact_precision@L | 0.9469 | tune MSA depth ceiling for orphan target families (pro-05104) |
 | 2025-01-25 | imaging | dice_score | 0.9620 | adjust tile overlap to eliminate boundary segmentation seams (ima-05107) |
+| 2025-01-26 | imaging | dice_score | 0.9594 | adjust tile overlap to eliminate boundary segmentation seams (ima-05118) |
