@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-01-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
 - `2025-01-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9512`
 - `2025-01-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9544`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9608`
 - `2025-01-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9614`
 - `2025-01-26` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9577`
+- `2025-01-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
