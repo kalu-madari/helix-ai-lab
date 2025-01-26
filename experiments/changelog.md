@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9592`
 - `2025-01-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-01-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-01-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9471`
 - `2025-01-26` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9581`
 - `2025-01-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9608`
+- `2025-01-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9614`
