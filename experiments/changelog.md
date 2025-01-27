@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-01-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-01-08` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9545`
 - `2025-01-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-27` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-01-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
 - `2025-01-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9544`
+- `2025-01-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9637`
