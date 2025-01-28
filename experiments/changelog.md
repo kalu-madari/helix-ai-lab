@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9592`
 - `2025-01-08` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-01-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9451`
 - `2025-01-09` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-28` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9624`
 - `2025-01-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-01-28` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
+- `2025-01-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9442`
