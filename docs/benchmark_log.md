@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-07 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-03635) |
 | 2024-12-07 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-03651) |
 | 2024-12-08 | scrna | silhouette_score | 0.9631 | guard z-score scaling against zero-variance genes (scr-03655) |
 | 2024-12-08 | imaging | dice_score | 0.9619 | refine Otsu histogram bins for low-contrast nuclei (ima-03677) |
@@ -122,3 +121,4 @@
 | 2025-01-29 | imaging | dice_score | 0.9627 | adjust tile overlap to eliminate boundary segmentation seams (ima-05229) |
 | 2025-01-29 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-05232) |
 | 2025-01-29 | bio_rag | recall@10 | 0.9624 | benchmark token chunking latency on baseline corpus (bio-05238) |
+| 2025-01-29 | imaging | dice_score | 0.9624 | update intensity clipping quantiles for stain normalization (ima-05239) |
