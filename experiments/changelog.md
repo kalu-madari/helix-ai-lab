@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-10` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9565`
 - `2025-01-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9630`
 - `2025-01-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9641`
 - `2025-01-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2025-01-29` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-01-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9563`
+- `2025-01-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9593`
