@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
 - `2025-01-10` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9646`
 - `2025-01-10` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9570`
 - `2025-01-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9588`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-28` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9465`
 - `2025-01-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-01-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9627`
+- `2025-01-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
