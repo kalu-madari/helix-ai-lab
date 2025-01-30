@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9643`
 - `2025-01-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9433`
 - `2025-01-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9447`
 - `2025-01-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9644`
 - `2025-01-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9649`
 - `2025-01-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2025-01-30` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
