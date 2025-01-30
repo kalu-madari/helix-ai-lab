@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-12` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9594`
 - `2025-01-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9603`
 - `2025-01-12` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9598`
 - `2025-01-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9614`
 - `2025-01-30` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9613`
 - `2025-01-30` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9623`
+- `2025-01-30` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9625`
