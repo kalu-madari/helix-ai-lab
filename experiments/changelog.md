@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-12` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9425`
 - `2025-01-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9453`
 - `2025-01-12` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9622`
 - `2025-01-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9466`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-01-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9620`
 - `2025-01-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9621`
+- `2025-01-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9620`
