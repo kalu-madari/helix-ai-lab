@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-11 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-03743) |
 | 2024-12-11 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-03755) |
 | 2024-12-13 | scrna | silhouette_score | 0.9634 | update HVG selection budget for atlas integration (scr-03793) |
 | 2024-12-14 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-03817) |
@@ -122,3 +121,4 @@
 | 2025-01-31 | bio_rag | recall@10 | 0.9646 | adjust abstract chunk overlap for method-section context (bio-05304) |
 | 2025-01-31 | scrna | silhouette_score | 0.9600 | refine ambient RNA threshold on tumor microenvironment split (scr-05327) |
 | 2025-01-31 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-05329) |
+| 2025-01-31 | protein | contact_precision@L | 0.9556 | calibrate pLDDT confidence threshold for disordered loops (pro-05330) |
