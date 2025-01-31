@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-08 | imaging | dice_score | 0.9619 | refine Otsu histogram bins for low-contrast nuclei (ima-03677) |
 | 2024-12-09 | imaging | dice_score | 0.9587 | tune min cell area filter for confluent brightfield frames (ima-03690) |
 | 2024-12-10 | scrna | silhouette_score | 0.9591 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-03729) |
 | 2024-12-11 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-03743) |
@@ -122,3 +121,4 @@
 | 2025-01-29 | imaging | dice_score | 0.9624 | update intensity clipping quantiles for stain normalization (ima-05239) |
 | 2025-01-31 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-05293) |
 | 2025-01-31 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-05299) |
+| 2025-01-31 | bio_rag | recall@10 | 0.9646 | adjust abstract chunk overlap for method-section context (bio-05304) |
