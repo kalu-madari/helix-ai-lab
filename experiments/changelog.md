@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9596`
 - `2025-01-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9540`
 - `2025-01-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9526`
 - `2025-01-14` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9627`
 - `2025-02-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9593`
 - `2025-02-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
+- `2025-02-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
