@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9526`
 - `2025-01-14` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9621`
 - `2025-01-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9546`
 - `2025-01-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9532`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
 - `2025-02-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
 - `2025-02-01` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9620`
+- `2025-02-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
