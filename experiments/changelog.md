@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9621`
 - `2025-01-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9624`
 - `2025-01-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-01-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9581`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-01-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9630`
 - `2025-01-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9590`
 - `2025-02-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9556`
+- `2025-02-01` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9617`
