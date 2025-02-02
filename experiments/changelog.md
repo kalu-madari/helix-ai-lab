@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-16` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-01-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-01-16` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9629`
 - `2025-01-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9619`
 - `2025-02-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-02-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
+- `2025-02-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
