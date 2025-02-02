@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-14 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-03817) |
 | 2024-12-14 | scrna | silhouette_score | 0.9623 | tighten mitochondrial fraction cutoff for PBMC batches (scr-03821) |
 | 2024-12-14 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-03823) |
 | 2024-12-14 | protein | contact_precision@L | 0.9542 | refine dropout schedule on CAMEO validation split (pro-03825) |
@@ -122,3 +121,4 @@
 | 2025-01-31 | protein | contact_precision@L | 0.9556 | calibrate pLDDT confidence threshold for disordered loops (pro-05330) |
 | 2025-02-02 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05366) |
 | 2025-02-02 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-05368) |
+| 2025-02-02 | clinical | c_index | 0.9623 | adjust Brier calibration horizon to 36-month survival (cli-05387) |
