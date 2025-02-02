@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9632`
 - `2025-01-15` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-01-15` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9604`
 - `2025-01-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9613`
 - `2025-02-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
 - `2025-02-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9636`
+- `2025-02-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
