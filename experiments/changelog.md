@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9638`
 - `2025-01-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9635`
 - `2025-01-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9641`
 - `2025-01-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-03` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9648`
 - `2025-02-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9587`
 - `2025-02-03` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9621`
+- `2025-02-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9633`
