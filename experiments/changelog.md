@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9628`
 - `2025-01-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-01-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-01-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-03` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9595`
 - `2025-02-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9640`
 - `2025-02-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9621`
+- `2025-02-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9609`
