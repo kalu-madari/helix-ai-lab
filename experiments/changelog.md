@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-01-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-01-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9601`
 - `2025-01-17` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9640`
 - `2025-02-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9621`
 - `2025-02-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9609`
+- `2025-02-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9627`
