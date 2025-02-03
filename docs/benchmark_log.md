@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-16 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-03913) |
 | 2024-12-16 | protein | contact_precision@L | 0.9625 | sweep learning rate decay for evoformer lite block (pro-03914) |
 | 2024-12-17 | imaging | dice_score | 0.9625 | tighten circularity threshold for mitotic cell rejection (ima-03946) |
 | 2024-12-19 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-03963) |
@@ -122,3 +121,4 @@
 | 2025-02-03 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-05405) |
 | 2025-02-03 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-05414) |
 | 2025-02-03 | drug | pearson_r_pKd | 0.9614 | adjust Huber delta for noisy BindingDB IC50 labels (dru-05432) |
+| 2025-02-03 | imaging | dice_score | 0.9594 | tighten circularity threshold for mitotic cell rejection (ima-05434) |
