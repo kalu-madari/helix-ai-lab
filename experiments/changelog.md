@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-18` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-01-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9595`
 - `2025-01-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-01-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-02-04` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-02-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9646`
+- `2025-02-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
