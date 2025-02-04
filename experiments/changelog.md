@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-01-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-01-18` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-01-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-04` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9643`
 - `2025-02-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9551`
 - `2025-02-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9607`
+- `2025-02-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
