@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-16 | protein | contact_precision@L | 0.9625 | sweep learning rate decay for evoformer lite block (pro-03914) |
 | 2024-12-17 | imaging | dice_score | 0.9625 | tighten circularity threshold for mitotic cell rejection (ima-03946) |
 | 2024-12-19 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-03963) |
 | 2024-12-19 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-03965) |
@@ -122,3 +121,4 @@
 | 2025-02-03 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-05414) |
 | 2025-02-03 | drug | pearson_r_pKd | 0.9614 | adjust Huber delta for noisy BindingDB IC50 labels (dru-05432) |
 | 2025-02-03 | imaging | dice_score | 0.9594 | tighten circularity threshold for mitotic cell rejection (ima-05434) |
+| 2025-02-04 | bio_rag | recall@10 | 0.9508 | expand MeSH synonym matching for oncology drug aliases (bio-05455) |
