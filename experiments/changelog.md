@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
 - `2025-01-20` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9642`
 - `2025-01-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-01-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9621`
 - `2025-02-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9613`
 - `2025-02-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9619`
+- `2025-02-05` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9575`
