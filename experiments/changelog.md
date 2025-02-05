@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-01-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9640`
 - `2025-01-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-01-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-05` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9588`
 - `2025-02-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
 - `2025-02-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-02-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9621`
