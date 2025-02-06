@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-19 | bio_rag | recall@10 | 0.9619 | benchmark token chunking latency on baseline corpus (bio-03973) |
 | 2024-12-19 | protein | contact_precision@L | 0.9649 | update recycle count preset for multimer evaluation (pro-03981) |
 | 2024-12-19 | scrna | silhouette_score | 0.9642 | update HVG selection budget for atlas integration (scr-03992) |
 | 2024-12-19 | clinical | c_index | 0.9637 | re-evaluate proportional hazards residuals after scaling (cli-03993) |
@@ -122,3 +121,4 @@
 | 2025-02-05 | genomics | variant_f1 | 0.9611 | tighten strand bias ceiling for low-VAF somatic calls (gen-05516) |
 | 2025-02-06 | drug | pearson_r_pKd | 0.9596 | sweep batch size for DTI cross-attention baseline (dru-05536) |
 | 2025-02-06 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-05550) |
+| 2025-02-06 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-05552) |
