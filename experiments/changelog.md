@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9640`
 - `2025-01-22` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9545`
 - `2025-01-22` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9524`
 - `2025-01-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-02-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9593`
 - `2025-02-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9648`
+- `2025-02-06` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9614`
