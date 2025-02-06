@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-19 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-03963) |
 | 2024-12-19 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-03965) |
 | 2024-12-19 | bio_rag | recall@10 | 0.9619 | benchmark token chunking latency on baseline corpus (bio-03973) |
 | 2024-12-19 | protein | contact_precision@L | 0.9649 | update recycle count preset for multimer evaluation (pro-03981) |
@@ -122,3 +121,4 @@
 | 2025-02-03 | imaging | dice_score | 0.9594 | tighten circularity threshold for mitotic cell rejection (ima-05434) |
 | 2025-02-04 | bio_rag | recall@10 | 0.9508 | expand MeSH synonym matching for oncology drug aliases (bio-05455) |
 | 2025-02-05 | genomics | variant_f1 | 0.9611 | tighten strand bias ceiling for low-VAF somatic calls (gen-05516) |
+| 2025-02-06 | drug | pearson_r_pKd | 0.9596 | sweep batch size for DTI cross-attention baseline (dru-05536) |
