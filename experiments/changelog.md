@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9608`
 - `2025-01-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9645`
 - `2025-01-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9606`
 - `2025-01-25` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9555`
 - `2025-02-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-02-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9607`
+- `2025-02-10` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9618`
