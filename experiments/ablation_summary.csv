@@ -1,5 +1,4 @@
 run_id,date,module,config,metric,value,delta
-ima-04848,2025-01-16,imaging,default,dice_score,0.9595,-0.0039
 cli-04850,2025-01-16,clinical,default,c_index,0.9650,+0.0000
 bio-04852,2025-01-16,bio_rag,default,recall@10,0.9532,+0.0010
 pro-04854,2025-01-16,protein,default,contact_precision@L,0.9650,+0.0015
@@ -199,3 +198,4 @@ cli-05627,2025-02-10,clinical,default,c_index,0.9508,+0.0022
 cli-05643,2025-02-10,clinical,default,c_index,0.9545,-0.0010
 bio-05646,2025-02-10,bio_rag,default,recall@10,0.9650,+0.0039
 cli-05650,2025-02-10,clinical,default,c_index,0.9574,+0.0029
+ima-05657,2025-02-10,imaging,default,dice_score,0.9606,+0.0004
