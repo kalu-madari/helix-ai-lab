@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9623`
 - `2025-01-25` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-01-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9644`
 - `2025-01-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9613`
 - `2025-02-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-02-10` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9609`
+- `2025-02-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9539`
