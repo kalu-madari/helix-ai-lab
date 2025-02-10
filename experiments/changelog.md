@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9606`
 - `2025-01-25` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-01-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9627`
 - `2025-01-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9607`
 - `2025-02-10` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9618`
 - `2025-02-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9632`
+- `2025-02-10` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9613`
