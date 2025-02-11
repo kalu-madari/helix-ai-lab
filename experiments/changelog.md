@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9596`
 - `2025-01-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9610`
 - `2025-01-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9471`
 - `2025-01-26` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9581`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-10` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9613`
 - `2025-02-10` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9592`
 - `2025-02-10` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9626`
+- `2025-02-11` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
