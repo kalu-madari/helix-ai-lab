@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-27` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2025-01-27` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9559`
 - `2025-01-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-01-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-11` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9637`
 - `2025-02-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-02-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9595`
+- `2025-02-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9564`
