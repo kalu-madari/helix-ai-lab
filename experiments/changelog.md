@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-27` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9560`
 - `2025-01-27` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9636`
 - `2025-01-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
 - `2025-01-27` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9554`
 - `2025-02-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-02-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9517`
+- `2025-02-11` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9637`
