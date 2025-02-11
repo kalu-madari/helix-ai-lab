@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-19 | clinical | c_index | 0.9637 | re-evaluate proportional hazards residuals after scaling (cli-03993) |
 | 2024-12-20 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-04003) |
 | 2024-12-20 | bio_rag | recall@10 | 0.9647 | tune BM25 k1/b saturation params for PubMed abstracts (bio-04005) |
 | 2024-12-20 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04010) |
@@ -122,3 +121,4 @@
 | 2025-02-06 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-05552) |
 | 2025-02-07 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-05577) |
 | 2025-02-10 | scrna | silhouette_score | 0.9635 | tighten mitochondrial fraction cutoff for PBMC batches (scr-05639) |
+| 2025-02-11 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-05678) |
