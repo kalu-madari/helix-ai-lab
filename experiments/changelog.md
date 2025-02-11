@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9608`
 - `2025-01-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9614`
 - `2025-01-26` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9577`
 - `2025-01-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9645`
 - `2025-02-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9614`
 - `2025-02-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9610`
+- `2025-02-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9572`
