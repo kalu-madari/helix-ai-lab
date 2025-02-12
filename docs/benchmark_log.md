@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-20 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04010) |
 | 2024-12-20 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-04020) |
 | 2024-12-20 | scrna | silhouette_score | 0.9549 | adjust min_genes filter to drop empty droplets (scr-04039) |
 | 2024-12-21 | scrna | silhouette_score | 0.9642 | adjust min_genes filter to drop empty droplets (scr-04044) |
@@ -122,3 +121,4 @@
 | 2025-02-11 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-05678) |
 | 2025-02-12 | clinical | c_index | 0.9477 | adjust Brier calibration horizon to 36-month survival (cli-05705) |
 | 2025-02-12 | scrna | silhouette_score | 0.9622 | adjust min_genes filter to drop empty droplets (scr-05710) |
+| 2025-02-12 | protein | contact_precision@L | 0.9637 | calibrate pLDDT confidence threshold for disordered loops (pro-05716) |
