@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9637`
 - `2025-01-28` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9647`
 - `2025-01-28` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9624`
 - `2025-01-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9466`
 - `2025-02-12` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-02-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2025-02-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9504`
