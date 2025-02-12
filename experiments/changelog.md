@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9586`
 - `2025-01-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9639`
 - `2025-01-27` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-01-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-11` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-02-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9488`
 - `2025-02-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9449`
+- `2025-02-12` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
