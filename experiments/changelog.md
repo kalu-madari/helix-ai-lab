@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-28` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9607`
 - `2025-01-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9649`
 - `2025-01-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9632`
 - `2025-01-28` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-12` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9648`
 - `2025-02-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9616`
 - `2025-02-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9527`
+- `2025-02-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9534`
