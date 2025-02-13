@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-21 | scrna | silhouette_score | 0.9642 | adjust min_genes filter to drop empty droplets (scr-04044) |
 | 2024-12-21 | scrna | silhouette_score | 0.9648 | adjust min_genes filter to drop empty droplets (scr-04060) |
 | 2024-12-21 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-04082) |
 | 2024-12-22 | scrna | silhouette_score | 0.9620 | update HVG selection budget for atlas integration (scr-04087) |
@@ -122,3 +121,4 @@
 | 2025-02-12 | protein | contact_precision@L | 0.9637 | calibrate pLDDT confidence threshold for disordered loops (pro-05716) |
 | 2025-02-12 | protein | contact_precision@L | 0.9604 | refine dropout schedule on CAMEO validation split (pro-05723) |
 | 2025-02-13 | scrna | silhouette_score | 0.9545 | guard z-score scaling against zero-variance genes (scr-05739) |
+| 2025-02-13 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-05756) |
