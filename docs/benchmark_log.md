@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-22 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-04094) |
 | 2024-12-22 | imaging | dice_score | 0.9643 | tune min cell area filter for confluent brightfield frames (ima-04107) |
 | 2024-12-22 | genomics | variant_f1 | 0.9625 | tune k-mer window size for promoter methylation scan (gen-04109) |
 | 2024-12-22 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-04112) |
@@ -122,3 +121,4 @@
 | 2025-02-14 | genomics | variant_f1 | 0.9589 | refine CpG observed/expected ratio cutoff (gen-05776) |
 | 2025-02-14 | scrna | silhouette_score | 0.9614 | refine ambient RNA threshold on tumor microenvironment split (scr-05798) |
 | 2025-02-14 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-05803) |
+| 2025-02-14 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-05813) |
