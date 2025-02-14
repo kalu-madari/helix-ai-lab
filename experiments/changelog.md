@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9644`
 - `2025-01-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9649`
 - `2025-01-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-01-30` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9601`
 - `2025-02-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9615`
 - `2025-02-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9617`
+- `2025-02-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9642`
