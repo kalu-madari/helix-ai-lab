@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9621`
 - `2025-01-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9620`
 - `2025-01-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
 - `2025-01-31` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-02-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9646`
 - `2025-02-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9595`
+- `2025-02-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9624`
