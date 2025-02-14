@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-30` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9624`
 - `2025-01-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9614`
 - `2025-01-30` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9613`
 - `2025-01-30` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9623`
@@ -181,4 +180,5 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9604`
 - `2025-02-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-02-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9628`
+- `2025-02-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-02-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
