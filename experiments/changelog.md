@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-30` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9629`
 - `2025-01-30` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9641`
 - `2025-01-30` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9624`
 - `2025-01-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9580`
 - `2025-02-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9604`
 - `2025-02-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-02-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9628`
