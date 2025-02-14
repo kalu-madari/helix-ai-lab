@@ -1,4 +1,3 @@
-{"run_id": "pro-04806", "date": "2025-01-15", "module": "protein", "metric": "contact_precision@L", "value": 0.9600, "seed": 77, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "ima-04808", "date": "2025-01-15", "module": "imaging", "metric": "dice_score", "value": 0.9626, "seed": 2026, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "cli-04809", "date": "2025-01-15", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 77, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "pro-04810", "date": "2025-01-15", "module": "protein", "metric": "contact_precision@L", "value": 0.9642, "seed": 2024, "notes": "refine dropout schedule on CAMEO validation split"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-05791", "date": "2025-02-14", "module": "imaging", "metric": "dice_score", "value": 0.9621, "seed": 7, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "ima-05794", "date": "2025-02-14", "module": "imaging", "metric": "dice_score", "value": 0.9620, "seed": 1337, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "ima-05809", "date": "2025-02-14", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 77, "notes": "update intensity clipping quantiles for stain normalization"}
+{"run_id": "ima-05812", "date": "2025-02-14", "module": "imaging", "metric": "dice_score", "value": 0.9612, "seed": 42, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
