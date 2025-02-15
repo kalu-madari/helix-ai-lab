@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9620`
 - `2025-01-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
 - `2025-01-31` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9596`
 - `2025-01-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9646`
 - `2025-02-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9595`
 - `2025-02-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9624`
+- `2025-02-15` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9621`
