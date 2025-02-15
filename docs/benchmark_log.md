@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-24 | bio_rag | recall@10 | 0.9585 | refine top-k cutoff for citation grounding verifier (bio-04156) |
 | 2024-12-24 | clinical | c_index | 0.9623 | adjust Brier calibration horizon to 36-month survival (cli-04173) |
 | 2024-12-25 | scrna | silhouette_score | 0.9575 | update HVG selection budget for atlas integration (scr-04192) |
 | 2024-12-25 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-04193) |
@@ -122,3 +121,4 @@
 | 2025-02-15 | protein | contact_precision@L | 0.9591 | sweep learning rate decay for evoformer lite block (pro-05828) |
 | 2025-02-15 | clinical | c_index | 0.9622 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05832) |
 | 2025-02-15 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-05834) |
+| 2025-02-15 | drug | pearson_r_pKd | 0.9612 | tune Morgan fingerprint radius for kinase scaffold split (dru-05851) |
