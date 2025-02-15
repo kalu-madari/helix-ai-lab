@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-22 | genomics | variant_f1 | 0.9625 | tune k-mer window size for promoter methylation scan (gen-04109) |
 | 2024-12-22 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-04112) |
 | 2024-12-22 | drug | pearson_r_pKd | 0.9582 | sweep batch size for DTI cross-attention baseline (dru-04113) |
 | 2024-12-23 | bio_rag | recall@10 | 0.9578 | benchmark token chunking latency on baseline corpus (bio-04128) |
@@ -122,3 +121,4 @@
 | 2025-02-14 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-05803) |
 | 2025-02-14 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-05813) |
 | 2025-02-15 | protein | contact_precision@L | 0.9617 | calibrate pLDDT confidence threshold for disordered loops (pro-05818) |
+| 2025-02-15 | scrna | silhouette_score | 0.9571 | refine ambient RNA threshold on tumor microenvironment split (scr-05822) |
