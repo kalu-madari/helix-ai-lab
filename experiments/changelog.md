@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-31` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9611`
 - `2025-01-31` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9615`
 - `2025-01-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9540`
 - `2025-01-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9624`
 - `2025-02-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-02-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
+- `2025-02-16` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9633`
