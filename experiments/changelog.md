@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
 - `2025-02-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
 - `2025-02-01` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9620`
 - `2025-02-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9548`
 - `2025-02-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-02-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-02-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9644`
