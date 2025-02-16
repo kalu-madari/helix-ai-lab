@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-01` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9617`
 - `2025-02-01` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-02-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9627`
 - `2025-02-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9600`
 - `2025-02-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9626`
 - `2025-02-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2025-02-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
