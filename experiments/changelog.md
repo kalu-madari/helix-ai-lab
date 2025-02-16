@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-01-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9540`
 - `2025-01-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9630`
 - `2025-01-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9590`
 - `2025-02-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9556`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
 - `2025-02-16` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9633`
 - `2025-02-16` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2025-02-16` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9638`
