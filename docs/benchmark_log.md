@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-25 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-04212) |
 | 2024-12-26 | protein | contact_precision@L | 0.9631 | tune MSA depth ceiling for orphan target families (pro-04222) |
 | 2024-12-26 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-04223) |
 | 2024-12-26 | clinical | c_index | 0.9626 | update risk tertile stratification on held-out cohort (cli-04231) |
@@ -122,3 +121,4 @@
 | 2025-02-17 | clinical | c_index | 0.9615 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05904) |
 | 2025-02-17 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-05905) |
 | 2025-02-17 | drug | pearson_r_pKd | 0.9572 | sweep batch size for DTI cross-attention baseline (dru-05906) |
+| 2025-02-17 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-05915) |
