@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-01` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9646`
 - `2025-02-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-02-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9613`
 - `2025-02-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9618`
 - `2025-02-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-02-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
+- `2025-02-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9549`
