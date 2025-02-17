@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-02-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9619`
 - `2025-02-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-02-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-17` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9624`
 - `2025-02-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9624`
 - `2025-02-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9560`
+- `2025-02-17` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9394`
