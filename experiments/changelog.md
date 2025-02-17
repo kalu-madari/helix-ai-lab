@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-02-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-02-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-02-02` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9560`
 - `2025-02-17` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9394`
 - `2025-02-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9554`
+- `2025-02-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9574`
