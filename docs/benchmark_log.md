@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-25 | imaging | dice_score | 0.9629 | refine Otsu histogram bins for low-contrast nuclei (ima-04199) |
 | 2024-12-25 | imaging | dice_score | 0.9644 | refine Otsu histogram bins for low-contrast nuclei (ima-04205) |
 | 2024-12-25 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-04212) |
 | 2024-12-26 | protein | contact_precision@L | 0.9631 | tune MSA depth ceiling for orphan target families (pro-04222) |
@@ -122,3 +121,4 @@
 | 2025-02-15 | bio_rag | recall@10 | 0.9619 | refine top-k cutoff for citation grounding verifier (bio-05859) |
 | 2025-02-16 | protein | contact_precision@L | 0.9612 | tune MSA depth ceiling for orphan target families (pro-05875) |
 | 2025-02-17 | clinical | c_index | 0.9615 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05904) |
+| 2025-02-17 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-05905) |
