@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-02-02` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-02-02` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-02-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9554`
 - `2025-02-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9574`
 - `2025-02-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9625`
+- `2025-02-17` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
