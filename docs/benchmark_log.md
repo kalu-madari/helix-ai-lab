@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-26 | protein | contact_precision@L | 0.9631 | tune MSA depth ceiling for orphan target families (pro-04222) |
 | 2024-12-26 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-04223) |
 | 2024-12-26 | clinical | c_index | 0.9626 | update risk tertile stratification on held-out cohort (cli-04231) |
 | 2024-12-27 | protein | contact_precision@L | 0.9644 | refine dropout schedule on CAMEO validation split (pro-04241) |
@@ -122,3 +121,4 @@
 | 2025-02-17 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-05905) |
 | 2025-02-17 | drug | pearson_r_pKd | 0.9572 | sweep batch size for DTI cross-attention baseline (dru-05906) |
 | 2025-02-17 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-05915) |
+| 2025-02-18 | bio_rag | recall@10 | 0.9443 | update hybrid rerank alpha blending MeSH + lexical score (bio-05940) |
