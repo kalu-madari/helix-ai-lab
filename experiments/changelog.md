@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-02-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9614`
 - `2025-02-03` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9648`
 - `2025-02-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9587`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-17` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-02-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9592`
 - `2025-02-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9538`
+- `2025-02-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
