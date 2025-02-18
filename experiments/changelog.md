@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-03` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9595`
 - `2025-02-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9640`
 - `2025-02-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9621`
 - `2025-02-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-18` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9628`
 - `2025-02-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9591`
 - `2025-02-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9627`
+- `2025-02-18` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9498`
