@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-26 | clinical | c_index | 0.9626 | update risk tertile stratification on held-out cohort (cli-04231) |
 | 2024-12-27 | protein | contact_precision@L | 0.9644 | refine dropout schedule on CAMEO validation split (pro-04241) |
 | 2024-12-27 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-04242) |
 | 2024-12-28 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-04277) |
@@ -122,3 +121,4 @@
 | 2025-02-17 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-05915) |
 | 2025-02-18 | bio_rag | recall@10 | 0.9443 | update hybrid rerank alpha blending MeSH + lexical score (bio-05940) |
 | 2025-02-18 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-05944) |
+| 2025-02-18 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-05946) |
