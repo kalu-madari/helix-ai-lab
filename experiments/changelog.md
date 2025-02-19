@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-04` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9638`
 - `2025-02-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9634`
 - `2025-02-04` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9643`
 - `2025-02-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9551`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9564`
 - `2025-02-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9643`
 - `2025-02-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9567`
+- `2025-02-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9612`
