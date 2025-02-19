@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
 - `2025-02-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9636`
 - `2025-02-04` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-02-04` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-19` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9605`
 - `2025-02-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9520`
 - `2025-02-19` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9632`
+- `2025-02-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9564`
