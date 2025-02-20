@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-27 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-04242) |
 | 2024-12-28 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-04277) |
 | 2024-12-28 | imaging | dice_score | 0.9522 | tighten circularity threshold for mitotic cell rejection (ima-04283) |
 | 2024-12-28 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-04297) |
@@ -122,3 +121,4 @@
 | 2025-02-18 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-05944) |
 | 2025-02-18 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-05946) |
 | 2025-02-19 | bio_rag | recall@10 | 0.9449 | expand MeSH synonym matching for oncology drug aliases (bio-05983) |
+| 2025-02-20 | bio_rag | recall@10 | 0.9505 | expand MeSH synonym matching for oncology drug aliases (bio-06006) |
