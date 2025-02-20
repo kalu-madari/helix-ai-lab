@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9547`
 - `2025-02-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9637`
 - `2025-02-05` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9588`
 - `2025-02-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9609`
 - `2025-02-20` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9612`
 - `2025-02-20` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
+- `2025-02-20` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9463`
