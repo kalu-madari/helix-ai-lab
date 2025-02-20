@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9646`
 - `2025-02-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-02-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9547`
 - `2025-02-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-02-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
 - `2025-02-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9609`
+- `2025-02-20` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9612`
