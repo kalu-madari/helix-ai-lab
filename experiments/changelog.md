@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9619`
 - `2025-02-05` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9575`
 - `2025-02-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9633`
 - `2025-02-05` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-02-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-02-21` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9435`
+- `2025-02-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9533`
