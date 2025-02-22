@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9582`
 - `2025-02-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9604`
 - `2025-02-05` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-02-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-21` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9636`
 - `2025-02-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9604`
 - `2025-02-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9580`
+- `2025-02-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
