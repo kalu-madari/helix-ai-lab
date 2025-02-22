@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-28 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-04297) |
 | 2024-12-29 | bio_rag | recall@10 | 0.9612 | refine top-k cutoff for citation grounding verifier (bio-04301) |
 | 2024-12-29 | protein | contact_precision@L | 0.9631 | sweep learning rate decay for evoformer lite block (pro-04305) |
 | 2024-12-29 | imaging | dice_score | 0.9515 | benchmark 256px vs 384px patch throughput on WSI crops (ima-04319) |
@@ -122,3 +121,4 @@
 | 2025-02-20 | bio_rag | recall@10 | 0.9505 | expand MeSH synonym matching for oncology drug aliases (bio-06006) |
 | 2025-02-20 | drug | pearson_r_pKd | 0.9601 | sweep batch size for DTI cross-attention baseline (dru-06032) |
 | 2025-02-21 | bio_rag | recall@10 | 0.9426 | update hybrid rerank alpha blending MeSH + lexical score (bio-06046) |
+| 2025-02-22 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-06063) |
