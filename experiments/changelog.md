@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9547`
 - `2025-02-05` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9555`
 - `2025-02-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9611`
 - `2025-02-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-22` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-02-22` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-02-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9627`
+- `2025-02-22` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9648`
