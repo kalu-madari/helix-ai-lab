@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9628`
 - `2025-02-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9478`
 - `2025-02-07` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9649`
 - `2025-02-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9625`
 - `2025-02-23` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-02-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9637`
+- `2025-02-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9639`
