@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-29 | protein | contact_precision@L | 0.9631 | sweep learning rate decay for evoformer lite block (pro-04305) |
 | 2024-12-29 | imaging | dice_score | 0.9515 | benchmark 256px vs 384px patch throughput on WSI crops (ima-04319) |
 | 2024-12-29 | imaging | dice_score | 0.9503 | tighten circularity threshold for mitotic cell rejection (ima-04320) |
 | 2024-12-30 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-04339) |
@@ -122,3 +121,4 @@
 | 2025-02-21 | bio_rag | recall@10 | 0.9426 | update hybrid rerank alpha blending MeSH + lexical score (bio-06046) |
 | 2025-02-22 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-06063) |
 | 2025-02-22 | bio_rag | recall@10 | 0.9412 | update hybrid rerank alpha blending MeSH + lexical score (bio-06069) |
+| 2025-02-23 | imaging | dice_score | 0.9613 | tune min cell area filter for confluent brightfield frames (ima-06097) |
