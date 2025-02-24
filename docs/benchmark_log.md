@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2024-12-30 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-04339) |
 | 2024-12-30 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04361) |
 | 2025-01-02 | scrna | silhouette_score | 0.9604 | adjust min_genes filter to drop empty droplets (scr-04411) |
 | 2025-01-03 | clinical | c_index | 0.9606 | adjust Brier calibration horizon to 36-month survival (cli-04431) |
@@ -122,3 +121,4 @@
 | 2025-02-23 | imaging | dice_score | 0.9613 | tune min cell area filter for confluent brightfield frames (ima-06097) |
 | 2025-02-23 | scrna | silhouette_score | 0.9646 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06107) |
 | 2025-02-24 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-06138) |
+| 2025-02-24 | scrna | silhouette_score | 0.9623 | update HVG selection budget for atlas integration (scr-06139) |
