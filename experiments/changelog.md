@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-02-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9555`
 - `2025-02-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-02-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9644`
 - `2025-02-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-02-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
+- `2025-02-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9647`
