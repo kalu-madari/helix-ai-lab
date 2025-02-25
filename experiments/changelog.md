@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9613`
 - `2025-02-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-02-10` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9609`
 - `2025-02-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9539`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-24` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-02-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-02-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9575`
+- `2025-02-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9637`
