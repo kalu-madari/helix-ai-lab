@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-10` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9618`
 - `2025-02-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9632`
 - `2025-02-10` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9613`
 - `2025-02-10` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9592`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-25` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9609`
 - `2025-02-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
 - `2025-02-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9641`
+- `2025-02-26` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9635`
