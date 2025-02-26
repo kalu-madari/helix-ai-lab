@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-03 | imaging | dice_score | 0.9648 | tighten circularity threshold for mitotic cell rejection (ima-04456) |
 | 2025-01-03 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-04458) |
 | 2025-01-03 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-04462) |
 | 2025-01-04 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-04471) |
@@ -122,3 +121,4 @@
 | 2025-02-26 | drug | pearson_r_pKd | 0.9572 | sweep batch size for DTI cross-attention baseline (dru-06179) |
 | 2025-02-26 | scrna | silhouette_score | 0.9638 | refine ambient RNA threshold on tumor microenvironment split (scr-06183) |
 | 2025-02-26 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-06188) |
+| 2025-02-26 | bio_rag | recall@10 | 0.9564 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06191) |
