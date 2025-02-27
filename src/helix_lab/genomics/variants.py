@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from typing import Iterable, List
 
 MIN_DEPTH = 20
-MIN_VAF = 0.2
+MIN_VAF = 0.18
 MAX_STRAND_BIAS = 60.0
 MIN_BASE_QUAL = 25.0
 
