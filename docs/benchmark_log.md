@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-04 | imaging | dice_score | 0.9623 | update intensity clipping quantiles for stain normalization (ima-04475) |
 | 2025-01-04 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-04476) |
 | 2025-01-04 | bio_rag | recall@10 | 0.9633 | benchmark token chunking latency on baseline corpus (bio-04479) |
 | 2025-01-04 | scrna | silhouette_score | 0.9623 | update HVG selection budget for atlas integration (scr-04489) |
@@ -122,3 +121,4 @@
 | 2025-02-26 | drug | pearson_r_pKd | 0.9610 | adjust Huber delta for noisy BindingDB IC50 labels (dru-06198) |
 | 2025-02-27 | bio_rag | recall@10 | 0.9541 | refine top-k cutoff for citation grounding verifier (bio-06214) |
 | 2025-02-27 | protein | contact_precision@L | 0.9615 | adjust CA distance cutoff for long-range contact recall (pro-06215) |
+| 2025-02-27 | drug | pearson_r_pKd | 0.9616 | calibrate learning rate on PDBbind refined set (dru-06218) |
