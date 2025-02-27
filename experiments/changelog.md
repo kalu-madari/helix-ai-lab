@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9610`
 - `2025-02-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9572`
 - `2025-02-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9554`
 - `2025-02-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-26` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9619`
 - `2025-02-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-02-27` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
+- `2025-02-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
