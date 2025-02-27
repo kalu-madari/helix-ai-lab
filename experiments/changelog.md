@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-02-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9595`
 - `2025-02-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9564`
 - `2025-02-11` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-02-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-02-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9610`
 - `2025-02-27` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9621`
+- `2025-02-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
