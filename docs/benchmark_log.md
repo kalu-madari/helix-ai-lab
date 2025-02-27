@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-05 | scrna | silhouette_score | 0.9614 | update HVG selection budget for atlas integration (scr-04501) |
 | 2025-01-07 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-04567) |
 | 2025-01-07 | clinical | c_index | 0.9620 | handle tied censoring timestamps in C-index numerator (cli-04568) |
 | 2025-01-07 | drug | pearson_r_pKd | 0.9635 | sweep batch size for DTI cross-attention baseline (dru-04578) |
@@ -122,3 +121,4 @@
 | 2025-02-27 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-06226) |
 | 2025-02-27 | scrna | silhouette_score | 0.9624 | update HVG selection budget for atlas integration (scr-06227) |
 | 2025-02-27 | scrna | silhouette_score | 0.9605 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06249) |
+| 2025-02-27 | bio_rag | recall@10 | 0.9623 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06250) |
