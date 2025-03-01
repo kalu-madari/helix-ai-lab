@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-07 | clinical | c_index | 0.9620 | handle tied censoring timestamps in C-index numerator (cli-04568) |
 | 2025-01-07 | drug | pearson_r_pKd | 0.9635 | sweep batch size for DTI cross-attention baseline (dru-04578) |
 | 2025-01-08 | bio_rag | recall@10 | 0.9638 | tune BM25 k1/b saturation params for PubMed abstracts (bio-04606) |
 | 2025-01-08 | clinical | c_index | 0.9638 | adjust Brier calibration horizon to 36-month survival (cli-04616) |
@@ -122,3 +121,4 @@
 | 2025-02-27 | scrna | silhouette_score | 0.9605 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06249) |
 | 2025-02-27 | bio_rag | recall@10 | 0.9623 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06250) |
 | 2025-03-01 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-06253) |
+| 2025-03-01 | scrna | silhouette_score | 0.9638 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06266) |
