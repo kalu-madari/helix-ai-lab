@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9504`
 - `2025-02-12` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9588`
 - `2025-02-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9634`
 - `2025-02-12` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9614`
 - `2025-03-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9589`
 - `2025-03-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9628`
+- `2025-03-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9564`
