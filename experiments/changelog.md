@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9569`
 - `2025-02-13` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9647`
 - `2025-02-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9537`
 - `2025-02-13` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9604`
 - `2025-03-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9609`
 - `2025-03-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9603`
+- `2025-03-02` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9614`
