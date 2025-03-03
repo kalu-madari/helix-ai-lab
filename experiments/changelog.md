@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9517`
 - `2025-02-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9534`
 - `2025-02-13` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-02-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9571`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-03-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9629`
 - `2025-03-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9596`
+- `2025-03-03` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9638`
