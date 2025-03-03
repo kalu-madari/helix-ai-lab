@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9537`
 - `2025-02-13` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9597`
 - `2025-02-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9595`
 - `2025-02-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9508`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9603`
 - `2025-03-02` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9614`
 - `2025-03-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9586`
+- `2025-03-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
