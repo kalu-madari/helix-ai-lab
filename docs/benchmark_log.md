@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-08 | clinical | c_index | 0.9638 | adjust Brier calibration horizon to 36-month survival (cli-04616) |
 | 2025-01-08 | protein | contact_precision@L | 0.9531 | sweep learning rate decay for evoformer lite block (pro-04623) |
 | 2025-01-09 | imaging | dice_score | 0.9624 | refine Otsu histogram bins for low-contrast nuclei (ima-04629) |
 | 2025-01-09 | scrna | silhouette_score | 0.9591 | guard z-score scaling against zero-variance genes (scr-04631) |
@@ -122,3 +121,4 @@
 | 2025-03-01 | scrna | silhouette_score | 0.9638 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06266) |
 | 2025-03-02 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-06293) |
 | 2025-03-02 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-06301) |
+| 2025-03-03 | imaging | dice_score | 0.9621 | refine Otsu histogram bins for low-contrast nuclei (ima-06321) |
