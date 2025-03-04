@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-09 | scrna | silhouette_score | 0.9591 | guard z-score scaling against zero-variance genes (scr-04631) |
 | 2025-01-10 | genomics | variant_f1 | 0.9447 | update base quality floor for nanopore polish pass (gen-04662) |
 | 2025-01-10 | scrna | silhouette_score | 0.9625 | guard z-score scaling against zero-variance genes (scr-04681) |
 | 2025-01-10 | drug | pearson_r_pKd | 0.9635 | update Lipinski/Veber screening thresholds for macrocycles (dru-04686) |
@@ -122,3 +121,4 @@
 | 2025-03-03 | imaging | dice_score | 0.9621 | refine Otsu histogram bins for low-contrast nuclei (ima-06321) |
 | 2025-03-04 | bio_rag | recall@10 | 0.9626 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06355) |
 | 2025-03-04 | protein | contact_precision@L | 0.9628 | calibrate pLDDT confidence threshold for disordered loops (pro-06366) |
+| 2025-03-04 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-06369) |
