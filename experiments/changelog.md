@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9628`
 - `2025-02-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-02-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-02-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2025-03-04` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-04` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9607`
+- `2025-03-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9635`
