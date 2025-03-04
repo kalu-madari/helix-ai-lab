@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9615`
 - `2025-02-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9617`
 - `2025-02-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9642`
 - `2025-02-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9580`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-03` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-03-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9633`
 - `2025-03-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2025-03-04` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9606`
