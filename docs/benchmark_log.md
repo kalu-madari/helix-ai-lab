@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-08 | protein | contact_precision@L | 0.9531 | sweep learning rate decay for evoformer lite block (pro-04623) |
 | 2025-01-09 | imaging | dice_score | 0.9624 | refine Otsu histogram bins for low-contrast nuclei (ima-04629) |
 | 2025-01-09 | scrna | silhouette_score | 0.9591 | guard z-score scaling against zero-variance genes (scr-04631) |
 | 2025-01-10 | genomics | variant_f1 | 0.9447 | update base quality floor for nanopore polish pass (gen-04662) |
@@ -122,3 +121,4 @@
 | 2025-03-02 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-06293) |
 | 2025-03-02 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-06301) |
 | 2025-03-03 | imaging | dice_score | 0.9621 | refine Otsu histogram bins for low-contrast nuclei (ima-06321) |
+| 2025-03-04 | bio_rag | recall@10 | 0.9626 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06355) |
