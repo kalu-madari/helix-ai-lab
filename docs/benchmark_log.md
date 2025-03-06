@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-10 | drug | pearson_r_pKd | 0.9635 | update Lipinski/Veber screening thresholds for macrocycles (dru-04686) |
 | 2025-01-11 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-04700) |
 | 2025-01-13 | bio_rag | recall@10 | 0.9628 | refine top-k cutoff for citation grounding verifier (bio-04752) |
 | 2025-01-13 | genomics | variant_f1 | 0.9483 | adjust read depth gate for amplicon hotspot panels (gen-04755) |
@@ -122,3 +121,4 @@
 | 2025-03-04 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-06369) |
 | 2025-03-06 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-06387) |
 | 2025-03-06 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-06393) |
+| 2025-03-06 | bio_rag | recall@10 | 0.9608 | refine top-k cutoff for citation grounding verifier (bio-06398) |
