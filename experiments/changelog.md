@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9646`
 - `2025-02-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9595`
 - `2025-02-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9624`
 - `2025-02-15` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9637`
 - `2025-03-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9597`
 - `2025-03-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9645`
+- `2025-03-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
