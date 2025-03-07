@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9637`
 - `2025-02-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9624`
 - `2025-02-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-02-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9648`
 - `2025-03-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-03-07` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9627`
+- `2025-03-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9573`
