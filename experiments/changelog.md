@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
 - `2025-02-16` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9633`
 - `2025-02-16` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-02-16` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9573`
 - `2025-03-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9596`
 - `2025-03-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9637`
+- `2025-03-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9595`
