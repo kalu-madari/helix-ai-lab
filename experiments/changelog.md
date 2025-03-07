@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-16` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9638`
 - `2025-02-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9600`
 - `2025-02-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9626`
 - `2025-02-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9595`
 - `2025-03-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9574`
 - `2025-03-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9636`
+- `2025-03-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
