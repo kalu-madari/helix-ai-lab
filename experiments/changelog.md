@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-02-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9637`
 - `2025-02-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9624`
 - `2025-02-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9604`
 - `2025-03-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9648`
 - `2025-03-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2025-03-07` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9627`
