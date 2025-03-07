@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-15` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9621`
 - `2025-02-15` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9603`
 - `2025-02-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-02-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9642`
 - `2025-03-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9604`
+- `2025-03-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9648`
