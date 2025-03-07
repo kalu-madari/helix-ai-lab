@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9626`
 - `2025-02-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-02-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
 - `2025-02-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9548`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9636`
 - `2025-03-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-03-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2025-03-07` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
