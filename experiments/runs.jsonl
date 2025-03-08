@@ -1,4 +1,3 @@
-{"run_id": "ima-05446", "date": "2025-02-04", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 1337, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "bio-05448", "date": "2025-02-04", "module": "bio_rag", "metric": "recall@10", "value": 0.9494, "seed": 77, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "cli-05452", "date": "2025-02-04", "module": "clinical", "metric": "c_index", "value": 0.9618, "seed": 42, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "gen-05466", "date": "2025-02-04", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2024, "notes": "profile Smith-Waterman banding for indel flank checks"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-06430", "date": "2025-03-07", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 13, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "gen-06431", "date": "2025-03-07", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 77, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "bio-06432", "date": "2025-03-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9592, "seed": 7, "notes": "adjust abstract chunk overlap for method-section context"}
+{"run_id": "ima-06439", "date": "2025-03-08", "module": "imaging", "metric": "dice_score", "value": 0.9630, "seed": 13, "notes": "tighten circularity threshold for mitotic cell rejection"}
