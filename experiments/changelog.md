@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-17` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9624`
 - `2025-02-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9624`
 - `2025-02-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9560`
 - `2025-02-17` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9394`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9641`
 - `2025-03-08` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9633`
 - `2025-03-08` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2025-03-09` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
