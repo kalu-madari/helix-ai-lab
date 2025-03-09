@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-13 | genomics | variant_f1 | 0.9483 | adjust read depth gate for amplicon hotspot panels (gen-04755) |
 | 2025-01-14 | clinical | c_index | 0.9634 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04779) |
 | 2025-01-15 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-04818) |
 | 2025-01-16 | bio_rag | recall@10 | 0.9588 | tune BM25 k1/b saturation params for PubMed abstracts (bio-04829) |
@@ -122,3 +121,4 @@
 | 2025-03-06 | bio_rag | recall@10 | 0.9608 | refine top-k cutoff for citation grounding verifier (bio-06398) |
 | 2025-03-07 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-06427) |
 | 2025-03-09 | bio_rag | recall@10 | 0.9630 | refine top-k cutoff for citation grounding verifier (bio-06461) |
+| 2025-03-09 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-06472) |
