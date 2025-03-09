@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-13 | bio_rag | recall@10 | 0.9628 | refine top-k cutoff for citation grounding verifier (bio-04752) |
 | 2025-01-13 | genomics | variant_f1 | 0.9483 | adjust read depth gate for amplicon hotspot panels (gen-04755) |
 | 2025-01-14 | clinical | c_index | 0.9634 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04779) |
 | 2025-01-15 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-04818) |
@@ -122,3 +121,4 @@
 | 2025-03-06 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-06393) |
 | 2025-03-06 | bio_rag | recall@10 | 0.9608 | refine top-k cutoff for citation grounding verifier (bio-06398) |
 | 2025-03-07 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-06427) |
+| 2025-03-09 | bio_rag | recall@10 | 0.9630 | refine top-k cutoff for citation grounding verifier (bio-06461) |
