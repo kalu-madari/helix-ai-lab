@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9627`
 - `2025-02-18` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9498`
 - `2025-02-19` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9635`
 - `2025-02-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9624`
 - `2025-03-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9581`
 - `2025-03-10` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9603`
+- `2025-03-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9642`
