@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-18` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9638`
 - `2025-02-18` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9600`
 - `2025-02-18` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9472`
 - `2025-02-18` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-10` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9638`
 - `2025-03-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9634`
+- `2025-03-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
