@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9574`
 - `2025-02-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9625`
 - `2025-02-17` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-02-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9592`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-09` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9606`
 - `2025-03-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
+- `2025-03-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9644`
