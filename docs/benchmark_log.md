@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-16 | bio_rag | recall@10 | 0.9588 | tune BM25 k1/b saturation params for PubMed abstracts (bio-04829) |
 | 2025-01-16 | genomics | variant_f1 | 0.9510 | tune k-mer window size for promoter methylation scan (gen-04832) |
 | 2025-01-18 | scrna | silhouette_score | 0.9614 | update HVG selection budget for atlas integration (scr-04913) |
 | 2025-01-18 | scrna | silhouette_score | 0.9629 | update HVG selection budget for atlas integration (scr-04919) |
@@ -122,3 +121,4 @@
 | 2025-03-09 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-06472) |
 | 2025-03-10 | genomics | variant_f1 | 0.9599 | tune k-mer window size for promoter methylation scan (gen-06491) |
 | 2025-03-10 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-06503) |
+| 2025-03-10 | bio_rag | recall@10 | 0.9593 | benchmark token chunking latency on baseline corpus (bio-06525) |
