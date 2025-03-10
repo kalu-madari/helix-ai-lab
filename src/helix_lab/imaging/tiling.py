@@ -5,7 +5,7 @@ from __future__ import annotations
 from typing import List, Tuple
 
 DEFAULT_TILE_SIZE = 256
-DEFAULT_OVERLAP = 24
+DEFAULT_OVERLAP = 48
 
 
 def generate_tile_coords(
