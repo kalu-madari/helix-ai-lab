@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-18 | scrna | silhouette_score | 0.9614 | update HVG selection budget for atlas integration (scr-04913) |
 | 2025-01-18 | scrna | silhouette_score | 0.9629 | update HVG selection budget for atlas integration (scr-04919) |
 | 2025-01-18 | scrna | silhouette_score | 0.9620 | adjust min_genes filter to drop empty droplets (scr-04927) |
 | 2025-01-20 | clinical | c_index | 0.9602 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04944) |
@@ -122,3 +121,4 @@
 | 2025-03-10 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-06503) |
 | 2025-03-10 | bio_rag | recall@10 | 0.9593 | benchmark token chunking latency on baseline corpus (bio-06525) |
 | 2025-03-11 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-06538) |
+| 2025-03-11 | scrna | silhouette_score | 0.9537 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-06544) |
