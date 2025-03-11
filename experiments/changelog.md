@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9612`
 - `2025-02-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9623`
 - `2025-02-19` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9626`
 - `2025-02-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-03-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-03-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9612`
+- `2025-03-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9538`
