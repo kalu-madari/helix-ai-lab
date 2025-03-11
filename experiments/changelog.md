@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-19` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9463`
 - `2025-02-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9646`
 - `2025-02-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-02-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9556`
 - `2025-03-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9620`
 - `2025-03-11` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
+- `2025-03-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
