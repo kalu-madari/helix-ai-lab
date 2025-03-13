@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-20` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9639`
 - `2025-02-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9494`
 - `2025-02-20` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9628`
 - `2025-02-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-13` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9606`
 - `2025-03-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-03-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9572`
+- `2025-03-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
