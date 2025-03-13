@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-20 | clinical | c_index | 0.9602 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04944) |
 | 2025-01-20 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-04945) |
 | 2025-01-20 | scrna | silhouette_score | 0.9553 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-04947) |
 | 2025-01-20 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-04954) |
@@ -122,3 +121,4 @@
 | 2025-03-11 | scrna | silhouette_score | 0.9537 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-06544) |
 | 2025-03-11 | bio_rag | recall@10 | 0.9535 | expand MeSH synonym matching for oncology drug aliases (bio-06556) |
 | 2025-03-13 | protein | contact_precision@L | 0.9648 | tune MSA depth ceiling for orphan target families (pro-06565) |
+| 2025-03-13 | scrna | silhouette_score | 0.9537 | guard z-score scaling against zero-variance genes (scr-06566) |
