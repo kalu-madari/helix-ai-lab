@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-20 | scrna | silhouette_score | 0.9553 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-04947) |
 | 2025-01-20 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-04954) |
 | 2025-01-20 | scrna | silhouette_score | 0.9574 | tighten mitochondrial fraction cutoff for PBMC batches (scr-04961) |
 | 2025-01-21 | genomics | variant_f1 | 0.9624 | update base quality floor for nanopore polish pass (gen-04978) |
@@ -122,3 +121,4 @@
 | 2025-03-13 | protein | contact_precision@L | 0.9648 | tune MSA depth ceiling for orphan target families (pro-06565) |
 | 2025-03-13 | scrna | silhouette_score | 0.9537 | guard z-score scaling against zero-variance genes (scr-06566) |
 | 2025-03-13 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-06567) |
+| 2025-03-13 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-06568) |
