@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9533`
 - `2025-02-21` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9636`
 - `2025-02-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9604`
 - `2025-02-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9580`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9500`
 - `2025-03-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9619`
 - `2025-03-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9613`
+- `2025-03-13` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
