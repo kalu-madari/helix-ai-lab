@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-20` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-02-20` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9463`
 - `2025-02-20` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9639`
 - `2025-02-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9494`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9514`
 - `2025-03-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-03-13` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9606`
+- `2025-03-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
