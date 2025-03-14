@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-22` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-02-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9627`
 - `2025-02-22` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9648`
 - `2025-02-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-14` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-03-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9647`
 - `2025-03-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2025-03-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9560`
