@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-22` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-02-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9485`
 - `2025-02-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9647`
 - `2025-02-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9501`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9590`
 - `2025-03-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-03-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9640`
+- `2025-03-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9643`
