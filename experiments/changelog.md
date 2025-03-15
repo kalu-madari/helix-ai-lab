@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-02-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-02-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-02-23` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
 - `2025-03-15` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-03-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9527`
+- `2025-03-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9608`
