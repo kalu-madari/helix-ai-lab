@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9647`
 - `2025-02-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9501`
 - `2025-02-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-02-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9640`
 - `2025-03-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9643`
 - `2025-03-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
+- `2025-03-15` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
