@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9625`
 - `2025-02-23` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-02-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9637`
 - `2025-02-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-03-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9634`
 - `2025-03-16` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
+- `2025-03-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9452`
