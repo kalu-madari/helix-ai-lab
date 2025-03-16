@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-24` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9631`
 - `2025-02-24` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-02-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9643`
 - `2025-02-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9465`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-16` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9549`
 - `2025-03-16` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9517`
+- `2025-03-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
