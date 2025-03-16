@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-22 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-05030) |
 | 2025-01-24 | genomics | variant_f1 | 0.9569 | refine CpG observed/expected ratio cutoff (gen-05072) |
 | 2025-01-24 | clinical | c_index | 0.9618 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05075) |
 | 2025-01-25 | protein | contact_precision@L | 0.9492 | tune MSA depth ceiling for orphan target families (pro-05095) |
@@ -122,3 +121,4 @@
 | 2025-03-15 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-06646) |
 | 2025-03-15 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-06649) |
 | 2025-03-16 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-06671) |
+| 2025-03-16 | bio_rag | recall@10 | 0.9522 | update hybrid rerank alpha blending MeSH + lexical score (bio-06679) |
