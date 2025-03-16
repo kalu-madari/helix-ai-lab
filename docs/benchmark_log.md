@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-24 | clinical | c_index | 0.9618 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05075) |
 | 2025-01-25 | protein | contact_precision@L | 0.9492 | tune MSA depth ceiling for orphan target families (pro-05095) |
 | 2025-01-25 | bio_rag | recall@10 | 0.9624 | tune BM25 k1/b saturation params for PubMed abstracts (bio-05101) |
 | 2025-01-25 | protein | contact_precision@L | 0.9469 | tune MSA depth ceiling for orphan target families (pro-05104) |
@@ -122,3 +121,4 @@
 | 2025-03-16 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-06671) |
 | 2025-03-16 | bio_rag | recall@10 | 0.9522 | update hybrid rerank alpha blending MeSH + lexical score (bio-06679) |
 | 2025-03-16 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-06681) |
+| 2025-03-16 | protein | contact_precision@L | 0.9618 | adjust CA distance cutoff for long-range contact recall (pro-06686) |
