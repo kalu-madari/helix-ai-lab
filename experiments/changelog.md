@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-23` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9634`
 - `2025-02-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-02-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9636`
 - `2025-02-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9608`
 - `2025-03-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9377`
 - `2025-03-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2025-03-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
