@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9637`
 - `2025-02-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9639`
 - `2025-02-24` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9640`
 - `2025-02-24` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9631`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-16` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-03-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9452`
 - `2025-03-16` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9502`
+- `2025-03-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
