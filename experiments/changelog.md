@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-02-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-02-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9647`
 - `2025-02-25` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9622`
 - `2025-03-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9441`
 - `2025-03-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9648`
+- `2025-03-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
