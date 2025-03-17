@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9575`
 - `2025-02-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9637`
 - `2025-02-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9644`
 - `2025-02-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9620`
 - `2025-03-17` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-03-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-03-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9622`
