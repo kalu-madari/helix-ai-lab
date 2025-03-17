@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9647`
 - `2025-02-25` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9609`
 - `2025-02-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
 - `2025-02-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9648`
 - `2025-03-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-03-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-03-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
