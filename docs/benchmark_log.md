@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-25 | imaging | dice_score | 0.9620 | adjust tile overlap to eliminate boundary segmentation seams (ima-05107) |
 | 2025-01-26 | imaging | dice_score | 0.9594 | adjust tile overlap to eliminate boundary segmentation seams (ima-05118) |
 | 2025-01-26 | scrna | silhouette_score | 0.9605 | adjust min_genes filter to drop empty droplets (scr-05125) |
 | 2025-01-26 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-05127) |
@@ -122,3 +121,4 @@
 | 2025-03-17 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-06699) |
 | 2025-03-18 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-06743) |
 | 2025-03-18 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-06772) |
+| 2025-03-18 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-06773) |
