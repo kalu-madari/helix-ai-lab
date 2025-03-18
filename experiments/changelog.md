@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-02-26` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9619`
 - `2025-02-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-02-27` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
 - `2025-02-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-18` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-03-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9521`
 - `2025-03-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
+- `2025-03-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9615`
