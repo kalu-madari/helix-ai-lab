@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-25 | bio_rag | recall@10 | 0.9624 | tune BM25 k1/b saturation params for PubMed abstracts (bio-05101) |
 | 2025-01-25 | protein | contact_precision@L | 0.9469 | tune MSA depth ceiling for orphan target families (pro-05104) |
 | 2025-01-25 | imaging | dice_score | 0.9620 | adjust tile overlap to eliminate boundary segmentation seams (ima-05107) |
 | 2025-01-26 | imaging | dice_score | 0.9594 | adjust tile overlap to eliminate boundary segmentation seams (ima-05118) |
@@ -122,3 +121,4 @@
 | 2025-03-16 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-06681) |
 | 2025-03-16 | protein | contact_precision@L | 0.9618 | adjust CA distance cutoff for long-range contact recall (pro-06686) |
 | 2025-03-17 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-06699) |
+| 2025-03-18 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-06743) |
