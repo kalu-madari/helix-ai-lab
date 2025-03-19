@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9628`
 - `2025-03-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9604`
 - `2025-03-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9609`
 - `2025-03-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9603`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9526`
 - `2025-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9610`
 - `2025-03-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9542`
+- `2025-03-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9590`
