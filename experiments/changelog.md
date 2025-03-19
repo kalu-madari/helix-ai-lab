@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9628`
 - `2025-03-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9564`
 - `2025-03-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9595`
 - `2025-03-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9560`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9536`
 - `2025-03-19` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9565`
 - `2025-03-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9527`
+- `2025-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9604`
