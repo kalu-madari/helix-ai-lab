@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9619`
 - `2025-03-01` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9594`
 - `2025-03-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9587`
 - `2025-03-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9623`
 - `2025-03-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9439`
 - `2025-03-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9515`
+- `2025-03-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9520`
