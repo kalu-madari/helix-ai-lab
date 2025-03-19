@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-26 | scrna | silhouette_score | 0.9605 | adjust min_genes filter to drop empty droplets (scr-05125) |
 | 2025-01-26 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-05127) |
 | 2025-01-26 | protein | contact_precision@L | 0.9481 | update recycle count preset for multimer evaluation (pro-05132) |
 | 2025-01-26 | genomics | variant_f1 | 0.9634 | profile Smith-Waterman banding for indel flank checks (gen-05142) |
@@ -122,3 +121,4 @@
 | 2025-03-18 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-06772) |
 | 2025-03-18 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-06773) |
 | 2025-03-18 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-06776) |
+| 2025-03-19 | imaging | dice_score | 0.9611 | tune min cell area filter for confluent brightfield frames (ima-06792) |
