@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9560`
 - `2025-03-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9573`
 - `2025-03-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9643`
 - `2025-03-02` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9604`
 - `2025-03-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9590`
 - `2025-03-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2025-03-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9556`
