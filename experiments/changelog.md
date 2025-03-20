@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9603`
 - `2025-03-02` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9614`
 - `2025-03-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9586`
 - `2025-03-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9590`
 - `2025-03-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9536`
 - `2025-03-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
+- `2025-03-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9551`
