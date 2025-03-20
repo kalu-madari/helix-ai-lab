@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9604`
 - `2025-03-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9609`
 - `2025-03-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9603`
 - `2025-03-02` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9610`
 - `2025-03-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9542`
 - `2025-03-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9590`
+- `2025-03-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9536`
