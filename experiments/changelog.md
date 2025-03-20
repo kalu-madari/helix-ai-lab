@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9586`
 - `2025-03-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-03-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-03-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9551`
 - `2025-03-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9540`
+- `2025-03-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9636`
