@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-03-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9629`
 - `2025-03-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9551`
 - `2025-03-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9540`
 - `2025-03-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9636`
+- `2025-03-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9593`
