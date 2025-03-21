@@ -1,4 +1,3 @@
-{"run_id": "gen-05852", "date": "2025-02-15", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 7, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "cli-05853", "date": "2025-02-15", "module": "clinical", "metric": "c_index", "value": 0.9647, "seed": 2024, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "dru-05855", "date": "2025-02-15", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9601, "seed": 2024, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
 {"run_id": "gen-05857", "date": "2025-02-15", "module": "genomics", "metric": "variant_f1", "value": 0.9625, "seed": 42, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-06866", "date": "2025-03-21", "module": "protein", "metric": "contact_precision@L", "value": 0.9611, "seed": 77, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-06872", "date": "2025-03-21", "module": "imaging", "metric": "dice_score", "value": 0.9613, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "cli-06873", "date": "2025-03-21", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 77, "notes": "handle tied censoring timestamps in C-index numerator"}
+{"run_id": "pro-06875", "date": "2025-03-21", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 21, "notes": "tune MSA depth ceiling for orphan target families"}
