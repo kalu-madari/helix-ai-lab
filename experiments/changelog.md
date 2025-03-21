@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9597`
 - `2025-03-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9645`
 - `2025-03-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9618`
 - `2025-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9641`
 - `2025-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-03-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
