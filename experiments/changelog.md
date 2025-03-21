@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-04` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9606`
 - `2025-03-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9632`
 - `2025-03-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-03-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-21` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
+- `2025-03-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9630`
