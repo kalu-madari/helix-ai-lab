@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-27 | bio_rag | recall@10 | 0.9629 | expand MeSH synonym matching for oncology drug aliases (bio-05162) |
 | 2025-01-28 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-05197) |
 | 2025-01-29 | imaging | dice_score | 0.9627 | adjust tile overlap to eliminate boundary segmentation seams (ima-05229) |
 | 2025-01-29 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-05232) |
@@ -122,3 +121,4 @@
 | 2025-03-20 | scrna | silhouette_score | 0.9599 | adjust min_genes filter to drop empty droplets (scr-06850) |
 | 2025-03-20 | scrna | silhouette_score | 0.9582 | update HVG selection budget for atlas integration (scr-06853) |
 | 2025-03-21 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-06868) |
+| 2025-03-22 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-06937) |
