@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9596`
 - `2025-03-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9637`
 - `2025-03-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9595`
 - `2025-03-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-03-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9545`
 - `2025-03-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9597`
+- `2025-03-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
