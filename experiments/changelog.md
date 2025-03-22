@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-03-07` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9627`
 - `2025-03-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9573`
 - `2025-03-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9645`
 - `2025-03-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9619`
 - `2025-03-22` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9483`
+- `2025-03-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
