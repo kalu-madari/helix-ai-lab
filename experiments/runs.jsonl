@@ -1,4 +1,3 @@
-{"run_id": "pro-05897", "date": "2025-02-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9550, "seed": 77, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-05907", "date": "2025-02-17", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2025, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "pro-05909", "date": "2025-02-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9542, "seed": 42, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-05910", "date": "2025-02-17", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-06903", "date": "2025-03-22", "module": "imaging", "metric": "dice_score", "value": 0.9634, "seed": 2025, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "gen-06910", "date": "2025-03-22", "module": "genomics", "metric": "variant_f1", "value": 0.9634, "seed": 13, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "bio-06915", "date": "2025-03-22", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 7, "notes": "benchmark token chunking latency on baseline corpus"}
+{"run_id": "pro-06918", "date": "2025-03-22", "module": "protein", "metric": "contact_precision@L", "value": 0.9619, "seed": 7, "notes": "adjust CA distance cutoff for long-range contact recall"}
