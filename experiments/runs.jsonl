@@ -1,4 +1,3 @@
-{"run_id": "cli-05929", "date": "2025-02-17", "module": "clinical", "metric": "c_index", "value": 0.9549, "seed": 21, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "pro-05933", "date": "2025-02-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9505, "seed": 101, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "bio-05936", "date": "2025-02-17", "module": "bio_rag", "metric": "recall@10", "value": 0.9376, "seed": 13, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "gen-05937", "date": "2025-02-17", "module": "genomics", "metric": "variant_f1", "value": 0.9568, "seed": 1337, "notes": "refine CpG observed/expected ratio cutoff"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-06923", "date": "2025-03-22", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 101, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "bio-06924", "date": "2025-03-22", "module": "bio_rag", "metric": "recall@10", "value": 0.9617, "seed": 7, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "scr-06925", "date": "2025-03-22", "module": "scrna", "metric": "silhouette_score", "value": 0.9485, "seed": 2024, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
+{"run_id": "bio-06928", "date": "2025-03-22", "module": "bio_rag", "metric": "recall@10", "value": 0.9566, "seed": 2026, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
