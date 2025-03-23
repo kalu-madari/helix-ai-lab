@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-29 | bio_rag | recall@10 | 0.9624 | benchmark token chunking latency on baseline corpus (bio-05238) |
 | 2025-01-29 | imaging | dice_score | 0.9624 | update intensity clipping quantiles for stain normalization (ima-05239) |
 | 2025-01-31 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-05293) |
 | 2025-01-31 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-05299) |
@@ -122,3 +121,4 @@
 | 2025-03-22 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-06940) |
 | 2025-03-23 | genomics | variant_f1 | 0.9621 | profile Smith-Waterman banding for indel flank checks (gen-06943) |
 | 2025-03-23 | scrna | silhouette_score | 0.9537 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-06959) |
+| 2025-03-23 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-06960) |
