@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9574`
 - `2025-03-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9636`
 - `2025-03-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-03-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-03-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-23` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9644`
+- `2025-03-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9599`
