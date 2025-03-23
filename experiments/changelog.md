@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9615`
 - `2025-03-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9636`
 - `2025-03-08` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-03-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-03-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-03-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2025-03-23` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
