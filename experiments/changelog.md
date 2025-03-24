@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-08` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-03-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9641`
 - `2025-03-08` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9633`
 - `2025-03-08` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
 - `2025-03-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-03-24` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2025-03-24` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9627`
