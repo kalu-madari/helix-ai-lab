@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-31 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-05293) |
 | 2025-01-31 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-05299) |
 | 2025-01-31 | bio_rag | recall@10 | 0.9646 | adjust abstract chunk overlap for method-section context (bio-05304) |
 | 2025-01-31 | scrna | silhouette_score | 0.9600 | refine ambient RNA threshold on tumor microenvironment split (scr-05327) |
@@ -122,3 +121,4 @@
 | 2025-03-23 | scrna | silhouette_score | 0.9537 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-06959) |
 | 2025-03-23 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-06960) |
 | 2025-03-24 | scrna | silhouette_score | 0.9529 | adjust min_genes filter to drop empty droplets (scr-06972) |
+| 2025-03-24 | scrna | silhouette_score | 0.9513 | refine ambient RNA threshold on tumor microenvironment split (scr-06978) |
