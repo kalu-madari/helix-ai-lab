@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
 - `2025-03-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9644`
 - `2025-03-10` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-03-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-24` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9582`
 - `2025-03-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9542`
 - `2025-03-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9616`
+- `2025-03-24` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
