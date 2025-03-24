@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-03-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-09` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9606`
 - `2025-03-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9641`
 - `2025-03-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9630`
+- `2025-03-24` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9582`
