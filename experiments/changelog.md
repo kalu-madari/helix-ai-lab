@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9624`
 - `2025-03-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9581`
 - `2025-03-10` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9603`
 - `2025-03-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9571`
 - `2025-03-25` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9573`
 - `2025-03-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9583`
+- `2025-03-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
