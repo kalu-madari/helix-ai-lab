@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-01-31 | protein | contact_precision@L | 0.9556 | calibrate pLDDT confidence threshold for disordered loops (pro-05330) |
 | 2025-02-02 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05366) |
 | 2025-02-02 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-05368) |
 | 2025-02-02 | clinical | c_index | 0.9623 | adjust Brier calibration horizon to 36-month survival (cli-05387) |
@@ -122,3 +121,4 @@
 | 2025-03-24 | scrna | silhouette_score | 0.9478 | guard z-score scaling against zero-variance genes (scr-06980) |
 | 2025-03-24 | bio_rag | recall@10 | 0.9562 | tune BM25 k1/b saturation params for PubMed abstracts (bio-07002) |
 | 2025-03-24 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-07008) |
+| 2025-03-25 | drug | pearson_r_pKd | 0.9618 | calibrate learning rate on PDBbind refined set (dru-07030) |
