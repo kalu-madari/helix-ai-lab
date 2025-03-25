@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-10` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9638`
 - `2025-03-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9634`
 - `2025-03-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-25` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9562`
 - `2025-03-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9628`
+- `2025-03-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
