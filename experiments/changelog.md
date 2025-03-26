@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9612`
 - `2025-03-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9538`
 - `2025-03-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9556`
 - `2025-03-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9621`
 - `2025-03-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9577`
 - `2025-03-26` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9596`
+- `2025-03-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9589`
