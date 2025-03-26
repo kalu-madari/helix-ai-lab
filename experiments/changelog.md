@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-11` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-03-11` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9631`
 - `2025-03-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9569`
 - `2025-03-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9624`
 - `2025-03-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9615`
+- `2025-03-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
