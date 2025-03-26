@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-02 | clinical | c_index | 0.9623 | adjust Brier calibration horizon to 36-month survival (cli-05387) |
 | 2025-02-02 | bio_rag | recall@10 | 0.9594 | refine top-k cutoff for citation grounding verifier (bio-05389) |
 | 2025-02-02 | imaging | dice_score | 0.9620 | adjust tile overlap to eliminate boundary segmentation seams (ima-05394) |
 | 2025-02-03 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-05405) |
@@ -122,3 +121,4 @@
 | 2025-03-25 | drug | pearson_r_pKd | 0.9618 | calibrate learning rate on PDBbind refined set (dru-07030) |
 | 2025-03-25 | drug | pearson_r_pKd | 0.9579 | adjust Huber delta for noisy BindingDB IC50 labels (dru-07031) |
 | 2025-03-25 | imaging | dice_score | 0.9575 | tighten circularity threshold for mitotic cell rejection (ima-07032) |
+| 2025-03-26 | drug | pearson_r_pKd | 0.9601 | tune Morgan fingerprint radius for kinase scaffold split (dru-07041) |
