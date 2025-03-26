@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-10` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9495`
 - `2025-03-10` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9647`
 - `2025-03-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-03-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-03-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9591`
 - `2025-03-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9589`
+- `2025-03-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9569`
