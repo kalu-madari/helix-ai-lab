@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-03 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-05405) |
 | 2025-02-03 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-05414) |
 | 2025-02-03 | drug | pearson_r_pKd | 0.9614 | adjust Huber delta for noisy BindingDB IC50 labels (dru-05432) |
 | 2025-02-03 | imaging | dice_score | 0.9594 | tighten circularity threshold for mitotic cell rejection (ima-05434) |
@@ -122,3 +121,4 @@
 | 2025-03-26 | drug | pearson_r_pKd | 0.9601 | tune Morgan fingerprint radius for kinase scaffold split (dru-07041) |
 | 2025-03-26 | scrna | silhouette_score | 0.9617 | update HVG selection budget for atlas integration (scr-07042) |
 | 2025-03-26 | scrna | silhouette_score | 0.9572 | guard z-score scaling against zero-variance genes (scr-07055) |
+| 2025-03-26 | protein | contact_precision@L | 0.9611 | tune MSA depth ceiling for orphan target families (pro-07060) |
