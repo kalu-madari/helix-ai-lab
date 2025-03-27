@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9572`
 - `2025-03-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9616`
 - `2025-03-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-03-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9621`
