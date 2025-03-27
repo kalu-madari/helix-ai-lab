@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-03-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9572`
 - `2025-03-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9609`
 - `2025-03-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9616`
+- `2025-03-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
