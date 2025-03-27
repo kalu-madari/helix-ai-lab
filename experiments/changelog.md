@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-13` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-03-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9514`
 - `2025-03-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-03-13` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9623`
 - `2025-03-27` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9616`
 - `2025-03-27` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9621`
+- `2025-03-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9627`
