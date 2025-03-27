@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-06 | drug | pearson_r_pKd | 0.9596 | sweep batch size for DTI cross-attention baseline (dru-05536) |
 | 2025-02-06 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-05550) |
 | 2025-02-06 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-05552) |
 | 2025-02-07 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-05577) |
@@ -122,3 +121,4 @@
 | 2025-03-27 | scrna | silhouette_score | 0.9574 | tighten mitochondrial fraction cutoff for PBMC batches (scr-07079) |
 | 2025-03-27 | protein | contact_precision@L | 0.9633 | update recycle count preset for multimer evaluation (pro-07081) |
 | 2025-03-27 | drug | pearson_r_pKd | 0.9628 | optimize bitmask Tanimoto screen for virtual library pass (dru-07084) |
+| 2025-03-27 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07113) |
