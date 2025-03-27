@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-03 | drug | pearson_r_pKd | 0.9614 | adjust Huber delta for noisy BindingDB IC50 labels (dru-05432) |
 | 2025-02-03 | imaging | dice_score | 0.9594 | tighten circularity threshold for mitotic cell rejection (ima-05434) |
 | 2025-02-04 | bio_rag | recall@10 | 0.9508 | expand MeSH synonym matching for oncology drug aliases (bio-05455) |
 | 2025-02-05 | genomics | variant_f1 | 0.9611 | tighten strand bias ceiling for low-VAF somatic calls (gen-05516) |
@@ -122,3 +121,4 @@
 | 2025-03-26 | scrna | silhouette_score | 0.9572 | guard z-score scaling against zero-variance genes (scr-07055) |
 | 2025-03-26 | protein | contact_precision@L | 0.9611 | tune MSA depth ceiling for orphan target families (pro-07060) |
 | 2025-03-26 | clinical | c_index | 0.9626 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07069) |
+| 2025-03-27 | drug | pearson_r_pKd | 0.9642 | adjust Huber delta for noisy BindingDB IC50 labels (dru-07077) |
