@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9620`
 - `2025-03-11` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-03-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-03-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9589`
 - `2025-03-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9554`
 - `2025-03-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9597`
+- `2025-03-27` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9527`
