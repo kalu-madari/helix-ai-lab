@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9647`
 - `2025-03-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-03-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9560`
 - `2025-03-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9562`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-28` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-03-28` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9598`
 - `2025-03-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9574`
+- `2025-03-28` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
