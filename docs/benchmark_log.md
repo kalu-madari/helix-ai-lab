@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-07 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-05577) |
 | 2025-02-10 | scrna | silhouette_score | 0.9635 | tighten mitochondrial fraction cutoff for PBMC batches (scr-05639) |
 | 2025-02-11 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-05678) |
 | 2025-02-12 | clinical | c_index | 0.9477 | adjust Brier calibration horizon to 36-month survival (cli-05705) |
@@ -122,3 +121,4 @@
 | 2025-03-27 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07113) |
 | 2025-03-28 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-07139) |
 | 2025-03-28 | clinical | c_index | 0.9602 | re-evaluate proportional hazards residuals after scaling (cli-07142) |
+| 2025-03-28 | protein | contact_precision@L | 0.9628 | update recycle count preset for multimer evaluation (pro-07152) |
