@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9640`
 - `2025-03-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9643`
 - `2025-03-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
 - `2025-03-15` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-03-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9649`
 - `2025-03-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9612`
+- `2025-03-29` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9636`
