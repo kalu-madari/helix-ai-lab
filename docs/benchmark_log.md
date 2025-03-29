@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-12 | protein | contact_precision@L | 0.9637 | calibrate pLDDT confidence threshold for disordered loops (pro-05716) |
 | 2025-02-12 | protein | contact_precision@L | 0.9604 | refine dropout schedule on CAMEO validation split (pro-05723) |
 | 2025-02-13 | scrna | silhouette_score | 0.9545 | guard z-score scaling against zero-variance genes (scr-05739) |
 | 2025-02-13 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-05756) |
@@ -122,3 +121,4 @@
 | 2025-03-29 | bio_rag | recall@10 | 0.9613 | update hybrid rerank alpha blending MeSH + lexical score (bio-07165) |
 | 2025-03-29 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-07167) |
 | 2025-03-29 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07174) |
+| 2025-03-29 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-07182) |
