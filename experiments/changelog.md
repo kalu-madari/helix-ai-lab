@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
 - `2025-03-15` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-03-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9527`
 - `2025-03-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9612`
 - `2025-03-29` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9636`
 - `2025-03-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2025-03-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
