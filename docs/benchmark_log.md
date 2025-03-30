@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-13 | scrna | silhouette_score | 0.9545 | guard z-score scaling against zero-variance genes (scr-05739) |
 | 2025-02-13 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-05756) |
 | 2025-02-13 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-05767) |
 | 2025-02-14 | genomics | variant_f1 | 0.9589 | refine CpG observed/expected ratio cutoff (gen-05776) |
@@ -122,3 +121,4 @@
 | 2025-03-29 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07174) |
 | 2025-03-29 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-07182) |
 | 2025-03-30 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-07190) |
+| 2025-03-30 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-07217) |
