@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-03-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9634`
 - `2025-03-16` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9644`
 - `2025-03-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9643`
 - `2025-03-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9648`
+- `2025-03-30` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9590`
