@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9377`
 - `2025-03-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-03-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-03-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9624`
 - `2025-03-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9644`
+- `2025-03-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9643`
