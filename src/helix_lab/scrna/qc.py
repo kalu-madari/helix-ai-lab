@@ -5,7 +5,7 @@ from __future__ import annotations
 from typing import Dict, List, Sequence
 
 MIN_GENES_PER_CELL = 200
-MAX_MITO_PCT = 16.0
+MAX_MITO_PCT = 15.0
 
 
 def cell_qc_metrics(
