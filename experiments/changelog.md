@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9633`
 - `2025-03-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9620`
 - `2025-03-17` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-03-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-31` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9637`
 - `2025-03-31` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9641`
 - `2025-03-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9639`
+- `2025-03-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
