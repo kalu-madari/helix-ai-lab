@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-13 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-05767) |
 | 2025-02-14 | genomics | variant_f1 | 0.9589 | refine CpG observed/expected ratio cutoff (gen-05776) |
 | 2025-02-14 | scrna | silhouette_score | 0.9614 | refine ambient RNA threshold on tumor microenvironment split (scr-05798) |
 | 2025-02-14 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-05803) |
@@ -122,3 +121,4 @@
 | 2025-03-30 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-07190) |
 | 2025-03-30 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-07217) |
 | 2025-03-30 | scrna | silhouette_score | 0.9640 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-07224) |
+| 2025-03-31 | clinical | c_index | 0.9649 | adjust Brier calibration horizon to 36-month survival (cli-07228) |
