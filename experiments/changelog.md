@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-17` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-03-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9622`
 - `2025-03-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9441`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-03-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9639`
 - `2025-03-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-04-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2025-04-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9573`
