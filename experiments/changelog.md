@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9622`
 - `2025-03-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9441`
 - `2025-03-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9648`
 - `2025-03-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-04-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9573`
 - `2025-04-01` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9565`
+- `2025-04-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9638`
