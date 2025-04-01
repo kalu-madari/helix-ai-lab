@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-03-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-03-17` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9638`
 - `2025-04-01` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-04-01` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2025-04-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
