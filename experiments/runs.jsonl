@@ -1,4 +1,3 @@
-{"run_id": "ima-06286", "date": "2025-03-02", "module": "imaging", "metric": "dice_score", "value": 0.9631, "seed": 13, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "scr-06288", "date": "2025-03-02", "module": "scrna", "metric": "silhouette_score", "value": 0.9605, "seed": 42, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "ima-06289", "date": "2025-03-02", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 77, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "gen-06290", "date": "2025-03-02", "module": "genomics", "metric": "variant_f1", "value": 0.9605, "seed": 42, "notes": "tune k-mer window size for promoter methylation scan"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-07284", "date": "2025-04-01", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2026, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "cli-07285", "date": "2025-04-01", "module": "clinical", "metric": "c_index", "value": 0.9641, "seed": 2024, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "bio-07287", "date": "2025-04-01", "module": "bio_rag", "metric": "recall@10", "value": 0.9485, "seed": 2024, "notes": "benchmark token chunking latency on baseline corpus"}
+{"run_id": "gen-07303", "date": "2025-04-02", "module": "genomics", "metric": "variant_f1", "value": 0.9631, "seed": 2026, "notes": "adjust read depth gate for amplicon hotspot panels"}
