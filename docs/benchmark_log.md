@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-14 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-05803) |
 | 2025-02-14 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-05813) |
 | 2025-02-15 | protein | contact_precision@L | 0.9617 | calibrate pLDDT confidence threshold for disordered loops (pro-05818) |
 | 2025-02-15 | scrna | silhouette_score | 0.9571 | refine ambient RNA threshold on tumor microenvironment split (scr-05822) |
@@ -122,3 +121,4 @@
 | 2025-03-31 | clinical | c_index | 0.9649 | adjust Brier calibration horizon to 36-month survival (cli-07228) |
 | 2025-03-31 | imaging | dice_score | 0.9643 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07243) |
 | 2025-04-01 | protein | contact_precision@L | 0.9631 | adjust CA distance cutoff for long-range contact recall (pro-07268) |
+| 2025-04-02 | clinical | c_index | 0.9641 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07295) |
