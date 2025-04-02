@@ -1,4 +1,3 @@
-{"run_id": "gen-06290", "date": "2025-03-02", "module": "genomics", "metric": "variant_f1", "value": 0.9605, "seed": 42, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "cli-06296", "date": "2025-03-02", "module": "clinical", "metric": "c_index", "value": 0.9625, "seed": 101, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "bio-06297", "date": "2025-03-02", "module": "bio_rag", "metric": "recall@10", "value": 0.9605, "seed": 1337, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "cli-06308", "date": "2025-03-02", "module": "clinical", "metric": "c_index", "value": 0.9642, "seed": 2024, "notes": "handle tied censoring timestamps in C-index numerator"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-07303", "date": "2025-04-02", "module": "genomics", "metric": "variant_f1", "value": 0.9631, "seed": 2026, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "gen-07310", "date": "2025-04-02", "module": "genomics", "metric": "variant_f1", "value": 0.9648, "seed": 2026, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "gen-07311", "date": "2025-04-02", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2024, "notes": "update base quality floor for nanopore polish pass"}
+{"run_id": "scr-07312", "date": "2025-04-02", "module": "scrna", "metric": "silhouette_score", "value": 0.9624, "seed": 13, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
