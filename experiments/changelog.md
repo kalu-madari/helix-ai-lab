@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-03-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9615`
 - `2025-03-18` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9625`
 - `2025-03-18` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9565`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9603`
 - `2025-04-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9555`
 - `2025-04-02` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9643`
+- `2025-04-02` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
