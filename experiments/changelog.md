@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-18` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-03-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9521`
 - `2025-03-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-03-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9527`
 - `2025-04-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9594`
 - `2025-04-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9603`
+- `2025-04-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9555`
