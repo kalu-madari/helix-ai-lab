@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-18` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9643`
 - `2025-03-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9623`
 - `2025-03-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9439`
 - `2025-03-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9515`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-03` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9629`
 - `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-04-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9590`
+- `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9615`
