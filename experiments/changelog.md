@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-03-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9549`
 - `2025-03-18` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9643`
 - `2025-03-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9622`
 - `2025-04-03` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9537`
 - `2025-04-03` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9629`
+- `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
