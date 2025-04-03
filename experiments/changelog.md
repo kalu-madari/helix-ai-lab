@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9515`
 - `2025-03-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9520`
 - `2025-03-19` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9574`
 - `2025-03-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9536`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9615`
 - `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9628`
 - `2025-04-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9499`
+- `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9593`
