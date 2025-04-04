@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9604`
 - `2025-03-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9590`
 - `2025-03-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-03-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9556`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9641`
 - `2025-04-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9636`
 - `2025-04-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
+- `2025-04-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
