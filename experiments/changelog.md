@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-19` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9565`
 - `2025-03-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9527`
 - `2025-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9604`
 - `2025-03-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9607`
 - `2025-04-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9572`
 - `2025-04-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9641`
+- `2025-04-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9636`
