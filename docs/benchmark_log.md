@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-15 | protein | contact_precision@L | 0.9591 | sweep learning rate decay for evoformer lite block (pro-05828) |
 | 2025-02-15 | clinical | c_index | 0.9622 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05832) |
 | 2025-02-15 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-05834) |
 | 2025-02-15 | drug | pearson_r_pKd | 0.9612 | tune Morgan fingerprint radius for kinase scaffold split (dru-05851) |
@@ -122,3 +121,4 @@
 | 2025-04-02 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-07306) |
 | 2025-04-03 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-07330) |
 | 2025-04-04 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-07369) |
+| 2025-04-04 | clinical | c_index | 0.9586 | update risk tertile stratification on held-out cohort (cli-07375) |
