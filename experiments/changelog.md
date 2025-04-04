@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9551`
 - `2025-03-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9540`
 - `2025-03-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9636`
 - `2025-03-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-04-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9582`
 - `2025-04-04` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9610`
+- `2025-04-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
