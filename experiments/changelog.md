@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9556`
 - `2025-03-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9526`
 - `2025-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9610`
 - `2025-03-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9542`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-04-04` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9635`
 - `2025-04-04` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
+- `2025-04-04` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9473`
