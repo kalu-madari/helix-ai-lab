@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-15 | drug | pearson_r_pKd | 0.9612 | tune Morgan fingerprint radius for kinase scaffold split (dru-05851) |
 | 2025-02-15 | bio_rag | recall@10 | 0.9619 | refine top-k cutoff for citation grounding verifier (bio-05859) |
 | 2025-02-16 | protein | contact_precision@L | 0.9612 | tune MSA depth ceiling for orphan target families (pro-05875) |
 | 2025-02-17 | clinical | c_index | 0.9615 | tune L2 penalty for high-dimensional gene signature Cox model (cli-05904) |
@@ -122,3 +121,4 @@
 | 2025-04-04 | clinical | c_index | 0.9586 | update risk tertile stratification on held-out cohort (cli-07375) |
 | 2025-04-05 | genomics | variant_f1 | 0.9561 | update base quality floor for nanopore polish pass (gen-07383) |
 | 2025-04-05 | clinical | c_index | 0.9573 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07388) |
+| 2025-04-05 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-07392) |
