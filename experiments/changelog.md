@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-03-21` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-03-21` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2025-03-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-05` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9648`
 - `2025-04-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9631`
 - `2025-04-05` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9550`
+- `2025-04-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9611`
