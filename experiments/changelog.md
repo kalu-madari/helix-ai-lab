@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9607`
 - `2025-03-21` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9612`
 - `2025-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-21` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-05` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-04-05` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9559`
 - `2025-04-05` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2025-04-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9530`
