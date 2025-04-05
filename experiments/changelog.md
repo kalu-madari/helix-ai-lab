@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-21` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
 - `2025-03-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-05` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-04-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9530`
 - `2025-04-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9574`
+- `2025-04-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9604`
