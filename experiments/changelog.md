@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-03-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9631`
 - `2025-03-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9645`
 - `2025-03-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-06` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9537`
 - `2025-04-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9640`
 - `2025-04-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9497`
+- `2025-04-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9459`
