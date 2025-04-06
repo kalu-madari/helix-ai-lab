@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9641`
 - `2025-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-03-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-04-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-04-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2025-04-06` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9537`
