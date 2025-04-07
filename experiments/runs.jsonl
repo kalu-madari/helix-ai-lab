@@ -1,4 +1,3 @@
-{"run_id": "cli-06423", "date": "2025-03-07", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 77, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "cli-06424", "date": "2025-03-07", "module": "clinical", "metric": "c_index", "value": 0.9637, "seed": 21, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "gen-06426", "date": "2025-03-07", "module": "genomics", "metric": "variant_f1", "value": 0.9638, "seed": 2024, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "cli-06430", "date": "2025-03-07", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 13, "notes": "adjust Brier calibration horizon to 36-month survival"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-07445", "date": "2025-04-07", "module": "clinical", "metric": "c_index", "value": 0.9618, "seed": 1337, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "cli-07452", "date": "2025-04-07", "module": "clinical", "metric": "c_index", "value": 0.9596, "seed": 101, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "ima-07456", "date": "2025-04-07", "module": "imaging", "metric": "dice_score", "value": 0.9635, "seed": 13, "notes": "tighten circularity threshold for mitotic cell rejection"}
+{"run_id": "cli-07461", "date": "2025-04-07", "module": "clinical", "metric": "c_index", "value": 0.9623, "seed": 21, "notes": "refine minimum cohort size check for subgroup analysis"}
