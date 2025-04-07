@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-17 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-05915) |
 | 2025-02-18 | bio_rag | recall@10 | 0.9443 | update hybrid rerank alpha blending MeSH + lexical score (bio-05940) |
 | 2025-02-18 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-05944) |
 | 2025-02-18 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-05946) |
@@ -122,3 +121,4 @@
 | 2025-04-07 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-07443) |
 | 2025-04-07 | clinical | c_index | 0.9624 | refine minimum cohort size check for subgroup analysis (cli-07454) |
 | 2025-04-07 | imaging | dice_score | 0.9643 | refine Otsu histogram bins for low-contrast nuclei (ima-07465) |
+| 2025-04-07 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-07469) |
