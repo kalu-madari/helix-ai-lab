@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-17 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-05905) |
 | 2025-02-17 | drug | pearson_r_pKd | 0.9572 | sweep batch size for DTI cross-attention baseline (dru-05906) |
 | 2025-02-17 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-05915) |
 | 2025-02-18 | bio_rag | recall@10 | 0.9443 | update hybrid rerank alpha blending MeSH + lexical score (bio-05940) |
@@ -122,3 +121,4 @@
 | 2025-04-05 | bio_rag | recall@10 | 0.9534 | tune BM25 k1/b saturation params for PubMed abstracts (bio-07402) |
 | 2025-04-06 | protein | contact_precision@L | 0.9616 | tune MSA depth ceiling for orphan target families (pro-07427) |
 | 2025-04-07 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-07443) |
+| 2025-04-07 | clinical | c_index | 0.9624 | refine minimum cohort size check for subgroup analysis (cli-07454) |
