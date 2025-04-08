@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-23` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9644`
 - `2025-03-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9599`
 - `2025-03-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-03-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-04-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9599`
 - `2025-04-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-04-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
