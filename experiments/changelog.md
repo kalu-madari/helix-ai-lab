@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9639`
 - `2025-03-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-03-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-03-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-04-08` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
 - `2025-04-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9590`
+- `2025-04-08` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9562`
