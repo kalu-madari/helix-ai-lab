@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-03-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-03-23` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-03-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9590`
 - `2025-04-08` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9562`
 - `2025-04-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9645`
+- `2025-04-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9619`
