@@ -1,4 +1,3 @@
-{"run_id": "ima-06463", "date": "2025-03-09", "module": "imaging", "metric": "dice_score", "value": 0.9623, "seed": 77, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "scr-06465", "date": "2025-03-09", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2025, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "ima-06467", "date": "2025-03-09", "module": "imaging", "metric": "dice_score", "value": 0.9637, "seed": 42, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "cli-06468", "date": "2025-03-09", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2025, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
@@ -248,3 +247,4 @@
 {"run_id": "dru-07496", "date": "2025-04-08", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9552, "seed": 1337, "notes": "calibrate learning rate on PDBbind refined set"}
 {"run_id": "cli-07498", "date": "2025-04-08", "module": "clinical", "metric": "c_index", "value": 0.9638, "seed": 2024, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "gen-07516", "date": "2025-04-09", "module": "genomics", "metric": "variant_f1", "value": 0.9582, "seed": 77, "notes": "adjust read depth gate for amplicon hotspot panels"}
+{"run_id": "pro-07517", "date": "2025-04-09", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 42, "notes": "refine dropout schedule on CAMEO validation split"}
