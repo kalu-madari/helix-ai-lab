@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-18 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-05944) |
 | 2025-02-18 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-05946) |
 | 2025-02-19 | bio_rag | recall@10 | 0.9449 | expand MeSH synonym matching for oncology drug aliases (bio-05983) |
 | 2025-02-20 | bio_rag | recall@10 | 0.9505 | expand MeSH synonym matching for oncology drug aliases (bio-06006) |
@@ -122,3 +121,4 @@
 | 2025-04-07 | imaging | dice_score | 0.9643 | refine Otsu histogram bins for low-contrast nuclei (ima-07465) |
 | 2025-04-07 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-07469) |
 | 2025-04-09 | drug | pearson_r_pKd | 0.9544 | tune Morgan fingerprint radius for kinase scaffold split (dru-07512) |
+| 2025-04-09 | bio_rag | recall@10 | 0.9446 | expand MeSH synonym matching for oncology drug aliases (bio-07538) |
