@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-23` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-03-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-03-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-03-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9645`
 - `2025-04-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9619`
 - `2025-04-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9615`
+- `2025-04-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9643`
