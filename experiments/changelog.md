@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9551`
 - `2025-03-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9571`
 - `2025-03-25` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9573`
 - `2025-03-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9604`
 - `2025-04-11` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9623`
 - `2025-04-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9632`
+- `2025-04-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9602`
