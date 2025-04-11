@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-25` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9562`
 - `2025-03-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9628`
 - `2025-03-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-03-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9551`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-04-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-04-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2025-04-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9604`
