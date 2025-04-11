@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-24` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9558`
 - `2025-03-24` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9529`
 - `2025-03-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-25` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9562`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-10` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-04-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9631`
 - `2025-04-10` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2025-04-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
