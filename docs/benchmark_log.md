@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-20 | bio_rag | recall@10 | 0.9505 | expand MeSH synonym matching for oncology drug aliases (bio-06006) |
 | 2025-02-20 | drug | pearson_r_pKd | 0.9601 | sweep batch size for DTI cross-attention baseline (dru-06032) |
 | 2025-02-21 | bio_rag | recall@10 | 0.9426 | update hybrid rerank alpha blending MeSH + lexical score (bio-06046) |
 | 2025-02-22 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-06063) |
@@ -122,3 +121,4 @@
 | 2025-04-09 | bio_rag | recall@10 | 0.9446 | expand MeSH synonym matching for oncology drug aliases (bio-07538) |
 | 2025-04-10 | clinical | c_index | 0.9620 | re-evaluate proportional hazards residuals after scaling (cli-07543) |
 | 2025-04-10 | genomics | variant_f1 | 0.9600 | profile Smith-Waterman banding for indel flank checks (gen-07556) |
+| 2025-04-11 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-07574) |
