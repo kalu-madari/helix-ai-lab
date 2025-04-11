@@ -1,4 +1,3 @@
-{"run_id": "dru-06551", "date": "2025-03-11", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9582, "seed": 2024, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
 {"run_id": "dru-06557", "date": "2025-03-11", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9605, "seed": 101, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
 {"run_id": "dru-06560", "date": "2025-03-11", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9589, "seed": 1337, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
 {"run_id": "gen-06561", "date": "2025-03-11", "module": "genomics", "metric": "variant_f1", "value": 0.9628, "seed": 1337, "notes": "update base quality floor for nanopore polish pass"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-07588", "date": "2025-04-11", "module": "clinical", "metric": "c_index", "value": 0.9631, "seed": 42, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "dru-07593", "date": "2025-04-11", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9640, "seed": 13, "notes": "sweep batch size for DTI cross-attention baseline"}
 {"run_id": "pro-07603", "date": "2025-04-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9579, "seed": 42, "notes": "adjust CA distance cutoff for long-range contact recall"}
+{"run_id": "dru-07606", "date": "2025-04-11", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9628, "seed": 7, "notes": "tune Morgan fingerprint radius for kinase scaffold split"}
