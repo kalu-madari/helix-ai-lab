@@ -1,4 +1,3 @@
-{"run_id": "ima-06511", "date": "2025-03-10", "module": "imaging", "metric": "dice_score", "value": 0.9640, "seed": 42, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "scr-06518", "date": "2025-03-10", "module": "scrna", "metric": "silhouette_score", "value": 0.9558, "seed": 42, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "bio-06520", "date": "2025-03-10", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 101, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "scr-06521", "date": "2025-03-10", "module": "scrna", "metric": "silhouette_score", "value": 0.9535, "seed": 42, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-07558", "date": "2025-04-10", "module": "imaging", "metric": "dice_score", "value": 0.9614, "seed": 42, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "pro-07563", "date": "2025-04-10", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 42, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "cli-07564", "date": "2025-04-10", "module": "clinical", "metric": "c_index", "value": 0.9616, "seed": 2024, "notes": "re-evaluate proportional hazards residuals after scaling"}
+{"run_id": "cli-07572", "date": "2025-04-11", "module": "clinical", "metric": "c_index", "value": 0.9634, "seed": 2026, "notes": "refine minimum cohort size check for subgroup analysis"}
