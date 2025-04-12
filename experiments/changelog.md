@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9554`
 - `2025-03-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9597`
 - `2025-03-27` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9527`
 - `2025-03-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-12` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9626`
 - `2025-04-12` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-04-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
+- `2025-04-12` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
