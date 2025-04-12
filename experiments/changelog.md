@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9615`
 - `2025-03-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-26` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9527`
 - `2025-03-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9648`
 - `2025-04-12` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9647`
 - `2025-04-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2025-04-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9636`
