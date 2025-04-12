@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-22 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-06063) |
 | 2025-02-22 | bio_rag | recall@10 | 0.9412 | update hybrid rerank alpha blending MeSH + lexical score (bio-06069) |
 | 2025-02-23 | imaging | dice_score | 0.9613 | tune min cell area filter for confluent brightfield frames (ima-06097) |
 | 2025-02-23 | scrna | silhouette_score | 0.9646 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06107) |
@@ -122,3 +121,4 @@
 | 2025-04-11 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-07574) |
 | 2025-04-11 | imaging | dice_score | 0.9616 | tune min cell area filter for confluent brightfield frames (ima-07585) |
 | 2025-04-12 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-07613) |
+| 2025-04-12 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07623) |
