@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9577`
 - `2025-03-26` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9596`
 - `2025-03-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9589`
 - `2025-03-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9554`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-04-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
 - `2025-04-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2025-04-12` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9626`
