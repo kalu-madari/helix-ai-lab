@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-22 | bio_rag | recall@10 | 0.9412 | update hybrid rerank alpha blending MeSH + lexical score (bio-06069) |
 | 2025-02-23 | imaging | dice_score | 0.9613 | tune min cell area filter for confluent brightfield frames (ima-06097) |
 | 2025-02-23 | scrna | silhouette_score | 0.9646 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06107) |
 | 2025-02-24 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-06138) |
@@ -122,3 +121,4 @@
 | 2025-04-11 | imaging | dice_score | 0.9616 | tune min cell area filter for confluent brightfield frames (ima-07585) |
 | 2025-04-12 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-07613) |
 | 2025-04-12 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07623) |
+| 2025-04-12 | drug | pearson_r_pKd | 0.9609 | calibrate learning rate on PDBbind refined set (dru-07624) |
