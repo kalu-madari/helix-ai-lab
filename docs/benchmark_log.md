@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-23 | imaging | dice_score | 0.9613 | tune min cell area filter for confluent brightfield frames (ima-06097) |
 | 2025-02-23 | scrna | silhouette_score | 0.9646 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06107) |
 | 2025-02-24 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-06138) |
 | 2025-02-24 | scrna | silhouette_score | 0.9623 | update HVG selection budget for atlas integration (scr-06139) |
@@ -122,3 +121,4 @@
 | 2025-04-12 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-07613) |
 | 2025-04-12 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07623) |
 | 2025-04-12 | drug | pearson_r_pKd | 0.9609 | calibrate learning rate on PDBbind refined set (dru-07624) |
+| 2025-04-13 | drug | pearson_r_pKd | 0.9592 | optimize bitmask Tanimoto screen for virtual library pass (dru-07641) |
