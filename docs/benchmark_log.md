@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-26 | drug | pearson_r_pKd | 0.9572 | sweep batch size for DTI cross-attention baseline (dru-06179) |
 | 2025-02-26 | scrna | silhouette_score | 0.9638 | refine ambient RNA threshold on tumor microenvironment split (scr-06183) |
 | 2025-02-26 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-06188) |
 | 2025-02-26 | bio_rag | recall@10 | 0.9564 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06191) |
@@ -122,3 +121,4 @@
 | 2025-04-13 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-07651) |
 | 2025-04-13 | imaging | dice_score | 0.9601 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07659) |
 | 2025-04-13 | clinical | c_index | 0.9638 | refine minimum cohort size check for subgroup analysis (cli-07666) |
+| 2025-04-13 | bio_rag | recall@10 | 0.9459 | adjust abstract chunk overlap for method-section context (bio-07668) |
