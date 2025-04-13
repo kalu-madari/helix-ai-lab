@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-27` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9527`
 - `2025-03-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9623`
 - `2025-03-27` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9616`
 - `2025-03-27` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2025-04-12` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-04-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9605`
+- `2025-04-13` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
