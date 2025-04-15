@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9643`
 - `2025-03-28` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9642`
 - `2025-03-28` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2025-03-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9576`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
 - `2025-04-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9634`
 - `2025-04-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
+- `2025-04-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9609`
