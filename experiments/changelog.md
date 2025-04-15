@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9616`
 - `2025-03-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-03-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9646`
 - `2025-04-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9645`
 - `2025-04-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-04-15` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
