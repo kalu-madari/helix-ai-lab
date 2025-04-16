@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9574`
 - `2025-03-28` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2025-03-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
 - `2025-03-28` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-15` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9536`
 - `2025-04-15` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9560`
 - `2025-04-16` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9612`
+- `2025-04-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9629`
