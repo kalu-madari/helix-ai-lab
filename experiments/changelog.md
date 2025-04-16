@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9649`
 - `2025-03-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9612`
 - `2025-03-29` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9636`
 - `2025-03-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9607`
 - `2025-04-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9623`
 - `2025-04-16` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9579`
+- `2025-04-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9619`
