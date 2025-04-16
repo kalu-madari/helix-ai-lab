@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-26 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-06188) |
 | 2025-02-26 | bio_rag | recall@10 | 0.9564 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06191) |
 | 2025-02-26 | drug | pearson_r_pKd | 0.9610 | adjust Huber delta for noisy BindingDB IC50 labels (dru-06198) |
 | 2025-02-27 | bio_rag | recall@10 | 0.9541 | refine top-k cutoff for citation grounding verifier (bio-06214) |
@@ -122,3 +121,4 @@
 | 2025-04-13 | clinical | c_index | 0.9638 | refine minimum cohort size check for subgroup analysis (cli-07666) |
 | 2025-04-13 | bio_rag | recall@10 | 0.9459 | adjust abstract chunk overlap for method-section context (bio-07668) |
 | 2025-04-15 | bio_rag | recall@10 | 0.9530 | tune BM25 k1/b saturation params for PubMed abstracts (bio-07681) |
+| 2025-04-16 | drug | pearson_r_pKd | 0.9590 | optimize bitmask Tanimoto screen for virtual library pass (dru-07739) |
