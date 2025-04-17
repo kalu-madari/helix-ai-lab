@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9635`
 - `2025-03-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9602`
 - `2025-03-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9589`
 - `2025-03-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9578`
@@ -181,4 +180,5 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-04-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9583`
 - `2025-04-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9587`
+- `2025-04-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-04-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
