@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-30` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-03-30` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-03-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-03-31` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9586`
 - `2025-04-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9628`
 - `2025-04-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9598`
+- `2025-04-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9636`
