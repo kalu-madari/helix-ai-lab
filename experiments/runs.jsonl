@@ -1,4 +1,3 @@
-{"run_id": "pro-06694", "date": "2025-03-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9570, "seed": 7, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "ima-06695", "date": "2025-03-16", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "cli-06698", "date": "2025-03-17", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 21, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "gen-06701", "date": "2025-03-17", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 21, "notes": "profile Smith-Waterman banding for indel flank checks"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-07732", "date": "2025-04-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9567, "seed": 2025, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "pro-07736", "date": "2025-04-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9609, "seed": 101, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "pro-07738", "date": "2025-04-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9585, "seed": 13, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
+{"run_id": "pro-07741", "date": "2025-04-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9628, "seed": 2026, "notes": "tune MSA depth ceiling for orphan target families"}
