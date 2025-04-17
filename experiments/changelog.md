@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9644`
 - `2025-03-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9643`
 - `2025-03-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9648`
 - `2025-03-30` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-16` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9632`
 - `2025-04-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9589`
 - `2025-04-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9598`
+- `2025-04-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
