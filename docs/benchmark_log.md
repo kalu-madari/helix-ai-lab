@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-26 | bio_rag | recall@10 | 0.9564 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06191) |
 | 2025-02-26 | drug | pearson_r_pKd | 0.9610 | adjust Huber delta for noisy BindingDB IC50 labels (dru-06198) |
 | 2025-02-27 | bio_rag | recall@10 | 0.9541 | refine top-k cutoff for citation grounding verifier (bio-06214) |
 | 2025-02-27 | protein | contact_precision@L | 0.9615 | adjust CA distance cutoff for long-range contact recall (pro-06215) |
@@ -122,3 +121,4 @@
 | 2025-04-13 | bio_rag | recall@10 | 0.9459 | adjust abstract chunk overlap for method-section context (bio-07668) |
 | 2025-04-15 | bio_rag | recall@10 | 0.9530 | tune BM25 k1/b saturation params for PubMed abstracts (bio-07681) |
 | 2025-04-16 | drug | pearson_r_pKd | 0.9590 | optimize bitmask Tanimoto screen for virtual library pass (dru-07739) |
+| 2025-04-17 | clinical | c_index | 0.9645 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07758) |
