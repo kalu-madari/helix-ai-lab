@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9578`
 - `2025-03-30` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-03-30` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-03-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-04-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9586`
 - `2025-04-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9628`
+- `2025-04-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9598`
