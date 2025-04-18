@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-03-31` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-03-31` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9637`
 - `2025-03-31` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9641`
 - `2025-03-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9616`
 - `2025-04-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9578`
 - `2025-04-18` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2025-04-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9603`
