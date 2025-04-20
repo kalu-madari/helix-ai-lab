@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9527`
 - `2025-04-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9594`
 - `2025-04-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9603`
 - `2025-04-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9555`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-04-20` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9629`
 - `2025-04-20` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2025-04-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9619`
