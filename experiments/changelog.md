@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9555`
 - `2025-04-02` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9643`
 - `2025-04-02` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-04-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9619`
 - `2025-04-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9631`
 - `2025-04-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9648`
+- `2025-04-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9630`
