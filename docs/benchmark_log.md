@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-27 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-06226) |
 | 2025-02-27 | scrna | silhouette_score | 0.9624 | update HVG selection budget for atlas integration (scr-06227) |
 | 2025-02-27 | scrna | silhouette_score | 0.9605 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06249) |
 | 2025-02-27 | bio_rag | recall@10 | 0.9623 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06250) |
@@ -122,3 +121,4 @@
 | 2025-04-18 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07784) |
 | 2025-04-20 | protein | contact_precision@L | 0.9647 | tune MSA depth ceiling for orphan target families (pro-07799) |
 | 2025-04-20 | genomics | variant_f1 | 0.9609 | refine CpG observed/expected ratio cutoff (gen-07814) |
+| 2025-04-20 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-07816) |
