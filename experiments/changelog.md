@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-02` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-04-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-04-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9639`
 - `2025-04-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9648`
 - `2025-04-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9630`
 - `2025-04-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2025-04-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9602`
