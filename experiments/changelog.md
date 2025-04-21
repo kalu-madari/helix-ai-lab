@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9617`
 - `2025-04-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9622`
 - `2025-04-03` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9537`
 - `2025-04-03` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-04-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-04-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2025-04-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
