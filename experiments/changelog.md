@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-04-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9590`
 - `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9615`
 - `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-04-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
 - `2025-04-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9621`
+- `2025-04-21` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9649`
