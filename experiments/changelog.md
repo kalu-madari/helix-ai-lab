@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9499`
 - `2025-04-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9593`
 - `2025-04-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9607`
 - `2025-04-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9572`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-21` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-04-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-04-21` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9640`
+- `2025-04-21` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
