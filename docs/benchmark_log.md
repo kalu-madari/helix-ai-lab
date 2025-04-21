@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-02-27 | scrna | silhouette_score | 0.9605 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06249) |
 | 2025-02-27 | bio_rag | recall@10 | 0.9623 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06250) |
 | 2025-03-01 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-06253) |
 | 2025-03-01 | scrna | silhouette_score | 0.9638 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06266) |
@@ -122,3 +121,4 @@
 | 2025-04-20 | genomics | variant_f1 | 0.9609 | refine CpG observed/expected ratio cutoff (gen-07814) |
 | 2025-04-20 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-07816) |
 | 2025-04-20 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07830) |
+| 2025-04-21 | protein | contact_precision@L | 0.9646 | refine dropout schedule on CAMEO validation split (pro-07848) |
