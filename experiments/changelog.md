@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-04-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9582`
 - `2025-04-04` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9610`
 - `2025-04-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-04-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-04-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9631`
+- `2025-04-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9644`
