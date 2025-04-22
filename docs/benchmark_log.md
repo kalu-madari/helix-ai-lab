@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-01 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-06253) |
 | 2025-03-01 | scrna | silhouette_score | 0.9638 | tighten mitochondrial fraction cutoff for PBMC batches (scr-06266) |
 | 2025-03-02 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-06293) |
 | 2025-03-02 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-06301) |
@@ -122,3 +121,4 @@
 | 2025-04-20 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07830) |
 | 2025-04-21 | protein | contact_precision@L | 0.9646 | refine dropout schedule on CAMEO validation split (pro-07848) |
 | 2025-04-22 | genomics | variant_f1 | 0.9635 | profile Smith-Waterman banding for indel flank checks (gen-07885) |
+| 2025-04-22 | protein | contact_precision@L | 0.9630 | adjust CA distance cutoff for long-range contact recall (pro-07901) |
