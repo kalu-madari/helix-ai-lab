@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-04` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-04-04` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9473`
 - `2025-04-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-04-04` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9592`
 - `2025-04-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9631`
 - `2025-04-22` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9616`
+- `2025-04-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9628`
