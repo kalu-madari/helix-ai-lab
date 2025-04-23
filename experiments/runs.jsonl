@@ -1,4 +1,3 @@
-{"run_id": "bio-06893", "date": "2025-03-21", "module": "bio_rag", "metric": "recall@10", "value": 0.9641, "seed": 13, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "gen-06894", "date": "2025-03-21", "module": "genomics", "metric": "variant_f1", "value": 0.9636, "seed": 101, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "ima-06897", "date": "2025-03-22", "module": "imaging", "metric": "dice_score", "value": 0.9626, "seed": 2026, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "bio-06900", "date": "2025-03-22", "module": "bio_rag", "metric": "recall@10", "value": 0.9627, "seed": 21, "notes": "adjust abstract chunk overlap for method-section context"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-07920", "date": "2025-04-23", "module": "genomics", "metric": "variant_f1", "value": 0.9627, "seed": 7, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-07922", "date": "2025-04-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9623, "seed": 101, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-07925", "date": "2025-04-23", "module": "imaging", "metric": "dice_score", "value": 0.9637, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
+{"run_id": "gen-07927", "date": "2025-04-23", "module": "genomics", "metric": "variant_f1", "value": 0.9636, "seed": 1337, "notes": "profile Smith-Waterman banding for indel flank checks"}
