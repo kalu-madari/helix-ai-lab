@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-04-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9643`
 - `2025-04-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9636`
 - `2025-04-05` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9644`
 - `2025-04-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9586`
 - `2025-04-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9622`
+- `2025-04-23` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9630`
