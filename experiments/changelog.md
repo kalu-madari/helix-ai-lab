@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-04-06` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9537`
 - `2025-04-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9640`
 - `2025-04-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9497`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-04-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9626`
 - `2025-04-24` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9607`
+- `2025-04-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9626`
