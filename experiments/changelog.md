@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9640`
 - `2025-04-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9497`
 - `2025-04-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9459`
 - `2025-04-06` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-24` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9607`
 - `2025-04-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9626`
 - `2025-04-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9594`
+- `2025-04-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
