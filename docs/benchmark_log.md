@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-02 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-06293) |
 | 2025-03-02 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-06301) |
 | 2025-03-03 | imaging | dice_score | 0.9621 | refine Otsu histogram bins for low-contrast nuclei (ima-06321) |
 | 2025-03-04 | bio_rag | recall@10 | 0.9626 | tune BM25 k1/b saturation params for PubMed abstracts (bio-06355) |
@@ -122,3 +121,4 @@
 | 2025-04-22 | genomics | variant_f1 | 0.9635 | profile Smith-Waterman banding for indel flank checks (gen-07885) |
 | 2025-04-22 | protein | contact_precision@L | 0.9630 | adjust CA distance cutoff for long-range contact recall (pro-07901) |
 | 2025-04-24 | scrna | silhouette_score | 0.9635 | adjust min_genes filter to drop empty droplets (scr-07941) |
+| 2025-04-24 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-07950) |
