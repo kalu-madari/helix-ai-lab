@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-06 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-06393) |
 | 2025-03-06 | bio_rag | recall@10 | 0.9608 | refine top-k cutoff for citation grounding verifier (bio-06398) |
 | 2025-03-07 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-06427) |
 | 2025-03-09 | bio_rag | recall@10 | 0.9630 | refine top-k cutoff for citation grounding verifier (bio-06461) |
@@ -122,3 +121,4 @@
 | 2025-04-25 | genomics | variant_f1 | 0.9596 | adjust read depth gate for amplicon hotspot panels (gen-07970) |
 | 2025-04-25 | scrna | silhouette_score | 0.9649 | guard z-score scaling against zero-variance genes (scr-07975) |
 | 2025-04-25 | imaging | dice_score | 0.9608 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07999) |
+| 2025-04-25 | scrna | silhouette_score | 0.9583 | update HVG selection budget for atlas integration (scr-08015) |
