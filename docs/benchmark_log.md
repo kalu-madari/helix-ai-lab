@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-04 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-06369) |
 | 2025-03-06 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-06387) |
 | 2025-03-06 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-06393) |
 | 2025-03-06 | bio_rag | recall@10 | 0.9608 | refine top-k cutoff for citation grounding verifier (bio-06398) |
@@ -122,3 +121,4 @@
 | 2025-04-24 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-07963) |
 | 2025-04-24 | clinical | c_index | 0.9641 | refine minimum cohort size check for subgroup analysis (cli-07965) |
 | 2025-04-25 | genomics | variant_f1 | 0.9596 | adjust read depth gate for amplicon hotspot panels (gen-07970) |
+| 2025-04-25 | scrna | silhouette_score | 0.9649 | guard z-score scaling against zero-variance genes (scr-07975) |
