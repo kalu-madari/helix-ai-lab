@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9633`
 - `2025-04-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9588`
 - `2025-04-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9568`
 - `2025-04-07` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-25` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9631`
 - `2025-04-25` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9601`
 - `2025-04-25` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9581`
+- `2025-04-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9630`
