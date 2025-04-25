@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9615`
 - `2025-04-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9643`
 - `2025-04-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9625`
 - `2025-04-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9588`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9541`
 - `2025-04-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-04-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9480`
+- `2025-04-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9627`
