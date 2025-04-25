@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-04-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-04-08` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
 - `2025-04-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-04-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9606`
 - `2025-04-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2025-04-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9585`
