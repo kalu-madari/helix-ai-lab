@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9600`
 - `2025-04-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9617`
 - `2025-04-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9559`
 - `2025-04-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9542`
 - `2025-04-25` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9578`
 - `2025-04-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9564`
+- `2025-04-26` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9634`
