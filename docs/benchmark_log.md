@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-09 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-06472) |
 | 2025-03-10 | genomics | variant_f1 | 0.9599 | tune k-mer window size for promoter methylation scan (gen-06491) |
 | 2025-03-10 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-06503) |
 | 2025-03-10 | bio_rag | recall@10 | 0.9593 | benchmark token chunking latency on baseline corpus (bio-06525) |
@@ -122,3 +121,4 @@
 | 2025-04-26 | imaging | dice_score | 0.9612 | refine Otsu histogram bins for low-contrast nuclei (ima-08017) |
 | 2025-04-26 | bio_rag | recall@10 | 0.9578 | update hybrid rerank alpha blending MeSH + lexical score (bio-08019) |
 | 2025-04-26 | protein | contact_precision@L | 0.9498 | update recycle count preset for multimer evaluation (pro-08039) |
+| 2025-04-26 | scrna | silhouette_score | 0.9558 | tighten mitochondrial fraction cutoff for PBMC batches (scr-08040) |
