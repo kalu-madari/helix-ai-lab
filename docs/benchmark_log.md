@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-11 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-06538) |
 | 2025-03-11 | scrna | silhouette_score | 0.9537 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-06544) |
 | 2025-03-11 | bio_rag | recall@10 | 0.9535 | expand MeSH synonym matching for oncology drug aliases (bio-06556) |
 | 2025-03-13 | protein | contact_precision@L | 0.9648 | tune MSA depth ceiling for orphan target families (pro-06565) |
@@ -122,3 +121,4 @@
 | 2025-04-26 | protein | contact_precision@L | 0.9479 | refine dropout schedule on CAMEO validation split (pro-08042) |
 | 2025-04-27 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-08056) |
 | 2025-04-27 | clinical | c_index | 0.9613 | refine minimum cohort size check for subgroup analysis (cli-08073) |
+| 2025-04-27 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-08078) |
