@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-10 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-06503) |
 | 2025-03-10 | bio_rag | recall@10 | 0.9593 | benchmark token chunking latency on baseline corpus (bio-06525) |
 | 2025-03-11 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-06538) |
 | 2025-03-11 | scrna | silhouette_score | 0.9537 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-06544) |
@@ -122,3 +121,4 @@
 | 2025-04-26 | protein | contact_precision@L | 0.9498 | update recycle count preset for multimer evaluation (pro-08039) |
 | 2025-04-26 | scrna | silhouette_score | 0.9558 | tighten mitochondrial fraction cutoff for PBMC batches (scr-08040) |
 | 2025-04-26 | protein | contact_precision@L | 0.9479 | refine dropout schedule on CAMEO validation split (pro-08042) |
+| 2025-04-27 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-08056) |
