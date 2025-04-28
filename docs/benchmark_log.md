@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-11 | bio_rag | recall@10 | 0.9535 | expand MeSH synonym matching for oncology drug aliases (bio-06556) |
 | 2025-03-13 | protein | contact_precision@L | 0.9648 | tune MSA depth ceiling for orphan target families (pro-06565) |
 | 2025-03-13 | scrna | silhouette_score | 0.9537 | guard z-score scaling against zero-variance genes (scr-06566) |
 | 2025-03-13 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-06567) |
@@ -122,3 +121,4 @@
 | 2025-04-27 | clinical | c_index | 0.9613 | refine minimum cohort size check for subgroup analysis (cli-08073) |
 | 2025-04-27 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-08078) |
 | 2025-04-28 | drug | pearson_r_pKd | 0.9617 | adjust Huber delta for noisy BindingDB IC50 labels (dru-08084) |
+| 2025-04-28 | scrna | silhouette_score | 0.9646 | refine ambient RNA threshold on tumor microenvironment split (scr-08096) |
