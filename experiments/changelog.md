@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-10` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-04-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-04-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-04-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9627`
 - `2025-04-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9535`
 - `2025-04-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
+- `2025-04-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9594`
