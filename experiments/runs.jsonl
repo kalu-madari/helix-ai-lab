@@ -1,4 +1,3 @@
-{"run_id": "scr-07090", "date": "2025-03-27", "module": "scrna", "metric": "silhouette_score", "value": 0.9649, "seed": 7, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "pro-07099", "date": "2025-03-27", "module": "protein", "metric": "contact_precision@L", "value": 0.9619, "seed": 21, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "scr-07102", "date": "2025-03-27", "module": "scrna", "metric": "silhouette_score", "value": 0.9585, "seed": 13, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "pro-07105", "date": "2025-03-27", "module": "protein", "metric": "contact_precision@L", "value": 0.9606, "seed": 2025, "notes": "tune MSA depth ceiling for orphan target families"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-08083", "date": "2025-04-28", "module": "clinical", "metric": "c_index", "value": 0.9590, "seed": 101, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "cli-08085", "date": "2025-04-28", "module": "clinical", "metric": "c_index", "value": 0.9630, "seed": 101, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "cli-08089", "date": "2025-04-28", "module": "clinical", "metric": "c_index", "value": 0.9573, "seed": 2026, "notes": "update risk tertile stratification on held-out cohort"}
+{"run_id": "gen-08092", "date": "2025-04-28", "module": "genomics", "metric": "variant_f1", "value": 0.9512, "seed": 2025, "notes": "refine CpG observed/expected ratio cutoff"}
