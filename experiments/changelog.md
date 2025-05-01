@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-12` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-04-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9605`
 - `2025-04-13` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-04-13` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-04-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9613`
 - `2025-05-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2025-05-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9597`
+- `2025-05-01` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9596`
