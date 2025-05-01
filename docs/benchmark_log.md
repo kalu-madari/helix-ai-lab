@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-13 | scrna | silhouette_score | 0.9537 | guard z-score scaling against zero-variance genes (scr-06566) |
 | 2025-03-13 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-06567) |
 | 2025-03-13 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-06568) |
 | 2025-03-13 | clinical | c_index | 0.9614 | handle tied censoring timestamps in C-index numerator (cli-06601) |
@@ -122,3 +121,4 @@
 | 2025-04-28 | drug | pearson_r_pKd | 0.9617 | adjust Huber delta for noisy BindingDB IC50 labels (dru-08084) |
 | 2025-04-28 | scrna | silhouette_score | 0.9646 | refine ambient RNA threshold on tumor microenvironment split (scr-08096) |
 | 2025-04-28 | bio_rag | recall@10 | 0.9629 | refine top-k cutoff for citation grounding verifier (bio-08104) |
+| 2025-05-01 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-08149) |
