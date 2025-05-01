@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-15` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9550`
 - `2025-04-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
 - `2025-04-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9634`
 - `2025-04-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-01` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9633`
 - `2025-05-01` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-05-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9634`
+- `2025-05-01` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
