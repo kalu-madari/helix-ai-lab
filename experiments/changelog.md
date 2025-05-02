@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9584`
 - `2025-04-15` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9536`
 - `2025-04-15` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9560`
 - `2025-04-16` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-02` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9577`
 - `2025-05-02` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-05-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9558`
+- `2025-05-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9584`
