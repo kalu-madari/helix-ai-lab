@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-14 | bio_rag | recall@10 | 0.9435 | expand MeSH synonym matching for oncology drug aliases (bio-06614) |
 | 2025-03-15 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-06646) |
 | 2025-03-15 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-06649) |
 | 2025-03-16 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-06671) |
@@ -122,3 +121,4 @@
 | 2025-05-01 | imaging | dice_score | 0.9635 | benchmark 256px vs 384px patch throughput on WSI crops (ima-08165) |
 | 2025-05-02 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-08181) |
 | 2025-05-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-08189) |
+| 2025-05-02 | genomics | variant_f1 | 0.9626 | tighten strand bias ceiling for low-VAF somatic calls (gen-08202) |
