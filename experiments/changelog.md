@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9609`
 - `2025-04-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9613`
 - `2025-04-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9600`
 - `2025-04-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9578`
 - `2025-05-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9633`
 - `2025-05-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9609`
+- `2025-05-02` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9577`
