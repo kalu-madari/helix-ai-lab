@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9609`
 - `2025-04-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9556`
 - `2025-04-15` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9577`
 - `2025-04-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9647`
 - `2025-05-01` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-05-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9621`
+- `2025-05-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9578`
