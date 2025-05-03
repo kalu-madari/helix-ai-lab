@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-16 | bio_rag | recall@10 | 0.9522 | update hybrid rerank alpha blending MeSH + lexical score (bio-06679) |
 | 2025-03-16 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-06681) |
 | 2025-03-16 | protein | contact_precision@L | 0.9618 | adjust CA distance cutoff for long-range contact recall (pro-06686) |
 | 2025-03-17 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-06699) |
@@ -122,3 +121,4 @@
 | 2025-05-03 | imaging | dice_score | 0.9636 | update intensity clipping quantiles for stain normalization (ima-08215) |
 | 2025-05-03 | drug | pearson_r_pKd | 0.9613 | calibrate learning rate on PDBbind refined set (dru-08226) |
 | 2025-05-03 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-08228) |
+| 2025-05-03 | drug | pearson_r_pKd | 0.9640 | sweep batch size for DTI cross-attention baseline (dru-08250) |
