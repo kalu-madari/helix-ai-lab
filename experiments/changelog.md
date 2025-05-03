@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9619`
 - `2025-04-16` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9526`
 - `2025-04-16` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9623`
 - `2025-04-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9592`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9644`
 - `2025-05-03` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-05-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9594`
+- `2025-05-03` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
