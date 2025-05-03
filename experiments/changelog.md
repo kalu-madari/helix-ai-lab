@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9587`
 - `2025-04-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-04-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-04-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9584`
 - `2025-05-03` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-05-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9628`
+- `2025-05-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
