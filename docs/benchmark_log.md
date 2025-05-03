@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-15 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-06646) |
 | 2025-03-15 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-06649) |
 | 2025-03-16 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-06671) |
 | 2025-03-16 | bio_rag | recall@10 | 0.9522 | update hybrid rerank alpha blending MeSH + lexical score (bio-06679) |
@@ -122,3 +121,4 @@
 | 2025-05-02 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-08181) |
 | 2025-05-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-08189) |
 | 2025-05-02 | genomics | variant_f1 | 0.9626 | tighten strand bias ceiling for low-VAF somatic calls (gen-08202) |
+| 2025-05-03 | imaging | dice_score | 0.9636 | update intensity clipping quantiles for stain normalization (ima-08215) |
