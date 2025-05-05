@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-16 | protein | contact_precision@L | 0.9618 | adjust CA distance cutoff for long-range contact recall (pro-06686) |
 | 2025-03-17 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-06699) |
 | 2025-03-18 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-06743) |
 | 2025-03-18 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-06772) |
@@ -122,3 +121,4 @@
 | 2025-05-03 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-08228) |
 | 2025-05-03 | drug | pearson_r_pKd | 0.9640 | sweep batch size for DTI cross-attention baseline (dru-08250) |
 | 2025-05-04 | imaging | dice_score | 0.9615 | tighten circularity threshold for mitotic cell rejection (ima-08264) |
+| 2025-05-05 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-08294) |
