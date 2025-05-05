@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9647`
 - `2025-04-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-04-18` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9607`
 - `2025-04-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9641`
 - `2025-05-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9644`
 - `2025-05-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2025-05-05` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9557`
