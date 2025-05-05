@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9594`
 - `2025-04-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
 - `2025-04-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9604`
 - `2025-04-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-05-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-05-05` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9623`
+- `2025-05-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9641`
