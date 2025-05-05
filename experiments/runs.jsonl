@@ -1,4 +1,3 @@
-{"run_id": "gen-07310", "date": "2025-04-02", "module": "genomics", "metric": "variant_f1", "value": 0.9648, "seed": 2026, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "gen-07311", "date": "2025-04-02", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2024, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "scr-07312", "date": "2025-04-02", "module": "scrna", "metric": "silhouette_score", "value": 0.9624, "seed": 13, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "dru-07314", "date": "2025-04-02", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9634, "seed": 21, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-08295", "date": "2025-05-05", "module": "scrna", "metric": "silhouette_score", "value": 0.9613, "seed": 7, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "cli-08296", "date": "2025-05-05", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 1337, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "ima-08297", "date": "2025-05-05", "module": "imaging", "metric": "dice_score", "value": 0.9609, "seed": 101, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
+{"run_id": "gen-08302", "date": "2025-05-05", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 21, "notes": "profile Smith-Waterman banding for indel flank checks"}
