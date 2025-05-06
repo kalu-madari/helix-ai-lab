@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9619`
 - `2025-04-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9631`
 - `2025-04-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9648`
 - `2025-04-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-06` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-05-06` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-05-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9635`
+- `2025-05-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9554`
