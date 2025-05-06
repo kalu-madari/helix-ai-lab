@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-20 | scrna | silhouette_score | 0.9582 | update HVG selection budget for atlas integration (scr-06853) |
 | 2025-03-21 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-06868) |
 | 2025-03-22 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-06937) |
 | 2025-03-22 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-06940) |
@@ -122,3 +121,4 @@
 | 2025-05-05 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-08316) |
 | 2025-05-06 | imaging | dice_score | 0.9603 | tune min cell area filter for confluent brightfield frames (ima-08332) |
 | 2025-05-06 | clinical | c_index | 0.9633 | adjust Brier calibration horizon to 36-month survival (cli-08336) |
+| 2025-05-06 | scrna | silhouette_score | 0.9579 | tighten mitochondrial fraction cutoff for PBMC batches (scr-08346) |
