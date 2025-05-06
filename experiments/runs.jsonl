@@ -1,4 +1,3 @@
-{"run_id": "scr-07332", "date": "2025-04-03", "module": "scrna", "metric": "silhouette_score", "value": 0.9590, "seed": 21, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "ima-07344", "date": "2025-04-04", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 1337, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "ima-07348", "date": "2025-04-04", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 42, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "pro-07349", "date": "2025-04-04", "module": "protein", "metric": "contact_precision@L", "value": 0.9641, "seed": 77, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-08324", "date": "2025-05-06", "module": "imaging", "metric": "dice_score", "value": 0.9612, "seed": 101, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "bio-08333", "date": "2025-05-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9600, "seed": 2025, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "cli-08334", "date": "2025-05-06", "module": "clinical", "metric": "c_index", "value": 0.9644, "seed": 77, "notes": "adjust Brier calibration horizon to 36-month survival"}
+{"run_id": "cli-08335", "date": "2025-05-06", "module": "clinical", "metric": "c_index", "value": 0.9608, "seed": 2024, "notes": "update risk tertile stratification on held-out cohort"}
