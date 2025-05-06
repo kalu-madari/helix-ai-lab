@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-20` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9629`
 - `2025-04-20` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-04-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9619`
 - `2025-04-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9631`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-05-06` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-05-06` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2025-05-06` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
