@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-22 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-06937) |
 | 2025-03-22 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-06940) |
 | 2025-03-23 | genomics | variant_f1 | 0.9621 | profile Smith-Waterman banding for indel flank checks (gen-06943) |
 | 2025-03-23 | scrna | silhouette_score | 0.9537 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-06959) |
@@ -122,3 +121,4 @@
 | 2025-05-06 | clinical | c_index | 0.9633 | adjust Brier calibration horizon to 36-month survival (cli-08336) |
 | 2025-05-06 | scrna | silhouette_score | 0.9579 | tighten mitochondrial fraction cutoff for PBMC batches (scr-08346) |
 | 2025-05-07 | bio_rag | recall@10 | 0.9581 | adjust abstract chunk overlap for method-section context (bio-08365) |
+| 2025-05-07 | clinical | c_index | 0.9605 | refine minimum cohort size check for subgroup analysis (cli-08366) |
