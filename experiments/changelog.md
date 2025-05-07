@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-04-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-04-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
 - `2025-04-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-07` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9619`
 - `2025-05-07` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9550`
 - `2025-05-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2025-05-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
