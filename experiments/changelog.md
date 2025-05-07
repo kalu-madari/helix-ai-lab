@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9609`
 - `2025-04-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-04-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-04-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-07` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9583`
 - `2025-05-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9566`
 - `2025-05-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9604`
+- `2025-05-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9583`
