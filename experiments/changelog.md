@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-04-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9602`
 - `2025-04-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9609`
 - `2025-04-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9543`
 - `2025-05-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
 - `2025-05-07` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9583`
+- `2025-05-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9566`
