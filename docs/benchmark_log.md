@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-23 | genomics | variant_f1 | 0.9621 | profile Smith-Waterman banding for indel flank checks (gen-06943) |
 | 2025-03-23 | scrna | silhouette_score | 0.9537 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-06959) |
 | 2025-03-23 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-06960) |
 | 2025-03-24 | scrna | silhouette_score | 0.9529 | adjust min_genes filter to drop empty droplets (scr-06972) |
@@ -122,3 +121,4 @@
 | 2025-05-07 | bio_rag | recall@10 | 0.9581 | adjust abstract chunk overlap for method-section context (bio-08365) |
 | 2025-05-07 | clinical | c_index | 0.9605 | refine minimum cohort size check for subgroup analysis (cli-08366) |
 | 2025-05-07 | bio_rag | recall@10 | 0.9542 | expand MeSH synonym matching for oncology drug aliases (bio-08375) |
+| 2025-05-07 | bio_rag | recall@10 | 0.9571 | adjust abstract chunk overlap for method-section context (bio-08376) |
