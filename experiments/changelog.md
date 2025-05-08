@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-22` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9606`
 - `2025-04-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9613`
 - `2025-04-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9636`
 - `2025-04-22` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-08` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9448`
 - `2025-05-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-05-08` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2025-05-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9563`
