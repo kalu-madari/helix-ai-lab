@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9636`
 - `2025-04-22` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9594`
 - `2025-04-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9592`
 - `2025-04-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9631`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-08` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-05-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9563`
 - `2025-05-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9610`
+- `2025-05-08` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9592`
