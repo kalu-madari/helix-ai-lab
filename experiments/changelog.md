@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-21` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-04-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-04-21` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9640`
 - `2025-04-21` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9581`
 - `2025-05-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9568`
 - `2025-05-08` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9595`
+- `2025-05-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
