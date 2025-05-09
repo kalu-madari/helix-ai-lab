@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-23 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-06960) |
 | 2025-03-24 | scrna | silhouette_score | 0.9529 | adjust min_genes filter to drop empty droplets (scr-06972) |
 | 2025-03-24 | scrna | silhouette_score | 0.9513 | refine ambient RNA threshold on tumor microenvironment split (scr-06978) |
 | 2025-03-24 | drug | pearson_r_pKd | 0.9599 | optimize bitmask Tanimoto screen for virtual library pass (dru-06979) |
@@ -122,3 +121,4 @@
 | 2025-05-07 | bio_rag | recall@10 | 0.9542 | expand MeSH synonym matching for oncology drug aliases (bio-08375) |
 | 2025-05-07 | bio_rag | recall@10 | 0.9571 | adjust abstract chunk overlap for method-section context (bio-08376) |
 | 2025-05-08 | drug | pearson_r_pKd | 0.9563 | update Lipinski/Veber screening thresholds for macrocycles (dru-08408) |
+| 2025-05-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-08422) |
