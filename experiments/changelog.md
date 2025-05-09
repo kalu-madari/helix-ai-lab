@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-04-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-04-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9631`
 - `2025-04-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-09` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9499`
 - `2025-05-09` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9599`
 - `2025-05-09` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9609`
+- `2025-05-09` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
