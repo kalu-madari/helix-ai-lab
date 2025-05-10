@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-24 | scrna | silhouette_score | 0.9478 | guard z-score scaling against zero-variance genes (scr-06980) |
 | 2025-03-24 | bio_rag | recall@10 | 0.9562 | tune BM25 k1/b saturation params for PubMed abstracts (bio-07002) |
 | 2025-03-24 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-07008) |
 | 2025-03-25 | drug | pearson_r_pKd | 0.9618 | calibrate learning rate on PDBbind refined set (dru-07030) |
@@ -122,3 +121,4 @@
 | 2025-05-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-08436) |
 | 2025-05-10 | imaging | dice_score | 0.9469 | refine Otsu histogram bins for low-contrast nuclei (ima-08464) |
 | 2025-05-10 | imaging | dice_score | 0.9454 | tune min cell area filter for confluent brightfield frames (ima-08475) |
+| 2025-05-10 | scrna | silhouette_score | 0.9614 | update HVG selection budget for atlas integration (scr-08479) |
