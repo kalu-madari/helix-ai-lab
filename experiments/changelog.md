@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9586`
 - `2025-04-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9622`
 - `2025-04-23` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9630`
 - `2025-04-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9496`
 - `2025-05-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9507`
 - `2025-05-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9583`
+- `2025-05-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9600`
