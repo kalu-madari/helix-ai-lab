@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-24 | scrna | silhouette_score | 0.9513 | refine ambient RNA threshold on tumor microenvironment split (scr-06978) |
 | 2025-03-24 | drug | pearson_r_pKd | 0.9599 | optimize bitmask Tanimoto screen for virtual library pass (dru-06979) |
 | 2025-03-24 | scrna | silhouette_score | 0.9478 | guard z-score scaling against zero-variance genes (scr-06980) |
 | 2025-03-24 | bio_rag | recall@10 | 0.9562 | tune BM25 k1/b saturation params for PubMed abstracts (bio-07002) |
@@ -122,3 +121,4 @@
 | 2025-05-08 | drug | pearson_r_pKd | 0.9563 | update Lipinski/Veber screening thresholds for macrocycles (dru-08408) |
 | 2025-05-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-08422) |
 | 2025-05-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-08436) |
+| 2025-05-10 | imaging | dice_score | 0.9469 | refine Otsu histogram bins for low-contrast nuclei (ima-08464) |
