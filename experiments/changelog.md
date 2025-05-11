@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9632`
 - `2025-04-24` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-04-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-04-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9627`
 - `2025-05-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9639`
 - `2025-05-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2025-05-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
