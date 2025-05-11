@@ -1,4 +1,3 @@
-{"run_id": "gen-07520", "date": "2025-04-09", "module": "genomics", "metric": "variant_f1", "value": 0.9554, "seed": 101, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-07533", "date": "2025-04-09", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2024, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "scr-07536", "date": "2025-04-09", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 21, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "bio-07542", "date": "2025-04-10", "module": "bio_rag", "metric": "recall@10", "value": 0.9400, "seed": 1337, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-08493", "date": "2025-05-10", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2025, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "bio-08495", "date": "2025-05-10", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2024, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "scr-08496", "date": "2025-05-10", "module": "scrna", "metric": "silhouette_score", "value": 0.9613, "seed": 21, "notes": "update HVG selection budget for atlas integration"}
+{"run_id": "pro-08506", "date": "2025-05-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 13, "notes": "tune MSA depth ceiling for orphan target families"}
