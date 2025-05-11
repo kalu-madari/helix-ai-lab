@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-26 | drug | pearson_r_pKd | 0.9601 | tune Morgan fingerprint radius for kinase scaffold split (dru-07041) |
 | 2025-03-26 | scrna | silhouette_score | 0.9617 | update HVG selection budget for atlas integration (scr-07042) |
 | 2025-03-26 | scrna | silhouette_score | 0.9572 | guard z-score scaling against zero-variance genes (scr-07055) |
 | 2025-03-26 | protein | contact_precision@L | 0.9611 | tune MSA depth ceiling for orphan target families (pro-07060) |
@@ -122,3 +121,4 @@
 | 2025-05-11 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-08502) |
 | 2025-05-11 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-08505) |
 | 2025-05-11 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-08513) |
+| 2025-05-11 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-08515) |
