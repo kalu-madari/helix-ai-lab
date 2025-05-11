@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-25 | drug | pearson_r_pKd | 0.9579 | adjust Huber delta for noisy BindingDB IC50 labels (dru-07031) |
 | 2025-03-25 | imaging | dice_score | 0.9575 | tighten circularity threshold for mitotic cell rejection (ima-07032) |
 | 2025-03-26 | drug | pearson_r_pKd | 0.9601 | tune Morgan fingerprint radius for kinase scaffold split (dru-07041) |
 | 2025-03-26 | scrna | silhouette_score | 0.9617 | update HVG selection budget for atlas integration (scr-07042) |
@@ -122,3 +121,4 @@
 | 2025-05-10 | scrna | silhouette_score | 0.9640 | update HVG selection budget for atlas integration (scr-08481) |
 | 2025-05-10 | drug | pearson_r_pKd | 0.9645 | optimize bitmask Tanimoto screen for virtual library pass (dru-08497) |
 | 2025-05-11 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-08502) |
+| 2025-05-11 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-08505) |
