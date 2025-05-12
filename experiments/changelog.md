@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9622`
 - `2025-04-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-04-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9626`
 - `2025-04-24` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9609`
 - `2025-05-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-05-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9550`
+- `2025-05-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
