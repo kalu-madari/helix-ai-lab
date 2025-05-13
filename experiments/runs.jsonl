@@ -1,4 +1,3 @@
-{"run_id": "dru-07606", "date": "2025-04-11", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9628, "seed": 7, "notes": "tune Morgan fingerprint radius for kinase scaffold split"}
 {"run_id": "scr-07616", "date": "2025-04-12", "module": "scrna", "metric": "silhouette_score", "value": 0.9635, "seed": 21, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "pro-07617", "date": "2025-04-12", "module": "protein", "metric": "contact_precision@L", "value": 0.9588, "seed": 77, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "scr-07631", "date": "2025-04-12", "module": "scrna", "metric": "silhouette_score", "value": 0.9638, "seed": 2024, "notes": "update HVG selection budget for atlas integration"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-08578", "date": "2025-05-13", "module": "imaging", "metric": "dice_score", "value": 0.9605, "seed": 13, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "gen-08584", "date": "2025-05-13", "module": "genomics", "metric": "variant_f1", "value": 0.9535, "seed": 101, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "cli-08585", "date": "2025-05-13", "module": "clinical", "metric": "c_index", "value": 0.9620, "seed": 77, "notes": "handle tied censoring timestamps in C-index numerator"}
+{"run_id": "bio-08588", "date": "2025-05-13", "module": "bio_rag", "metric": "recall@10", "value": 0.9604, "seed": 13, "notes": "expand MeSH synonym matching for oncology drug aliases"}
