@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-27 | drug | pearson_r_pKd | 0.9642 | adjust Huber delta for noisy BindingDB IC50 labels (dru-07077) |
 | 2025-03-27 | scrna | silhouette_score | 0.9574 | tighten mitochondrial fraction cutoff for PBMC batches (scr-07079) |
 | 2025-03-27 | protein | contact_precision@L | 0.9633 | update recycle count preset for multimer evaluation (pro-07081) |
 | 2025-03-27 | drug | pearson_r_pKd | 0.9628 | optimize bitmask Tanimoto screen for virtual library pass (dru-07084) |
@@ -122,3 +121,4 @@
 | 2025-05-11 | clinical | c_index | 0.9607 | adjust Brier calibration horizon to 36-month survival (cli-08529) |
 | 2025-05-12 | drug | pearson_r_pKd | 0.9615 | update Lipinski/Veber screening thresholds for macrocycles (dru-08560) |
 | 2025-05-12 | clinical | c_index | 0.9600 | re-evaluate proportional hazards residuals after scaling (cli-08564) |
+| 2025-05-13 | imaging | dice_score | 0.9566 | refine Otsu histogram bins for low-contrast nuclei (ima-08590) |
