@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9585`
 - `2025-04-25` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9640`
 - `2025-04-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9621`
 - `2025-04-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-14` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-05-14` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-05-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
+- `2025-05-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9523`
