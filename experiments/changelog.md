@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9576`
 - `2025-04-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-04-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9606`
 - `2025-04-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9580`
 - `2025-05-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9599`
 - `2025-05-14` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9614`
+- `2025-05-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9465`
