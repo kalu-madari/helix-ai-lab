@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9621`
 - `2025-04-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9590`
 - `2025-04-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9541`
 - `2025-04-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
 - `2025-05-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9523`
 - `2025-05-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2025-05-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9517`
