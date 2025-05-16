@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-27 | drug | pearson_r_pKd | 0.9628 | optimize bitmask Tanimoto screen for virtual library pass (dru-07084) |
 | 2025-03-27 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07113) |
 | 2025-03-28 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-07139) |
 | 2025-03-28 | clinical | c_index | 0.9602 | re-evaluate proportional hazards residuals after scaling (cli-07142) |
@@ -122,3 +121,4 @@
 | 2025-05-13 | imaging | dice_score | 0.9566 | refine Otsu histogram bins for low-contrast nuclei (ima-08590) |
 | 2025-05-14 | drug | pearson_r_pKd | 0.9634 | calibrate learning rate on PDBbind refined set (dru-08596) |
 | 2025-05-16 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-08628) |
+| 2025-05-16 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-08629) |
