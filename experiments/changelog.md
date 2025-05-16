@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9542`
 - `2025-04-25` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9578`
 - `2025-04-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9564`
 - `2025-04-26` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9582`
 - `2025-05-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9623`
 - `2025-05-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9621`
+- `2025-05-16` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
