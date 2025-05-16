@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-04-26` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9637`
 - `2025-04-26` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-04-27` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9649`
 - `2025-05-16` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9589`
 - `2025-05-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9639`
+- `2025-05-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
