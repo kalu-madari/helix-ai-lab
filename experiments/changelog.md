@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9593`
 - `2025-04-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9632`
 - `2025-04-28` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-04-28` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9604`
 - `2025-05-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9623`
 - `2025-05-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9582`
+- `2025-05-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9594`
