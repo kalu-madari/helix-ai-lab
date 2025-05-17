@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9572`
 - `2025-04-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9623`
 - `2025-04-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9593`
 - `2025-04-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9517`
 - `2025-05-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9567`
 - `2025-05-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9604`
+- `2025-05-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9623`
