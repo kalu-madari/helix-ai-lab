@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9535`
 - `2025-04-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
 - `2025-04-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9594`
 - `2025-04-28` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9514`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
 - `2025-05-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-05-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9491`
+- `2025-05-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9611`
