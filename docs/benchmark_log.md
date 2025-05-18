@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-28 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-07159) |
 | 2025-03-29 | bio_rag | recall@10 | 0.9613 | update hybrid rerank alpha blending MeSH + lexical score (bio-07165) |
 | 2025-03-29 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-07167) |
 | 2025-03-29 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07174) |
@@ -122,3 +121,4 @@
 | 2025-05-17 | bio_rag | recall@10 | 0.9609 | update hybrid rerank alpha blending MeSH + lexical score (bio-08669) |
 | 2025-05-18 | imaging | dice_score | 0.9527 | benchmark 256px vs 384px patch throughput on WSI crops (ima-08713) |
 | 2025-05-18 | genomics | variant_f1 | 0.9638 | tighten strand bias ceiling for low-VAF somatic calls (gen-08722) |
+| 2025-05-18 | imaging | dice_score | 0.9619 | refine Otsu histogram bins for low-contrast nuclei (ima-08733) |
