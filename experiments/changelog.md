@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-04-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9629`
 - `2025-04-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9613`
 - `2025-05-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-18` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9612`
 - `2025-05-18` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9649`
 - `2025-05-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9568`
+- `2025-05-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
