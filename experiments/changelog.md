@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9583`
 - `2025-05-01` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9627`
 - `2025-05-01` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9633`
 - `2025-05-01` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9635`
 - `2025-05-18` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9539`
 - `2025-05-18` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9633`
+- `2025-05-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
