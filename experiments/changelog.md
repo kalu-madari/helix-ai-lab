@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2025-05-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9597`
 - `2025-05-01` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9596`
 - `2025-05-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-05-18` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9575`
 - `2025-05-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9639`
+- `2025-05-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9551`
