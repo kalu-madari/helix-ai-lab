@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-04-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9625`
 - `2025-04-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9516`
 - `2025-04-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9546`
 - `2025-04-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9621`
 - `2025-05-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9619`
 - `2025-05-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2025-05-18` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9528`
