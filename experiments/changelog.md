@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-01` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-05-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9634`
 - `2025-05-01` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-05-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-05-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
 - `2025-05-19` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2025-05-19` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9618`
