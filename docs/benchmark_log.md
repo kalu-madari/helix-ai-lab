@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-03-29 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-07167) |
 | 2025-03-29 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07174) |
 | 2025-03-29 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-07182) |
 | 2025-03-30 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-07190) |
@@ -122,3 +121,4 @@
 | 2025-05-18 | genomics | variant_f1 | 0.9638 | tighten strand bias ceiling for low-VAF somatic calls (gen-08722) |
 | 2025-05-18 | imaging | dice_score | 0.9619 | refine Otsu histogram bins for low-contrast nuclei (ima-08733) |
 | 2025-05-18 | imaging | dice_score | 0.9630 | adjust tile overlap to eliminate boundary segmentation seams (ima-08735) |
+| 2025-05-19 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-08757) |
