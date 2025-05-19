@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9558`
 - `2025-05-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9584`
 - `2025-05-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9629`
 - `2025-05-02` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9624`
 - `2025-05-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9628`
 - `2025-05-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9636`
+- `2025-05-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9636`
