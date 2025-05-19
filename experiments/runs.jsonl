@@ -1,4 +1,3 @@
-{"run_id": "pro-07738", "date": "2025-04-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9585, "seed": 13, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "pro-07741", "date": "2025-04-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9628, "seed": 2026, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "scr-07750", "date": "2025-04-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9581, "seed": 2026, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "ima-07752", "date": "2025-04-17", "module": "imaging", "metric": "dice_score", "value": 0.9552, "seed": 77, "notes": "tighten circularity threshold for mitotic cell rejection"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-08723", "date": "2025-05-18", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 13, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "pro-08724", "date": "2025-05-18", "module": "protein", "metric": "contact_precision@L", "value": 0.9509, "seed": 7, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "cli-08725", "date": "2025-05-18", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 101, "notes": "re-evaluate proportional hazards residuals after scaling"}
+{"run_id": "pro-08736", "date": "2025-05-19", "module": "protein", "metric": "contact_precision@L", "value": 0.9506, "seed": 42, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
