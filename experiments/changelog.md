@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9609`
 - `2025-05-02` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9577`
 - `2025-05-02` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-05-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9558`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-05-19` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9645`
 - `2025-05-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9649`
+- `2025-05-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9624`
