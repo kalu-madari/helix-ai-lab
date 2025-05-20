@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9598`
 - `2025-05-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-05-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9644`
 - `2025-05-03` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-05-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-05-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
+- `2025-05-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9623`
