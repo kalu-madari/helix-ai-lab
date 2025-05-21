@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9594`
 - `2025-05-03` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-05-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9606`
 - `2025-05-03` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9632`
 - `2025-05-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-05-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
+- `2025-05-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9617`
