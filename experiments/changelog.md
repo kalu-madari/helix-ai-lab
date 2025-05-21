@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9584`
 - `2025-05-03` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-05-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9628`
 - `2025-05-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-21` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9633`
 - `2025-05-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9629`
 - `2025-05-21` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2025-05-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9636`
