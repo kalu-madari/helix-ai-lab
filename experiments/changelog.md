@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-05-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9622`
 - `2025-05-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9549`
 - `2025-05-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9636`
 - `2025-05-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-05-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9621`
+- `2025-05-21` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9594`
