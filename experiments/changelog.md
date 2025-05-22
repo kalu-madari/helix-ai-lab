@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9641`
 - `2025-05-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9644`
 - `2025-05-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-05-05` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9557`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-05-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-05-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2025-05-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
