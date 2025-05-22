@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-05-05` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9623`
 - `2025-05-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9641`
 - `2025-05-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9644`
@@ -181,4 +180,5 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9616`
 - `2025-05-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-05-22` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9648`
+- `2025-05-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-05-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
