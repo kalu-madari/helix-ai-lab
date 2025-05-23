@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-02 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-07306) |
 | 2025-04-03 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-07330) |
 | 2025-04-04 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-07369) |
 | 2025-04-04 | clinical | c_index | 0.9586 | update risk tertile stratification on held-out cohort (cli-07375) |
@@ -122,3 +121,4 @@
 | 2025-05-22 | genomics | variant_f1 | 0.9639 | tune k-mer window size for promoter methylation scan (gen-08861) |
 | 2025-05-23 | scrna | silhouette_score | 0.9572 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-08876) |
 | 2025-05-23 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-08886) |
+| 2025-05-23 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-08909) |
