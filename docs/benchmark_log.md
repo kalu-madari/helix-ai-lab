@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-01 | protein | contact_precision@L | 0.9631 | adjust CA distance cutoff for long-range contact recall (pro-07268) |
 | 2025-04-02 | clinical | c_index | 0.9641 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07295) |
 | 2025-04-02 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-07306) |
 | 2025-04-03 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-07330) |
@@ -122,3 +121,4 @@
 | 2025-05-21 | scrna | silhouette_score | 0.9614 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-08832) |
 | 2025-05-22 | scrna | silhouette_score | 0.9577 | adjust min_genes filter to drop empty droplets (scr-08838) |
 | 2025-05-22 | genomics | variant_f1 | 0.9639 | tune k-mer window size for promoter methylation scan (gen-08861) |
+| 2025-05-23 | scrna | silhouette_score | 0.9572 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-08876) |
