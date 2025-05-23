@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9634`
 - `2025-05-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-05-06` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-05-06` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9635`
 - `2025-05-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9555`
 - `2025-05-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9550`
+- `2025-05-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
