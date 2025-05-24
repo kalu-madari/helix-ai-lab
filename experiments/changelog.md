@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-07` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9583`
 - `2025-05-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9566`
 - `2025-05-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9604`
 - `2025-05-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9625`
 - `2025-05-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-05-24` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2025-05-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
