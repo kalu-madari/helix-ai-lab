@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9583`
 - `2025-05-07` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9619`
 - `2025-05-07` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9550`
 - `2025-05-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-05-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9609`
 - `2025-05-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9596`
+- `2025-05-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9623`
