@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-05-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-05-07` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9486`
 - `2025-05-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9581`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9623`
 - `2025-05-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9591`
 - `2025-05-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-05-25` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
