@@ -1,4 +1,3 @@
-{"run_id": "gen-07920", "date": "2025-04-23", "module": "genomics", "metric": "variant_f1", "value": 0.9627, "seed": 7, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-07922", "date": "2025-04-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9623, "seed": 101, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-07925", "date": "2025-04-23", "module": "imaging", "metric": "dice_score", "value": 0.9637, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-07927", "date": "2025-04-23", "module": "genomics", "metric": "variant_f1", "value": 0.9636, "seed": 1337, "notes": "profile Smith-Waterman banding for indel flank checks"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-08940", "date": "2025-05-24", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 1337, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "bio-08943", "date": "2025-05-24", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2024, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "scr-08967", "date": "2025-05-25", "module": "scrna", "metric": "silhouette_score", "value": 0.9591, "seed": 101, "notes": "update HVG selection budget for atlas integration"}
+{"run_id": "pro-08983", "date": "2025-05-25", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 1337, "notes": "update recycle count preset for multimer evaluation"}
