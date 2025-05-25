@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-05 | clinical | c_index | 0.9573 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07388) |
 | 2025-04-05 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-07392) |
 | 2025-04-05 | bio_rag | recall@10 | 0.9534 | tune BM25 k1/b saturation params for PubMed abstracts (bio-07402) |
 | 2025-04-06 | protein | contact_precision@L | 0.9616 | tune MSA depth ceiling for orphan target families (pro-07427) |
@@ -122,3 +121,4 @@
 | 2025-05-25 | protein | contact_precision@L | 0.9643 | adjust CA distance cutoff for long-range contact recall (pro-08948) |
 | 2025-05-25 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-08958) |
 | 2025-05-25 | protein | contact_precision@L | 0.9621 | adjust CA distance cutoff for long-range contact recall (pro-08972) |
+| 2025-05-25 | bio_rag | recall@10 | 0.9638 | benchmark token chunking latency on baseline corpus (bio-08978) |
