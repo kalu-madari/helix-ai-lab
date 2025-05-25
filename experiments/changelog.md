@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9581`
 - `2025-05-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9568`
 - `2025-05-08` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9595`
 - `2025-05-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-25` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-05-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9612`
 - `2025-05-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9648`
+- `2025-05-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9649`
