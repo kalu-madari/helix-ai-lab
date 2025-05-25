@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-04 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-07369) |
 | 2025-04-04 | clinical | c_index | 0.9586 | update risk tertile stratification on held-out cohort (cli-07375) |
 | 2025-04-05 | genomics | variant_f1 | 0.9561 | update base quality floor for nanopore polish pass (gen-07383) |
 | 2025-04-05 | clinical | c_index | 0.9573 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07388) |
@@ -122,3 +121,4 @@
 | 2025-05-23 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-08886) |
 | 2025-05-23 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-08909) |
 | 2025-05-24 | protein | contact_precision@L | 0.9630 | update recycle count preset for multimer evaluation (pro-08947) |
+| 2025-05-25 | protein | contact_precision@L | 0.9643 | adjust CA distance cutoff for long-range contact recall (pro-08948) |

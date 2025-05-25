@@ -5,5 +5,5 @@ plddt_very_high_conf: 90.0
 msa_max_depth: 512
 recycles: 4
 dropout: 0.05
-learning_rate: 0.0005
-seed: 21
+learning_rate: 0.0003
+seed: 2026
