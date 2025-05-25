@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-08` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9448`
 - `2025-05-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-05-08` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-05-08` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9563`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-25` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9635`
 - `2025-05-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9629`
 - `2025-05-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-05-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
