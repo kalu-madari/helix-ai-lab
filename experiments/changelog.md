@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9604`
 - `2025-05-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9641`
 - `2025-05-09` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9499`
 - `2025-05-09` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9599`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-26` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-05-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-05-26` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9634`
+- `2025-05-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9537`
