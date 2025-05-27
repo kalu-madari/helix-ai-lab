@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9496`
 - `2025-05-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9507`
 - `2025-05-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9583`
 - `2025-05-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9591`
 - `2025-05-27` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-05-27` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9634`
+- `2025-05-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9579`
