@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9632`
 - `2025-05-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-05-10` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9572`
 - `2025-05-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-27` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-05-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-05-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9638`
+- `2025-05-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
