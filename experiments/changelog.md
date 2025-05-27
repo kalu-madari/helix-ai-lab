@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-09` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9609`
 - `2025-05-09` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-05-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9496`
 - `2025-05-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9507`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-27` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9642`
 - `2025-05-27` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9630`
 - `2025-05-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9591`
+- `2025-05-27` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
