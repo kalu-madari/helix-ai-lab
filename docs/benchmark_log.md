@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-07 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-07443) |
 | 2025-04-07 | clinical | c_index | 0.9624 | refine minimum cohort size check for subgroup analysis (cli-07454) |
 | 2025-04-07 | imaging | dice_score | 0.9643 | refine Otsu histogram bins for low-contrast nuclei (ima-07465) |
 | 2025-04-07 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-07469) |
@@ -122,3 +121,4 @@
 | 2025-05-26 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-08999) |
 | 2025-05-26 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-09004) |
 | 2025-05-27 | genomics | variant_f1 | 0.9639 | refine CpG observed/expected ratio cutoff (gen-09018) |
+| 2025-05-27 | scrna | silhouette_score | 0.9576 | adjust min_genes filter to drop empty droplets (scr-09020) |
