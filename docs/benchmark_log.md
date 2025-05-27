@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-06 | protein | contact_precision@L | 0.9616 | tune MSA depth ceiling for orphan target families (pro-07427) |
 | 2025-04-07 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-07443) |
 | 2025-04-07 | clinical | c_index | 0.9624 | refine minimum cohort size check for subgroup analysis (cli-07454) |
 | 2025-04-07 | imaging | dice_score | 0.9643 | refine Otsu histogram bins for low-contrast nuclei (ima-07465) |
@@ -122,3 +121,4 @@
 | 2025-05-25 | bio_rag | recall@10 | 0.9638 | benchmark token chunking latency on baseline corpus (bio-08978) |
 | 2025-05-26 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-08999) |
 | 2025-05-26 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-09004) |
+| 2025-05-27 | genomics | variant_f1 | 0.9639 | refine CpG observed/expected ratio cutoff (gen-09018) |
