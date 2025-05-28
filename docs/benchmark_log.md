@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-09 | drug | pearson_r_pKd | 0.9544 | tune Morgan fingerprint radius for kinase scaffold split (dru-07512) |
 | 2025-04-09 | bio_rag | recall@10 | 0.9446 | expand MeSH synonym matching for oncology drug aliases (bio-07538) |
 | 2025-04-10 | clinical | c_index | 0.9620 | re-evaluate proportional hazards residuals after scaling (cli-07543) |
 | 2025-04-10 | genomics | variant_f1 | 0.9600 | profile Smith-Waterman banding for indel flank checks (gen-07556) |
@@ -122,3 +121,4 @@
 | 2025-05-27 | scrna | silhouette_score | 0.9611 | adjust min_genes filter to drop empty droplets (scr-09026) |
 | 2025-05-27 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-09046) |
 | 2025-05-28 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-09049) |
+| 2025-05-28 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-09061) |
