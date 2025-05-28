@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-09 | bio_rag | recall@10 | 0.9446 | expand MeSH synonym matching for oncology drug aliases (bio-07538) |
 | 2025-04-10 | clinical | c_index | 0.9620 | re-evaluate proportional hazards residuals after scaling (cli-07543) |
 | 2025-04-10 | genomics | variant_f1 | 0.9600 | profile Smith-Waterman banding for indel flank checks (gen-07556) |
 | 2025-04-11 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-07574) |
@@ -122,3 +121,4 @@
 | 2025-05-27 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-09046) |
 | 2025-05-28 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-09049) |
 | 2025-05-28 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-09061) |
+| 2025-05-28 | imaging | dice_score | 0.9643 | refine Otsu histogram bins for low-contrast nuclei (ima-09082) |
