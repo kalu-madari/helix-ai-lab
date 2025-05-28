@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9639`
 - `2025-05-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-05-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-05-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9639`
 - `2025-05-28` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9625`
 - `2025-05-28` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9636`
+- `2025-05-28` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
