@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-05-11` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-05-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9609`
 - `2025-05-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-28` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-05-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
 - `2025-05-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
+- `2025-05-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
