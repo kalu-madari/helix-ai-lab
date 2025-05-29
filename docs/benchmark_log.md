@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-10 | genomics | variant_f1 | 0.9600 | profile Smith-Waterman banding for indel flank checks (gen-07556) |
 | 2025-04-11 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-07574) |
 | 2025-04-11 | imaging | dice_score | 0.9616 | tune min cell area filter for confluent brightfield frames (ima-07585) |
 | 2025-04-12 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-07613) |
@@ -122,3 +121,4 @@
 | 2025-05-28 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-09061) |
 | 2025-05-28 | imaging | dice_score | 0.9643 | refine Otsu histogram bins for low-contrast nuclei (ima-09082) |
 | 2025-05-29 | drug | pearson_r_pKd | 0.9615 | tune Morgan fingerprint radius for kinase scaffold split (dru-09104) |
+| 2025-05-29 | clinical | c_index | 0.9626 | adjust Brier calibration horizon to 36-month survival (cli-09118) |
