@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9609`
 - `2025-05-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-05-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9550`
 - `2025-05-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
 - `2025-05-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2025-05-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2025-05-29` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9642`
