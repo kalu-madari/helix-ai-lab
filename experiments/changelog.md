@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9628`
 - `2025-05-13` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9582`
 - `2025-05-13` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9601`
 - `2025-05-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9580`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-31` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9620`
 - `2025-05-31` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-05-31` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2025-05-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
