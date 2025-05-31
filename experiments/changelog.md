@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-13` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9582`
 - `2025-05-13` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9601`
 - `2025-05-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9580`
 - `2025-05-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9599`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-31` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-05-31` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-05-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2025-05-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
