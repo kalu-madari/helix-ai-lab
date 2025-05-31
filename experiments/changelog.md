@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9581`
 - `2025-05-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9629`
 - `2025-05-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9635`
 - `2025-05-13` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9611`
 - `2025-05-29` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-05-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9640`
+- `2025-05-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9592`
