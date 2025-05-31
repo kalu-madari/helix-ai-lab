@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9580`
 - `2025-05-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9599`
 - `2025-05-14` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9614`
 - `2025-05-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9465`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-05-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-05-31` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9616`
+- `2025-05-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9597`
