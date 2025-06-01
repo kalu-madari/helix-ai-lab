@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-11 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-07574) |
 | 2025-04-11 | imaging | dice_score | 0.9616 | tune min cell area filter for confluent brightfield frames (ima-07585) |
 | 2025-04-12 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-07613) |
 | 2025-04-12 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07623) |
@@ -122,3 +121,4 @@
 | 2025-05-28 | imaging | dice_score | 0.9643 | refine Otsu histogram bins for low-contrast nuclei (ima-09082) |
 | 2025-05-29 | drug | pearson_r_pKd | 0.9615 | tune Morgan fingerprint radius for kinase scaffold split (dru-09104) |
 | 2025-05-29 | clinical | c_index | 0.9626 | adjust Brier calibration horizon to 36-month survival (cli-09118) |
+| 2025-06-01 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09149) |
