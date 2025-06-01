@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-12 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07623) |
 | 2025-04-12 | drug | pearson_r_pKd | 0.9609 | calibrate learning rate on PDBbind refined set (dru-07624) |
 | 2025-04-13 | drug | pearson_r_pKd | 0.9592 | optimize bitmask Tanimoto screen for virtual library pass (dru-07641) |
 | 2025-04-13 | scrna | silhouette_score | 0.9647 | tighten mitochondrial fraction cutoff for PBMC batches (scr-07644) |
@@ -122,3 +121,4 @@
 | 2025-06-01 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09149) |
 | 2025-06-01 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-09152) |
 | 2025-06-01 | clinical | c_index | 0.9621 | re-evaluate proportional hazards residuals after scaling (cli-09166) |
+| 2025-06-01 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-09175) |
