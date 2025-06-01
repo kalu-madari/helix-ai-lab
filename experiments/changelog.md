@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9465`
 - `2025-05-14` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-05-14` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-05-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-05-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9597`
 - `2025-05-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9642`
 - `2025-05-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9625`
+- `2025-06-01` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
