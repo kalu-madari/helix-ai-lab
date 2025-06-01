@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
 - `2025-05-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9523`
 - `2025-05-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-05-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9517`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-01` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-06-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-06-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2025-06-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9623`
