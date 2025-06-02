@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-05-16` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9565`
 - `2025-05-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
 - `2025-05-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-02` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9627`
 - `2025-06-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-06-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9615`
+- `2025-06-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9619`
