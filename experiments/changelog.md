@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9484`
 - `2025-05-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9630`
 - `2025-05-17` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9607`
 - `2025-05-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9529`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-06-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
 - `2025-06-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
+- `2025-06-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
