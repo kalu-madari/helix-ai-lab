@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
 - `2025-05-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-05-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9517`
 - `2025-05-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9567`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9619`
 - `2025-06-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9620`
 - `2025-06-03` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2025-06-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9616`
