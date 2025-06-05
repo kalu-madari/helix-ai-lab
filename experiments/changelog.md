@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9517`
 - `2025-05-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9567`
 - `2025-05-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9604`
 - `2025-05-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-03` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-06-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9616`
 - `2025-06-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9632`
+- `2025-06-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9643`
