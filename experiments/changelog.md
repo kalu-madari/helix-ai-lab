@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9623`
 - `2025-05-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9582`
 - `2025-05-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9594`
 - `2025-05-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9643`
 - `2025-06-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9615`
 - `2025-06-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9615`
+- `2025-06-05` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9612`
