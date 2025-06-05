@@ -1,4 +1,3 @@
-{"run_id": "bio-08148", "date": "2025-05-01", "module": "bio_rag", "metric": "recall@10", "value": 0.9623, "seed": 21, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "pro-08151", "date": "2025-05-01", "module": "protein", "metric": "contact_precision@L", "value": 0.9602, "seed": 101, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "gen-08157", "date": "2025-05-01", "module": "genomics", "metric": "variant_f1", "value": 0.9641, "seed": 1337, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-08170", "date": "2025-05-01", "module": "protein", "metric": "contact_precision@L", "value": 0.9604, "seed": 13, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-09228", "date": "2025-06-03", "module": "genomics", "metric": "variant_f1", "value": 0.9646, "seed": 13, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "scr-09238", "date": "2025-06-03", "module": "scrna", "metric": "silhouette_score", "value": 0.9592, "seed": 2025, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "ima-09240", "date": "2025-06-03", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 1337, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
+{"run_id": "scr-09245", "date": "2025-06-05", "module": "scrna", "metric": "silhouette_score", "value": 0.9601, "seed": 101, "notes": "update HVG selection budget for atlas integration"}
