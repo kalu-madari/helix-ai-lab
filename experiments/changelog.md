@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-18` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9539`
 - `2025-05-18` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9633`
 - `2025-05-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-05-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-06` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-06-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-06-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-06-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9570`
