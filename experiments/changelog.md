@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-05-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
 - `2025-05-19` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-05-19` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9618`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-06-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9570`
 - `2025-06-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9620`
+- `2025-06-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9624`
