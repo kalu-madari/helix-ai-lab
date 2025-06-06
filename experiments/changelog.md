@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-18` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9528`
 - `2025-05-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9629`
 - `2025-05-18` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9612`
 - `2025-05-18` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9580`
 - `2025-06-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-06-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9636`
+- `2025-06-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9586`
