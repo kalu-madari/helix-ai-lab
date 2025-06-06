@@ -1,5 +1,4 @@
 run_id,date,module,config,metric,value,delta
-gen-08382,2025-05-07,genomics,default,variant_f1,0.9650,+0.0000
 cli-08384,2025-05-07,clinical,default,c_index,0.9555,-0.0028
 dru-08389,2025-05-07,drug,default,pearson_r_pKd,0.9650,+0.0000
 dru-08393,2025-05-07,drug,default,pearson_r_pKd,0.9618,-0.0032
@@ -199,3 +198,4 @@ scr-09269,2025-06-06,scrna,default,silhouette_score,0.9576,-0.0028
 gen-09273,2025-06-06,genomics,default,variant_f1,0.9650,+0.0000
 pro-09283,2025-06-06,protein,default,contact_precision@L,0.9551,-0.0027
 dru-09285,2025-06-06,drug,default,pearson_r_pKd,0.9613,-0.0000
+ima-09286,2025-06-06,imaging,default,dice_score,0.9650,+0.0018
