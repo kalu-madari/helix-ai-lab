@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-18` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9649`
 - `2025-05-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9568`
 - `2025-05-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-05-18` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9575`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9586`
 - `2025-06-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-06-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9584`
+- `2025-06-06` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9634`
