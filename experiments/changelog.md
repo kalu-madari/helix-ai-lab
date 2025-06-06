@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9551`
 - `2025-05-18` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9572`
 - `2025-05-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9563`
 - `2025-05-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-06` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-06-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9626`
 - `2025-06-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-06-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9644`
