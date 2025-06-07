@@ -1,4 +1,3 @@
-{"run_id": "ima-08234", "date": "2025-05-03", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 42, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "pro-08243", "date": "2025-05-03", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 13, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "scr-08246", "date": "2025-05-03", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2025, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "scr-08248", "date": "2025-05-03", "module": "scrna", "metric": "silhouette_score", "value": 0.9620, "seed": 2026, "notes": "guard z-score scaling against zero-variance genes"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-09320", "date": "2025-06-07", "module": "scrna", "metric": "silhouette_score", "value": 0.9569, "seed": 2026, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "pro-09321", "date": "2025-06-07", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "dru-09322", "date": "2025-06-07", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9647, "seed": 2026, "notes": "calibrate learning rate on PDBbind refined set"}
+{"run_id": "ima-09327", "date": "2025-06-07", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 21, "notes": "update intensity clipping quantiles for stain normalization"}
