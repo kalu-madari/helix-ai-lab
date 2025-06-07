@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-19` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9618`
 - `2025-05-19` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9607`
 - `2025-05-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9646`
 - `2025-05-19` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9624`
 - `2025-06-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9606`
 - `2025-06-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
+- `2025-06-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9548`
