@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9624`
 - `2025-05-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9628`
 - `2025-05-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9636`
 - `2025-05-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9586`
 - `2025-06-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9645`
 - `2025-06-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9642`
+- `2025-06-08` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
