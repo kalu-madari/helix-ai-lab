@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-15 | bio_rag | recall@10 | 0.9530 | tune BM25 k1/b saturation params for PubMed abstracts (bio-07681) |
 | 2025-04-16 | drug | pearson_r_pKd | 0.9590 | optimize bitmask Tanimoto screen for virtual library pass (dru-07739) |
 | 2025-04-17 | clinical | c_index | 0.9645 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07758) |
 | 2025-04-17 | scrna | silhouette_score | 0.9620 | update HVG selection budget for atlas integration (scr-07764) |
@@ -122,3 +121,4 @@
 | 2025-06-06 | drug | pearson_r_pKd | 0.9637 | optimize bitmask Tanimoto screen for virtual library pass (dru-09280) |
 | 2025-06-06 | bio_rag | recall@10 | 0.9605 | tune BM25 k1/b saturation params for PubMed abstracts (bio-09304) |
 | 2025-06-07 | drug | pearson_r_pKd | 0.9603 | calibrate learning rate on PDBbind refined set (dru-09328) |
+| 2025-06-08 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-09333) |
