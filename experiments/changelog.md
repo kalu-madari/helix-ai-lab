@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9632`
 - `2025-05-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-05-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-05-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9587`
 - `2025-06-08` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-06-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9588`
+- `2025-06-10` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9615`
