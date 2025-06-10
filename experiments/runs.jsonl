@@ -1,4 +1,3 @@
-{"run_id": "cli-08293", "date": "2025-05-05", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2025, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "scr-08295", "date": "2025-05-05", "module": "scrna", "metric": "silhouette_score", "value": 0.9613, "seed": 7, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "cli-08296", "date": "2025-05-05", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 1337, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "ima-08297", "date": "2025-05-05", "module": "imaging", "metric": "dice_score", "value": 0.9609, "seed": 101, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-09382", "date": "2025-06-10", "module": "scrna", "metric": "silhouette_score", "value": 0.9644, "seed": 101, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "gen-09383", "date": "2025-06-10", "module": "genomics", "metric": "variant_f1", "value": 0.9599, "seed": 2025, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-09384", "date": "2025-06-10", "module": "protein", "metric": "contact_precision@L", "value": 0.9628, "seed": 42, "notes": "refine dropout schedule on CAMEO validation split"}
+{"run_id": "bio-09385", "date": "2025-06-10", "module": "bio_rag", "metric": "recall@10", "value": 0.9636, "seed": 101, "notes": "adjust abstract chunk overlap for method-section context"}
