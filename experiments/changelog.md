@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-21` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9632`
 - `2025-05-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9633`
 - `2025-05-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-05-21` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-10` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-06-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9598`
 - `2025-06-10` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2025-06-10` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9624`
