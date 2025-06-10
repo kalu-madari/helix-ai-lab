@@ -3,7 +3,6 @@
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
 - `2025-05-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
-- `2025-05-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-05-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9617`
 - `2025-05-21` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9632`
 - `2025-05-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-08` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-06-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9588`
 - `2025-06-10` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9615`
+- `2025-06-10` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
