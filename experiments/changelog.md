@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9636`
 - `2025-05-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-05-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9621`
 - `2025-05-21` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9577`
 - `2025-06-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
 - `2025-06-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9592`
+- `2025-06-11` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
