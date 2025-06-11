@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9621`
 - `2025-05-21` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9594`
 - `2025-05-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9610`
 - `2025-05-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9592`
 - `2025-06-11` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-06-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9588`
+- `2025-06-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9647`
