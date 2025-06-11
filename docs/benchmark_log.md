@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-17 | scrna | silhouette_score | 0.9620 | update HVG selection budget for atlas integration (scr-07764) |
 | 2025-04-18 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07784) |
 | 2025-04-20 | protein | contact_precision@L | 0.9647 | tune MSA depth ceiling for orphan target families (pro-07799) |
 | 2025-04-20 | genomics | variant_f1 | 0.9609 | refine CpG observed/expected ratio cutoff (gen-07814) |
@@ -122,3 +121,4 @@
 | 2025-06-08 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-09333) |
 | 2025-06-08 | scrna | silhouette_score | 0.9618 | refine ambient RNA threshold on tumor microenvironment split (scr-09335) |
 | 2025-06-10 | clinical | c_index | 0.9610 | re-evaluate proportional hazards residuals after scaling (cli-09381) |
+| 2025-06-11 | protein | contact_precision@L | 0.9649 | sweep learning rate decay for evoformer lite block (pro-09395) |
