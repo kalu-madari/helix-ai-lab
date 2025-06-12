@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-22` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9620`
 - `2025-05-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9616`
 - `2025-05-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-05-22` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9487`
 - `2025-06-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9624`
 - `2025-06-12` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9530`
+- `2025-06-12` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
