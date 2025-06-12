@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-05-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2025-05-22` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-05-23` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-12` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9584`
 - `2025-06-12` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
 - `2025-06-12` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9622`
+- `2025-06-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
