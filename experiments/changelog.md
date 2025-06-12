@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-05-22` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9648`
 - `2025-05-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-05-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-12` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9530`
 - `2025-06-12` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-06-12` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2025-06-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9437`
