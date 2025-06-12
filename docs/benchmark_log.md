@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-20 | genomics | variant_f1 | 0.9609 | refine CpG observed/expected ratio cutoff (gen-07814) |
 | 2025-04-20 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-07816) |
 | 2025-04-20 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-07830) |
 | 2025-04-21 | protein | contact_precision@L | 0.9646 | refine dropout schedule on CAMEO validation split (pro-07848) |
@@ -122,3 +121,4 @@
 | 2025-06-11 | protein | contact_precision@L | 0.9649 | sweep learning rate decay for evoformer lite block (pro-09395) |
 | 2025-06-11 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-09416) |
 | 2025-06-11 | imaging | dice_score | 0.9601 | refine Otsu histogram bins for low-contrast nuclei (ima-09419) |
+| 2025-06-12 | imaging | dice_score | 0.9630 | tune min cell area filter for confluent brightfield frames (ima-09425) |
