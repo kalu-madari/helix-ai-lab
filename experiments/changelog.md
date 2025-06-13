@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-05-23` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-05-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9635`
 - `2025-05-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9555`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-06-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9503`
 - `2025-06-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9582`
+- `2025-06-13` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9516`
