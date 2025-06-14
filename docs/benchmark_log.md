@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-22 | protein | contact_precision@L | 0.9630 | adjust CA distance cutoff for long-range contact recall (pro-07901) |
 | 2025-04-24 | scrna | silhouette_score | 0.9635 | adjust min_genes filter to drop empty droplets (scr-07941) |
 | 2025-04-24 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-07950) |
 | 2025-04-24 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-07960) |
@@ -122,3 +121,4 @@
 | 2025-06-12 | bio_rag | recall@10 | 0.9579 | tune BM25 k1/b saturation params for PubMed abstracts (bio-09458) |
 | 2025-06-12 | protein | contact_precision@L | 0.9629 | adjust CA distance cutoff for long-range contact recall (pro-09461) |
 | 2025-06-12 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-09462) |
+| 2025-06-14 | genomics | variant_f1 | 0.9612 | update base quality floor for nanopore polish pass (gen-09487) |
