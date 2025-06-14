@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9646`
 - `2025-05-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-05-24` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-05-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-13` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9628`
 - `2025-06-14` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9637`
 - `2025-06-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-06-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9499`
