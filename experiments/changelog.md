@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-23` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-05-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9574`
 - `2025-05-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9646`
 - `2025-05-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9633`
 - `2025-06-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9498`
 - `2025-06-13` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9628`
+- `2025-06-14` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9637`
