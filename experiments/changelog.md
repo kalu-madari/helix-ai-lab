@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9649`
 - `2025-05-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9622`
 - `2025-05-25` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9635`
 - `2025-05-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-15` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
 - `2025-06-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9598`
 - `2025-06-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9583`
+- `2025-06-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9567`
