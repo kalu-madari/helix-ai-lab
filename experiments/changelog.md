@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9623`
 - `2025-05-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9591`
 - `2025-05-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-05-25` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9560`
 - `2025-06-15` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9632`
 - `2025-06-15` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9589`
+- `2025-06-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9643`
