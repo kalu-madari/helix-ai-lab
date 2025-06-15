@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-24` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-05-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9625`
 - `2025-05-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-05-24` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-06-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9499`
 - `2025-06-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9603`
+- `2025-06-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9590`
