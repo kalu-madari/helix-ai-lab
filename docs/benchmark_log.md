@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-24 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-07963) |
 | 2025-04-24 | clinical | c_index | 0.9641 | refine minimum cohort size check for subgroup analysis (cli-07965) |
 | 2025-04-25 | genomics | variant_f1 | 0.9596 | adjust read depth gate for amplicon hotspot panels (gen-07970) |
 | 2025-04-25 | scrna | silhouette_score | 0.9649 | guard z-score scaling against zero-variance genes (scr-07975) |
@@ -122,3 +121,4 @@
 | 2025-06-15 | imaging | dice_score | 0.9637 | benchmark 256px vs 384px patch throughput on WSI crops (ima-09529) |
 | 2025-06-16 | protein | contact_precision@L | 0.9586 | tune MSA depth ceiling for orphan target families (pro-09560) |
 | 2025-06-17 | imaging | dice_score | 0.9621 | adjust tile overlap to eliminate boundary segmentation seams (ima-09576) |
+| 2025-06-17 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-09591) |
