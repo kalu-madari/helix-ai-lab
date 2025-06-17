@@ -1,4 +1,3 @@
-{"run_id": "bio-08488", "date": "2025-05-10", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 1337, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "pro-08489", "date": "2025-05-10", "module": "protein", "metric": "contact_precision@L", "value": 0.9588, "seed": 2025, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "scr-08493", "date": "2025-05-10", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2025, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "bio-08495", "date": "2025-05-10", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2024, "notes": "benchmark token chunking latency on baseline corpus"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-09566", "date": "2025-06-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9575, "seed": 21, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "bio-09574", "date": "2025-06-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 21, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "pro-09586", "date": "2025-06-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9556, "seed": 21, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
+{"run_id": "ima-09592", "date": "2025-06-17", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 77, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
