@@ -1,4 +1,3 @@
-{"run_id": "scr-08496", "date": "2025-05-10", "module": "scrna", "metric": "silhouette_score", "value": 0.9613, "seed": 21, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "pro-08506", "date": "2025-05-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 13, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "bio-08512", "date": "2025-05-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2025, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "gen-08514", "date": "2025-05-11", "module": "genomics", "metric": "variant_f1", "value": 0.9612, "seed": 2024, "notes": "update base quality floor for nanopore polish pass"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-09593", "date": "2025-06-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9568, "seed": 13, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "scr-09594", "date": "2025-06-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9621, "seed": 101, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "pro-09598", "date": "2025-06-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9589, "seed": 101, "notes": "update recycle count preset for multimer evaluation"}
+{"run_id": "bio-09600", "date": "2025-06-17", "module": "bio_rag", "metric": "recall@10", "value": 0.9587, "seed": 2025, "notes": "refine top-k cutoff for citation grounding verifier"}
