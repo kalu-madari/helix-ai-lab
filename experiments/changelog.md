@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-27` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9642`
 - `2025-05-27` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9630`
 - `2025-05-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9591`
 - `2025-05-27` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
 - `2025-06-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9641`
 - `2025-06-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
+- `2025-06-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9592`
