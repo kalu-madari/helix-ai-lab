@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-05-28` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-05-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9626`
 - `2025-05-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9614`
 - `2025-06-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9635`
 - `2025-06-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2025-06-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
