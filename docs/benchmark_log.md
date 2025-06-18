@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-25 | scrna | silhouette_score | 0.9583 | update HVG selection budget for atlas integration (scr-08015) |
 | 2025-04-26 | imaging | dice_score | 0.9612 | refine Otsu histogram bins for low-contrast nuclei (ima-08017) |
 | 2025-04-26 | bio_rag | recall@10 | 0.9578 | update hybrid rerank alpha blending MeSH + lexical score (bio-08019) |
 | 2025-04-26 | protein | contact_precision@L | 0.9498 | update recycle count preset for multimer evaluation (pro-08039) |
@@ -122,3 +121,4 @@
 | 2025-06-18 | scrna | silhouette_score | 0.9636 | tighten mitochondrial fraction cutoff for PBMC batches (scr-09605) |
 | 2025-06-18 | imaging | dice_score | 0.9587 | tighten circularity threshold for mitotic cell rejection (ima-09617) |
 | 2025-06-18 | drug | pearson_r_pKd | 0.9554 | calibrate learning rate on PDBbind refined set (dru-09619) |
+| 2025-06-18 | imaging | dice_score | 0.9554 | tune min cell area filter for confluent brightfield frames (ima-09624) |
