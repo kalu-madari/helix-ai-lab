@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-05-28` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-05-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9639`
 - `2025-05-28` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-06-18` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-06-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9630`
+- `2025-06-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9634`
