@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-25 | scrna | silhouette_score | 0.9649 | guard z-score scaling against zero-variance genes (scr-07975) |
 | 2025-04-25 | imaging | dice_score | 0.9608 | benchmark 256px vs 384px patch throughput on WSI crops (ima-07999) |
 | 2025-04-25 | scrna | silhouette_score | 0.9583 | update HVG selection budget for atlas integration (scr-08015) |
 | 2025-04-26 | imaging | dice_score | 0.9612 | refine Otsu histogram bins for low-contrast nuclei (ima-08017) |
@@ -122,3 +121,4 @@
 | 2025-06-17 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-09591) |
 | 2025-06-17 | clinical | c_index | 0.9612 | re-evaluate proportional hazards residuals after scaling (cli-09596) |
 | 2025-06-18 | scrna | silhouette_score | 0.9636 | tighten mitochondrial fraction cutoff for PBMC batches (scr-09605) |
+| 2025-06-18 | imaging | dice_score | 0.9587 | tighten circularity threshold for mitotic cell rejection (ima-09617) |
