@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
 - `2025-05-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
 - `2025-05-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2025-05-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-18` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9584`
 - `2025-06-18` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9623`
 - `2025-06-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2025-06-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9616`
