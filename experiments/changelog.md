@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9617`
 - `2025-05-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-05-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9611`
 - `2025-05-29` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-06-19` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-06-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-06-19` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9613`
