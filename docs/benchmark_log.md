@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-26 | protein | contact_precision@L | 0.9479 | refine dropout schedule on CAMEO validation split (pro-08042) |
 | 2025-04-27 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-08056) |
 | 2025-04-27 | clinical | c_index | 0.9613 | refine minimum cohort size check for subgroup analysis (cli-08073) |
 | 2025-04-27 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-08078) |
@@ -122,3 +121,4 @@
 | 2025-06-18 | imaging | dice_score | 0.9628 | adjust tile overlap to eliminate boundary segmentation seams (ima-09635) |
 | 2025-06-19 | scrna | silhouette_score | 0.9641 | guard z-score scaling against zero-variance genes (scr-09657) |
 | 2025-06-19 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-09681) |
+| 2025-06-20 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-09697) |
