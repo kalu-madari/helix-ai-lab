@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-05-31` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-05-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-05-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-05-31` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9605`
 - `2025-06-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9614`
 - `2025-06-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9644`
+- `2025-06-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9630`
