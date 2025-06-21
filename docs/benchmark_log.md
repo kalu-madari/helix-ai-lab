@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-27 | clinical | c_index | 0.9613 | refine minimum cohort size check for subgroup analysis (cli-08073) |
 | 2025-04-27 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-08078) |
 | 2025-04-28 | drug | pearson_r_pKd | 0.9617 | adjust Huber delta for noisy BindingDB IC50 labels (dru-08084) |
 | 2025-04-28 | scrna | silhouette_score | 0.9646 | refine ambient RNA threshold on tumor microenvironment split (scr-08096) |
@@ -122,3 +121,4 @@
 | 2025-06-19 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-09681) |
 | 2025-06-20 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-09697) |
 | 2025-06-20 | protein | contact_precision@L | 0.9616 | update recycle count preset for multimer evaluation (pro-09703) |
+| 2025-06-21 | genomics | variant_f1 | 0.9626 | tighten strand bias ceiling for low-VAF somatic calls (gen-09731) |
