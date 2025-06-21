@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-06-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9600`
 - `2025-06-02` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9598`
 - `2025-06-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-21` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9629`
 - `2025-06-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9583`
 - `2025-06-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
+- `2025-06-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9622`
