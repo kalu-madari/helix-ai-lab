@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-01 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-08149) |
 | 2025-05-01 | imaging | dice_score | 0.9635 | benchmark 256px vs 384px patch throughput on WSI crops (ima-08165) |
 | 2025-05-02 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-08181) |
 | 2025-05-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-08189) |
@@ -122,3 +121,4 @@
 | 2025-06-21 | imaging | dice_score | 0.9592 | tighten circularity threshold for mitotic cell rejection (ima-09733) |
 | 2025-06-21 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-09755) |
 | 2025-06-21 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-09762) |
+| 2025-06-21 | protein | contact_precision@L | 0.9563 | update recycle count preset for multimer evaluation (pro-09770) |
