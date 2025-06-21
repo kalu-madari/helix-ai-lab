@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-06-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9615`
 - `2025-06-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9619`
 - `2025-06-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9616`
 - `2025-06-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9597`
 - `2025-06-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9581`
+- `2025-06-21` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9641`
