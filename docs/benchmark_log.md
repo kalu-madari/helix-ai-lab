@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-04-28 | scrna | silhouette_score | 0.9646 | refine ambient RNA threshold on tumor microenvironment split (scr-08096) |
 | 2025-04-28 | bio_rag | recall@10 | 0.9629 | refine top-k cutoff for citation grounding verifier (bio-08104) |
 | 2025-05-01 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-08149) |
 | 2025-05-01 | imaging | dice_score | 0.9635 | benchmark 256px vs 384px patch throughput on WSI crops (ima-08165) |
@@ -122,3 +121,4 @@
 | 2025-06-21 | genomics | variant_f1 | 0.9626 | tighten strand bias ceiling for low-VAF somatic calls (gen-09731) |
 | 2025-06-21 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-09732) |
 | 2025-06-21 | imaging | dice_score | 0.9592 | tighten circularity threshold for mitotic cell rejection (ima-09733) |
+| 2025-06-21 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-09755) |
