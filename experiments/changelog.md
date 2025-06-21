@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-06-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-06-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9565`
 - `2025-06-02` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9614`
 - `2025-06-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-06-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2025-06-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9599`
