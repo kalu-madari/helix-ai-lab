@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9616`
 - `2025-06-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9632`
 - `2025-06-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9643`
 - `2025-06-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9589`
 - `2025-06-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9629`
 - `2025-06-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2025-06-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
