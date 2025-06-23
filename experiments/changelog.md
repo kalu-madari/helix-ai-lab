@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9601`
 - `2025-06-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-06-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9580`
 - `2025-06-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
 - `2025-06-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-06-23` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9577`
+- `2025-06-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9642`
