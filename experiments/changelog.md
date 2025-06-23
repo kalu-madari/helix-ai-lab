@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-05` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9612`
 - `2025-06-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9601`
 - `2025-06-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-06-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9580`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9561`
 - `2025-06-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
 - `2025-06-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-06-23` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9577`
