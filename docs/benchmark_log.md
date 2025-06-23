@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-02 | genomics | variant_f1 | 0.9626 | tighten strand bias ceiling for low-VAF somatic calls (gen-08202) |
 | 2025-05-03 | imaging | dice_score | 0.9636 | update intensity clipping quantiles for stain normalization (ima-08215) |
 | 2025-05-03 | drug | pearson_r_pKd | 0.9613 | calibrate learning rate on PDBbind refined set (dru-08226) |
 | 2025-05-03 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-08228) |
@@ -122,3 +121,4 @@
 | 2025-06-22 | protein | contact_precision@L | 0.9634 | refine dropout schedule on CAMEO validation split (pro-09792) |
 | 2025-06-23 | scrna | silhouette_score | 0.9602 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-09817) |
 | 2025-06-23 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-09834) |
+| 2025-06-23 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09841) |
