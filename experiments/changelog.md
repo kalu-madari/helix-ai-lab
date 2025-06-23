@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9580`
 - `2025-06-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-06-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9636`
 - `2025-06-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-23` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9577`
 - `2025-06-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9642`
 - `2025-06-23` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9582`
+- `2025-06-23` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9582`
