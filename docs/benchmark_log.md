@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-03 | drug | pearson_r_pKd | 0.9640 | sweep batch size for DTI cross-attention baseline (dru-08250) |
 | 2025-05-04 | imaging | dice_score | 0.9615 | tighten circularity threshold for mitotic cell rejection (ima-08264) |
 | 2025-05-05 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-08294) |
 | 2025-05-05 | imaging | dice_score | 0.9592 | adjust tile overlap to eliminate boundary segmentation seams (ima-08301) |
@@ -122,3 +121,4 @@
 | 2025-06-24 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-09862) |
 | 2025-06-24 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-09872) |
 | 2025-06-25 | bio_rag | recall@10 | 0.9583 | refine top-k cutoff for citation grounding verifier (bio-09889) |
+| 2025-06-25 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-09894) |
