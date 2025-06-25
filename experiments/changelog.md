@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9642`
 - `2025-06-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9586`
 - `2025-06-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9645`
 - `2025-06-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9618`
 - `2025-06-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
 - `2025-06-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
+- `2025-06-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
