@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-05 | imaging | dice_score | 0.9592 | adjust tile overlap to eliminate boundary segmentation seams (ima-08301) |
 | 2025-05-05 | protein | contact_precision@L | 0.9630 | adjust CA distance cutoff for long-range contact recall (pro-08305) |
 | 2025-05-05 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-08310) |
 | 2025-05-05 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-08313) |
@@ -122,3 +121,4 @@
 | 2025-06-25 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-09894) |
 | 2025-06-25 | drug | pearson_r_pKd | 0.9638 | tune Morgan fingerprint radius for kinase scaffold split (dru-09896) |
 | 2025-06-25 | clinical | c_index | 0.9589 | refine minimum cohort size check for subgroup analysis (cli-09901) |
+| 2025-06-27 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09911) |
