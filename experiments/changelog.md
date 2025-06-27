@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-08` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9632`
 - `2025-06-08` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9613`
 - `2025-06-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9596`
 - `2025-06-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9569`
 - `2025-06-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9610`
 - `2025-06-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9635`
+- `2025-06-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9643`
