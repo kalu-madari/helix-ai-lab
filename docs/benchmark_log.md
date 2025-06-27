@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-05 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-08310) |
 | 2025-05-05 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-08313) |
 | 2025-05-05 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-08316) |
 | 2025-05-06 | imaging | dice_score | 0.9603 | tune min cell area filter for confluent brightfield frames (ima-08332) |
@@ -122,3 +121,4 @@
 | 2025-06-25 | clinical | c_index | 0.9589 | refine minimum cohort size check for subgroup analysis (cli-09901) |
 | 2025-06-27 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09911) |
 | 2025-06-27 | imaging | dice_score | 0.9624 | tighten circularity threshold for mitotic cell rejection (ima-09914) |
+| 2025-06-27 | bio_rag | recall@10 | 0.9602 | adjust abstract chunk overlap for method-section context (bio-09928) |
