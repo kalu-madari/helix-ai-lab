@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-08` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-06-08` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9632`
 - `2025-06-08` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9613`
 - `2025-06-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9644`
 - `2025-06-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9569`
 - `2025-06-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9610`
+- `2025-06-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9635`
