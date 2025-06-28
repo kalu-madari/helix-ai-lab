@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-10` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9557`
 - `2025-06-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9577`
 - `2025-06-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
 - `2025-06-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9592`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9593`
 - `2025-06-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9570`
 - `2025-06-28` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
+- `2025-06-28` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9632`
