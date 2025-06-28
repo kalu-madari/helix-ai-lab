@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-06 | imaging | dice_score | 0.9603 | tune min cell area filter for confluent brightfield frames (ima-08332) |
 | 2025-05-06 | clinical | c_index | 0.9633 | adjust Brier calibration horizon to 36-month survival (cli-08336) |
 | 2025-05-06 | scrna | silhouette_score | 0.9579 | tighten mitochondrial fraction cutoff for PBMC batches (scr-08346) |
 | 2025-05-07 | bio_rag | recall@10 | 0.9581 | adjust abstract chunk overlap for method-section context (bio-08365) |
@@ -122,3 +121,4 @@
 | 2025-06-27 | bio_rag | recall@10 | 0.9602 | adjust abstract chunk overlap for method-section context (bio-09928) |
 | 2025-06-27 | clinical | c_index | 0.9561 | tune L2 penalty for high-dimensional gene signature Cox model (cli-09941) |
 | 2025-06-28 | imaging | dice_score | 0.9614 | tune min cell area filter for confluent brightfield frames (ima-09949) |
+| 2025-06-28 | bio_rag | recall@10 | 0.9628 | refine top-k cutoff for citation grounding verifier (bio-09957) |
