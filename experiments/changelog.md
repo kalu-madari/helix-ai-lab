@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-11` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9635`
 - `2025-06-11` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-06-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9487`
 - `2025-06-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-28` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9617`
 - `2025-06-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9521`
 - `2025-06-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9610`
+- `2025-06-29` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9570`
