@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9437`
 - `2025-06-12` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9584`
 - `2025-06-12` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
 - `2025-06-12` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-06-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9621`
+- `2025-06-29` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9623`
