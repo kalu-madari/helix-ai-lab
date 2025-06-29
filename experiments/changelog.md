@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-12` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-06-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9437`
 - `2025-06-12` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9584`
 - `2025-06-12` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2025-06-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9621`
