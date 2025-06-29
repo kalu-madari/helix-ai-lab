@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-12` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-06-12` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-06-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9437`
 - `2025-06-12` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9584`
@@ -181,4 +180,5 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9582`
 - `2025-06-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-06-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
