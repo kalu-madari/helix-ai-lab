@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9487`
 - `2025-06-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9624`
 - `2025-06-12` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9530`
 - `2025-06-12` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9610`
 - `2025-06-29` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9570`
 - `2025-06-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9582`
+- `2025-06-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
