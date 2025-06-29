@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-07 | clinical | c_index | 0.9605 | refine minimum cohort size check for subgroup analysis (cli-08366) |
 | 2025-05-07 | bio_rag | recall@10 | 0.9542 | expand MeSH synonym matching for oncology drug aliases (bio-08375) |
 | 2025-05-07 | bio_rag | recall@10 | 0.9571 | adjust abstract chunk overlap for method-section context (bio-08376) |
 | 2025-05-08 | drug | pearson_r_pKd | 0.9563 | update Lipinski/Veber screening thresholds for macrocycles (dru-08408) |
@@ -122,3 +121,4 @@
 | 2025-06-28 | protein | contact_precision@L | 0.9587 | refine dropout schedule on CAMEO validation split (pro-09958) |
 | 2025-06-29 | bio_rag | recall@10 | 0.9626 | adjust abstract chunk overlap for method-section context (bio-09980) |
 | 2025-06-29 | imaging | dice_score | 0.9615 | update intensity clipping quantiles for stain normalization (ima-10000) |
+| 2025-06-29 | drug | pearson_r_pKd | 0.9586 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10003) |
