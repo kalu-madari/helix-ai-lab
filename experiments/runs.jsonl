@@ -1,4 +1,3 @@
-{"run_id": "scr-08967", "date": "2025-05-25", "module": "scrna", "metric": "silhouette_score", "value": 0.9591, "seed": 101, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "pro-08983", "date": "2025-05-25", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 1337, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "gen-08985", "date": "2025-05-26", "module": "genomics", "metric": "variant_f1", "value": 0.9610, "seed": 42, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "dru-08987", "date": "2025-05-26", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 42, "notes": "tune Morgan fingerprint radius for kinase scaffold split"}
@@ -248,3 +247,4 @@
 {"run_id": "dru-10010", "date": "2025-06-29", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9580, "seed": 2025, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
 {"run_id": "scr-10011", "date": "2025-06-29", "module": "scrna", "metric": "silhouette_score", "value": 0.9558, "seed": 77, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "dru-10012", "date": "2025-06-30", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9626, "seed": 13, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
+{"run_id": "cli-10025", "date": "2025-06-30", "module": "clinical", "metric": "c_index", "value": 0.9595, "seed": 101, "notes": "update risk tertile stratification on held-out cohort"}
