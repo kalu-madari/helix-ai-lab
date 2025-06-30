@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9498`
 - `2025-06-13` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9628`
 - `2025-06-14` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9637`
 - `2025-06-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-30` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-06-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9595`
 - `2025-06-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9564`
+- `2025-06-30` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9620`
