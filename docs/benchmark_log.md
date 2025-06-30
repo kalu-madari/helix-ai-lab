@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-08422) |
 | 2025-05-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-08436) |
 | 2025-05-10 | imaging | dice_score | 0.9469 | refine Otsu histogram bins for low-contrast nuclei (ima-08464) |
 | 2025-05-10 | imaging | dice_score | 0.9454 | tune min cell area filter for confluent brightfield frames (ima-08475) |
@@ -122,3 +121,4 @@
 | 2025-06-30 | protein | contact_precision@L | 0.9645 | sweep learning rate decay for evoformer lite block (pro-10017) |
 | 2025-06-30 | clinical | c_index | 0.9594 | re-evaluate proportional hazards residuals after scaling (cli-10022) |
 | 2025-06-30 | scrna | silhouette_score | 0.9571 | refine ambient RNA threshold on tumor microenvironment split (scr-10033) |
+| 2025-06-30 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-10038) |
