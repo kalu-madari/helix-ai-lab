@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-07 | bio_rag | recall@10 | 0.9571 | adjust abstract chunk overlap for method-section context (bio-08376) |
 | 2025-05-08 | drug | pearson_r_pKd | 0.9563 | update Lipinski/Veber screening thresholds for macrocycles (dru-08408) |
 | 2025-05-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-08422) |
 | 2025-05-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-08436) |
@@ -122,3 +121,4 @@
 | 2025-06-29 | imaging | dice_score | 0.9615 | update intensity clipping quantiles for stain normalization (ima-10000) |
 | 2025-06-29 | drug | pearson_r_pKd | 0.9586 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10003) |
 | 2025-06-30 | protein | contact_precision@L | 0.9645 | sweep learning rate decay for evoformer lite block (pro-10017) |
+| 2025-06-30 | clinical | c_index | 0.9594 | re-evaluate proportional hazards residuals after scaling (cli-10022) |
