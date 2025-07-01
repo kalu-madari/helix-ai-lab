@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9603`
 - `2025-06-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9590`
 - `2025-06-15` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9608`
 - `2025-06-15` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-06-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9636`
 - `2025-06-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9612`
 - `2025-07-01` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9562`
+- `2025-07-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9553`
