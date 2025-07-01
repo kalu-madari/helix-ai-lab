@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-10 | scrna | silhouette_score | 0.9640 | update HVG selection budget for atlas integration (scr-08481) |
 | 2025-05-10 | drug | pearson_r_pKd | 0.9645 | optimize bitmask Tanimoto screen for virtual library pass (dru-08497) |
 | 2025-05-11 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-08502) |
 | 2025-05-11 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-08505) |
@@ -122,3 +121,4 @@
 | 2025-07-01 | scrna | silhouette_score | 0.9611 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-10047) |
 | 2025-07-01 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-10061) |
 | 2025-07-01 | scrna | silhouette_score | 0.9646 | adjust min_genes filter to drop empty droplets (scr-10065) |
+| 2025-07-01 | scrna | silhouette_score | 0.9635 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-10070) |
