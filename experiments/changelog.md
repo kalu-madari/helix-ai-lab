@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-15` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-06-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9603`
 - `2025-06-15` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
 - `2025-06-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9598`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9552`
 - `2025-07-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9545`
 - `2025-07-01` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9629`
+- `2025-07-01` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9611`
