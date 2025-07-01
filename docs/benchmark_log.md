@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-10 | imaging | dice_score | 0.9469 | refine Otsu histogram bins for low-contrast nuclei (ima-08464) |
 | 2025-05-10 | imaging | dice_score | 0.9454 | tune min cell area filter for confluent brightfield frames (ima-08475) |
 | 2025-05-10 | scrna | silhouette_score | 0.9614 | update HVG selection budget for atlas integration (scr-08479) |
 | 2025-05-10 | scrna | silhouette_score | 0.9640 | update HVG selection budget for atlas integration (scr-08481) |
@@ -122,3 +121,4 @@
 | 2025-06-30 | scrna | silhouette_score | 0.9571 | refine ambient RNA threshold on tumor microenvironment split (scr-10033) |
 | 2025-06-30 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-10038) |
 | 2025-06-30 | scrna | silhouette_score | 0.9631 | tighten mitochondrial fraction cutoff for PBMC batches (scr-10040) |
+| 2025-07-01 | scrna | silhouette_score | 0.9611 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-10047) |
