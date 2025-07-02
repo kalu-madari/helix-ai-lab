@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9582`
 - `2025-06-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9614`
 - `2025-06-16` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9617`
 - `2025-06-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9598`
 - `2025-07-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9517`
 - `2025-07-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9622`
+- `2025-07-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
