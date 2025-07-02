@@ -1,4 +1,3 @@
-{"run_id": "dru-09044", "date": "2025-05-27", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 21, "notes": "sweep batch size for DTI cross-attention baseline"}
 {"run_id": "ima-09047", "date": "2025-05-27", "module": "imaging", "metric": "dice_score", "value": 0.9632, "seed": 2024, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "pro-09053", "date": "2025-05-28", "module": "protein", "metric": "contact_precision@L", "value": 0.9628, "seed": 2026, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "scr-09063", "date": "2025-05-28", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 7, "notes": "guard z-score scaling against zero-variance genes"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-10090", "date": "2025-07-02", "module": "scrna", "metric": "silhouette_score", "value": 0.9644, "seed": 21, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "scr-10091", "date": "2025-07-02", "module": "scrna", "metric": "silhouette_score", "value": 0.9622, "seed": 21, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "scr-10094", "date": "2025-07-02", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2024, "notes": "adjust min_genes filter to drop empty droplets"}
+{"run_id": "ima-10095", "date": "2025-07-02", "module": "imaging", "metric": "dice_score", "value": 0.9589, "seed": 42, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
