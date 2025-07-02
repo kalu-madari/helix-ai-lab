@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9567`
 - `2025-06-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9648`
 - `2025-06-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9582`
 - `2025-06-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-02` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9643`
 - `2025-07-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9523`
 - `2025-07-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9598`
+- `2025-07-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9517`
