@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9603`
 - `2025-06-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9560`
 - `2025-06-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2025-06-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-07-02` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9604`
 - `2025-07-03` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2025-07-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9483`
