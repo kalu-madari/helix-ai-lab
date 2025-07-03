@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-11 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-08505) |
 | 2025-05-11 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-08513) |
 | 2025-05-11 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-08515) |
 | 2025-05-11 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-08523) |
@@ -122,3 +121,4 @@
 | 2025-07-01 | scrna | silhouette_score | 0.9635 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-10070) |
 | 2025-07-02 | genomics | variant_f1 | 0.9638 | tighten strand bias ceiling for low-VAF somatic calls (gen-10079) |
 | 2025-07-02 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10099) |
+| 2025-07-03 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-10125) |
