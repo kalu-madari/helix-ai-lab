@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-06-17` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-06-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9601`
 - `2025-06-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9583`
 - `2025-07-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9603`
 - `2025-07-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9581`
+- `2025-07-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
