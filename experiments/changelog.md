@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-17` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9635`
 - `2025-06-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-06-17` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-06-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9584`
 - `2025-07-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9583`
 - `2025-07-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9603`
+- `2025-07-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9581`
