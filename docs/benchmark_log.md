@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-11 | clinical | c_index | 0.9607 | adjust Brier calibration horizon to 36-month survival (cli-08529) |
 | 2025-05-12 | drug | pearson_r_pKd | 0.9615 | update Lipinski/Veber screening thresholds for macrocycles (dru-08560) |
 | 2025-05-12 | clinical | c_index | 0.9600 | re-evaluate proportional hazards residuals after scaling (cli-08564) |
 | 2025-05-13 | imaging | dice_score | 0.9566 | refine Otsu histogram bins for low-contrast nuclei (ima-08590) |
@@ -122,3 +121,4 @@
 | 2025-07-03 | clinical | c_index | 0.9489 | refine minimum cohort size check for subgroup analysis (cli-10134) |
 | 2025-07-04 | genomics | variant_f1 | 0.9586 | profile Smith-Waterman banding for indel flank checks (gen-10149) |
 | 2025-07-04 | bio_rag | recall@10 | 0.9614 | update hybrid rerank alpha blending MeSH + lexical score (bio-10158) |
+| 2025-07-04 | scrna | silhouette_score | 0.9614 | adjust min_genes filter to drop empty droplets (scr-10175) |
