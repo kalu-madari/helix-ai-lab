@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-06-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-06-18` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-06-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9635`
 - `2025-07-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-07-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9475`
+- `2025-07-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9642`
