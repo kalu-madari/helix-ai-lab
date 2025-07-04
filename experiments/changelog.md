@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9629`
 - `2025-06-18` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-06-18` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9584`
 - `2025-06-18` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-04` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2025-07-04` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9463`
 - `2025-07-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2025-07-04` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9470`
