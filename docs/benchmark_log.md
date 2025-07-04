@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-11 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-08515) |
 | 2025-05-11 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-08523) |
 | 2025-05-11 | clinical | c_index | 0.9607 | adjust Brier calibration horizon to 36-month survival (cli-08529) |
 | 2025-05-12 | drug | pearson_r_pKd | 0.9615 | update Lipinski/Veber screening thresholds for macrocycles (dru-08560) |
@@ -122,3 +121,4 @@
 | 2025-07-02 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10099) |
 | 2025-07-03 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-10125) |
 | 2025-07-03 | clinical | c_index | 0.9489 | refine minimum cohort size check for subgroup analysis (cli-10134) |
+| 2025-07-04 | genomics | variant_f1 | 0.9586 | profile Smith-Waterman banding for indel flank checks (gen-10149) |
