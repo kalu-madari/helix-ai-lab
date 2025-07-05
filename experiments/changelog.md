@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9616`
 - `2025-06-18` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9633`
 - `2025-06-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-06-19` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9475`
 - `2025-07-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9552`
 - `2025-07-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9578`
+- `2025-07-05` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
