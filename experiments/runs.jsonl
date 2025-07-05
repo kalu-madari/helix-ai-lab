@@ -1,4 +1,3 @@
-{"run_id": "pro-09198", "date": "2025-06-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9610, "seed": 2024, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "pro-09204", "date": "2025-06-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 101, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "bio-09212", "date": "2025-06-02", "module": "bio_rag", "metric": "recall@10", "value": 0.9527, "seed": 42, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "pro-09213", "date": "2025-06-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2024, "notes": "adjust CA distance cutoff for long-range contact recall"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-10203", "date": "2025-07-05", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 7, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "gen-10210", "date": "2025-07-05", "module": "genomics", "metric": "variant_f1", "value": 0.9614, "seed": 2024, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "dru-10213", "date": "2025-07-05", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9430, "seed": 77, "notes": "sweep batch size for DTI cross-attention baseline"}
+{"run_id": "ima-10216", "date": "2025-07-05", "module": "imaging", "metric": "dice_score", "value": 0.9599, "seed": 101, "notes": "tune min cell area filter for confluent brightfield frames"}
