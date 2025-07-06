@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9631`
 - `2025-06-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9605`
 - `2025-06-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9614`
 - `2025-06-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9636`
 - `2025-07-06` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-07-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9455`
+- `2025-07-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9370`
