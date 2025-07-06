@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-14 | drug | pearson_r_pKd | 0.9634 | calibrate learning rate on PDBbind refined set (dru-08596) |
 | 2025-05-16 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-08628) |
 | 2025-05-16 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-08629) |
 | 2025-05-17 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-08654) |
@@ -122,3 +121,4 @@
 | 2025-07-05 | clinical | c_index | 0.9457 | re-evaluate proportional hazards residuals after scaling (cli-10192) |
 | 2025-07-06 | bio_rag | recall@10 | 0.9555 | refine top-k cutoff for citation grounding verifier (bio-10227) |
 | 2025-07-06 | clinical | c_index | 0.9419 | tune L2 penalty for high-dimensional gene signature Cox model (cli-10229) |
+| 2025-07-06 | clinical | c_index | 0.9474 | update risk tertile stratification on held-out cohort (cli-10235) |
