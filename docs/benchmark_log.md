@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-12 | clinical | c_index | 0.9600 | re-evaluate proportional hazards residuals after scaling (cli-08564) |
 | 2025-05-13 | imaging | dice_score | 0.9566 | refine Otsu histogram bins for low-contrast nuclei (ima-08590) |
 | 2025-05-14 | drug | pearson_r_pKd | 0.9634 | calibrate learning rate on PDBbind refined set (dru-08596) |
 | 2025-05-16 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-08628) |
@@ -122,3 +121,4 @@
 | 2025-07-04 | bio_rag | recall@10 | 0.9614 | update hybrid rerank alpha blending MeSH + lexical score (bio-10158) |
 | 2025-07-04 | scrna | silhouette_score | 0.9614 | adjust min_genes filter to drop empty droplets (scr-10175) |
 | 2025-07-05 | clinical | c_index | 0.9457 | re-evaluate proportional hazards residuals after scaling (cli-10192) |
+| 2025-07-06 | bio_rag | recall@10 | 0.9555 | refine top-k cutoff for citation grounding verifier (bio-10227) |
