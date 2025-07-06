@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-06-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9622`
 - `2025-06-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-06-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9544`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-07-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9506`
 - `2025-07-06` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9635`
+- `2025-07-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9523`
