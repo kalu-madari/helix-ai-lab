@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-20` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9561`
 - `2025-06-20` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9564`
 - `2025-06-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9612`
 - `2025-06-20` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9424`
 - `2025-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9465`
 - `2025-07-06` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9536`
+- `2025-07-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9544`
