@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9630`
 - `2025-06-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9648`
 - `2025-06-20` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9561`
 - `2025-06-20` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9550`
 - `2025-07-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9450`
 - `2025-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9424`
+- `2025-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9465`
