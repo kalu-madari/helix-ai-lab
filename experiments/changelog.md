@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9583`
 - `2025-06-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2025-06-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9622`
 - `2025-06-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-07-07` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9592`
 - `2025-07-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9551`
+- `2025-07-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9606`
