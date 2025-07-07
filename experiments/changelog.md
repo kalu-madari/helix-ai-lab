@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9544`
 - `2025-06-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9632`
 - `2025-06-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9573`
 - `2025-06-21` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9523`
 - `2025-07-07` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-07-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9493`
+- `2025-07-07` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
