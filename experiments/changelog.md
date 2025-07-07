@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9573`
 - `2025-06-21` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9629`
 - `2025-06-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9583`
 - `2025-06-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9493`
 - `2025-07-07` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-07-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2025-07-07` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9592`
