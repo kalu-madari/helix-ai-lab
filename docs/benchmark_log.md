@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-17 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-08654) |
 | 2025-05-17 | bio_rag | recall@10 | 0.9609 | update hybrid rerank alpha blending MeSH + lexical score (bio-08669) |
 | 2025-05-18 | imaging | dice_score | 0.9527 | benchmark 256px vs 384px patch throughput on WSI crops (ima-08713) |
 | 2025-05-18 | genomics | variant_f1 | 0.9638 | tighten strand bias ceiling for low-VAF somatic calls (gen-08722) |
@@ -122,3 +121,4 @@
 | 2025-07-06 | clinical | c_index | 0.9474 | update risk tertile stratification on held-out cohort (cli-10235) |
 | 2025-07-07 | clinical | c_index | 0.9577 | refine minimum cohort size check for subgroup analysis (cli-10278) |
 | 2025-07-08 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-10292) |
+| 2025-07-08 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-10312) |
