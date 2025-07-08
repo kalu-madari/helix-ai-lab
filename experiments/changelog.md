@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-06-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9599`
 - `2025-06-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9616`
 - `2025-06-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9621`
 - `2025-07-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9560`
 - `2025-07-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9560`
+- `2025-07-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9585`
