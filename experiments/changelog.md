@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9557`
 - `2025-06-21` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9524`
 - `2025-06-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9579`
 - `2025-06-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9643`
 - `2025-07-08` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-07-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
+- `2025-07-09` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9529`
