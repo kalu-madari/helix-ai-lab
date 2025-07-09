@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9579`
 - `2025-06-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-06-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9564`
 - `2025-06-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
 - `2025-07-09` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9529`
 - `2025-07-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
+- `2025-07-09` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9533`
