@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9564`
 - `2025-06-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-06-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9640`
 - `2025-06-22` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
 - `2025-07-09` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9533`
 - `2025-07-09` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9616`
+- `2025-07-09` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9625`
