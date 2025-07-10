@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-18 | imaging | dice_score | 0.9527 | benchmark 256px vs 384px patch throughput on WSI crops (ima-08713) |
 | 2025-05-18 | genomics | variant_f1 | 0.9638 | tighten strand bias ceiling for low-VAF somatic calls (gen-08722) |
 | 2025-05-18 | imaging | dice_score | 0.9619 | refine Otsu histogram bins for low-contrast nuclei (ima-08733) |
 | 2025-05-18 | imaging | dice_score | 0.9630 | adjust tile overlap to eliminate boundary segmentation seams (ima-08735) |
@@ -122,3 +121,4 @@
 | 2025-07-08 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-10292) |
 | 2025-07-08 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-10312) |
 | 2025-07-08 | protein | contact_precision@L | 0.9601 | adjust CA distance cutoff for long-range contact recall (pro-10315) |
+| 2025-07-10 | drug | pearson_r_pKd | 0.9592 | update Lipinski/Veber screening thresholds for macrocycles (dru-10355) |
