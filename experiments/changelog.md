@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-23` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9582`
 - `2025-06-23` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9582`
 - `2025-06-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9627`
 - `2025-06-23` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-10` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-07-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9512`
 - `2025-07-10` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2025-07-10` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9608`
