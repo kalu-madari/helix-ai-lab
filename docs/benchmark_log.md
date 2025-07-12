@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-18 | imaging | dice_score | 0.9630 | adjust tile overlap to eliminate boundary segmentation seams (ima-08735) |
 | 2025-05-19 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-08757) |
 | 2025-05-19 | scrna | silhouette_score | 0.9612 | adjust min_genes filter to drop empty droplets (scr-08758) |
 | 2025-05-21 | imaging | dice_score | 0.9617 | refine Otsu histogram bins for low-contrast nuclei (ima-08802) |
@@ -122,3 +121,4 @@
 | 2025-07-10 | drug | pearson_r_pKd | 0.9592 | update Lipinski/Veber screening thresholds for macrocycles (dru-10355) |
 | 2025-07-10 | bio_rag | recall@10 | 0.9555 | benchmark token chunking latency on baseline corpus (bio-10364) |
 | 2025-07-10 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-10371) |
+| 2025-07-12 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-10384) |
