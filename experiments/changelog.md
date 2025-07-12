@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-06-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9594`
 - `2025-06-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9623`
 - `2025-06-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-12` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-07-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9621`
 - `2025-07-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9592`
+- `2025-07-12` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9550`
