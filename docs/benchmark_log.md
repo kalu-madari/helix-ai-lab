@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-19 | scrna | silhouette_score | 0.9612 | adjust min_genes filter to drop empty droplets (scr-08758) |
 | 2025-05-21 | imaging | dice_score | 0.9617 | refine Otsu histogram bins for low-contrast nuclei (ima-08802) |
 | 2025-05-21 | clinical | c_index | 0.9597 | tune L2 penalty for high-dimensional gene signature Cox model (cli-08803) |
 | 2025-05-21 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-08823) |
@@ -122,3 +121,4 @@
 | 2025-07-10 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-10371) |
 | 2025-07-12 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-10384) |
 | 2025-07-12 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-10410) |
+| 2025-07-12 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-10417) |
