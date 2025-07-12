@@ -1,4 +1,3 @@
-{"run_id": "ima-09409", "date": "2025-06-11", "module": "imaging", "metric": "dice_score", "value": 0.9611, "seed": 2026, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "bio-09411", "date": "2025-06-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 42, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "pro-09418", "date": "2025-06-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 1337, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "pro-09423", "date": "2025-06-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9628, "seed": 2025, "notes": "update recycle count preset for multimer evaluation"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-10404", "date": "2025-07-12", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 13, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "scr-10409", "date": "2025-07-12", "module": "scrna", "metric": "silhouette_score", "value": 0.9618, "seed": 2026, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "pro-10411", "date": "2025-07-12", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 42, "notes": "adjust CA distance cutoff for long-range contact recall"}
+{"run_id": "cli-10412", "date": "2025-07-12", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 1337, "notes": "handle tied censoring timestamps in C-index numerator"}
