@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-21 | scrna | silhouette_score | 0.9614 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-08832) |
 | 2025-05-22 | scrna | silhouette_score | 0.9577 | adjust min_genes filter to drop empty droplets (scr-08838) |
 | 2025-05-22 | genomics | variant_f1 | 0.9639 | tune k-mer window size for promoter methylation scan (gen-08861) |
 | 2025-05-23 | scrna | silhouette_score | 0.9572 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-08876) |
@@ -122,3 +121,4 @@
 | 2025-07-13 | protein | contact_precision@L | 0.9613 | tune MSA depth ceiling for orphan target families (pro-10433) |
 | 2025-07-13 | genomics | variant_f1 | 0.9601 | adjust read depth gate for amplicon hotspot panels (gen-10435) |
 | 2025-07-13 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-10437) |
+| 2025-07-13 | genomics | variant_f1 | 0.9638 | tune k-mer window size for promoter methylation scan (gen-10438) |
