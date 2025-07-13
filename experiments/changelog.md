@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-24` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-06-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9619`
 - `2025-06-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9553`
 - `2025-06-24` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9618`
 - `2025-07-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9620`
 - `2025-07-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9626`
+- `2025-07-13` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9571`
