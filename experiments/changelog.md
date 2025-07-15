@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9610`
 - `2025-06-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9635`
 - `2025-06-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9643`
 - `2025-06-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9547`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-15` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9580`
 - `2025-07-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9602`
 - `2025-07-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9575`
+- `2025-07-15` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9618`
