@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-22 | genomics | variant_f1 | 0.9639 | tune k-mer window size for promoter methylation scan (gen-08861) |
 | 2025-05-23 | scrna | silhouette_score | 0.9572 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-08876) |
 | 2025-05-23 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-08886) |
 | 2025-05-23 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-08909) |
@@ -122,3 +121,4 @@
 | 2025-07-13 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-10437) |
 | 2025-07-13 | genomics | variant_f1 | 0.9638 | tune k-mer window size for promoter methylation scan (gen-10438) |
 | 2025-07-13 | imaging | dice_score | 0.9583 | tighten circularity threshold for mitotic cell rejection (ima-10446) |
+| 2025-07-15 | drug | pearson_r_pKd | 0.9645 | sweep batch size for DTI cross-attention baseline (dru-10479) |
