@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-06-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9644`
 - `2025-06-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9569`
 - `2025-06-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9515`
 - `2025-07-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9601`
 - `2025-07-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
+- `2025-07-15` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9580`
