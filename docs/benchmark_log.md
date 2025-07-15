@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-23 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-08886) |
 | 2025-05-23 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-08909) |
 | 2025-05-24 | protein | contact_precision@L | 0.9630 | update recycle count preset for multimer evaluation (pro-08947) |
 | 2025-05-25 | protein | contact_precision@L | 0.9643 | adjust CA distance cutoff for long-range contact recall (pro-08948) |
@@ -122,3 +121,4 @@
 | 2025-07-13 | imaging | dice_score | 0.9583 | tighten circularity threshold for mitotic cell rejection (ima-10446) |
 | 2025-07-15 | drug | pearson_r_pKd | 0.9645 | sweep batch size for DTI cross-attention baseline (dru-10479) |
 | 2025-07-15 | protein | contact_precision@L | 0.9475 | sweep learning rate decay for evoformer lite block (pro-10481) |
+| 2025-07-15 | imaging | dice_score | 0.9541 | benchmark 256px vs 384px patch throughput on WSI crops (ima-10484) |
