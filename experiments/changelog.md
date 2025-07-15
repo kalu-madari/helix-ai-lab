@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9547`
 - `2025-06-27` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9604`
 - `2025-06-27` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9517`
 - `2025-06-27` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9578`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-15` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9618`
 - `2025-07-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9576`
 - `2025-07-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9540`
+- `2025-07-15` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9492`
