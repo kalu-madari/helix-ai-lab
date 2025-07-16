@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9606`
 - `2025-06-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
 - `2025-06-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9574`
 - `2025-06-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9566`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9497`
 - `2025-07-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9649`
 - `2025-07-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9606`
+- `2025-07-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9615`
