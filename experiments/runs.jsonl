@@ -1,4 +1,3 @@
-{"run_id": "pro-09507", "date": "2025-06-14", "module": "protein", "metric": "contact_precision@L", "value": 0.9626, "seed": 21, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "scr-09510", "date": "2025-06-14", "module": "scrna", "metric": "silhouette_score", "value": 0.9530, "seed": 77, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "pro-09511", "date": "2025-06-14", "module": "protein", "metric": "contact_precision@L", "value": 0.9615, "seed": 21, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "cli-09512", "date": "2025-06-14", "module": "clinical", "metric": "c_index", "value": 0.9621, "seed": 7, "notes": "re-evaluate proportional hazards residuals after scaling"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-10475", "date": "2025-07-15", "module": "clinical", "metric": "c_index", "value": 0.9613, "seed": 21, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "gen-10502", "date": "2025-07-16", "module": "genomics", "metric": "variant_f1", "value": 0.9640, "seed": 2026, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "pro-10504", "date": "2025-07-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9540, "seed": 21, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
+{"run_id": "scr-10508", "date": "2025-07-16", "module": "scrna", "metric": "silhouette_score", "value": 0.9526, "seed": 101, "notes": "update HVG selection budget for atlas integration"}
