@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-25 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-08958) |
 | 2025-05-25 | protein | contact_precision@L | 0.9621 | adjust CA distance cutoff for long-range contact recall (pro-08972) |
 | 2025-05-25 | bio_rag | recall@10 | 0.9638 | benchmark token chunking latency on baseline corpus (bio-08978) |
 | 2025-05-26 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-08999) |
@@ -122,3 +121,4 @@
 | 2025-07-15 | scrna | silhouette_score | 0.9486 | refine ambient RNA threshold on tumor microenvironment split (scr-10486) |
 | 2025-07-15 | drug | pearson_r_pKd | 0.9632 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10492) |
 | 2025-07-16 | clinical | c_index | 0.9578 | tune L2 penalty for high-dimensional gene signature Cox model (cli-10496) |
+| 2025-07-16 | scrna | silhouette_score | 0.9552 | refine ambient RNA threshold on tumor microenvironment split (scr-10522) |
