@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-28` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-06-28` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9632`
 - `2025-06-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9614`
 - `2025-06-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9630`
 - `2025-07-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9649`
 - `2025-07-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9577`
+- `2025-07-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
