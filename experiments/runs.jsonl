@@ -1,4 +1,3 @@
-{"run_id": "scr-09564", "date": "2025-06-16", "module": "scrna", "metric": "silhouette_score", "value": 0.9610, "seed": 101, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "pro-09566", "date": "2025-06-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9575, "seed": 21, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "bio-09574", "date": "2025-06-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 21, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "pro-09586", "date": "2025-06-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9556, "seed": 21, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-10541", "date": "2025-07-17", "module": "genomics", "metric": "variant_f1", "value": 0.9612, "seed": 13, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "pro-10553", "date": "2025-07-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9526, "seed": 77, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "scr-10556", "date": "2025-07-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9569, "seed": 101, "notes": "update HVG selection budget for atlas integration"}
+{"run_id": "gen-10560", "date": "2025-07-17", "module": "genomics", "metric": "variant_f1", "value": 0.9606, "seed": 21, "notes": "refine CpG observed/expected ratio cutoff"}
