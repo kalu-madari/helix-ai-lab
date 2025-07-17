@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-25 | bio_rag | recall@10 | 0.9638 | benchmark token chunking latency on baseline corpus (bio-08978) |
 | 2025-05-26 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-08999) |
 | 2025-05-26 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-09004) |
 | 2025-05-27 | genomics | variant_f1 | 0.9639 | refine CpG observed/expected ratio cutoff (gen-09018) |
@@ -122,3 +121,4 @@
 | 2025-07-16 | clinical | c_index | 0.9578 | tune L2 penalty for high-dimensional gene signature Cox model (cli-10496) |
 | 2025-07-16 | scrna | silhouette_score | 0.9552 | refine ambient RNA threshold on tumor microenvironment split (scr-10522) |
 | 2025-07-17 | clinical | c_index | 0.9614 | adjust Brier calibration horizon to 36-month survival (cli-10534) |
+| 2025-07-17 | scrna | silhouette_score | 0.9544 | update HVG selection budget for atlas integration (scr-10554) |
