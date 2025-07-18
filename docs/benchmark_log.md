@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-27 | genomics | variant_f1 | 0.9639 | refine CpG observed/expected ratio cutoff (gen-09018) |
 | 2025-05-27 | scrna | silhouette_score | 0.9576 | adjust min_genes filter to drop empty droplets (scr-09020) |
 | 2025-05-27 | scrna | silhouette_score | 0.9611 | adjust min_genes filter to drop empty droplets (scr-09026) |
 | 2025-05-27 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-09046) |
@@ -122,3 +121,4 @@
 | 2025-07-17 | scrna | silhouette_score | 0.9544 | update HVG selection budget for atlas integration (scr-10554) |
 | 2025-07-18 | genomics | variant_f1 | 0.9568 | update base quality floor for nanopore polish pass (gen-10570) |
 | 2025-07-18 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-10579) |
+| 2025-07-18 | genomics | variant_f1 | 0.9582 | refine CpG observed/expected ratio cutoff (gen-10587) |
