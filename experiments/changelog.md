@@ -3,7 +3,6 @@
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
 - `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
-- `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-06-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9621`
 - `2025-06-29` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9623`
 - `2025-06-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9576`
 - `2025-07-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
 - `2025-07-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9615`
+- `2025-07-18` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9599`
