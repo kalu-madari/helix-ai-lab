@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9628`
 - `2025-06-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-06-29` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-06-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-18` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9610`
 - `2025-07-18` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2025-07-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9584`
+- `2025-07-18` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9610`
