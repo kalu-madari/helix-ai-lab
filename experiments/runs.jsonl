@@ -1,4 +1,3 @@
-{"run_id": "bio-09574", "date": "2025-06-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 21, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "pro-09586", "date": "2025-06-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9556, "seed": 21, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "ima-09592", "date": "2025-06-17", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 77, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "pro-09593", "date": "2025-06-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9568, "seed": 13, "notes": "refine dropout schedule on CAMEO validation split"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-10556", "date": "2025-07-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9569, "seed": 101, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "gen-10560", "date": "2025-07-17", "module": "genomics", "metric": "variant_f1", "value": 0.9606, "seed": 21, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "ima-10569", "date": "2025-07-18", "module": "imaging", "metric": "dice_score", "value": 0.9603, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
+{"run_id": "bio-10575", "date": "2025-07-18", "module": "bio_rag", "metric": "recall@10", "value": 0.9624, "seed": 21, "notes": "benchmark token chunking latency on baseline corpus"}
