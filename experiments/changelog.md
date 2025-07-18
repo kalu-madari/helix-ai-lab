@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-06-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-06-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9473`
 - `2025-07-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9611`
 - `2025-07-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9576`
+- `2025-07-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
