@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9636`
 - `2025-06-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9612`
 - `2025-07-01` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9562`
 - `2025-07-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9553`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-19` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9547`
 - `2025-07-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9629`
 - `2025-07-19` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9649`
+- `2025-07-19` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9610`
