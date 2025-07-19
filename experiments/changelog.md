@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-06-30` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-06-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9595`
 - `2025-06-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9623`
 - `2025-07-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
 - `2025-07-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9627`
+- `2025-07-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9523`
