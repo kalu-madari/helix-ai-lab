@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9595`
 - `2025-06-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9564`
 - `2025-06-30` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9620`
 - `2025-06-30` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9627`
 - `2025-07-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9523`
 - `2025-07-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-07-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
