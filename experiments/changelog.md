@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-06-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9594`
 - `2025-06-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9576`
 - `2025-06-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-06-30` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-19` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9556`
 - `2025-07-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9475`
 - `2025-07-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9623`
+- `2025-07-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
