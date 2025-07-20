@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-01` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9640`
 - `2025-07-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9625`
 - `2025-07-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9609`
 - `2025-07-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-07-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9645`
 - `2025-07-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9597`
+- `2025-07-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9646`
