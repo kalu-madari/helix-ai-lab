@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-27 | scrna | silhouette_score | 0.9611 | adjust min_genes filter to drop empty droplets (scr-09026) |
 | 2025-05-27 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-09046) |
 | 2025-05-28 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-09049) |
 | 2025-05-28 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-09061) |
@@ -122,3 +121,4 @@
 | 2025-07-18 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-10579) |
 | 2025-07-18 | genomics | variant_f1 | 0.9582 | refine CpG observed/expected ratio cutoff (gen-10587) |
 | 2025-07-19 | protein | contact_precision@L | 0.9495 | tune MSA depth ceiling for orphan target families (pro-10616) |
+| 2025-07-20 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-10633) |
