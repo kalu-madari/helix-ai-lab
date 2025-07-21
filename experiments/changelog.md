@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-07-02` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-07-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-07-02` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-21` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9581`
 - `2025-07-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9637`
 - `2025-07-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9606`
+- `2025-07-21` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9565`
