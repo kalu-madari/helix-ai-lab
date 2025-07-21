@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9523`
 - `2025-07-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9598`
 - `2025-07-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9517`
 - `2025-07-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-21` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-07-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9647`
 - `2025-07-21` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9532`
+- `2025-07-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9537`
