@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-05-29 | drug | pearson_r_pKd | 0.9615 | tune Morgan fingerprint radius for kinase scaffold split (dru-09104) |
 | 2025-05-29 | clinical | c_index | 0.9626 | adjust Brier calibration horizon to 36-month survival (cli-09118) |
 | 2025-06-01 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09149) |
 | 2025-06-01 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-09152) |
@@ -122,3 +121,4 @@
 | 2025-07-20 | bio_rag | recall@10 | 0.9504 | expand MeSH synonym matching for oncology drug aliases (bio-10636) |
 | 2025-07-20 | bio_rag | recall@10 | 0.9537 | expand MeSH synonym matching for oncology drug aliases (bio-10637) |
 | 2025-07-20 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-10647) |
+| 2025-07-21 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-10669) |
