@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-03` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-07-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9483`
 - `2025-07-03` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-07-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-07-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-07-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9554`
+- `2025-07-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9524`
