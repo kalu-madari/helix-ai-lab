@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-01 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-09152) |
 | 2025-06-01 | clinical | c_index | 0.9621 | re-evaluate proportional hazards residuals after scaling (cli-09166) |
 | 2025-06-01 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-09175) |
 | 2025-06-02 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-09207) |
@@ -122,3 +121,4 @@
 | 2025-07-21 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-10669) |
 | 2025-07-21 | imaging | dice_score | 0.9605 | benchmark 256px vs 384px patch throughput on WSI crops (ima-10682) |
 | 2025-07-22 | protein | contact_precision@L | 0.9551 | tune MSA depth ceiling for orphan target families (pro-10688) |
+| 2025-07-22 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-10691) |
