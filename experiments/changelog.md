@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9603`
 - `2025-07-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9581`
 - `2025-07-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-07-04` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9568`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9537`
 - `2025-07-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9610`
 - `2025-07-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-07-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
