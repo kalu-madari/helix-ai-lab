@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9635`
 - `2025-07-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-07-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9475`
 - `2025-07-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-22` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9574`
 - `2025-07-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9644`
 - `2025-07-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9537`
+- `2025-07-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9603`
