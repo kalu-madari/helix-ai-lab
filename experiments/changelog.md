@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9584`
 - `2025-07-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9583`
 - `2025-07-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9603`
 - `2025-07-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9581`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-22` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-07-22` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9634`
 - `2025-07-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9537`
+- `2025-07-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9610`
