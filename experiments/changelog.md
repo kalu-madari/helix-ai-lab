@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9622`
 - `2025-07-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9596`
 - `2025-07-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9584`
 - `2025-07-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9615`
 - `2025-07-22` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-07-22` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
+- `2025-07-22` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9634`
