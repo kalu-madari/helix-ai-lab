@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9475`
 - `2025-07-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9642`
 - `2025-07-04` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-07-04` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9537`
 - `2025-07-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9603`
 - `2025-07-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
+- `2025-07-23` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9631`
