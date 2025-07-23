@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-04` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9463`
 - `2025-07-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-07-04` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9470`
 - `2025-07-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9482`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9572`
 - `2025-07-23` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9568`
 - `2025-07-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9541`
+- `2025-07-23` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9638`
