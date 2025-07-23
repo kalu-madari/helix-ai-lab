@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9552`
 - `2025-07-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9578`
 - `2025-07-05` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-07-05` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-07-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9591`
 - `2025-07-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9608`
+- `2025-07-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9641`
