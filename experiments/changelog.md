@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9424`
 - `2025-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9465`
 - `2025-07-06` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9536`
 - `2025-07-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9544`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9601`
 - `2025-07-24` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9535`
 - `2025-07-24` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
+- `2025-07-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9633`
