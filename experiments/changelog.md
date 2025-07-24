@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9550`
 - `2025-07-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9450`
 - `2025-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9424`
 - `2025-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9465`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9601`
 - `2025-07-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9591`
 - `2025-07-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9601`
+- `2025-07-24` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9535`
