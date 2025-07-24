@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9455`
 - `2025-07-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9370`
 - `2025-07-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9550`
 - `2025-07-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9450`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-24` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9485`
 - `2025-07-24` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9597`
 - `2025-07-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9601`
+- `2025-07-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9591`
