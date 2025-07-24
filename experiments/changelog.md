@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9576`
 - `2025-07-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9502`
 - `2025-07-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9636`
 - `2025-07-06` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9582`
 - `2025-07-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9564`
 - `2025-07-23` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2025-07-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9550`
