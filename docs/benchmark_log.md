@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-05 | bio_rag | recall@10 | 0.9630 | benchmark token chunking latency on baseline corpus (bio-09244) |
 | 2025-06-06 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-09271) |
 | 2025-06-06 | clinical | c_index | 0.9645 | tune L2 penalty for high-dimensional gene signature Cox model (cli-09272) |
 | 2025-06-06 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-09276) |
@@ -122,3 +121,4 @@
 | 2025-07-23 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-10739) |
 | 2025-07-24 | genomics | variant_f1 | 0.9579 | profile Smith-Waterman banding for indel flank checks (gen-10777) |
 | 2025-07-24 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-10782) |
+| 2025-07-24 | drug | pearson_r_pKd | 0.9611 | sweep batch size for DTI cross-attention baseline (dru-10788) |
