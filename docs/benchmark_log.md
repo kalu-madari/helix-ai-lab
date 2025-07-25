@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-06 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-09276) |
 | 2025-06-06 | drug | pearson_r_pKd | 0.9637 | optimize bitmask Tanimoto screen for virtual library pass (dru-09280) |
 | 2025-06-06 | bio_rag | recall@10 | 0.9605 | tune BM25 k1/b saturation params for PubMed abstracts (bio-09304) |
 | 2025-06-07 | drug | pearson_r_pKd | 0.9603 | calibrate learning rate on PDBbind refined set (dru-09328) |
@@ -122,3 +121,4 @@
 | 2025-07-24 | drug | pearson_r_pKd | 0.9611 | sweep batch size for DTI cross-attention baseline (dru-10788) |
 | 2025-07-25 | drug | pearson_r_pKd | 0.9620 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10814) |
 | 2025-07-25 | genomics | variant_f1 | 0.9573 | tighten strand bias ceiling for low-VAF somatic calls (gen-10816) |
+| 2025-07-25 | imaging | dice_score | 0.9400 | tighten circularity threshold for mitotic cell rejection (ima-10836) |
