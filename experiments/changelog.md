@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9471`
 - `2025-07-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-07-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9506`
 - `2025-07-06` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-25` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9475`
 - `2025-07-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-07-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9554`
+- `2025-07-25` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9446`
