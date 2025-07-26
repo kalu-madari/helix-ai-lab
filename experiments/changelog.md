@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9621`
 - `2025-07-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9560`
 - `2025-07-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9560`
 - `2025-07-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9585`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9613`
 - `2025-07-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9619`
 - `2025-07-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9616`
+- `2025-07-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
