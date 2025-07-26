@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-06 | drug | pearson_r_pKd | 0.9637 | optimize bitmask Tanimoto screen for virtual library pass (dru-09280) |
 | 2025-06-06 | bio_rag | recall@10 | 0.9605 | tune BM25 k1/b saturation params for PubMed abstracts (bio-09304) |
 | 2025-06-07 | drug | pearson_r_pKd | 0.9603 | calibrate learning rate on PDBbind refined set (dru-09328) |
 | 2025-06-08 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-09333) |
@@ -122,3 +121,4 @@
 | 2025-07-25 | drug | pearson_r_pKd | 0.9620 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10814) |
 | 2025-07-25 | genomics | variant_f1 | 0.9573 | tighten strand bias ceiling for low-VAF somatic calls (gen-10816) |
 | 2025-07-25 | imaging | dice_score | 0.9400 | tighten circularity threshold for mitotic cell rejection (ima-10836) |
+| 2025-07-26 | bio_rag | recall@10 | 0.9634 | expand MeSH synonym matching for oncology drug aliases (bio-10843) |
