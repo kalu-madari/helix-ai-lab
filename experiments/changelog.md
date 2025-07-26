@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9585`
 - `2025-07-08` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9631`
 - `2025-07-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-07-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-07-26` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-07-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2025-07-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9643`
