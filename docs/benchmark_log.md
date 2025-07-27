@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-07 | drug | pearson_r_pKd | 0.9603 | calibrate learning rate on PDBbind refined set (dru-09328) |
 | 2025-06-08 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-09333) |
 | 2025-06-08 | scrna | silhouette_score | 0.9618 | refine ambient RNA threshold on tumor microenvironment split (scr-09335) |
 | 2025-06-10 | clinical | c_index | 0.9610 | re-evaluate proportional hazards residuals after scaling (cli-09381) |
@@ -122,3 +121,4 @@
 | 2025-07-25 | imaging | dice_score | 0.9400 | tighten circularity threshold for mitotic cell rejection (ima-10836) |
 | 2025-07-26 | bio_rag | recall@10 | 0.9634 | expand MeSH synonym matching for oncology drug aliases (bio-10843) |
 | 2025-07-27 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-10897) |
+| 2025-07-27 | scrna | silhouette_score | 0.9640 | refine ambient RNA threshold on tumor microenvironment split (scr-10914) |
