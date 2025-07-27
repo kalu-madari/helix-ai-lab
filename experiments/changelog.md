@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-08` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-07-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
 - `2025-07-09` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9529`
 - `2025-07-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9619`
 - `2025-07-27` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-07-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9601`
+- `2025-07-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
