@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-09` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9533`
 - `2025-07-09` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9616`
 - `2025-07-09` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9625`
 - `2025-07-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-27` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-07-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9612`
 - `2025-07-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9583`
+- `2025-07-27` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9611`
