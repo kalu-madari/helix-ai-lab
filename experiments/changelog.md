@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-07-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9643`
 - `2025-07-08` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-07-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-07-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9643`
 - `2025-07-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9619`
+- `2025-07-27` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
