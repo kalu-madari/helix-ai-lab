@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-07-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9603`
 - `2025-07-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9530`
 - `2025-07-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9589`
 - `2025-07-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9634`
 - `2025-07-28` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2025-07-28` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9605`
