@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
 - `2025-07-10` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-07-10` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9609`
 - `2025-07-10` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-28` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9605`
 - `2025-07-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-07-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
+- `2025-07-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9644`
