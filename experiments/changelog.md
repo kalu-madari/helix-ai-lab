@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-10` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-07-10` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9608`
 - `2025-07-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2025-07-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9624`
 - `2025-07-28` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9621`
 - `2025-07-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9646`
+- `2025-07-28` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9593`
