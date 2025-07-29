@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-12 | bio_rag | recall@10 | 0.9579 | tune BM25 k1/b saturation params for PubMed abstracts (bio-09458) |
 | 2025-06-12 | protein | contact_precision@L | 0.9629 | adjust CA distance cutoff for long-range contact recall (pro-09461) |
 | 2025-06-12 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-09462) |
 | 2025-06-14 | genomics | variant_f1 | 0.9612 | update base quality floor for nanopore polish pass (gen-09487) |
@@ -122,3 +121,4 @@
 | 2025-07-29 | protein | contact_precision@L | 0.9632 | adjust CA distance cutoff for long-range contact recall (pro-10973) |
 | 2025-07-29 | scrna | silhouette_score | 0.9616 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-10979) |
 | 2025-07-29 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-10984) |
+| 2025-07-29 | genomics | variant_f1 | 0.9608 | tune k-mer window size for promoter methylation scan (gen-10989) |
