@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-12` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9550`
 - `2025-07-12` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9590`
 - `2025-07-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
 - `2025-07-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9603`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-07-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9623`
 - `2025-07-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9636`
+- `2025-07-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
