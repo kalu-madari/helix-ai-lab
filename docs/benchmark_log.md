@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-11 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-09416) |
 | 2025-06-11 | imaging | dice_score | 0.9601 | refine Otsu histogram bins for low-contrast nuclei (ima-09419) |
 | 2025-06-12 | imaging | dice_score | 0.9630 | tune min cell area filter for confluent brightfield frames (ima-09425) |
 | 2025-06-12 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-09446) |
@@ -122,3 +121,4 @@
 | 2025-07-28 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-10937) |
 | 2025-07-28 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-10946) |
 | 2025-07-29 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-10955) |
+| 2025-07-29 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-10965) |
