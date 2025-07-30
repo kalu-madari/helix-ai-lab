@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9620`
 - `2025-07-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9626`
 - `2025-07-13` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9571`
 - `2025-07-13` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9546`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-07-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9639`
 - `2025-07-30` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2025-07-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
