@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-13` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9546`
 - `2025-07-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9509`
 - `2025-07-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9597`
 - `2025-07-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
 - `2025-07-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9625`
 - `2025-07-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9610`
+- `2025-07-30` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9614`
