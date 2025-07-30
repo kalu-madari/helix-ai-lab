@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
 - `2025-07-15` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9580`
 - `2025-07-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9602`
 - `2025-07-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9575`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-07-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-07-30` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9612`
+- `2025-07-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9647`
