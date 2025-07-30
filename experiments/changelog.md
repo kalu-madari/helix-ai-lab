@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9597`
 - `2025-07-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9625`
 - `2025-07-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9515`
 - `2025-07-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9610`
 - `2025-07-30` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9614`
 - `2025-07-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9596`
+- `2025-07-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
