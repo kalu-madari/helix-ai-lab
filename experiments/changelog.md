@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9649`
 - `2025-07-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9606`
 - `2025-07-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9615`
 - `2025-07-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9616`
 - `2025-07-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9649`
 - `2025-07-31` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9629`
+- `2025-07-31` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9621`
