@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9583`
 - `2025-07-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9630`
 - `2025-07-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9649`
 - `2025-07-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9577`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-07-31` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-07-31` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9649`
 - `2025-07-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2025-07-31` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9642`
