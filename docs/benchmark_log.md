@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-16 | protein | contact_precision@L | 0.9586 | tune MSA depth ceiling for orphan target families (pro-09560) |
 | 2025-06-17 | imaging | dice_score | 0.9621 | adjust tile overlap to eliminate boundary segmentation seams (ima-09576) |
 | 2025-06-17 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-09591) |
 | 2025-06-17 | clinical | c_index | 0.9612 | re-evaluate proportional hazards residuals after scaling (cli-09596) |
@@ -122,3 +121,4 @@
 | 2025-07-30 | scrna | silhouette_score | 0.9604 | tighten mitochondrial fraction cutoff for PBMC batches (scr-11031) |
 | 2025-07-31 | bio_rag | recall@10 | 0.9578 | update hybrid rerank alpha blending MeSH + lexical score (bio-11054) |
 | 2025-07-31 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-11057) |
+| 2025-07-31 | clinical | c_index | 0.9549 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11063) |
