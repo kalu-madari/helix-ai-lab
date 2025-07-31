@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-17 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-09591) |
 | 2025-06-17 | clinical | c_index | 0.9612 | re-evaluate proportional hazards residuals after scaling (cli-09596) |
 | 2025-06-18 | scrna | silhouette_score | 0.9636 | tighten mitochondrial fraction cutoff for PBMC batches (scr-09605) |
 | 2025-06-18 | imaging | dice_score | 0.9587 | tighten circularity threshold for mitotic cell rejection (ima-09617) |
@@ -122,3 +121,4 @@
 | 2025-07-31 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-11057) |
 | 2025-07-31 | clinical | c_index | 0.9549 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11063) |
 | 2025-07-31 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-11064) |
+| 2025-07-31 | genomics | variant_f1 | 0.9620 | refine CpG observed/expected ratio cutoff (gen-11067) |
