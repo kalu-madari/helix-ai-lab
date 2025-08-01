@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-07-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-07-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9620`
 - `2025-07-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9537`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-01` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9629`
 - `2025-08-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9620`
 - `2025-08-01` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9553`
+- `2025-08-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9599`
