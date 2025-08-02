@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-18 | scrna | silhouette_score | 0.9636 | tighten mitochondrial fraction cutoff for PBMC batches (scr-09605) |
 | 2025-06-18 | imaging | dice_score | 0.9587 | tighten circularity threshold for mitotic cell rejection (ima-09617) |
 | 2025-06-18 | drug | pearson_r_pKd | 0.9554 | calibrate learning rate on PDBbind refined set (dru-09619) |
 | 2025-06-18 | imaging | dice_score | 0.9554 | tune min cell area filter for confluent brightfield frames (ima-09624) |
@@ -122,3 +121,4 @@
 | 2025-07-31 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-11064) |
 | 2025-07-31 | genomics | variant_f1 | 0.9620 | refine CpG observed/expected ratio cutoff (gen-11067) |
 | 2025-08-01 | clinical | c_index | 0.9547 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11103) |
+| 2025-08-02 | bio_rag | recall@10 | 0.9546 | expand MeSH synonym matching for oncology drug aliases (bio-11111) |
