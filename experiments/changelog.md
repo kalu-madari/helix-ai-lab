@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-18` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9610`
 - `2025-07-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9623`
 - `2025-07-19` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9556`
 - `2025-07-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9475`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9613`
 - `2025-08-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9536`
 - `2025-08-02` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9528`
+- `2025-08-02` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9619`
