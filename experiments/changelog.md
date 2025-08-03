@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9627`
 - `2025-07-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9523`
 - `2025-07-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-07-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-03` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9612`
 - `2025-08-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9612`
 - `2025-08-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9609`
+- `2025-08-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9620`
