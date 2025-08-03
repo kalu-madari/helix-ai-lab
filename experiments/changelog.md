@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9475`
 - `2025-07-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9623`
 - `2025-07-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
 - `2025-07-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-02` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9619`
 - `2025-08-03` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9551`
 - `2025-08-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-08-03` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9612`
