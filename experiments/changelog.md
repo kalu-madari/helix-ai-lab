@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9488`
 - `2025-07-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9611`
 - `2025-07-20` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9482`
 - `2025-07-21` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-06` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-08-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9638`
 - `2025-08-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-08-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9623`
