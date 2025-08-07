@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-21` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9532`
 - `2025-07-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9537`
 - `2025-07-21` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9581`
 - `2025-07-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9620`
 - `2025-08-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-08-07` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9624`
+- `2025-08-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
