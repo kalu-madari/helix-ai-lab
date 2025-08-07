@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9524`
 - `2025-07-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9624`
 - `2025-07-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9619`
 - `2025-07-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-07` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9636`
 - `2025-08-07` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-08-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-08-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9623`
