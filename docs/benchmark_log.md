@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-18 | drug | pearson_r_pKd | 0.9554 | calibrate learning rate on PDBbind refined set (dru-09619) |
 | 2025-06-18 | imaging | dice_score | 0.9554 | tune min cell area filter for confluent brightfield frames (ima-09624) |
 | 2025-06-18 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-09633) |
 | 2025-06-18 | imaging | dice_score | 0.9628 | adjust tile overlap to eliminate boundary segmentation seams (ima-09635) |
@@ -122,3 +121,4 @@
 | 2025-08-01 | clinical | c_index | 0.9547 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11103) |
 | 2025-08-02 | bio_rag | recall@10 | 0.9546 | expand MeSH synonym matching for oncology drug aliases (bio-11111) |
 | 2025-08-03 | drug | pearson_r_pKd | 0.9632 | sweep batch size for DTI cross-attention baseline (dru-11146) |
+| 2025-08-07 | imaging | dice_score | 0.9613 | update intensity clipping quantiles for stain normalization (ima-11203) |
