@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9619`
 - `2025-07-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9615`
 - `2025-07-22` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-07-22` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-08-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9623`
 - `2025-08-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2025-08-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9611`
