@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9537`
 - `2025-07-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9610`
 - `2025-07-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-07-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-08` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-08-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9606`
 - `2025-08-08` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9621`
+- `2025-08-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
