@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-22` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-07-22` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9634`
 - `2025-07-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9537`
 - `2025-07-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9611`
 - `2025-08-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-08-08` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2025-08-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9606`
