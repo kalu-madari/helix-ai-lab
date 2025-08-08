@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-18 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-09633) |
 | 2025-06-18 | imaging | dice_score | 0.9628 | adjust tile overlap to eliminate boundary segmentation seams (ima-09635) |
 | 2025-06-19 | scrna | silhouette_score | 0.9641 | guard z-score scaling against zero-variance genes (scr-09657) |
 | 2025-06-19 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-09681) |
@@ -122,3 +121,4 @@
 | 2025-08-03 | drug | pearson_r_pKd | 0.9632 | sweep batch size for DTI cross-attention baseline (dru-11146) |
 | 2025-08-07 | imaging | dice_score | 0.9613 | update intensity clipping quantiles for stain normalization (ima-11203) |
 | 2025-08-07 | imaging | dice_score | 0.9630 | benchmark 256px vs 384px patch throughput on WSI crops (ima-11217) |
+| 2025-08-08 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-11239) |
