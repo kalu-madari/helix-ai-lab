@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9644`
 - `2025-07-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9537`
 - `2025-07-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9603`
 - `2025-07-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9571`
 - `2025-08-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-08-08` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2025-08-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9539`
