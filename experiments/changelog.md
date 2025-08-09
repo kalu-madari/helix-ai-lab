@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-07-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-07-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9591`
 - `2025-07-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9632`
 - `2025-08-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9630`
 - `2025-08-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2025-08-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9597`
