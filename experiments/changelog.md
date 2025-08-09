@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9541`
 - `2025-07-23` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9638`
 - `2025-07-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-07-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-09` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-08-09` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9633`
 - `2025-08-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9632`
+- `2025-08-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9630`
