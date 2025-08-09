@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-21 | genomics | variant_f1 | 0.9626 | tighten strand bias ceiling for low-VAF somatic calls (gen-09731) |
 | 2025-06-21 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-09732) |
 | 2025-06-21 | imaging | dice_score | 0.9592 | tighten circularity threshold for mitotic cell rejection (ima-09733) |
 | 2025-06-21 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-09755) |
@@ -122,3 +121,4 @@
 | 2025-08-08 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-11249) |
 | 2025-08-08 | scrna | silhouette_score | 0.9627 | tighten mitochondrial fraction cutoff for PBMC batches (scr-11255) |
 | 2025-08-09 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-11268) |
+| 2025-08-09 | imaging | dice_score | 0.9542 | tighten circularity threshold for mitotic cell rejection (ima-11276) |
