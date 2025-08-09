@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9608`
 - `2025-07-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9641`
 - `2025-07-23` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9614`
 - `2025-07-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9597`
 - `2025-08-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9543`
 - `2025-08-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9564`
+- `2025-08-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9646`
