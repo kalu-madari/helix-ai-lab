@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-24` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9535`
 - `2025-07-24` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-07-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9633`
 - `2025-07-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-08-10` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9507`
 - `2025-08-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9526`
+- `2025-08-10` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9606`
