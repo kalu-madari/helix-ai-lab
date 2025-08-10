@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-24` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9597`
 - `2025-07-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9601`
 - `2025-07-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9591`
 - `2025-07-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9559`
+- `2025-08-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9530`
