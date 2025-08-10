@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9564`
 - `2025-07-23` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-07-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9550`
 - `2025-07-24` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9485`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-09` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9588`
 - `2025-08-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9554`
 - `2025-08-09` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9533`
+- `2025-08-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
