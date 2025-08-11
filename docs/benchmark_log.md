@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-21 | imaging | dice_score | 0.9592 | tighten circularity threshold for mitotic cell rejection (ima-09733) |
 | 2025-06-21 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-09755) |
 | 2025-06-21 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-09762) |
 | 2025-06-21 | protein | contact_precision@L | 0.9563 | update recycle count preset for multimer evaluation (pro-09770) |
@@ -122,3 +121,4 @@
 | 2025-08-09 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-11268) |
 | 2025-08-09 | imaging | dice_score | 0.9542 | tighten circularity threshold for mitotic cell rejection (ima-11276) |
 | 2025-08-09 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-11291) |
+| 2025-08-11 | genomics | variant_f1 | 0.9611 | profile Smith-Waterman banding for indel flank checks (gen-11369) |
