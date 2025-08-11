@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9643`
 - `2025-07-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9619`
 - `2025-07-27` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-07-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9642`
 - `2025-08-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9550`
 - `2025-08-11` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9576`
+- `2025-08-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9606`
