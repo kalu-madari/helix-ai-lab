@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9619`
 - `2025-07-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9613`
 - `2025-07-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9619`
 - `2025-07-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9564`
 - `2025-08-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9577`
 - `2025-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9642`
+- `2025-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
