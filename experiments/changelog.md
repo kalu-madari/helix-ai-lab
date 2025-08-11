@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9587`
 - `2025-07-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9639`
 - `2025-07-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9574`
 - `2025-07-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9530`
 - `2025-08-11` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9510`
 - `2025-08-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9606`
+- `2025-08-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9583`
