@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9574`
 - `2025-07-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9632`
 - `2025-07-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9619`
 - `2025-07-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9606`
 - `2025-08-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9583`
 - `2025-08-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9564`
+- `2025-08-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9577`
