@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9601`
 - `2025-07-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-07-27` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-07-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9606`
 - `2025-08-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9554`
 - `2025-08-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
+- `2025-08-12` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9515`
