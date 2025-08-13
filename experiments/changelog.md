@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-07-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9644`
 - `2025-07-28` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9581`
 - `2025-07-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-13` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-08-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9569`
 - `2025-08-13` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
+- `2025-08-13` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9484`
