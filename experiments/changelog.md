@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9589`
 - `2025-07-27` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9634`
 - `2025-07-28` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-07-28` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9605`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9628`
 - `2025-08-13` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9476`
 - `2025-08-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9459`
+- `2025-08-13` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9588`
