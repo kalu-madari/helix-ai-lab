@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-22 | protein | contact_precision@L | 0.9634 | refine dropout schedule on CAMEO validation split (pro-09792) |
 | 2025-06-23 | scrna | silhouette_score | 0.9602 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-09817) |
 | 2025-06-23 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-09834) |
 | 2025-06-23 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09841) |
@@ -122,3 +121,4 @@
 | 2025-08-11 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-11386) |
 | 2025-08-12 | scrna | silhouette_score | 0.9623 | update HVG selection budget for atlas integration (scr-11388) |
 | 2025-08-12 | protein | contact_precision@L | 0.9494 | update recycle count preset for multimer evaluation (pro-11408) |
+| 2025-08-13 | bio_rag | recall@10 | 0.9470 | expand MeSH synonym matching for oncology drug aliases (bio-11420) |
