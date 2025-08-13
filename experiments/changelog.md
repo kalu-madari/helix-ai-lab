@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-28` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9605`
 - `2025-07-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-07-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-07-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-13` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9588`
 - `2025-08-13` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9414`
 - `2025-08-13` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
+- `2025-08-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9569`
