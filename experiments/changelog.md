@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-07-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9646`
 - `2025-07-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9636`
 - `2025-07-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9384`
 - `2025-08-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9590`
 - `2025-08-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
+- `2025-08-14` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9569`
