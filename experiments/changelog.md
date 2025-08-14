@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-28` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9621`
 - `2025-07-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9646`
 - `2025-07-28` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9593`
 - `2025-07-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-13` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9413`
 - `2025-08-13` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9623`
 - `2025-08-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
+- `2025-08-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9583`
