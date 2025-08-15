@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-07-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9639`
 - `2025-07-30` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-07-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-15` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9503`
 - `2025-08-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9481`
 - `2025-08-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
+- `2025-08-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9634`
