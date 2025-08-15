@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9611`
 - `2025-07-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9618`
 - `2025-07-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-07-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-15` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9454`
 - `2025-08-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9482`
 - `2025-08-15` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9503`
+- `2025-08-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9481`
