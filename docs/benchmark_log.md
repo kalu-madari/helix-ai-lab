@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-24 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-09872) |
 | 2025-06-25 | bio_rag | recall@10 | 0.9583 | refine top-k cutoff for citation grounding verifier (bio-09889) |
 | 2025-06-25 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-09894) |
 | 2025-06-25 | drug | pearson_r_pKd | 0.9638 | tune Morgan fingerprint radius for kinase scaffold split (dru-09896) |
@@ -122,3 +121,4 @@
 | 2025-08-15 | drug | pearson_r_pKd | 0.9533 | optimize bitmask Tanimoto screen for virtual library pass (dru-11489) |
 | 2025-08-15 | drug | pearson_r_pKd | 0.9530 | tune Morgan fingerprint radius for kinase scaffold split (dru-11493) |
 | 2025-08-15 | imaging | dice_score | 0.9639 | tune min cell area filter for confluent brightfield frames (ima-11495) |
+| 2025-08-15 | drug | pearson_r_pKd | 0.9496 | calibrate learning rate on PDBbind refined set (dru-11496) |
