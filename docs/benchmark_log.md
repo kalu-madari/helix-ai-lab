@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-23 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09841) |
 | 2025-06-24 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-09862) |
 | 2025-06-24 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-09872) |
 | 2025-06-25 | bio_rag | recall@10 | 0.9583 | refine top-k cutoff for citation grounding verifier (bio-09889) |
@@ -122,3 +121,4 @@
 | 2025-08-13 | bio_rag | recall@10 | 0.9470 | expand MeSH synonym matching for oncology drug aliases (bio-11420) |
 | 2025-08-13 | bio_rag | recall@10 | 0.9455 | adjust abstract chunk overlap for method-section context (bio-11430) |
 | 2025-08-15 | drug | pearson_r_pKd | 0.9533 | optimize bitmask Tanimoto screen for virtual library pass (dru-11489) |
+| 2025-08-15 | drug | pearson_r_pKd | 0.9530 | tune Morgan fingerprint radius for kinase scaffold split (dru-11493) |
