@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-30` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-07-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
 - `2025-07-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9625`
 - `2025-07-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
 - `2025-08-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9634`
 - `2025-08-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9593`
+- `2025-08-16` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9614`
