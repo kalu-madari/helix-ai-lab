@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-25 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-09894) |
 | 2025-06-25 | drug | pearson_r_pKd | 0.9638 | tune Morgan fingerprint radius for kinase scaffold split (dru-09896) |
 | 2025-06-25 | clinical | c_index | 0.9589 | refine minimum cohort size check for subgroup analysis (cli-09901) |
 | 2025-06-27 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09911) |
@@ -122,3 +121,4 @@
 | 2025-08-15 | imaging | dice_score | 0.9639 | tune min cell area filter for confluent brightfield frames (ima-11495) |
 | 2025-08-15 | drug | pearson_r_pKd | 0.9496 | calibrate learning rate on PDBbind refined set (dru-11496) |
 | 2025-08-16 | clinical | c_index | 0.9573 | handle tied censoring timestamps in C-index numerator (cli-11498) |
+| 2025-08-16 | clinical | c_index | 0.9562 | update risk tertile stratification on held-out cohort (cli-11527) |
