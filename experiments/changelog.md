@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9620`
 - `2025-07-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9620`
 - `2025-07-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9616`
 - `2025-07-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-08-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9572`
 - `2025-08-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9576`
+- `2025-08-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9503`
