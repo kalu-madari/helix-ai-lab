@@ -1,4 +1,3 @@
-{"run_id": "cli-10524", "date": "2025-07-16", "module": "clinical", "metric": "c_index", "value": 0.9628, "seed": 2026, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "pro-10526", "date": "2025-07-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9466, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "cli-10529", "date": "2025-07-16", "module": "clinical", "metric": "c_index", "value": 0.9589, "seed": 2026, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "pro-10532", "date": "2025-07-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9469, "seed": 42, "notes": "tune MSA depth ceiling for orphan target families"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-11524", "date": "2025-08-16", "module": "clinical", "metric": "c_index", "value": 0.9570, "seed": 2025, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "cli-11525", "date": "2025-08-16", "module": "clinical", "metric": "c_index", "value": 0.9533, "seed": 13, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "bio-11526", "date": "2025-08-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9499, "seed": 1337, "notes": "benchmark token chunking latency on baseline corpus"}
+{"run_id": "bio-11529", "date": "2025-08-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9552, "seed": 2026, "notes": "adjust abstract chunk overlap for method-section context"}
