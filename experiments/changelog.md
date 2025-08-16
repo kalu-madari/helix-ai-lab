@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-07-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-07-30` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9612`
 - `2025-07-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9644`
 - `2025-08-16` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9526`
 - `2025-08-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9543`
+- `2025-08-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
