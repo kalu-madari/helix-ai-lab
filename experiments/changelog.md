@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9581`
 - `2025-08-01` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9629`
 - `2025-08-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9620`
 - `2025-08-01` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9553`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-08-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9620`
 - `2025-08-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9633`
+- `2025-08-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9631`
