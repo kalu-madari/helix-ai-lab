@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-31` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9649`
 - `2025-07-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-07-31` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9642`
 - `2025-07-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9570`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9611`
 - `2025-08-17` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9497`
 - `2025-08-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2025-08-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9571`
