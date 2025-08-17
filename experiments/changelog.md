@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9616`
 - `2025-07-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9649`
 - `2025-07-31` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9629`
 - `2025-07-31` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9576`
 - `2025-08-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9503`
 - `2025-08-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2025-08-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9596`
