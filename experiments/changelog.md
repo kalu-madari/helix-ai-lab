@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-07-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9570`
 - `2025-07-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-08-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9581`
 - `2025-08-01` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9571`
 - `2025-08-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2025-08-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9620`
