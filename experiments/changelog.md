@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9613`
 - `2025-08-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9536`
 - `2025-08-02` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9528`
 - `2025-08-02` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-08-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9567`
 - `2025-08-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9573`
+- `2025-08-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9624`
