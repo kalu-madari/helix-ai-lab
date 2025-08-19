@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-08-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9604`
 - `2025-08-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9613`
 - `2025-08-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9536`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-08-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2025-08-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9567`
