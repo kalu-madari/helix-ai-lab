@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-27 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-09911) |
 | 2025-06-27 | imaging | dice_score | 0.9624 | tighten circularity threshold for mitotic cell rejection (ima-09914) |
 | 2025-06-27 | bio_rag | recall@10 | 0.9602 | adjust abstract chunk overlap for method-section context (bio-09928) |
 | 2025-06-27 | clinical | c_index | 0.9561 | tune L2 penalty for high-dimensional gene signature Cox model (cli-09941) |
@@ -122,3 +121,4 @@
 | 2025-08-16 | clinical | c_index | 0.9562 | update risk tertile stratification on held-out cohort (cli-11527) |
 | 2025-08-17 | bio_rag | recall@10 | 0.9535 | update hybrid rerank alpha blending MeSH + lexical score (bio-11576) |
 | 2025-08-19 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-11638) |
+| 2025-08-20 | bio_rag | recall@10 | 0.9532 | benchmark token chunking latency on baseline corpus (bio-11649) |
