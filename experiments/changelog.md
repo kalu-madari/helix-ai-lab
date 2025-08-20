@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9612`
 - `2025-08-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9609`
 - `2025-08-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9620`
 - `2025-08-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9588`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9617`
 - `2025-08-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9634`
 - `2025-08-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
+- `2025-08-20` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9639`
