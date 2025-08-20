@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-08-03` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9612`
 - `2025-08-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9612`
 - `2025-08-03` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-20` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9642`
 - `2025-08-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9626`
 - `2025-08-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9617`
+- `2025-08-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9634`
