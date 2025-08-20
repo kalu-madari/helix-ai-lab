@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9620`
 - `2025-08-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9588`
 - `2025-08-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-08-03` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
 - `2025-08-20` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9639`
 - `2025-08-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9615`
+- `2025-08-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9594`
