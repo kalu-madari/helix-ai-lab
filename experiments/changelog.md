@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9600`
 - `2025-08-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-08-07` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-08-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-21` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9611`
 - `2025-08-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9618`
 - `2025-08-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
+- `2025-08-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
