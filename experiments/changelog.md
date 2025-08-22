@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9611`
 - `2025-08-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-08-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-08-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-22` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9630`
 - `2025-08-22` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-08-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9571`
+- `2025-08-22` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
