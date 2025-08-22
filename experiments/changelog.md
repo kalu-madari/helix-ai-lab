@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-08-07` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9624`
 - `2025-08-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-08-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9639`
 - `2025-08-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9620`
 - `2025-08-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9608`
+- `2025-08-22` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9630`
