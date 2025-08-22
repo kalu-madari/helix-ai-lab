@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-27 | bio_rag | recall@10 | 0.9602 | adjust abstract chunk overlap for method-section context (bio-09928) |
 | 2025-06-27 | clinical | c_index | 0.9561 | tune L2 penalty for high-dimensional gene signature Cox model (cli-09941) |
 | 2025-06-28 | imaging | dice_score | 0.9614 | tune min cell area filter for confluent brightfield frames (ima-09949) |
 | 2025-06-28 | bio_rag | recall@10 | 0.9628 | refine top-k cutoff for citation grounding verifier (bio-09957) |
@@ -122,3 +121,4 @@
 | 2025-08-19 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-11638) |
 | 2025-08-20 | bio_rag | recall@10 | 0.9532 | benchmark token chunking latency on baseline corpus (bio-11649) |
 | 2025-08-21 | protein | contact_precision@L | 0.9559 | tune MSA depth ceiling for orphan target families (pro-11676) |
+| 2025-08-22 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-11712) |
