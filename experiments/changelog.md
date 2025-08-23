@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-07` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-08-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-08-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9623`
 - `2025-08-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9531`
 - `2025-08-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9555`
 - `2025-08-23` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9638`
+- `2025-08-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9513`
