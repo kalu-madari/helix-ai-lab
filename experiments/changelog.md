@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-07` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-08-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9611`
 - `2025-08-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-08-08` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9513`
 - `2025-08-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9598`
 - `2025-08-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2025-08-23` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9639`
