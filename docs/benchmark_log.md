@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-28 | imaging | dice_score | 0.9614 | tune min cell area filter for confluent brightfield frames (ima-09949) |
 | 2025-06-28 | bio_rag | recall@10 | 0.9628 | refine top-k cutoff for citation grounding verifier (bio-09957) |
 | 2025-06-28 | protein | contact_precision@L | 0.9587 | refine dropout schedule on CAMEO validation split (pro-09958) |
 | 2025-06-29 | bio_rag | recall@10 | 0.9626 | adjust abstract chunk overlap for method-section context (bio-09980) |
@@ -122,3 +121,4 @@
 | 2025-08-21 | protein | contact_precision@L | 0.9559 | tune MSA depth ceiling for orphan target families (pro-11676) |
 | 2025-08-22 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-11712) |
 | 2025-08-22 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-11731) |
+| 2025-08-23 | clinical | c_index | 0.9550 | handle tied censoring timestamps in C-index numerator (cli-11745) |
