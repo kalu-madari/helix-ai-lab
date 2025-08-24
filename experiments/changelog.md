@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-08` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9547`
 - `2025-08-08` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9517`
 - `2025-08-08` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-08-09` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-24` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-08-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9644`
 - `2025-08-24` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2025-08-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9649`
