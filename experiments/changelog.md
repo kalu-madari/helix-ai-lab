@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9571`
 - `2025-08-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-08-08` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-08-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9539`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9584`
 - `2025-08-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9565`
 - `2025-08-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9566`
+- `2025-08-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9602`
