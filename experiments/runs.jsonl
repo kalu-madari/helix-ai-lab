@@ -1,4 +1,3 @@
-{"run_id": "ima-10753", "date": "2025-07-23", "module": "imaging", "metric": "dice_score", "value": 0.9466, "seed": 42, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "pro-10756", "date": "2025-07-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9638, "seed": 77, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "gen-10757", "date": "2025-07-23", "module": "genomics", "metric": "variant_f1", "value": 0.9611, "seed": 2024, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "ima-10759", "date": "2025-07-23", "module": "imaging", "metric": "dice_score", "value": 0.9518, "seed": 2025, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-11763", "date": "2025-08-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9573, "seed": 101, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "scr-11780", "date": "2025-08-24", "module": "scrna", "metric": "silhouette_score", "value": 0.9613, "seed": 2026, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "scr-11781", "date": "2025-08-24", "module": "scrna", "metric": "silhouette_score", "value": 0.9617, "seed": 42, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
+{"run_id": "cli-11784", "date": "2025-08-24", "module": "clinical", "metric": "c_index", "value": 0.9625, "seed": 2026, "notes": "handle tied censoring timestamps in C-index numerator"}
