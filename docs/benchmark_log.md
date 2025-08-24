@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-30 | protein | contact_precision@L | 0.9645 | sweep learning rate decay for evoformer lite block (pro-10017) |
 | 2025-06-30 | clinical | c_index | 0.9594 | re-evaluate proportional hazards residuals after scaling (cli-10022) |
 | 2025-06-30 | scrna | silhouette_score | 0.9571 | refine ambient RNA threshold on tumor microenvironment split (scr-10033) |
 | 2025-06-30 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-10038) |
@@ -122,3 +121,4 @@
 | 2025-08-24 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-11774) |
 | 2025-08-24 | drug | pearson_r_pKd | 0.9640 | update Lipinski/Veber screening thresholds for macrocycles (dru-11790) |
 | 2025-08-24 | genomics | variant_f1 | 0.9628 | refine CpG observed/expected ratio cutoff (gen-11805) |
+| 2025-08-24 | bio_rag | recall@10 | 0.9633 | refine top-k cutoff for citation grounding verifier (bio-11808) |
