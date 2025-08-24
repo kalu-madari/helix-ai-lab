@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-08` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-08-09` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-08-09` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9633`
 - `2025-08-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-24` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-08-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9649`
 - `2025-08-24` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9635`
+- `2025-08-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9615`
