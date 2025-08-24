@@ -1,4 +1,3 @@
-{"run_id": "gen-10757", "date": "2025-07-23", "module": "genomics", "metric": "variant_f1", "value": 0.9611, "seed": 2024, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "ima-10759", "date": "2025-07-23", "module": "imaging", "metric": "dice_score", "value": 0.9518, "seed": 2025, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "bio-10760", "date": "2025-07-23", "module": "bio_rag", "metric": "recall@10", "value": 0.9613, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "pro-10762", "date": "2025-07-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 77, "notes": "adjust CA distance cutoff for long-range contact recall"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-11781", "date": "2025-08-24", "module": "scrna", "metric": "silhouette_score", "value": 0.9617, "seed": 42, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "cli-11784", "date": "2025-08-24", "module": "clinical", "metric": "c_index", "value": 0.9625, "seed": 2026, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "bio-11785", "date": "2025-08-24", "module": "bio_rag", "metric": "recall@10", "value": 0.9623, "seed": 13, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
+{"run_id": "gen-11789", "date": "2025-08-24", "module": "genomics", "metric": "variant_f1", "value": 0.9572, "seed": 2025, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
