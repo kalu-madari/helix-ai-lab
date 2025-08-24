@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-29 | bio_rag | recall@10 | 0.9626 | adjust abstract chunk overlap for method-section context (bio-09980) |
 | 2025-06-29 | imaging | dice_score | 0.9615 | update intensity clipping quantiles for stain normalization (ima-10000) |
 | 2025-06-29 | drug | pearson_r_pKd | 0.9586 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10003) |
 | 2025-06-30 | protein | contact_precision@L | 0.9645 | sweep learning rate decay for evoformer lite block (pro-10017) |
@@ -122,3 +121,4 @@
 | 2025-08-23 | clinical | c_index | 0.9550 | handle tied censoring timestamps in C-index numerator (cli-11745) |
 | 2025-08-23 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-11757) |
 | 2025-08-24 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-11773) |
+| 2025-08-24 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-11774) |
