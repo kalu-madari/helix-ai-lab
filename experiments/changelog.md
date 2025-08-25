@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9646`
 - `2025-08-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9576`
 - `2025-08-09` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9588`
 - `2025-08-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9554`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-25` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9584`
 - `2025-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9618`
 - `2025-08-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2025-08-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
