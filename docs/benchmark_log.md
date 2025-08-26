@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-06-30 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-10038) |
 | 2025-06-30 | scrna | silhouette_score | 0.9631 | tighten mitochondrial fraction cutoff for PBMC batches (scr-10040) |
 | 2025-07-01 | scrna | silhouette_score | 0.9611 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-10047) |
 | 2025-07-01 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-10061) |
@@ -122,3 +121,4 @@
 | 2025-08-24 | bio_rag | recall@10 | 0.9633 | refine top-k cutoff for citation grounding verifier (bio-11808) |
 | 2025-08-24 | scrna | silhouette_score | 0.9621 | update HVG selection budget for atlas integration (scr-11809) |
 | 2025-08-26 | bio_rag | recall@10 | 0.9572 | benchmark token chunking latency on baseline corpus (bio-11833) |
+| 2025-08-26 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-11852) |
