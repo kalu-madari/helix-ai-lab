@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9530`
 - `2025-08-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-08-10` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9507`
 - `2025-08-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9526`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9496`
 - `2025-08-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9631`
 - `2025-08-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
+- `2025-08-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9525`
