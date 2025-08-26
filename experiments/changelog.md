@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9559`
 - `2025-08-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9530`
 - `2025-08-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9599`
 - `2025-08-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9639`
 - `2025-08-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9496`
+- `2025-08-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9631`
