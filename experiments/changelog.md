@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9647`
 - `2025-08-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9508`
 - `2025-08-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-10` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-08-27` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9633`
 - `2025-08-27` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9609`
+- `2025-08-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
