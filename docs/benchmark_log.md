@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-01 | scrna | silhouette_score | 0.9646 | adjust min_genes filter to drop empty droplets (scr-10065) |
 | 2025-07-01 | scrna | silhouette_score | 0.9635 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-10070) |
 | 2025-07-02 | genomics | variant_f1 | 0.9638 | tighten strand bias ceiling for low-VAF somatic calls (gen-10079) |
 | 2025-07-02 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10099) |
@@ -122,3 +121,4 @@
 | 2025-08-26 | bio_rag | recall@10 | 0.9577 | tune BM25 k1/b saturation params for PubMed abstracts (bio-11854) |
 | 2025-08-27 | protein | contact_precision@L | 0.9591 | update recycle count preset for multimer evaluation (pro-11868) |
 | 2025-08-27 | drug | pearson_r_pKd | 0.9559 | adjust Huber delta for noisy BindingDB IC50 labels (dru-11875) |
+| 2025-08-27 | bio_rag | recall@10 | 0.9645 | update hybrid rerank alpha blending MeSH + lexical score (bio-11880) |
