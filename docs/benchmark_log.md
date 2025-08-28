@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-02 | genomics | variant_f1 | 0.9638 | tighten strand bias ceiling for low-VAF somatic calls (gen-10079) |
 | 2025-07-02 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10099) |
 | 2025-07-03 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-10125) |
 | 2025-07-03 | clinical | c_index | 0.9489 | refine minimum cohort size check for subgroup analysis (cli-10134) |
@@ -122,3 +121,4 @@
 | 2025-08-27 | drug | pearson_r_pKd | 0.9559 | adjust Huber delta for noisy BindingDB IC50 labels (dru-11875) |
 | 2025-08-27 | bio_rag | recall@10 | 0.9645 | update hybrid rerank alpha blending MeSH + lexical score (bio-11880) |
 | 2025-08-28 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-11915) |
+| 2025-08-28 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11919) |
