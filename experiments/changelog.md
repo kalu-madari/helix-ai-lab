@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9535`
 - `2025-08-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9530`
 - `2025-08-11` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9510`
 - `2025-08-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-08-28` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9616`
 - `2025-08-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2025-08-28` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9630`
