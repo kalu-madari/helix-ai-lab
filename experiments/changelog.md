@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9577`
 - `2025-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9642`
 - `2025-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9632`
 - `2025-08-28` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-08-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
+- `2025-08-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
