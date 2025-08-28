@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-10` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9607`
 - `2025-08-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
 - `2025-08-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9535`
 - `2025-08-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9530`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-08-27` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-08-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2025-08-28` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9616`
