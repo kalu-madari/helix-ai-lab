@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9621`
 - `2025-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9610`
 - `2025-08-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9642`
 - `2025-08-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9550`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9634`
 - `2025-08-28` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-08-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9611`
+- `2025-08-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
