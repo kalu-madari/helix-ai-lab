@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9606`
 - `2025-08-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9554`
 - `2025-08-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
 - `2025-08-12` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9515`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9584`
 - `2025-08-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9561`
 - `2025-08-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9612`
+- `2025-08-30` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
