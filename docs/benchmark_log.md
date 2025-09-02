@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-03 | clinical | c_index | 0.9489 | refine minimum cohort size check for subgroup analysis (cli-10134) |
 | 2025-07-04 | genomics | variant_f1 | 0.9586 | profile Smith-Waterman banding for indel flank checks (gen-10149) |
 | 2025-07-04 | bio_rag | recall@10 | 0.9614 | update hybrid rerank alpha blending MeSH + lexical score (bio-10158) |
 | 2025-07-04 | scrna | silhouette_score | 0.9614 | adjust min_genes filter to drop empty droplets (scr-10175) |
@@ -122,3 +121,4 @@
 | 2025-08-28 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11919) |
 | 2025-08-30 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-11938) |
 | 2025-08-30 | imaging | dice_score | 0.9599 | update intensity clipping quantiles for stain normalization (ima-11953) |
+| 2025-09-02 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-11998) |
