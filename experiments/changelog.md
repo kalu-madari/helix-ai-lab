@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
 - `2025-08-15` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9454`
 - `2025-08-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9482`
 - `2025-08-15` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9503`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
 - `2025-09-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
 - `2025-09-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9586`
+- `2025-09-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
