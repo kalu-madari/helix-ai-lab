@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-13` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9623`
 - `2025-08-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-08-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9583`
 - `2025-08-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9384`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-08-31` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9588`
 - `2025-08-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-09-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9546`
+- `2025-09-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9641`
