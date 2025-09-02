@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-15` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9503`
 - `2025-08-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9481`
 - `2025-08-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
 - `2025-08-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-09-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9537`
 - `2025-09-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9475`
+- `2025-09-02` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9484`
