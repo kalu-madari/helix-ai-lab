@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9624`
 - `2025-08-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9636`
 - `2025-08-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
 - `2025-08-15` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9454`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-09-02` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9524`
 - `2025-09-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
+- `2025-09-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
