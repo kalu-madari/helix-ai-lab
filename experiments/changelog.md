@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9634`
 - `2025-08-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9593`
 - `2025-08-16` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9614`
 - `2025-08-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9576`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-02` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9484`
 - `2025-09-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9521`
 - `2025-09-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2025-09-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9488`
