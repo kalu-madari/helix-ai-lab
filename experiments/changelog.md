@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9576`
 - `2025-08-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-08-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9544`
 - `2025-08-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9488`
 - `2025-09-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9649`
 - `2025-09-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9636`
+- `2025-09-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9528`
