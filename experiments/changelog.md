@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9499`
 - `2025-08-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9523`
 - `2025-08-16` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9529`
 - `2025-08-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-09-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
 - `2025-09-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9623`
+- `2025-09-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9603`
