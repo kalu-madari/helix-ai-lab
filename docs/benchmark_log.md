@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-04 | bio_rag | recall@10 | 0.9614 | update hybrid rerank alpha blending MeSH + lexical score (bio-10158) |
 | 2025-07-04 | scrna | silhouette_score | 0.9614 | adjust min_genes filter to drop empty droplets (scr-10175) |
 | 2025-07-05 | clinical | c_index | 0.9457 | re-evaluate proportional hazards residuals after scaling (cli-10192) |
 | 2025-07-06 | bio_rag | recall@10 | 0.9555 | refine top-k cutoff for citation grounding verifier (bio-10227) |
@@ -122,3 +121,4 @@
 | 2025-08-30 | imaging | dice_score | 0.9599 | update intensity clipping quantiles for stain normalization (ima-11953) |
 | 2025-09-02 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-11998) |
 | 2025-09-03 | clinical | c_index | 0.9601 | adjust Brier calibration horizon to 36-month survival (cli-12043) |
+| 2025-09-03 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-12052) |
