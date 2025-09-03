@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9543`
 - `2025-08-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-08-16` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9623`
 - `2025-08-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9499`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-09-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9644`
 - `2025-09-03` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9556`
+- `2025-09-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
