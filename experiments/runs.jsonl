@@ -1,4 +1,3 @@
-{"run_id": "pro-11014", "date": "2025-07-30", "module": "protein", "metric": "contact_precision@L", "value": 0.9641, "seed": 1337, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "ima-11017", "date": "2025-07-30", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 7, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "bio-11019", "date": "2025-07-30", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2024, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "ima-11020", "date": "2025-07-30", "module": "imaging", "metric": "dice_score", "value": 0.9631, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-12021", "date": "2025-09-02", "module": "imaging", "metric": "dice_score", "value": 0.9616, "seed": 101, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "scr-12023", "date": "2025-09-02", "module": "scrna", "metric": "silhouette_score", "value": 0.9632, "seed": 1337, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "pro-12029", "date": "2025-09-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9637, "seed": 2025, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
+{"run_id": "ima-12040", "date": "2025-09-03", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 13, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
