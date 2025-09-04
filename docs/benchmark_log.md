@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-05 | clinical | c_index | 0.9457 | re-evaluate proportional hazards residuals after scaling (cli-10192) |
 | 2025-07-06 | bio_rag | recall@10 | 0.9555 | refine top-k cutoff for citation grounding verifier (bio-10227) |
 | 2025-07-06 | clinical | c_index | 0.9419 | tune L2 penalty for high-dimensional gene signature Cox model (cli-10229) |
 | 2025-07-06 | clinical | c_index | 0.9474 | update risk tertile stratification on held-out cohort (cli-10235) |
@@ -122,3 +121,4 @@
 | 2025-09-03 | clinical | c_index | 0.9601 | adjust Brier calibration horizon to 36-month survival (cli-12043) |
 | 2025-09-03 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-12052) |
 | 2025-09-04 | protein | contact_precision@L | 0.9539 | sweep learning rate decay for evoformer lite block (pro-12092) |
+| 2025-09-04 | protein | contact_precision@L | 0.9580 | calibrate pLDDT confidence threshold for disordered loops (pro-12104) |
