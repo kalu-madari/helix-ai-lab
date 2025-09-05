@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-08-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9567`
 - `2025-08-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9573`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-05` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9559`
 - `2025-09-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9600`
 - `2025-09-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-09-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
