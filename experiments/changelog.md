@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-18` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9616`
 - `2025-08-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9618`
 - `2025-08-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9615`
 - `2025-08-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-05` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9603`
 - `2025-09-05` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9520`
 - `2025-09-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9622`
+- `2025-09-05` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9555`
