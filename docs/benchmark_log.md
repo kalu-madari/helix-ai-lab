@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-06 | clinical | c_index | 0.9419 | tune L2 penalty for high-dimensional gene signature Cox model (cli-10229) |
 | 2025-07-06 | clinical | c_index | 0.9474 | update risk tertile stratification on held-out cohort (cli-10235) |
 | 2025-07-07 | clinical | c_index | 0.9577 | refine minimum cohort size check for subgroup analysis (cli-10278) |
 | 2025-07-08 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-10292) |
@@ -122,3 +121,4 @@
 | 2025-09-04 | protein | contact_precision@L | 0.9539 | sweep learning rate decay for evoformer lite block (pro-12092) |
 | 2025-09-04 | protein | contact_precision@L | 0.9580 | calibrate pLDDT confidence threshold for disordered loops (pro-12104) |
 | 2025-09-05 | drug | pearson_r_pKd | 0.9561 | calibrate learning rate on PDBbind refined set (dru-12117) |
+| 2025-09-05 | genomics | variant_f1 | 0.9572 | refine CpG observed/expected ratio cutoff (gen-12122) |
