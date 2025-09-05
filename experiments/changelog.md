@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-08-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9571`
 - `2025-08-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9644`
 - `2025-09-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-04` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9418`
+- `2025-09-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
