@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9578`
 - `2025-08-21` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9580`
 - `2025-08-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9535`
 - `2025-08-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-06` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-09-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-09-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9538`
+- `2025-09-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
