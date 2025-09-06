@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9573`
 - `2025-08-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9624`
 - `2025-08-19` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9610`
 - `2025-08-20` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-09-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-09-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2025-09-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
