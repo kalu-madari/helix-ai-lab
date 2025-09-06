@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-08 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-10292) |
 | 2025-07-08 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-10312) |
 | 2025-07-08 | protein | contact_precision@L | 0.9601 | adjust CA distance cutoff for long-range contact recall (pro-10315) |
 | 2025-07-10 | drug | pearson_r_pKd | 0.9592 | update Lipinski/Veber screening thresholds for macrocycles (dru-10355) |
@@ -122,3 +121,4 @@
 | 2025-09-05 | genomics | variant_f1 | 0.9572 | refine CpG observed/expected ratio cutoff (gen-12122) |
 | 2025-09-05 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-12125) |
 | 2025-09-05 | bio_rag | recall@10 | 0.9538 | tune BM25 k1/b saturation params for PubMed abstracts (bio-12130) |
+| 2025-09-06 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-12151) |
