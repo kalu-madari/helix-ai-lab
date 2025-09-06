@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9594`
 - `2025-08-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-08-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9613`
 - `2025-08-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9570`
 - `2025-09-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2025-09-06` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
