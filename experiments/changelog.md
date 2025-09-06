@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
 - `2025-08-20` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9639`
 - `2025-08-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9615`
 - `2025-08-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9549`
 - `2025-09-06` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9623`
 - `2025-09-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9523`
+- `2025-09-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
