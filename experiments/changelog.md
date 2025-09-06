@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9626`
 - `2025-08-20` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9617`
 - `2025-08-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9634`
 - `2025-08-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-06` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9625`
 - `2025-09-06` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9618`
 - `2025-09-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-09-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9549`
