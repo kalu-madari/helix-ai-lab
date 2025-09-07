@@ -1,4 +1,3 @@
-{"run_id": "pro-11116", "date": "2025-08-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 13, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-11121", "date": "2025-08-02", "module": "genomics", "metric": "variant_f1", "value": 0.9611, "seed": 7, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "ima-11125", "date": "2025-08-02", "module": "imaging", "metric": "dice_score", "value": 0.9569, "seed": 2026, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "cli-11132", "date": "2025-08-02", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 42, "notes": "re-evaluate proportional hazards residuals after scaling"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-12185", "date": "2025-09-07", "module": "scrna", "metric": "silhouette_score", "value": 0.9543, "seed": 2025, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "cli-12195", "date": "2025-09-07", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 77, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "pro-12196", "date": "2025-09-07", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2026, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
+{"run_id": "scr-12204", "date": "2025-09-07", "module": "scrna", "metric": "silhouette_score", "value": 0.9625, "seed": 13, "notes": "adjust min_genes filter to drop empty droplets"}
