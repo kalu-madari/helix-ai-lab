@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-10 | bio_rag | recall@10 | 0.9555 | benchmark token chunking latency on baseline corpus (bio-10364) |
 | 2025-07-10 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-10371) |
 | 2025-07-12 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-10384) |
 | 2025-07-12 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-10410) |
@@ -122,3 +121,4 @@
 | 2025-09-06 | imaging | dice_score | 0.9637 | tune min cell area filter for confluent brightfield frames (ima-12169) |
 | 2025-09-07 | bio_rag | recall@10 | 0.9502 | adjust abstract chunk overlap for method-section context (bio-12198) |
 | 2025-09-07 | scrna | silhouette_score | 0.9544 | guard z-score scaling against zero-variance genes (scr-12199) |
+| 2025-09-07 | imaging | dice_score | 0.9552 | tighten circularity threshold for mitotic cell rejection (ima-12203) |
