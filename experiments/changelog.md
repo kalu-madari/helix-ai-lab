@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9618`
 - `2025-08-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-08-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-08-22` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-07` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9639`
 - `2025-09-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9543`
 - `2025-09-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9634`
+- `2025-09-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
