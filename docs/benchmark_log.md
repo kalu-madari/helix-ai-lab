@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-12 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-10410) |
 | 2025-07-12 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-10417) |
 | 2025-07-13 | protein | contact_precision@L | 0.9613 | tune MSA depth ceiling for orphan target families (pro-10433) |
 | 2025-07-13 | genomics | variant_f1 | 0.9601 | adjust read depth gate for amplicon hotspot panels (gen-10435) |
@@ -122,3 +121,4 @@
 | 2025-09-07 | imaging | dice_score | 0.9552 | tighten circularity threshold for mitotic cell rejection (ima-12203) |
 | 2025-09-07 | clinical | c_index | 0.9636 | handle tied censoring timestamps in C-index numerator (cli-12213) |
 | 2025-09-07 | genomics | variant_f1 | 0.9645 | update base quality floor for nanopore polish pass (gen-12214) |
+| 2025-09-07 | clinical | c_index | 0.9611 | handle tied censoring timestamps in C-index numerator (cli-12216) |
