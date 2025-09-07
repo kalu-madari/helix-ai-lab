@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9619`
 - `2025-08-21` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-08-21` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9611`
 - `2025-08-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9618`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-07` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-09-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9480`
 - `2025-09-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-09-07` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9639`
