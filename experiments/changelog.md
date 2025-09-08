@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9608`
 - `2025-08-22` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9630`
 - `2025-08-22` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-08-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9571`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-08` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-09-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9627`
 - `2025-09-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9595`
+- `2025-09-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9586`
