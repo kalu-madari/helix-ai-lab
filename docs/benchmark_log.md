@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-13 | protein | contact_precision@L | 0.9613 | tune MSA depth ceiling for orphan target families (pro-10433) |
 | 2025-07-13 | genomics | variant_f1 | 0.9601 | adjust read depth gate for amplicon hotspot panels (gen-10435) |
 | 2025-07-13 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-10437) |
 | 2025-07-13 | genomics | variant_f1 | 0.9638 | tune k-mer window size for promoter methylation scan (gen-10438) |
@@ -122,3 +121,4 @@
 | 2025-09-07 | genomics | variant_f1 | 0.9645 | update base quality floor for nanopore polish pass (gen-12214) |
 | 2025-09-07 | clinical | c_index | 0.9611 | handle tied censoring timestamps in C-index numerator (cli-12216) |
 | 2025-09-08 | drug | pearson_r_pKd | 0.9621 | calibrate learning rate on PDBbind refined set (dru-12229) |
+| 2025-09-08 | imaging | dice_score | 0.9586 | refine Otsu histogram bins for low-contrast nuclei (ima-12233) |
