@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9571`
 - `2025-08-22` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-08-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9637`
 - `2025-08-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9550`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9586`
 - `2025-09-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9570`
 - `2025-09-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9604`
+- `2025-09-08` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9643`
