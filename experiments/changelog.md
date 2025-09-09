@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-23` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9639`
 - `2025-08-23` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-08-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9557`
 - `2025-08-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9563`
 - `2025-09-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9634`
 - `2025-09-09` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9495`
+- `2025-09-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9636`
