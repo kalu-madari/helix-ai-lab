@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-13 | imaging | dice_score | 0.9583 | tighten circularity threshold for mitotic cell rejection (ima-10446) |
 | 2025-07-15 | drug | pearson_r_pKd | 0.9645 | sweep batch size for DTI cross-attention baseline (dru-10479) |
 | 2025-07-15 | protein | contact_precision@L | 0.9475 | sweep learning rate decay for evoformer lite block (pro-10481) |
 | 2025-07-15 | imaging | dice_score | 0.9541 | benchmark 256px vs 384px patch throughput on WSI crops (ima-10484) |
@@ -122,3 +121,4 @@
 | 2025-09-08 | drug | pearson_r_pKd | 0.9627 | adjust Huber delta for noisy BindingDB IC50 labels (dru-12242) |
 | 2025-09-09 | imaging | dice_score | 0.9580 | adjust tile overlap to eliminate boundary segmentation seams (ima-12266) |
 | 2025-09-09 | scrna | silhouette_score | 0.9561 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12270) |
+| 2025-09-09 | drug | pearson_r_pKd | 0.9629 | update Lipinski/Veber screening thresholds for macrocycles (dru-12274) |
