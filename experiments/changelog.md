@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9598`
 - `2025-08-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-08-23` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9639`
 - `2025-08-23` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9597`
 - `2025-09-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
 - `2025-09-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9563`
+- `2025-09-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9634`
