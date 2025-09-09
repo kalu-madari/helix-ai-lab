@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-08-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9634`
 - `2025-08-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9584`
 - `2025-08-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9565`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9636`
 - `2025-09-09` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9628`
 - `2025-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9610`
+- `2025-09-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
