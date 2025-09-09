@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9555`
 - `2025-08-23` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9638`
 - `2025-08-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9513`
 - `2025-08-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9598`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9476`
 - `2025-09-09` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9554`
 - `2025-09-09` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9635`
+- `2025-09-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9597`
