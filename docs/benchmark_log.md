@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-15 | protein | contact_precision@L | 0.9475 | sweep learning rate decay for evoformer lite block (pro-10481) |
 | 2025-07-15 | imaging | dice_score | 0.9541 | benchmark 256px vs 384px patch throughput on WSI crops (ima-10484) |
 | 2025-07-15 | scrna | silhouette_score | 0.9486 | refine ambient RNA threshold on tumor microenvironment split (scr-10486) |
 | 2025-07-15 | drug | pearson_r_pKd | 0.9632 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10492) |
@@ -122,3 +121,4 @@
 | 2025-09-09 | scrna | silhouette_score | 0.9561 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12270) |
 | 2025-09-09 | drug | pearson_r_pKd | 0.9629 | update Lipinski/Veber screening thresholds for macrocycles (dru-12274) |
 | 2025-09-09 | genomics | variant_f1 | 0.9598 | tune k-mer window size for promoter methylation scan (gen-12286) |
+| 2025-09-10 | imaging | dice_score | 0.9567 | refine Otsu histogram bins for low-contrast nuclei (ima-12322) |
