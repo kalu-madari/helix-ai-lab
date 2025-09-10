@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-25` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9584`
 - `2025-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9618`
 - `2025-08-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-08-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9647`
 - `2025-09-10` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-09-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9636`
+- `2025-09-10` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9514`
