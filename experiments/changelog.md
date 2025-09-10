@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-24` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9635`
 - `2025-08-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9615`
 - `2025-08-24` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9649`
 - `2025-08-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-10` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-09-10` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-09-10` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9629`
+- `2025-09-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9575`
