@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
 - `2025-08-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-08-24` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9649`
 - `2025-08-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9510`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9575`
 - `2025-09-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9546`
 - `2025-09-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9646`
+- `2025-09-10` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9530`
