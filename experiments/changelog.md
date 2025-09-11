@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-26` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-08-27` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-08-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9565`
 - `2025-09-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
 - `2025-09-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9606`
+- `2025-09-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
