@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-08-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9525`
 - `2025-08-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-08-26` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-09-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9605`
 - `2025-09-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9565`
+- `2025-09-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
