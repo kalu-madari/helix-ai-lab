@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-08-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9599`
 - `2025-08-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9639`
 - `2025-08-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9496`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9505`
 - `2025-09-11` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9474`
 - `2025-09-11` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9613`
+- `2025-09-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9593`
