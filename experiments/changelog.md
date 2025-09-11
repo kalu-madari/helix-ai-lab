@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9496`
 - `2025-08-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9631`
 - `2025-08-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-08-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9525`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9593`
 - `2025-09-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9566`
 - `2025-09-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2025-09-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9605`
