@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-28` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9616`
 - `2025-08-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-08-28` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9630`
 - `2025-08-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9606`
 - `2025-09-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9609`
 - `2025-09-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9558`
+- `2025-09-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9543`
