@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-27` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-08-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-08-28` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9616`
 - `2025-08-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-12` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9594`
 - `2025-09-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9532`
 - `2025-09-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9606`
+- `2025-09-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9609`
