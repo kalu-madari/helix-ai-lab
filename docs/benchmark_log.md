@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-15 | scrna | silhouette_score | 0.9486 | refine ambient RNA threshold on tumor microenvironment split (scr-10486) |
 | 2025-07-15 | drug | pearson_r_pKd | 0.9632 | adjust Huber delta for noisy BindingDB IC50 labels (dru-10492) |
 | 2025-07-16 | clinical | c_index | 0.9578 | tune L2 penalty for high-dimensional gene signature Cox model (cli-10496) |
 | 2025-07-16 | scrna | silhouette_score | 0.9552 | refine ambient RNA threshold on tumor microenvironment split (scr-10522) |
@@ -122,3 +121,4 @@
 | 2025-09-09 | genomics | variant_f1 | 0.9598 | tune k-mer window size for promoter methylation scan (gen-12286) |
 | 2025-09-10 | imaging | dice_score | 0.9567 | refine Otsu histogram bins for low-contrast nuclei (ima-12322) |
 | 2025-09-11 | bio_rag | recall@10 | 0.9605 | expand MeSH synonym matching for oncology drug aliases (bio-12370) |
+| 2025-09-12 | bio_rag | recall@10 | 0.9559 | adjust abstract chunk overlap for method-section context (bio-12391) |
