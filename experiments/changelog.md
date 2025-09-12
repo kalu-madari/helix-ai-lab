@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-08-27` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9633`
 - `2025-08-27` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9609`
 - `2025-08-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-09-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9597`
 - `2025-09-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9630`
+- `2025-09-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9576`
