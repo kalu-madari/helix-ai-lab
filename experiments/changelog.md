@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-28` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-08-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
 - `2025-08-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-08-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9583`
 - `2025-09-13` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9482`
+- `2025-09-13` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9576`
