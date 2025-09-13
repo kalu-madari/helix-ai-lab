@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9584`
 - `2025-08-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9561`
 - `2025-08-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9612`
 - `2025-08-30` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-13` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-09-13` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9528`
 - `2025-09-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9523`
+- `2025-09-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9483`
