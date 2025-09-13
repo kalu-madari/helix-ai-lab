@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-08-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9634`
 - `2025-08-28` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-08-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9482`
 - `2025-09-13` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9576`
 - `2025-09-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9562`
+- `2025-09-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9530`
