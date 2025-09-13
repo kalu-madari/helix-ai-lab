@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-16 | scrna | silhouette_score | 0.9552 | refine ambient RNA threshold on tumor microenvironment split (scr-10522) |
 | 2025-07-17 | clinical | c_index | 0.9614 | adjust Brier calibration horizon to 36-month survival (cli-10534) |
 | 2025-07-17 | scrna | silhouette_score | 0.9544 | update HVG selection budget for atlas integration (scr-10554) |
 | 2025-07-18 | genomics | variant_f1 | 0.9568 | update base quality floor for nanopore polish pass (gen-10570) |
@@ -122,3 +121,4 @@
 | 2025-09-12 | bio_rag | recall@10 | 0.9559 | adjust abstract chunk overlap for method-section context (bio-12391) |
 | 2025-09-13 | imaging | dice_score | 0.9595 | adjust tile overlap to eliminate boundary segmentation seams (ima-12418) |
 | 2025-09-13 | drug | pearson_r_pKd | 0.9524 | tune Morgan fingerprint radius for kinase scaffold split (dru-12428) |
+| 2025-09-13 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-12439) |
