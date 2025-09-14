@@ -1,4 +1,3 @@
-{"run_id": "bio-11385", "date": "2025-08-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9431, "seed": 42, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "scr-11393", "date": "2025-08-12", "module": "scrna", "metric": "silhouette_score", "value": 0.9619, "seed": 101, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "scr-11395", "date": "2025-08-12", "module": "scrna", "metric": "silhouette_score", "value": 0.9626, "seed": 42, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "cli-11396", "date": "2025-08-12", "module": "clinical", "metric": "c_index", "value": 0.9588, "seed": 2026, "notes": "re-evaluate proportional hazards residuals after scaling"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-12448", "date": "2025-09-13", "module": "protein", "metric": "contact_precision@L", "value": 0.9590, "seed": 2024, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "pro-12464", "date": "2025-09-14", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 7, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "scr-12466", "date": "2025-09-14", "module": "scrna", "metric": "silhouette_score", "value": 0.9615, "seed": 1337, "notes": "update HVG selection budget for atlas integration"}
+{"run_id": "ima-12471", "date": "2025-09-14", "module": "imaging", "metric": "dice_score", "value": 0.9638, "seed": 77, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
