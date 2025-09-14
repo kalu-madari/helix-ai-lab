@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9640`
 - `2025-08-31` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9629`
 - `2025-08-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9614`
 - `2025-09-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9577`
 - `2025-09-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9427`
+- `2025-09-14` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
