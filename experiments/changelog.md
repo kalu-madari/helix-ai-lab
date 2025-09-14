@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-08-30` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9620`
 - `2025-08-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9640`
 - `2025-08-31` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9461`
 - `2025-09-14` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9627`
 - `2025-09-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9614`
+- `2025-09-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9577`
