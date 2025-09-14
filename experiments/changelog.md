@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9637`
 - `2025-08-30` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-08-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-08-30` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9624`
 - `2025-09-14` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-09-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9461`
+- `2025-09-14` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9627`
