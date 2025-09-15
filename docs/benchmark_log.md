@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-17 | scrna | silhouette_score | 0.9544 | update HVG selection budget for atlas integration (scr-10554) |
 | 2025-07-18 | genomics | variant_f1 | 0.9568 | update base quality floor for nanopore polish pass (gen-10570) |
 | 2025-07-18 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-10579) |
 | 2025-07-18 | genomics | variant_f1 | 0.9582 | refine CpG observed/expected ratio cutoff (gen-10587) |
@@ -122,3 +121,4 @@
 | 2025-09-13 | drug | pearson_r_pKd | 0.9524 | tune Morgan fingerprint radius for kinase scaffold split (dru-12428) |
 | 2025-09-13 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-12439) |
 | 2025-09-13 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-12453) |
+| 2025-09-15 | scrna | silhouette_score | 0.9634 | refine ambient RNA threshold on tumor microenvironment split (scr-12490) |
