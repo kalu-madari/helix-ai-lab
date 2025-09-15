@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9629`
 - `2025-08-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9627`
 - `2025-08-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-08-31` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9427`
 - `2025-09-14` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-09-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9590`
+- `2025-09-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9421`
