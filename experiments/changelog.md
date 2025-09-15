@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-08-31` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-08-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9608`
 - `2025-08-31` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9590`
 - `2025-09-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9421`
 - `2025-09-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9451`
+- `2025-09-15` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
