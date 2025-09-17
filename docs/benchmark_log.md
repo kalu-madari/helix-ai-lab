@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-18 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-10579) |
 | 2025-07-18 | genomics | variant_f1 | 0.9582 | refine CpG observed/expected ratio cutoff (gen-10587) |
 | 2025-07-19 | protein | contact_precision@L | 0.9495 | tune MSA depth ceiling for orphan target families (pro-10616) |
 | 2025-07-20 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-10633) |
@@ -122,3 +121,4 @@
 | 2025-09-13 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-12453) |
 | 2025-09-15 | scrna | silhouette_score | 0.9634 | refine ambient RNA threshold on tumor microenvironment split (scr-12490) |
 | 2025-09-17 | drug | pearson_r_pKd | 0.9648 | update Lipinski/Veber screening thresholds for macrocycles (dru-12521) |
+| 2025-09-17 | clinical | c_index | 0.9474 | update risk tertile stratification on held-out cohort (cli-12532) |
