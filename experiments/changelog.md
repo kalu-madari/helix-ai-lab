@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-08-31` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9638`
 - `2025-08-31` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9588`
 - `2025-08-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-09-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9546`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9548`
 - `2025-09-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9597`
 - `2025-09-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9435`
+- `2025-09-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9648`
