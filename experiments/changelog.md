@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-09-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
 - `2025-09-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9577`
 - `2025-09-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9442`
 - `2025-09-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-09-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9470`
+- `2025-09-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9482`
