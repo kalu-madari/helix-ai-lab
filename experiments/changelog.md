@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9546`
 - `2025-09-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9641`
 - `2025-09-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9515`
 - `2025-09-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9648`
 - `2025-09-17` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-09-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9563`
+- `2025-09-17` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
