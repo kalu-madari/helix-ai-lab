@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
 - `2025-09-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9586`
 - `2025-09-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-09-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9537`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9483`
 - `2025-09-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9518`
 - `2025-09-17` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9631`
+- `2025-09-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9632`
