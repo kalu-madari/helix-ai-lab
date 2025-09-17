@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-02` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9524`
 - `2025-09-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
 - `2025-09-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
 - `2025-09-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9645`
 - `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9454`
 - `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9483`
+- `2025-09-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9518`
