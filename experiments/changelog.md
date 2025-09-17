@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9515`
 - `2025-09-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9614`
 - `2025-09-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-09-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9563`
 - `2025-09-17` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9442`
+- `2025-09-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
