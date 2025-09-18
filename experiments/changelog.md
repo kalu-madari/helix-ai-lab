@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9488`
 - `2025-09-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9649`
 - `2025-09-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9636`
 - `2025-09-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9528`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-18` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9623`
 - `2025-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9500`
 - `2025-09-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9614`
+- `2025-09-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9636`
