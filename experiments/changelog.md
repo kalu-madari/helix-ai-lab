@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
 - `2025-09-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9623`
 - `2025-09-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9603`
 - `2025-09-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9558`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-18` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9626`
 - `2025-09-18` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9627`
 - `2025-09-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9642`
+- `2025-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9436`
