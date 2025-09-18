@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9528`
 - `2025-09-03` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-09-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-09-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9636`
 - `2025-09-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9461`
 - `2025-09-18` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
+- `2025-09-18` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
