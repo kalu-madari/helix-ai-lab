@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-19 | protein | contact_precision@L | 0.9495 | tune MSA depth ceiling for orphan target families (pro-10616) |
 | 2025-07-20 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-10633) |
 | 2025-07-20 | genomics | variant_f1 | 0.9465 | update base quality floor for nanopore polish pass (gen-10635) |
 | 2025-07-20 | bio_rag | recall@10 | 0.9504 | expand MeSH synonym matching for oncology drug aliases (bio-10636) |
@@ -122,3 +121,4 @@
 | 2025-09-17 | drug | pearson_r_pKd | 0.9648 | update Lipinski/Veber screening thresholds for macrocycles (dru-12521) |
 | 2025-09-17 | clinical | c_index | 0.9474 | update risk tertile stratification on held-out cohort (cli-12532) |
 | 2025-09-18 | clinical | c_index | 0.9505 | re-evaluate proportional hazards residuals after scaling (cli-12550) |
+| 2025-09-18 | bio_rag | recall@10 | 0.9628 | update hybrid rerank alpha blending MeSH + lexical score (bio-12587) |
