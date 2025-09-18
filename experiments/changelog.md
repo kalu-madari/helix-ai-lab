@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9603`
 - `2025-09-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9558`
 - `2025-09-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-09-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9642`
 - `2025-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9436`
 - `2025-09-18` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9639`
+- `2025-09-18` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9639`
