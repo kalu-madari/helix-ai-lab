@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9537`
 - `2025-09-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9475`
 - `2025-09-02` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9484`
 - `2025-09-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9521`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9632`
 - `2025-09-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9618`
 - `2025-09-18` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9620`
+- `2025-09-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9603`
