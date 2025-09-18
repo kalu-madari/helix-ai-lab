@@ -1,4 +1,3 @@
-{"run_id": "pro-11482", "date": "2025-08-15", "module": "protein", "metric": "contact_precision@L", "value": 0.9472, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "cli-11483", "date": "2025-08-15", "module": "clinical", "metric": "c_index", "value": 0.9567, "seed": 21, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "bio-11492", "date": "2025-08-15", "module": "bio_rag", "metric": "recall@10", "value": 0.9468, "seed": 21, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "ima-11497", "date": "2025-08-16", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-12541", "date": "2025-09-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9618, "seed": 77, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "ima-12544", "date": "2025-09-17", "module": "imaging", "metric": "dice_score", "value": 0.9626, "seed": 13, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "bio-12551", "date": "2025-09-18", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 42, "notes": "adjust abstract chunk overlap for method-section context"}
+{"run_id": "cli-12557", "date": "2025-09-18", "module": "clinical", "metric": "c_index", "value": 0.9493, "seed": 77, "notes": "re-evaluate proportional hazards residuals after scaling"}
