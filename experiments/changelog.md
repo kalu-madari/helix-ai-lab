@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-09-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9644`
 - `2025-09-03` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9556`
 - `2025-09-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-18` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-09-18` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-09-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9644`
+- `2025-09-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9453`
