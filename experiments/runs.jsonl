@@ -1,4 +1,3 @@
-{"run_id": "scr-11502", "date": "2025-08-16", "module": "scrna", "metric": "silhouette_score", "value": 0.9639, "seed": 101, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "pro-11510", "date": "2025-08-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9443, "seed": 2024, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "cli-11517", "date": "2025-08-16", "module": "clinical", "metric": "c_index", "value": 0.9542, "seed": 2025, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "bio-11518", "date": "2025-08-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9479, "seed": 2025, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-12576", "date": "2025-09-18", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 101, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "scr-12578", "date": "2025-09-18", "module": "scrna", "metric": "silhouette_score", "value": 0.9607, "seed": 2024, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "ima-12585", "date": "2025-09-18", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 1337, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
+{"run_id": "cli-12588", "date": "2025-09-19", "module": "clinical", "metric": "c_index", "value": 0.9484, "seed": 77, "notes": "re-evaluate proportional hazards residuals after scaling"}
