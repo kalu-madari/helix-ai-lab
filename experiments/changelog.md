@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9572`
 - `2025-09-04` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9627`
 - `2025-09-04` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-09-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9626`
+- `2025-09-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9445`
