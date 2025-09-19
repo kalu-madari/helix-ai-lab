@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9624`
 - `2025-09-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9622`
 - `2025-09-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9572`
 - `2025-09-04` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9627`
@@ -181,4 +180,5 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-18` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9639`
 - `2025-09-19` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-09-19` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9568`
+- `2025-09-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
