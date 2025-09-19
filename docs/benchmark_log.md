@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-20 | bio_rag | recall@10 | 0.9504 | expand MeSH synonym matching for oncology drug aliases (bio-10636) |
 | 2025-07-20 | bio_rag | recall@10 | 0.9537 | expand MeSH synonym matching for oncology drug aliases (bio-10637) |
 | 2025-07-20 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-10647) |
 | 2025-07-21 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-10669) |
@@ -122,3 +121,4 @@
 | 2025-09-18 | bio_rag | recall@10 | 0.9628 | update hybrid rerank alpha blending MeSH + lexical score (bio-12587) |
 | 2025-09-19 | genomics | variant_f1 | 0.9606 | update base quality floor for nanopore polish pass (gen-12602) |
 | 2025-09-19 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12613) |
+| 2025-09-19 | clinical | c_index | 0.9452 | tune L2 penalty for high-dimensional gene signature Cox model (cli-12614) |
