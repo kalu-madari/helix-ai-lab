@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-20 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-10633) |
 | 2025-07-20 | genomics | variant_f1 | 0.9465 | update base quality floor for nanopore polish pass (gen-10635) |
 | 2025-07-20 | bio_rag | recall@10 | 0.9504 | expand MeSH synonym matching for oncology drug aliases (bio-10636) |
 | 2025-07-20 | bio_rag | recall@10 | 0.9537 | expand MeSH synonym matching for oncology drug aliases (bio-10637) |
@@ -122,3 +121,4 @@
 | 2025-09-17 | clinical | c_index | 0.9474 | update risk tertile stratification on held-out cohort (cli-12532) |
 | 2025-09-18 | clinical | c_index | 0.9505 | re-evaluate proportional hazards residuals after scaling (cli-12550) |
 | 2025-09-18 | bio_rag | recall@10 | 0.9628 | update hybrid rerank alpha blending MeSH + lexical score (bio-12587) |
+| 2025-09-19 | genomics | variant_f1 | 0.9606 | update base quality floor for nanopore polish pass (gen-12602) |
