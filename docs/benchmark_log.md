@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-20 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-10647) |
 | 2025-07-21 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-10669) |
 | 2025-07-21 | imaging | dice_score | 0.9605 | benchmark 256px vs 384px patch throughput on WSI crops (ima-10682) |
 | 2025-07-22 | protein | contact_precision@L | 0.9551 | tune MSA depth ceiling for orphan target families (pro-10688) |
@@ -122,3 +121,4 @@
 | 2025-09-19 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12613) |
 | 2025-09-19 | clinical | c_index | 0.9452 | tune L2 penalty for high-dimensional gene signature Cox model (cli-12614) |
 | 2025-09-19 | clinical | c_index | 0.9500 | update risk tertile stratification on held-out cohort (cli-12615) |
+| 2025-09-20 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-12649) |
