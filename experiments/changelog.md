@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-04` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9418`
 - `2025-09-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
 - `2025-09-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9485`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-19` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9631`
 - `2025-09-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9560`
 - `2025-09-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9593`
+- `2025-09-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
