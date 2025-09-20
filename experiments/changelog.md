@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-05` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9525`
 - `2025-09-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-05` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9603`
 - `2025-09-05` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9520`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-09-20` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-09-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
+- `2025-09-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
