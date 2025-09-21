@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-09-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-09-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9620`
 - `2025-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
 - `2025-09-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9628`
+- `2025-09-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
