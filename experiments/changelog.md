@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-05` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9559`
 - `2025-09-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9600`
 - `2025-09-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9608`
 - `2025-09-21` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9606`
 - `2025-09-21` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9630`
+- `2025-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9620`
