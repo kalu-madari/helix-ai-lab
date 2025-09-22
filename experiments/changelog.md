@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-09-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-09-06` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9625`
 - `2025-09-06` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9618`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
 - `2025-09-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-09-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-09-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
