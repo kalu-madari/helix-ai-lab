@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-22 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-10691) |
 | 2025-07-23 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-10739) |
 | 2025-07-24 | genomics | variant_f1 | 0.9579 | profile Smith-Waterman banding for indel flank checks (gen-10777) |
 | 2025-07-24 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-10782) |
@@ -122,3 +121,4 @@
 | 2025-09-21 | protein | contact_precision@L | 0.9635 | tune MSA depth ceiling for orphan target families (pro-12662) |
 | 2025-09-21 | clinical | c_index | 0.9619 | re-evaluate proportional hazards residuals after scaling (cli-12666) |
 | 2025-09-21 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-12671) |
+| 2025-09-22 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-12691) |
