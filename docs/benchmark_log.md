@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-23 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-10739) |
 | 2025-07-24 | genomics | variant_f1 | 0.9579 | profile Smith-Waterman banding for indel flank checks (gen-10777) |
 | 2025-07-24 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-10782) |
 | 2025-07-24 | drug | pearson_r_pKd | 0.9611 | sweep batch size for DTI cross-attention baseline (dru-10788) |
@@ -122,3 +121,4 @@
 | 2025-09-21 | clinical | c_index | 0.9619 | re-evaluate proportional hazards residuals after scaling (cli-12666) |
 | 2025-09-21 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-12671) |
 | 2025-09-22 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-12691) |
+| 2025-09-22 | drug | pearson_r_pKd | 0.9609 | adjust Huber delta for noisy BindingDB IC50 labels (dru-12699) |
