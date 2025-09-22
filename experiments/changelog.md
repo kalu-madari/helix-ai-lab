@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9549`
 - `2025-09-06` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9623`
 - `2025-09-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9523`
 - `2025-09-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-09-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2025-09-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
