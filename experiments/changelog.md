@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-09-06` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-09-06` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-09-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-22` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-09-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-09-22` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9572`
