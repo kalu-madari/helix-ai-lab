@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-09-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9532`
 - `2025-09-07` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-09-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9480`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-09-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9647`
 - `2025-09-23` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9568`
+- `2025-09-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9625`
