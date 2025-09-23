@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9634`
 - `2025-09-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-09-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-09-08` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9575`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9537`
 - `2025-09-23` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-09-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9547`
+- `2025-09-23` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9615`
