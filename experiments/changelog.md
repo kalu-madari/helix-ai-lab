@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-06` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-09-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-09-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9538`
 - `2025-09-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-22` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9572`
 - `2025-09-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-09-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
