@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-25 | genomics | variant_f1 | 0.9573 | tighten strand bias ceiling for low-VAF somatic calls (gen-10816) |
 | 2025-07-25 | imaging | dice_score | 0.9400 | tighten circularity threshold for mitotic cell rejection (ima-10836) |
 | 2025-07-26 | bio_rag | recall@10 | 0.9634 | expand MeSH synonym matching for oncology drug aliases (bio-10843) |
 | 2025-07-27 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-10897) |
@@ -122,3 +121,4 @@
 | 2025-09-23 | bio_rag | recall@10 | 0.9601 | benchmark token chunking latency on baseline corpus (bio-12726) |
 | 2025-09-23 | imaging | dice_score | 0.9564 | tighten circularity threshold for mitotic cell rejection (ima-12732) |
 | 2025-09-25 | scrna | silhouette_score | 0.9561 | refine ambient RNA threshold on tumor microenvironment split (scr-12766) |
+| 2025-09-25 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-12777) |
