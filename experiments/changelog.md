@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9595`
 - `2025-09-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9586`
 - `2025-09-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9570`
 - `2025-09-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9568`
 - `2025-09-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9614`
 - `2025-09-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-09-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
