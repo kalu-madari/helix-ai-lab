@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-09` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9635`
 - `2025-09-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9597`
 - `2025-09-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
 - `2025-09-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9563`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-25` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9638`
 - `2025-09-25` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9635`
 - `2025-09-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9607`
+- `2025-09-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9617`
