@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9610`
 - `2025-09-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9626`
 - `2025-09-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9634`
 - `2025-09-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-09-26` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9643`
+- `2025-09-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9565`
