@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-26 | bio_rag | recall@10 | 0.9634 | expand MeSH synonym matching for oncology drug aliases (bio-10843) |
 | 2025-07-27 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-10897) |
 | 2025-07-27 | scrna | silhouette_score | 0.9640 | refine ambient RNA threshold on tumor microenvironment split (scr-10914) |
 | 2025-07-28 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-10926) |
@@ -122,3 +121,4 @@
 | 2025-09-25 | scrna | silhouette_score | 0.9561 | refine ambient RNA threshold on tumor microenvironment split (scr-12766) |
 | 2025-09-25 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-12777) |
 | 2025-09-26 | imaging | dice_score | 0.9575 | tune min cell area filter for confluent brightfield frames (ima-12822) |
+| 2025-09-26 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-12830) |
