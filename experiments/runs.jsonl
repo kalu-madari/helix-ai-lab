@@ -1,4 +1,3 @@
-{"run_id": "ima-11751", "date": "2025-08-23", "module": "imaging", "metric": "dice_score", "value": 0.9639, "seed": 2026, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "pro-11762", "date": "2025-08-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9561, "seed": 101, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "pro-11763", "date": "2025-08-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9573, "seed": 101, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "scr-11780", "date": "2025-08-24", "module": "scrna", "metric": "silhouette_score", "value": 0.9613, "seed": 2026, "notes": "guard z-score scaling against zero-variance genes"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-12810", "date": "2025-09-26", "module": "genomics", "metric": "variant_f1", "value": 0.9619, "seed": 7, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "gen-12815", "date": "2025-09-26", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 77, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "bio-12820", "date": "2025-09-26", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
+{"run_id": "ima-12821", "date": "2025-09-26", "module": "imaging", "metric": "dice_score", "value": 0.9572, "seed": 42, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
