@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9636`
 - `2025-09-09` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9628`
 - `2025-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9610`
 - `2025-09-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-25` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9627`
 - `2025-09-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
 - `2025-09-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9634`
+- `2025-09-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
