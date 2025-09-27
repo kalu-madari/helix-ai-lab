@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9575`
 - `2025-09-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9546`
 - `2025-09-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9646`
 - `2025-09-10` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9530`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-09-27` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9596`
 - `2025-09-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9647`
+- `2025-09-27` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9626`
