@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9593`
 - `2025-09-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9566`
 - `2025-09-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-09-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9605`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-09-28` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9611`
 - `2025-09-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2025-09-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
