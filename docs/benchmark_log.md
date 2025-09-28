@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-28 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-10937) |
 | 2025-07-28 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-10946) |
 | 2025-07-29 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-10955) |
 | 2025-07-29 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-10965) |
@@ -122,3 +121,4 @@
 | 2025-09-26 | drug | pearson_r_pKd | 0.9607 | update Lipinski/Veber screening thresholds for macrocycles (dru-12835) |
 | 2025-09-27 | protein | contact_precision@L | 0.9602 | refine dropout schedule on CAMEO validation split (pro-12845) |
 | 2025-09-27 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-12854) |
+| 2025-09-28 | clinical | c_index | 0.9626 | tune L2 penalty for high-dimensional gene signature Cox model (cli-12877) |
