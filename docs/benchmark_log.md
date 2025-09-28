@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-29 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-10955) |
 | 2025-07-29 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-10965) |
 | 2025-07-29 | protein | contact_precision@L | 0.9632 | adjust CA distance cutoff for long-range contact recall (pro-10973) |
 | 2025-07-29 | scrna | silhouette_score | 0.9616 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-10979) |
@@ -122,3 +121,4 @@
 | 2025-09-27 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-12854) |
 | 2025-09-28 | clinical | c_index | 0.9626 | tune L2 penalty for high-dimensional gene signature Cox model (cli-12877) |
 | 2025-09-28 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-12880) |
+| 2025-09-28 | bio_rag | recall@10 | 0.9641 | adjust abstract chunk overlap for method-section context (bio-12885) |
