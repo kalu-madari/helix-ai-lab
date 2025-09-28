@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9636`
 - `2025-09-10` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9514`
 - `2025-09-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9542`
 - `2025-09-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9537`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-28` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9530`
 - `2025-09-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-09-28` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9622`
+- `2025-09-28` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
