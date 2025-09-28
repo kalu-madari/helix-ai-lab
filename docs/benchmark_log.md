@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-29 | genomics | variant_f1 | 0.9608 | tune k-mer window size for promoter methylation scan (gen-10989) |
 | 2025-07-30 | scrna | silhouette_score | 0.9578 | tighten mitochondrial fraction cutoff for PBMC batches (scr-11025) |
 | 2025-07-30 | scrna | silhouette_score | 0.9604 | tighten mitochondrial fraction cutoff for PBMC batches (scr-11031) |
 | 2025-07-31 | bio_rag | recall@10 | 0.9578 | update hybrid rerank alpha blending MeSH + lexical score (bio-11054) |
@@ -122,3 +121,4 @@
 | 2025-09-28 | bio_rag | recall@10 | 0.9633 | benchmark token chunking latency on baseline corpus (bio-12889) |
 | 2025-09-28 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-12898) |
 | 2025-09-28 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-12904) |
+| 2025-09-28 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-12913) |
