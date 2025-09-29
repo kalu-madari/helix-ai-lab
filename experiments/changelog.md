@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9597`
 - `2025-09-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9630`
 - `2025-09-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9576`
 - `2025-09-12` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-09-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9626`
 - `2025-09-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2025-09-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9620`
