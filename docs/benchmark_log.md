@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-31 | bio_rag | recall@10 | 0.9578 | update hybrid rerank alpha blending MeSH + lexical score (bio-11054) |
 | 2025-07-31 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-11057) |
 | 2025-07-31 | clinical | c_index | 0.9549 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11063) |
 | 2025-07-31 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-11064) |
@@ -122,3 +121,4 @@
 | 2025-09-28 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-12913) |
 | 2025-09-29 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12920) |
 | 2025-09-29 | protein | contact_precision@L | 0.9645 | calibrate pLDDT confidence threshold for disordered loops (pro-12938) |
+| 2025-09-29 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-12944) |
