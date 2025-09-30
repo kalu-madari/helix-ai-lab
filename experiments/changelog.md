@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9606`
 - `2025-09-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9609`
 - `2025-09-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9558`
 - `2025-09-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9543`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9642`
 - `2025-09-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9588`
 - `2025-09-29` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9628`
+- `2025-09-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
