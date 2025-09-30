@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9543`
 - `2025-09-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9598`
 - `2025-09-12` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9637`
 - `2025-09-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-09-30` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-09-30` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
+- `2025-09-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9640`
