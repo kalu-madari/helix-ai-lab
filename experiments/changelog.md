@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-13` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9482`
 - `2025-09-13` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9576`
 - `2025-09-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9562`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-09-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9613`
 - `2025-09-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9590`
 - `2025-10-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9614`
+- `2025-10-01` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
