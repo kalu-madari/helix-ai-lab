@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-31 | clinical | c_index | 0.9549 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11063) |
 | 2025-07-31 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-11064) |
 | 2025-07-31 | genomics | variant_f1 | 0.9620 | refine CpG observed/expected ratio cutoff (gen-11067) |
 | 2025-08-01 | clinical | c_index | 0.9547 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11103) |
@@ -122,3 +121,4 @@
 | 2025-09-29 | protein | contact_precision@L | 0.9645 | calibrate pLDDT confidence threshold for disordered loops (pro-12938) |
 | 2025-09-29 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-12944) |
 | 2025-09-30 | scrna | silhouette_score | 0.9635 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-12950) |
+| 2025-10-01 | scrna | silhouette_score | 0.9631 | update HVG selection budget for atlas integration (scr-13000) |
