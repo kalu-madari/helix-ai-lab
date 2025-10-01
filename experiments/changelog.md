@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-14` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-09-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9461`
 - `2025-09-14` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9627`
 - `2025-09-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9593`
 - `2025-10-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9547`
 - `2025-10-01` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9614`
+- `2025-10-01` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9623`
