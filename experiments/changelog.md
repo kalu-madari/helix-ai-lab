@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9611`
 - `2025-09-13` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-09-13` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9528`
 - `2025-09-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9523`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9648`
 - `2025-10-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-10-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9589`
+- `2025-10-01` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9633`
