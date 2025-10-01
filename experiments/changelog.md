@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9577`
 - `2025-09-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9427`
 - `2025-09-14` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-09-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-10-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-10-01` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9637`
+- `2025-10-01` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9622`
