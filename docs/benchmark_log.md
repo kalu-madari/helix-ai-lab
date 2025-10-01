@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-07-31 | genomics | variant_f1 | 0.9620 | refine CpG observed/expected ratio cutoff (gen-11067) |
 | 2025-08-01 | clinical | c_index | 0.9547 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11103) |
 | 2025-08-02 | bio_rag | recall@10 | 0.9546 | expand MeSH synonym matching for oncology drug aliases (bio-11111) |
 | 2025-08-03 | drug | pearson_r_pKd | 0.9632 | sweep batch size for DTI cross-attention baseline (dru-11146) |
@@ -122,3 +121,4 @@
 | 2025-09-30 | scrna | silhouette_score | 0.9635 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-12950) |
 | 2025-10-01 | scrna | silhouette_score | 0.9631 | update HVG selection budget for atlas integration (scr-13000) |
 | 2025-10-01 | scrna | silhouette_score | 0.9576 | tighten mitochondrial fraction cutoff for PBMC batches (scr-13008) |
+| 2025-10-01 | clinical | c_index | 0.9506 | adjust Brier calibration horizon to 36-month survival (cli-13018) |
