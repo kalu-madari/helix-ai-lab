@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9523`
 - `2025-09-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9483`
 - `2025-09-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9624`
 - `2025-09-14` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-01` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9633`
 - `2025-10-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9575`
 - `2025-10-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2025-10-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9593`
