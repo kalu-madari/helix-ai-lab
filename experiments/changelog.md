@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9590`
 - `2025-09-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9421`
 - `2025-09-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9451`
 - `2025-09-15` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-01` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9622`
 - `2025-10-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9486`
 - `2025-10-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
+- `2025-10-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9488`
