@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-17` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9631`
 - `2025-09-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9632`
 - `2025-09-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9618`
 - `2025-09-18` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9573`
 - `2025-10-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9637`
 - `2025-10-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9624`
+- `2025-10-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
