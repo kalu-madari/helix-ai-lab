@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9454`
 - `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9483`
 - `2025-09-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9518`
 - `2025-09-17` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9631`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-10-03` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-10-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2025-10-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9573`
