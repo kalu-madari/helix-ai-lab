@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9442`
 - `2025-09-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-09-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9470`
 - `2025-09-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9482`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-10-03` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2025-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
