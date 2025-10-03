@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-03 | drug | pearson_r_pKd | 0.9632 | sweep batch size for DTI cross-attention baseline (dru-11146) |
 | 2025-08-07 | imaging | dice_score | 0.9613 | update intensity clipping quantiles for stain normalization (ima-11203) |
 | 2025-08-07 | imaging | dice_score | 0.9630 | benchmark 256px vs 384px patch throughput on WSI crops (ima-11217) |
 | 2025-08-08 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-11239) |
@@ -122,3 +121,4 @@
 | 2025-10-01 | clinical | c_index | 0.9506 | adjust Brier calibration horizon to 36-month survival (cli-13018) |
 | 2025-10-02 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-13036) |
 | 2025-10-02 | clinical | c_index | 0.9568 | re-evaluate proportional hazards residuals after scaling (cli-13050) |
+| 2025-10-03 | clinical | c_index | 0.9566 | handle tied censoring timestamps in C-index numerator (cli-13062) |
