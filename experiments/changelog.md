@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9482`
 - `2025-09-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9645`
 - `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9454`
 - `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9483`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
 - `2025-10-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-10-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
+- `2025-10-03` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
