@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-17` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-09-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9563`
 - `2025-09-17` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9442`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9563`
 - `2025-10-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-10-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9579`
+- `2025-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
