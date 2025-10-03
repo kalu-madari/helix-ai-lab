@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-07 | imaging | dice_score | 0.9630 | benchmark 256px vs 384px patch throughput on WSI crops (ima-11217) |
 | 2025-08-08 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-11239) |
 | 2025-08-08 | imaging | dice_score | 0.9568 | benchmark 256px vs 384px patch throughput on WSI crops (ima-11240) |
 | 2025-08-08 | imaging | dice_score | 0.9535 | adjust tile overlap to eliminate boundary segmentation seams (ima-11241) |
@@ -122,3 +121,4 @@
 | 2025-10-02 | clinical | c_index | 0.9568 | re-evaluate proportional hazards residuals after scaling (cli-13050) |
 | 2025-10-03 | clinical | c_index | 0.9566 | handle tied censoring timestamps in C-index numerator (cli-13062) |
 | 2025-10-03 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-13068) |
+| 2025-10-03 | clinical | c_index | 0.9565 | tune L2 penalty for high-dimensional gene signature Cox model (cli-13081) |
