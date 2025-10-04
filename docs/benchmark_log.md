@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-08 | imaging | dice_score | 0.9568 | benchmark 256px vs 384px patch throughput on WSI crops (ima-11240) |
 | 2025-08-08 | imaging | dice_score | 0.9535 | adjust tile overlap to eliminate boundary segmentation seams (ima-11241) |
 | 2025-08-08 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-11249) |
 | 2025-08-08 | scrna | silhouette_score | 0.9627 | tighten mitochondrial fraction cutoff for PBMC batches (scr-11255) |
@@ -122,3 +121,4 @@
 | 2025-10-03 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-13068) |
 | 2025-10-03 | clinical | c_index | 0.9565 | tune L2 penalty for high-dimensional gene signature Cox model (cli-13081) |
 | 2025-10-04 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-13104) |
+| 2025-10-04 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-13107) |
