@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9618`
 - `2025-09-18` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9620`
 - `2025-09-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9603`
 - `2025-09-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9529`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9624`
 - `2025-10-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-10-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9631`
+- `2025-10-04` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
