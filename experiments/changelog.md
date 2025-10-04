@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9603`
 - `2025-09-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9529`
 - `2025-09-18` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9623`
 - `2025-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9500`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9631`
 - `2025-10-04` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-10-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9556`
+- `2025-10-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9522`
