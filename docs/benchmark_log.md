@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-09 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-11268) |
 | 2025-08-09 | imaging | dice_score | 0.9542 | tighten circularity threshold for mitotic cell rejection (ima-11276) |
 | 2025-08-09 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-11291) |
 | 2025-08-11 | genomics | variant_f1 | 0.9611 | profile Smith-Waterman banding for indel flank checks (gen-11369) |
@@ -122,3 +121,4 @@
 | 2025-10-04 | clinical | c_index | 0.9613 | re-evaluate proportional hazards residuals after scaling (cli-13109) |
 | 2025-10-04 | bio_rag | recall@10 | 0.9631 | benchmark token chunking latency on baseline corpus (bio-13114) |
 | 2025-10-04 | drug | pearson_r_pKd | 0.9640 | sweep batch size for DTI cross-attention baseline (dru-13120) |
+| 2025-10-04 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-13132) |
