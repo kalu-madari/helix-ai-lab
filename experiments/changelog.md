@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9500`
 - `2025-09-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9614`
 - `2025-09-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9636`
 - `2025-09-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9461`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9522`
 - `2025-10-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9602`
 - `2025-10-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9569`
+- `2025-10-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9643`
