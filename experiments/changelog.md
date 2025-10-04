@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9644`
 - `2025-09-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9453`
 - `2025-09-18` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9626`
 - `2025-09-18` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9629`
 - `2025-10-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-10-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2025-10-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
