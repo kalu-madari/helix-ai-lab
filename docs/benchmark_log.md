@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-11 | genomics | variant_f1 | 0.9611 | profile Smith-Waterman banding for indel flank checks (gen-11369) |
 | 2025-08-11 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-11386) |
 | 2025-08-12 | scrna | silhouette_score | 0.9623 | update HVG selection budget for atlas integration (scr-11388) |
 | 2025-08-12 | protein | contact_precision@L | 0.9494 | update recycle count preset for multimer evaluation (pro-11408) |
@@ -122,3 +121,4 @@
 | 2025-10-04 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-13132) |
 | 2025-10-04 | protein | contact_precision@L | 0.9632 | calibrate pLDDT confidence threshold for disordered loops (pro-13138) |
 | 2025-10-05 | genomics | variant_f1 | 0.9647 | tighten strand bias ceiling for low-VAF somatic calls (gen-13146) |
+| 2025-10-05 | scrna | silhouette_score | 0.9648 | refine ambient RNA threshold on tumor microenvironment split (scr-13157) |
