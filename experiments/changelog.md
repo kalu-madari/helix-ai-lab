@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9560`
 - `2025-09-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9593`
 - `2025-09-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-09-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9639`
 - `2025-10-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9602`
 - `2025-10-05` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9649`
+- `2025-10-05` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9614`
