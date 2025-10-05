@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-19` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9568`
 - `2025-09-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-10-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9638`
 - `2025-10-05` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9572`
+- `2025-10-05` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9599`
