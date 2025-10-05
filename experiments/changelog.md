@@ -3,7 +3,6 @@
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
 - `2025-09-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
-- `2025-09-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9626`
 - `2025-09-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9445`
 - `2025-09-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9486`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9638`
 - `2025-10-05` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9572`
 - `2025-10-05` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9599`
+- `2025-10-05` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9550`
