@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-18` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9639`
 - `2025-09-18` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9639`
 - `2025-09-19` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-09-19` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9568`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
 - `2025-10-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9610`
 - `2025-10-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9644`
+- `2025-10-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
