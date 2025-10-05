@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9486`
 - `2025-09-19` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9631`
 - `2025-09-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9560`
 - `2025-09-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-10-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-10-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9639`
+- `2025-10-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9602`
