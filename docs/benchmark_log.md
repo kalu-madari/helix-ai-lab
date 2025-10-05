@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-12 | scrna | silhouette_score | 0.9623 | update HVG selection budget for atlas integration (scr-11388) |
 | 2025-08-12 | protein | contact_precision@L | 0.9494 | update recycle count preset for multimer evaluation (pro-11408) |
 | 2025-08-13 | bio_rag | recall@10 | 0.9470 | expand MeSH synonym matching for oncology drug aliases (bio-11420) |
 | 2025-08-13 | bio_rag | recall@10 | 0.9455 | adjust abstract chunk overlap for method-section context (bio-11430) |
@@ -122,3 +121,4 @@
 | 2025-10-05 | genomics | variant_f1 | 0.9647 | tighten strand bias ceiling for low-VAF somatic calls (gen-13146) |
 | 2025-10-05 | scrna | silhouette_score | 0.9648 | refine ambient RNA threshold on tumor microenvironment split (scr-13157) |
 | 2025-10-05 | protein | contact_precision@L | 0.9618 | tune MSA depth ceiling for orphan target families (pro-13160) |
+| 2025-10-05 | imaging | dice_score | 0.9556 | tighten circularity threshold for mitotic cell rejection (ima-13162) |
