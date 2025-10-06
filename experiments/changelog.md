@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-21` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9630`
 - `2025-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9620`
 - `2025-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
 - `2025-09-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
 - `2025-10-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2025-10-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9614`
