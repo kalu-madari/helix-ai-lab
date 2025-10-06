@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9642`
 - `2025-09-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9608`
 - `2025-09-21` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9606`
 - `2025-09-21` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9613`
 - `2025-10-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-10-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9632`
+- `2025-10-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
