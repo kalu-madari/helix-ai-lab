@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-15 | drug | pearson_r_pKd | 0.9530 | tune Morgan fingerprint radius for kinase scaffold split (dru-11493) |
 | 2025-08-15 | imaging | dice_score | 0.9639 | tune min cell area filter for confluent brightfield frames (ima-11495) |
 | 2025-08-15 | drug | pearson_r_pKd | 0.9496 | calibrate learning rate on PDBbind refined set (dru-11496) |
 | 2025-08-16 | clinical | c_index | 0.9573 | handle tied censoring timestamps in C-index numerator (cli-11498) |
@@ -122,3 +121,4 @@
 | 2025-10-06 | clinical | c_index | 0.9623 | tune L2 penalty for high-dimensional gene signature Cox model (cli-13192) |
 | 2025-10-06 | bio_rag | recall@10 | 0.9634 | refine top-k cutoff for citation grounding verifier (bio-13194) |
 | 2025-10-06 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-13213) |
+| 2025-10-06 | drug | pearson_r_pKd | 0.9644 | calibrate learning rate on PDBbind refined set (dru-13215) |
