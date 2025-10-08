@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2025-09-22` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9644`
 - `2025-09-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9636`
 - `2025-10-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9587`
 - `2025-10-08` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2025-10-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9607`
