@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-23 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-11757) |
 | 2025-08-24 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-11773) |
 | 2025-08-24 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-11774) |
 | 2025-08-24 | drug | pearson_r_pKd | 0.9640 | update Lipinski/Veber screening thresholds for macrocycles (dru-11790) |
@@ -122,3 +121,4 @@
 | 2025-10-09 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-13293) |
 | 2025-10-09 | genomics | variant_f1 | 0.9595 | tune k-mer window size for promoter methylation scan (gen-13298) |
 | 2025-10-09 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-13306) |
+| 2025-10-09 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-13310) |
