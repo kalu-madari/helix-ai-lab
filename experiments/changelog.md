@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-22` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9572`
 - `2025-09-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-09-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9612`
 - `2025-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9578`
+- `2025-10-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9627`
