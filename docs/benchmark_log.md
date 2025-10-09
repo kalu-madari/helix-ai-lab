@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-22 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-11731) |
 | 2025-08-23 | clinical | c_index | 0.9550 | handle tied censoring timestamps in C-index numerator (cli-11745) |
 | 2025-08-23 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-11757) |
 | 2025-08-24 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-11773) |
@@ -122,3 +121,4 @@
 | 2025-10-08 | bio_rag | recall@10 | 0.9634 | expand MeSH synonym matching for oncology drug aliases (bio-13271) |
 | 2025-10-09 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-13279) |
 | 2025-10-09 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-13293) |
+| 2025-10-09 | genomics | variant_f1 | 0.9595 | tune k-mer window size for promoter methylation scan (gen-13298) |
