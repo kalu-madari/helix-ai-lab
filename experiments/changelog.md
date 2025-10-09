@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9607`
 - `2025-09-22` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-09-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9628`
 - `2025-10-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-10-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9641`
+- `2025-10-09` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
