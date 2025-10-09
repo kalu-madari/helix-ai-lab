@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-21 | protein | contact_precision@L | 0.9559 | tune MSA depth ceiling for orphan target families (pro-11676) |
 | 2025-08-22 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-11712) |
 | 2025-08-22 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-11731) |
 | 2025-08-23 | clinical | c_index | 0.9550 | handle tied censoring timestamps in C-index numerator (cli-11745) |
@@ -122,3 +121,4 @@
 | 2025-10-08 | scrna | silhouette_score | 0.9646 | tighten mitochondrial fraction cutoff for PBMC batches (scr-13258) |
 | 2025-10-08 | genomics | variant_f1 | 0.9646 | refine CpG observed/expected ratio cutoff (gen-13267) |
 | 2025-10-08 | bio_rag | recall@10 | 0.9634 | expand MeSH synonym matching for oncology drug aliases (bio-13271) |
+| 2025-10-09 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-13279) |
