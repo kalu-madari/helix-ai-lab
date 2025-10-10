@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-09-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9647`
 - `2025-09-23` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9568`
 - `2025-09-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9627`
 - `2025-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9555`
 - `2025-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9606`
+- `2025-10-10` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
