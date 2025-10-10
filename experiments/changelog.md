@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9531`
 - `2025-09-23` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9644`
 - `2025-09-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-09-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9537`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-10` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
 - `2025-10-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9621`
 - `2025-10-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9601`
+- `2025-10-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9609`
