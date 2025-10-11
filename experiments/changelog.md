@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9571`
 - `2025-09-25` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9603`
 - `2025-09-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-09-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9646`
 - `2025-10-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9640`
 - `2025-10-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2025-10-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9639`
