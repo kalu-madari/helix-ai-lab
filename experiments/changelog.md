@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-25` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9638`
 - `2025-09-25` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9635`
 - `2025-09-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9607`
 - `2025-09-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-11` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9640`
 - `2025-10-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-10-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2025-10-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9611`
