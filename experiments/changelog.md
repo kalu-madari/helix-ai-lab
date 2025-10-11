@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-23` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9584`
 - `2025-09-23` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9624`
 - `2025-09-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9568`
 - `2025-09-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-10-11` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9607`
 - `2025-10-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2025-10-11` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9591`
