@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-23` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-09-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9547`
 - `2025-09-23` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9615`
 - `2025-09-23` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9632`
 - `2025-10-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9613`
 - `2025-10-10` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9638`
+- `2025-10-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
