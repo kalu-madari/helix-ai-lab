@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9634`
 - `2025-09-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-09-26` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9643`
 - `2025-09-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9565`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-10-12` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-10-12` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9646`
+- `2025-10-12` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9649`
