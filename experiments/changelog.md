@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-25` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9627`
 - `2025-09-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
 - `2025-09-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9634`
 - `2025-09-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-12` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-10-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9603`
 - `2025-10-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
+- `2025-10-12` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
