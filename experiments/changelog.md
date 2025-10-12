@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9565`
 - `2025-09-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-09-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9624`
 - `2025-09-26` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-12` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9649`
 - `2025-10-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-10-12` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9601`
+- `2025-10-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
