@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-24 | scrna | silhouette_score | 0.9621 | update HVG selection budget for atlas integration (scr-11809) |
 | 2025-08-26 | bio_rag | recall@10 | 0.9572 | benchmark token chunking latency on baseline corpus (bio-11833) |
 | 2025-08-26 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-11852) |
 | 2025-08-26 | bio_rag | recall@10 | 0.9577 | tune BM25 k1/b saturation params for PubMed abstracts (bio-11854) |
@@ -122,3 +121,4 @@
 | 2025-10-12 | protein | contact_precision@L | 0.9585 | tune MSA depth ceiling for orphan target families (pro-13419) |
 | 2025-10-13 | scrna | silhouette_score | 0.9591 | guard z-score scaling against zero-variance genes (scr-13447) |
 | 2025-10-13 | bio_rag | recall@10 | 0.9553 | refine top-k cutoff for citation grounding verifier (bio-13457) |
+| 2025-10-13 | drug | pearson_r_pKd | 0.9602 | update Lipinski/Veber screening thresholds for macrocycles (dru-13463) |
