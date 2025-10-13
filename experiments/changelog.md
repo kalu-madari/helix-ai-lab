@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-27` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-09-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9566`
 - `2025-09-27` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9528`
 - `2025-09-27` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-12` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9590`
 - `2025-10-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9558`
 - `2025-10-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9561`
+- `2025-10-13` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9594`
