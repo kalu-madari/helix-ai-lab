@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-24 | genomics | variant_f1 | 0.9628 | refine CpG observed/expected ratio cutoff (gen-11805) |
 | 2025-08-24 | bio_rag | recall@10 | 0.9633 | refine top-k cutoff for citation grounding verifier (bio-11808) |
 | 2025-08-24 | scrna | silhouette_score | 0.9621 | update HVG selection budget for atlas integration (scr-11809) |
 | 2025-08-26 | bio_rag | recall@10 | 0.9572 | benchmark token chunking latency on baseline corpus (bio-11833) |
@@ -122,3 +121,4 @@
 | 2025-10-11 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-13358) |
 | 2025-10-12 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-13384) |
 | 2025-10-12 | protein | contact_precision@L | 0.9585 | tune MSA depth ceiling for orphan target families (pro-13419) |
+| 2025-10-13 | scrna | silhouette_score | 0.9591 | guard z-score scaling against zero-variance genes (scr-13447) |
