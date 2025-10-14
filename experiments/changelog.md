@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9647`
 - `2025-09-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-09-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-09-28` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-14` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9601`
 - `2025-10-14` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9607`
 - `2025-10-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2025-10-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9606`
