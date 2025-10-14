@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-28` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9530`
 - `2025-09-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-09-28` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9622`
 - `2025-09-28` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-13` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9633`
 - `2025-10-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9635`
 - `2025-10-14` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2025-10-14` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9641`
