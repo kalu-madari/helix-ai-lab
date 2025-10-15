@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-27 | protein | contact_precision@L | 0.9591 | update recycle count preset for multimer evaluation (pro-11868) |
 | 2025-08-27 | drug | pearson_r_pKd | 0.9559 | adjust Huber delta for noisy BindingDB IC50 labels (dru-11875) |
 | 2025-08-27 | bio_rag | recall@10 | 0.9645 | update hybrid rerank alpha blending MeSH + lexical score (bio-11880) |
 | 2025-08-28 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-11915) |
@@ -122,3 +121,4 @@
 | 2025-10-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-13473) |
 | 2025-10-14 | clinical | c_index | 0.9620 | re-evaluate proportional hazards residuals after scaling (cli-13496) |
 | 2025-10-15 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-13512) |
+| 2025-10-15 | drug | pearson_r_pKd | 0.9617 | calibrate learning rate on PDBbind refined set (dru-13517) |
