@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9626`
 - `2025-09-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-09-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9620`
 - `2025-09-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-10-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9649`
 - `2025-10-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9613`
+- `2025-10-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9592`
