@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-08-28 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-11915) |
 | 2025-08-28 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-11919) |
 | 2025-08-30 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-11938) |
 | 2025-08-30 | imaging | dice_score | 0.9599 | update intensity clipping quantiles for stain normalization (ima-11953) |
@@ -122,3 +121,4 @@
 | 2025-10-15 | drug | pearson_r_pKd | 0.9617 | calibrate learning rate on PDBbind refined set (dru-13517) |
 | 2025-10-15 | bio_rag | recall@10 | 0.9507 | tune BM25 k1/b saturation params for PubMed abstracts (bio-13537) |
 | 2025-10-16 | clinical | c_index | 0.9631 | refine minimum cohort size check for subgroup analysis (cli-13559) |
+| 2025-10-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-13566) |
