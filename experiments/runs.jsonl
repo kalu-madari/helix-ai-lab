@@ -1,4 +1,3 @@
-{"run_id": "ima-12534", "date": "2025-09-17", "module": "imaging", "metric": "dice_score", "value": 0.9602, "seed": 2026, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "pro-12540", "date": "2025-09-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9631, "seed": 42, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "scr-12541", "date": "2025-09-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9618, "seed": 77, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "ima-12544", "date": "2025-09-17", "module": "imaging", "metric": "dice_score", "value": 0.9626, "seed": 13, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-13554", "date": "2025-10-16", "module": "imaging", "metric": "dice_score", "value": 0.9628, "seed": 2025, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "gen-13555", "date": "2025-10-16", "module": "genomics", "metric": "variant_f1", "value": 0.9612, "seed": 101, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "cli-13556", "date": "2025-10-16", "module": "clinical", "metric": "c_index", "value": 0.9639, "seed": 1337, "notes": "handle tied censoring timestamps in C-index numerator"}
+{"run_id": "cli-13567", "date": "2025-10-16", "module": "clinical", "metric": "c_index", "value": 0.9630, "seed": 77, "notes": "refine minimum cohort size check for subgroup analysis"}
