@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-09-30` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-09-30` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-09-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-16` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9612`
 - `2025-10-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9625`
 - `2025-10-16` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9575`
+- `2025-10-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9635`
