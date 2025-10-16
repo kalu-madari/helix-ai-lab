@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-09-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9590`
 - `2025-10-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9614`
 - `2025-10-01` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-10-01` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-16` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9544`
 - `2025-10-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-10-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2025-10-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
