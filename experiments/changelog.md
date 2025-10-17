@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-01` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-10-01` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-10-01` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9606`
 - `2025-10-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-10-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-10-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9639`
+- `2025-10-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
