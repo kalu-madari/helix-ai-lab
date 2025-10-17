@@ -1,5 +1,4 @@
 run_id,date,module,config,metric,value,delta
-cli-12767,2025-09-25,clinical,default,c_index,0.9650,+0.0000
 bio-12774,2025-09-25,bio_rag,default,recall@10,0.9650,+0.0051
 ima-12776,2025-09-25,imaging,default,dice_score,0.9624,+0.0032
 cli-12784,2025-09-25,clinical,default,c_index,0.9650,+0.0043
@@ -199,3 +198,4 @@ ima-13573,2025-10-16,imaging,default,dice_score,0.9650,+0.0000
 ima-13594,2025-10-17,imaging,default,dice_score,0.9629,+0.0016
 scr-13598,2025-10-17,scrna,default,silhouette_score,0.9505,-0.0038
 bio-13601,2025-10-17,bio_rag,default,recall@10,0.9629,+0.0043
+cli-13602,2025-10-17,clinical,default,c_index,0.9518,-0.0018
