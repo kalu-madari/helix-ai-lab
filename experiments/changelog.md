@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-10-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-10-01` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9637`
 - `2025-10-01` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9609`
 - `2025-10-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-10-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9565`
+- `2025-10-17` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
