@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-02 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-11998) |
 | 2025-09-03 | clinical | c_index | 0.9601 | adjust Brier calibration horizon to 36-month survival (cli-12043) |
 | 2025-09-03 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-12052) |
 | 2025-09-04 | protein | contact_precision@L | 0.9539 | sweep learning rate decay for evoformer lite block (pro-12092) |
@@ -122,3 +121,4 @@
 | 2025-10-16 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-13570) |
 | 2025-10-17 | scrna | silhouette_score | 0.9534 | guard z-score scaling against zero-variance genes (scr-13600) |
 | 2025-10-17 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-13610) |
+| 2025-10-19 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-13626) |
