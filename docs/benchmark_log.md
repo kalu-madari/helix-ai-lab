@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-03 | clinical | c_index | 0.9601 | adjust Brier calibration horizon to 36-month survival (cli-12043) |
 | 2025-09-03 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-12052) |
 | 2025-09-04 | protein | contact_precision@L | 0.9539 | sweep learning rate decay for evoformer lite block (pro-12092) |
 | 2025-09-04 | protein | contact_precision@L | 0.9580 | calibrate pLDDT confidence threshold for disordered loops (pro-12104) |
@@ -122,3 +121,4 @@
 | 2025-10-17 | scrna | silhouette_score | 0.9534 | guard z-score scaling against zero-variance genes (scr-13600) |
 | 2025-10-17 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-13610) |
 | 2025-10-19 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-13626) |
+| 2025-10-20 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-13637) |
