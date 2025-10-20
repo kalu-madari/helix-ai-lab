@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
 - `2025-10-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-10-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-10-03` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9571`
 - `2025-10-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9607`
 - `2025-10-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9571`
+- `2025-10-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
