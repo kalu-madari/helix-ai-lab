@@ -3,7 +3,6 @@
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
 - `2025-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
-- `2025-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-10-03` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
 - `2025-10-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-20` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9604`
 - `2025-10-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9533`
 - `2025-10-20` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
+- `2025-10-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9571`
