@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9631`
 - `2025-10-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9468`
 - `2025-10-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-10-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9446`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9592`
 - `2025-10-19` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-10-20` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
+- `2025-10-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9553`
