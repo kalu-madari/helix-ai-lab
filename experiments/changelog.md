@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-10-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9573`
 - `2025-10-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9637`
 - `2025-10-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9571`
 - `2025-10-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9579`
 - `2025-10-20` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9561`
+- `2025-10-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9547`
