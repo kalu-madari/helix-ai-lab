@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-10-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-10-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-10-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-21` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-10-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9622`
 - `2025-10-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-10-21` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9546`
