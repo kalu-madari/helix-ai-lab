@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9632`
 - `2025-10-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9629`
 - `2025-10-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-10-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-21` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2025-10-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-10-21` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
+- `2025-10-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9622`
