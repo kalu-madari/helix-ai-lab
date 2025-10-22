@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-05` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9592`
 - `2025-10-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
 - `2025-10-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9610`
 - `2025-10-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-10-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9649`
 - `2025-10-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9646`
+- `2025-10-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9605`
