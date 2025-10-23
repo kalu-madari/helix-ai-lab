@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-10-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9613`
 - `2025-10-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-10-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9605`
 - `2025-10-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9589`
 - `2025-10-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2025-10-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9630`
