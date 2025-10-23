@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-06` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9625`
 - `2025-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9641`
 - `2025-10-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9625`
 - `2025-10-06` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9605`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-10-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9550`
 - `2025-10-23` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9620`
+- `2025-10-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9517`
