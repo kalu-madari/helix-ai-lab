@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-10-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9631`
 - `2025-10-06` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9588`
 - `2025-10-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9625`
 - `2025-10-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9621`
 - `2025-10-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9627`
+- `2025-10-23` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9629`
