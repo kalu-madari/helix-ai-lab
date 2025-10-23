@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-05` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9649`
 - `2025-10-05` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9614`
 - `2025-10-06` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9625`
 - `2025-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9633`
 - `2025-10-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9627`
 - `2025-10-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2025-10-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9550`
