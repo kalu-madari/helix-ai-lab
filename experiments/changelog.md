@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-10-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9614`
 - `2025-10-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9576`
 - `2025-10-07` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-25` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9541`
 - `2025-10-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-10-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9514`
+- `2025-10-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9630`
