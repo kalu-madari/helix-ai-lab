@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-07` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9630`
 - `2025-10-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9620`
 - `2025-10-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9636`
 - `2025-10-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9587`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9630`
 - `2025-10-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9545`
 - `2025-10-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2025-10-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9613`
