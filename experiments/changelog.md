@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9636`
 - `2025-10-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9587`
 - `2025-10-08` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-10-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-10-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9613`
 - `2025-10-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
+- `2025-10-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9611`
