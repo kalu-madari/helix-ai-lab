@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-05 | drug | pearson_r_pKd | 0.9561 | calibrate learning rate on PDBbind refined set (dru-12117) |
 | 2025-09-05 | genomics | variant_f1 | 0.9572 | refine CpG observed/expected ratio cutoff (gen-12122) |
 | 2025-09-05 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-12125) |
 | 2025-09-05 | bio_rag | recall@10 | 0.9538 | tune BM25 k1/b saturation params for PubMed abstracts (bio-12130) |
@@ -122,3 +121,4 @@
 | 2025-10-20 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-13666) |
 | 2025-10-21 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-13700) |
 | 2025-10-23 | genomics | variant_f1 | 0.9595 | tighten strand bias ceiling for low-VAF somatic calls (gen-13788) |
+| 2025-10-25 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-13822) |
