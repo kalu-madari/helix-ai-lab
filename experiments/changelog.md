@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9632`
 - `2025-10-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
 - `2025-10-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9630`
 - `2025-10-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9647`
 - `2025-10-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9624`
+- `2025-10-25` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9541`
