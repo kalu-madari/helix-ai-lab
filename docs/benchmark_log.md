@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-05 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-12125) |
 | 2025-09-05 | bio_rag | recall@10 | 0.9538 | tune BM25 k1/b saturation params for PubMed abstracts (bio-12130) |
 | 2025-09-06 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-12151) |
 | 2025-09-06 | imaging | dice_score | 0.9637 | tune min cell area filter for confluent brightfield frames (ima-12169) |
@@ -122,3 +121,4 @@
 | 2025-10-23 | genomics | variant_f1 | 0.9595 | tighten strand bias ceiling for low-VAF somatic calls (gen-13788) |
 | 2025-10-25 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-13822) |
 | 2025-10-26 | clinical | c_index | 0.9611 | handle tied censoring timestamps in C-index numerator (cli-13865) |
+| 2025-10-26 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-13866) |
