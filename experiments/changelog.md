@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9613`
 - `2025-10-10` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9638`
 - `2025-10-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-10-11` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9622`
 - `2025-10-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9610`
 - `2025-10-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9616`
+- `2025-10-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
