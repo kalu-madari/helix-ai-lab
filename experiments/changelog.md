@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9578`
 - `2025-10-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9627`
 - `2025-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9555`
 - `2025-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-10-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9640`
 - `2025-10-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9646`
+- `2025-10-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
