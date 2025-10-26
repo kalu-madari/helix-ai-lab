@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9609`
 - `2025-10-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9632`
 - `2025-10-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9613`
 - `2025-10-10` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-10-26` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-10-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9622`
+- `2025-10-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9610`
