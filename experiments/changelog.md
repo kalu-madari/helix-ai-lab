@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9621`
 - `2025-10-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9601`
 - `2025-10-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9609`
 - `2025-10-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9553`
 - `2025-10-26` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-10-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-10-26` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
