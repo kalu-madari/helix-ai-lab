@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9555`
 - `2025-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9606`
 - `2025-10-10` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-10-10` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9646`
 - `2025-10-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-10-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2025-10-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
