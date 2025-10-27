@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-06 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-12151) |
 | 2025-09-06 | imaging | dice_score | 0.9637 | tune min cell area filter for confluent brightfield frames (ima-12169) |
 | 2025-09-07 | bio_rag | recall@10 | 0.9502 | adjust abstract chunk overlap for method-section context (bio-12198) |
 | 2025-09-07 | scrna | silhouette_score | 0.9544 | guard z-score scaling against zero-variance genes (scr-12199) |
@@ -122,3 +121,4 @@
 | 2025-10-26 | clinical | c_index | 0.9611 | handle tied censoring timestamps in C-index numerator (cli-13865) |
 | 2025-10-26 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-13866) |
 | 2025-10-27 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-13886) |
+| 2025-10-27 | genomics | variant_f1 | 0.9611 | update base quality floor for nanopore polish pass (gen-13909) |
