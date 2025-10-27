@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9646`
 - `2025-10-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9640`
 - `2025-10-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-10-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-27` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9637`
 - `2025-10-27` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9568`
 - `2025-10-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2025-10-27` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9540`
