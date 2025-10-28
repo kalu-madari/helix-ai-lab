@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-10-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9638`
 - `2025-10-12` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-10-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9603`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9593`
 - `2025-10-28` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9614`
 - `2025-10-28` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9596`
+- `2025-10-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9572`
