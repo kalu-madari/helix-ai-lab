@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-10-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9611`
 - `2025-10-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-10-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9615`
 - `2025-10-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9549`
 - `2025-10-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9593`
+- `2025-10-28` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9614`
