@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-10-12` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9590`
 - `2025-10-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9558`
 - `2025-10-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9561`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-29` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-10-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9580`
 - `2025-10-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2025-10-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
