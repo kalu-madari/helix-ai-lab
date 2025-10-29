@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-07 | clinical | c_index | 0.9636 | handle tied censoring timestamps in C-index numerator (cli-12213) |
 | 2025-09-07 | genomics | variant_f1 | 0.9645 | update base quality floor for nanopore polish pass (gen-12214) |
 | 2025-09-07 | clinical | c_index | 0.9611 | handle tied censoring timestamps in C-index numerator (cli-12216) |
 | 2025-09-08 | drug | pearson_r_pKd | 0.9621 | calibrate learning rate on PDBbind refined set (dru-12229) |
@@ -122,3 +121,4 @@
 | 2025-10-28 | bio_rag | recall@10 | 0.9638 | refine top-k cutoff for citation grounding verifier (bio-13944) |
 | 2025-10-29 | scrna | silhouette_score | 0.9539 | update HVG selection budget for atlas integration (scr-13966) |
 | 2025-10-29 | bio_rag | recall@10 | 0.9568 | benchmark token chunking latency on baseline corpus (bio-13968) |
+| 2025-10-29 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-13981) |
