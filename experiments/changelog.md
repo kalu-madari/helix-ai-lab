@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-10-13` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9633`
 - `2025-10-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9635`
 - `2025-10-14` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9643`
 - `2025-10-30` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9598`
 - `2025-10-30` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9613`
+- `2025-10-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9481`
