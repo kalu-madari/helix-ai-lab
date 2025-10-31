@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-10-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9602`
 - `2025-10-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9613`
 - `2025-10-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9634`
 - `2025-10-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-10-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9481`
+- `2025-10-31` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9645`
