@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9613`
 - `2025-10-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9592`
 - `2025-10-15` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-10-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-31` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9632`
 - `2025-10-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-10-31` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9607`
+- `2025-10-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9516`
