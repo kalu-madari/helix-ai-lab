@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-15` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-10-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9611`
 - `2025-10-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9574`
 - `2025-10-16` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-31` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9607`
 - `2025-10-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9516`
 - `2025-10-31` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9579`
+- `2025-10-31` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9601`
