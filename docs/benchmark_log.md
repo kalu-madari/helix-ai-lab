@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-08 | drug | pearson_r_pKd | 0.9627 | adjust Huber delta for noisy BindingDB IC50 labels (dru-12242) |
 | 2025-09-09 | imaging | dice_score | 0.9580 | adjust tile overlap to eliminate boundary segmentation seams (ima-12266) |
 | 2025-09-09 | scrna | silhouette_score | 0.9561 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12270) |
 | 2025-09-09 | drug | pearson_r_pKd | 0.9629 | update Lipinski/Veber screening thresholds for macrocycles (dru-12274) |
@@ -122,3 +121,4 @@
 | 2025-10-30 | bio_rag | recall@10 | 0.9565 | update hybrid rerank alpha blending MeSH + lexical score (bio-13994) |
 | 2025-10-31 | scrna | silhouette_score | 0.9493 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-14018) |
 | 2025-10-31 | scrna | silhouette_score | 0.9458 | update HVG selection budget for atlas integration (scr-14039) |
+| 2025-10-31 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-14052) |
