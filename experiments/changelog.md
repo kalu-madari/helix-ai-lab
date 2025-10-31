@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-10-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9642`
 - `2025-10-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9640`
 - `2025-10-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-31` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9640`
 - `2025-10-31` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9632`
 - `2025-10-31` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2025-10-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9634`
