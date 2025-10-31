@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9622`
 - `2025-10-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-10-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9649`
 - `2025-10-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-10-31` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9645`
 - `2025-10-31` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9493`
 - `2025-10-31` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9628`
+- `2025-10-31` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9632`
