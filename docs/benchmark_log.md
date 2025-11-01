@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-09 | scrna | silhouette_score | 0.9561 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12270) |
 | 2025-09-09 | drug | pearson_r_pKd | 0.9629 | update Lipinski/Veber screening thresholds for macrocycles (dru-12274) |
 | 2025-09-09 | genomics | variant_f1 | 0.9598 | tune k-mer window size for promoter methylation scan (gen-12286) |
 | 2025-09-10 | imaging | dice_score | 0.9567 | refine Otsu histogram bins for low-contrast nuclei (ima-12322) |
@@ -122,3 +121,4 @@
 | 2025-10-31 | scrna | silhouette_score | 0.9458 | update HVG selection budget for atlas integration (scr-14039) |
 | 2025-10-31 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-14052) |
 | 2025-11-01 | bio_rag | recall@10 | 0.9624 | refine top-k cutoff for citation grounding verifier (bio-14071) |
+| 2025-11-01 | protein | contact_precision@L | 0.9625 | refine dropout schedule on CAMEO validation split (pro-14088) |
