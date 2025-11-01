@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
 - `2025-10-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9593`
 - `2025-10-17` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9544`
 - `2025-10-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9575`
 - `2025-11-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-11-01` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9620`
+- `2025-11-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
