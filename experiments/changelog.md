@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-10-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-10-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9639`
 - `2025-10-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-11-01` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9645`
 - `2025-11-01` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2025-11-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9575`
