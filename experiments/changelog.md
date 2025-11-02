@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-17` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-10-19` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9576`
 - `2025-10-19` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-10-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9568`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9630`
 - `2025-11-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-11-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9521`
+- `2025-11-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9635`
