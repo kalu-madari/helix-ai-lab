@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9536`
 - `2025-10-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9609`
 - `2025-10-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-10-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9565`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-11-01` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9640`
 - `2025-11-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-11-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9537`
