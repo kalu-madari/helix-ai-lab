@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-10-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9565`
 - `2025-10-17` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-10-19` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9576`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-11-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9537`
 - `2025-11-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9630`
+- `2025-11-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
