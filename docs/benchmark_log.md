@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-11 | bio_rag | recall@10 | 0.9605 | expand MeSH synonym matching for oncology drug aliases (bio-12370) |
 | 2025-09-12 | bio_rag | recall@10 | 0.9559 | adjust abstract chunk overlap for method-section context (bio-12391) |
 | 2025-09-13 | imaging | dice_score | 0.9595 | adjust tile overlap to eliminate boundary segmentation seams (ima-12418) |
 | 2025-09-13 | drug | pearson_r_pKd | 0.9524 | tune Morgan fingerprint radius for kinase scaffold split (dru-12428) |
@@ -122,3 +121,4 @@
 | 2025-11-01 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-14093) |
 | 2025-11-02 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14100) |
 | 2025-11-02 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14113) |
+| 2025-11-03 | bio_rag | recall@10 | 0.9545 | adjust abstract chunk overlap for method-section context (bio-14159) |
