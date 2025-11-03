@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-20` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-10-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9571`
 - `2025-10-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9607`
 - `2025-10-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9571`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9532`
 - `2025-11-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9645`
 - `2025-11-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9623`
+- `2025-11-03` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
