@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2025-10-20` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-10-20` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9634`
 - `2025-10-20` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-03` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-11-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9647`
 - `2025-11-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2025-11-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9641`
