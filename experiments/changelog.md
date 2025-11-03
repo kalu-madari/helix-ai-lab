@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-20` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-10-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9553`
 - `2025-10-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9566`
 - `2025-10-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9537`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-11-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-11-03` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9516`
+- `2025-11-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9614`
