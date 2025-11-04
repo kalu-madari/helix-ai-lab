@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9644`
 - `2025-10-21` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9584`
 - `2025-10-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-10-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9568`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9621`
 - `2025-11-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9544`
 - `2025-11-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2025-11-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9637`
