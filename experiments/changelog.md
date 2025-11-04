@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-20` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9561`
 - `2025-10-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9547`
 - `2025-10-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9644`
 - `2025-10-21` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9643`
 - `2025-11-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9576`
 - `2025-11-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9621`
+- `2025-11-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9544`
