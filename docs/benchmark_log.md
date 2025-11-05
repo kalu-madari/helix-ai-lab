@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-13 | drug | pearson_r_pKd | 0.9524 | tune Morgan fingerprint radius for kinase scaffold split (dru-12428) |
 | 2025-09-13 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-12439) |
 | 2025-09-13 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-12453) |
 | 2025-09-15 | scrna | silhouette_score | 0.9634 | refine ambient RNA threshold on tumor microenvironment split (scr-12490) |
@@ -122,3 +121,4 @@
 | 2025-11-03 | bio_rag | recall@10 | 0.9545 | adjust abstract chunk overlap for method-section context (bio-14159) |
 | 2025-11-04 | scrna | silhouette_score | 0.9513 | refine ambient RNA threshold on tumor microenvironment split (scr-14165) |
 | 2025-11-05 | protein | contact_precision@L | 0.9612 | refine dropout schedule on CAMEO validation split (pro-14193) |
+| 2025-11-05 | scrna | silhouette_score | 0.9593 | refine ambient RNA threshold on tumor microenvironment split (scr-14201) |
