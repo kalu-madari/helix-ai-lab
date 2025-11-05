@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9606`
 - `2025-10-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9598`
 - `2025-10-21` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9621`
 - `2025-10-21` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-04` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9621`
 - `2025-11-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9619`
 - `2025-11-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9629`
+- `2025-11-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
