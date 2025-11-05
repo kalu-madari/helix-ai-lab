@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-21` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-10-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9622`
 - `2025-10-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-10-21` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9546`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-05` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-11-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9595`
 - `2025-11-05` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9623`
+- `2025-11-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
