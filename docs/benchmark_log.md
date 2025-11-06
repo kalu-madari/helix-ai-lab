@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-15 | scrna | silhouette_score | 0.9634 | refine ambient RNA threshold on tumor microenvironment split (scr-12490) |
 | 2025-09-17 | drug | pearson_r_pKd | 0.9648 | update Lipinski/Veber screening thresholds for macrocycles (dru-12521) |
 | 2025-09-17 | clinical | c_index | 0.9474 | update risk tertile stratification on held-out cohort (cli-12532) |
 | 2025-09-18 | clinical | c_index | 0.9505 | re-evaluate proportional hazards residuals after scaling (cli-12550) |
@@ -122,3 +121,4 @@
 | 2025-11-05 | scrna | silhouette_score | 0.9593 | refine ambient RNA threshold on tumor microenvironment split (scr-14201) |
 | 2025-11-05 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-14222) |
 | 2025-11-05 | bio_rag | recall@10 | 0.9622 | benchmark token chunking latency on baseline corpus (bio-14228) |
+| 2025-11-06 | bio_rag | recall@10 | 0.9629 | refine top-k cutoff for citation grounding verifier (bio-14232) |
