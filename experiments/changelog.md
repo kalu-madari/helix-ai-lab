@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-21` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9546`
 - `2025-10-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-10-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9649`
 - `2025-10-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-11-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-11-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9636`
+- `2025-11-06` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
