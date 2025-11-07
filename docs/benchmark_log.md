@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-19 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12613) |
 | 2025-09-19 | clinical | c_index | 0.9452 | tune L2 penalty for high-dimensional gene signature Cox model (cli-12614) |
 | 2025-09-19 | clinical | c_index | 0.9500 | update risk tertile stratification on held-out cohort (cli-12615) |
 | 2025-09-20 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-12649) |
@@ -122,3 +121,4 @@
 | 2025-11-06 | clinical | c_index | 0.9553 | tune L2 penalty for high-dimensional gene signature Cox model (cli-14255) |
 | 2025-11-07 | bio_rag | recall@10 | 0.9645 | update hybrid rerank alpha blending MeSH + lexical score (bio-14263) |
 | 2025-11-07 | clinical | c_index | 0.9516 | update risk tertile stratification on held-out cohort (cli-14282) |
+| 2025-11-07 | clinical | c_index | 0.9506 | refine minimum cohort size check for subgroup analysis (cli-14285) |
