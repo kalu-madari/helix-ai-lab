@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9550`
 - `2025-10-23` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9620`
 - `2025-10-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9517`
 - `2025-10-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9530`
 - `2025-11-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9567`
 - `2025-11-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9625`
+- `2025-11-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9642`
