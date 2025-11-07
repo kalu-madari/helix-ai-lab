@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9621`
 - `2025-10-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9627`
 - `2025-10-23` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9629`
 - `2025-10-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9605`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-11-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9498`
 - `2025-11-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9535`
+- `2025-11-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
