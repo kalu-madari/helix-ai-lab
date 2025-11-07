@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-22` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9577`
 - `2025-10-22` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9642`
 - `2025-10-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-10-22` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-11-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-11-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9628`
+- `2025-11-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9609`
