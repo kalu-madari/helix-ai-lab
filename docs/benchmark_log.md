@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-18 | bio_rag | recall@10 | 0.9628 | update hybrid rerank alpha blending MeSH + lexical score (bio-12587) |
 | 2025-09-19 | genomics | variant_f1 | 0.9606 | update base quality floor for nanopore polish pass (gen-12602) |
 | 2025-09-19 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12613) |
 | 2025-09-19 | clinical | c_index | 0.9452 | tune L2 penalty for high-dimensional gene signature Cox model (cli-12614) |
@@ -122,3 +121,4 @@
 | 2025-11-06 | protein | contact_precision@L | 0.9637 | tune MSA depth ceiling for orphan target families (pro-14248) |
 | 2025-11-06 | genomics | variant_f1 | 0.9620 | refine CpG observed/expected ratio cutoff (gen-14254) |
 | 2025-11-06 | clinical | c_index | 0.9553 | tune L2 penalty for high-dimensional gene signature Cox model (cli-14255) |
+| 2025-11-07 | bio_rag | recall@10 | 0.9645 | update hybrid rerank alpha blending MeSH + lexical score (bio-14263) |
