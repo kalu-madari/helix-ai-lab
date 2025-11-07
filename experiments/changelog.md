@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-22` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9560`
 - `2025-10-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9633`
 - `2025-10-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9627`
 - `2025-10-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-11-07` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-11-07` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9603`
+- `2025-11-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9523`
