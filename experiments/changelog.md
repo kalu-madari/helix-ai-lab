@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9605`
 - `2025-10-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9589`
 - `2025-10-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-10-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-11-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9502`
 - `2025-11-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9621`
+- `2025-11-08` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
