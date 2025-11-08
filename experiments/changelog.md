@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9624`
 - `2025-10-25` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9541`
 - `2025-10-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-10-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9514`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-08` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9606`
 - `2025-11-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9485`
 - `2025-11-08` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
+- `2025-11-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9494`
