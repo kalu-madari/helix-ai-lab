@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9514`
 - `2025-10-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9630`
 - `2025-10-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9545`
 - `2025-10-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9494`
 - `2025-11-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9618`
 - `2025-11-09` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9623`
+- `2025-11-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
