@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2025-10-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-10-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-10-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9438`
 - `2025-11-09` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
 - `2025-11-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9636`
+- `2025-11-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9475`
