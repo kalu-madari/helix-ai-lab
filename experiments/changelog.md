@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9625`
 - `2025-10-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2025-10-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-10-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-09` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-11-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9438`
 - `2025-11-09` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
+- `2025-11-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9636`
