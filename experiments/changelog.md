@@ -3,7 +3,6 @@
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
 - `2025-10-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
-- `2025-10-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-10-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-10-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9640`
 - `2025-10-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9636`
 - `2025-11-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9475`
 - `2025-11-09` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9604`
+- `2025-11-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9636`
