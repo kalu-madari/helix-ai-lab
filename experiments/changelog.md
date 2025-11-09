@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-25` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9550`
 - `2025-10-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9615`
 - `2025-10-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9625`
 - `2025-10-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-09` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9612`
 - `2025-11-09` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-11-09` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2025-11-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9438`
