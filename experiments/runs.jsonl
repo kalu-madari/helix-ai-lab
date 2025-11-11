@@ -1,4 +1,3 @@
-{"run_id": "pro-13390", "date": "2025-10-12", "module": "protein", "metric": "contact_precision@L", "value": 0.9586, "seed": 21, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "bio-13392", "date": "2025-10-12", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2026, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "scr-13393", "date": "2025-10-12", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 21, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "ima-13395", "date": "2025-10-12", "module": "imaging", "metric": "dice_score", "value": 0.9607, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-14371", "date": "2025-11-11", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 21, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "bio-14373", "date": "2025-11-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9643, "seed": 42, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "bio-14376", "date": "2025-11-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9629, "seed": 21, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
+{"run_id": "ima-14377", "date": "2025-11-11", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2025, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
