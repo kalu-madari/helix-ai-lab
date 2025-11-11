@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-20 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-12649) |
 | 2025-09-21 | protein | contact_precision@L | 0.9635 | tune MSA depth ceiling for orphan target families (pro-12662) |
 | 2025-09-21 | clinical | c_index | 0.9619 | re-evaluate proportional hazards residuals after scaling (cli-12666) |
 | 2025-09-21 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-12671) |
@@ -122,3 +121,4 @@
 | 2025-11-07 | clinical | c_index | 0.9506 | refine minimum cohort size check for subgroup analysis (cli-14285) |
 | 2025-11-08 | scrna | silhouette_score | 0.9614 | refine ambient RNA threshold on tumor microenvironment split (scr-14311) |
 | 2025-11-08 | imaging | dice_score | 0.9603 | tighten circularity threshold for mitotic cell rejection (ima-14315) |
+| 2025-11-11 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-14363) |
