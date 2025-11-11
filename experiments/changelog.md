@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-10-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-10-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-10-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9553`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9635`
 - `2025-11-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2025-11-11` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2025-11-11` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9479`
