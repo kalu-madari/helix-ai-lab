@@ -1,4 +1,3 @@
-{"run_id": "bio-13420", "date": "2025-10-12", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 7, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "ima-13421", "date": "2025-10-12", "module": "imaging", "metric": "dice_score", "value": 0.9616, "seed": 101, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "cli-13422", "date": "2025-10-12", "module": "clinical", "metric": "c_index", "value": 0.9609, "seed": 1337, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "bio-13423", "date": "2025-10-12", "module": "bio_rag", "metric": "recall@10", "value": 0.9628, "seed": 1337, "notes": "refine top-k cutoff for citation grounding verifier"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-14400", "date": "2025-11-12", "module": "clinical", "metric": "c_index", "value": 0.9564, "seed": 2025, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "cli-14401", "date": "2025-11-12", "module": "clinical", "metric": "c_index", "value": 0.9532, "seed": 2024, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "ima-14402", "date": "2025-11-12", "module": "imaging", "metric": "dice_score", "value": 0.9594, "seed": 101, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
+{"run_id": "scr-14404", "date": "2025-11-12", "module": "scrna", "metric": "silhouette_score", "value": 0.9551, "seed": 101, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
