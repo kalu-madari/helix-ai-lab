@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-21 | clinical | c_index | 0.9619 | re-evaluate proportional hazards residuals after scaling (cli-12666) |
 | 2025-09-21 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-12671) |
 | 2025-09-22 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-12691) |
 | 2025-09-22 | drug | pearson_r_pKd | 0.9609 | adjust Huber delta for noisy BindingDB IC50 labels (dru-12699) |
@@ -122,3 +121,4 @@
 | 2025-11-08 | imaging | dice_score | 0.9603 | tighten circularity threshold for mitotic cell rejection (ima-14315) |
 | 2025-11-11 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-14363) |
 | 2025-11-11 | imaging | dice_score | 0.9634 | tune min cell area filter for confluent brightfield frames (ima-14366) |
+| 2025-11-12 | clinical | c_index | 0.9440 | handle tied censoring timestamps in C-index numerator (cli-14386) |
