@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-10-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-10-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9628`
 - `2025-10-27` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9556`
 - `2025-11-12` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9623`
 - `2025-11-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9599`
+- `2025-11-12` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9641`
