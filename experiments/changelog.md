@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-10-26` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-10-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9622`
 - `2025-10-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2025-11-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9441`
 - `2025-11-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9425`
+- `2025-11-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9440`
