@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-22 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-12715) |
 | 2025-09-23 | bio_rag | recall@10 | 0.9601 | benchmark token chunking latency on baseline corpus (bio-12726) |
 | 2025-09-23 | imaging | dice_score | 0.9564 | tighten circularity threshold for mitotic cell rejection (ima-12732) |
 | 2025-09-25 | scrna | silhouette_score | 0.9561 | refine ambient RNA threshold on tumor microenvironment split (scr-12766) |
@@ -122,3 +121,4 @@
 | 2025-11-12 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-14408) |
 | 2025-11-13 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-14423) |
 | 2025-11-13 | scrna | silhouette_score | 0.9563 | tighten mitochondrial fraction cutoff for PBMC batches (scr-14425) |
+| 2025-11-13 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14429) |
