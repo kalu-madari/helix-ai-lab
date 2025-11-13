@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-26 | imaging | dice_score | 0.9575 | tune min cell area filter for confluent brightfield frames (ima-12822) |
 | 2025-09-26 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-12830) |
 | 2025-09-26 | drug | pearson_r_pKd | 0.9607 | update Lipinski/Veber screening thresholds for macrocycles (dru-12835) |
 | 2025-09-27 | protein | contact_precision@L | 0.9602 | refine dropout schedule on CAMEO validation split (pro-12845) |
@@ -122,3 +121,4 @@
 | 2025-11-13 | genomics | variant_f1 | 0.9632 | profile Smith-Waterman banding for indel flank checks (gen-14442) |
 | 2025-11-13 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-14449) |
 | 2025-11-13 | protein | contact_precision@L | 0.9576 | tune MSA depth ceiling for orphan target families (pro-14455) |
+| 2025-11-13 | protein | contact_precision@L | 0.9559 | update recycle count preset for multimer evaluation (pro-14458) |
