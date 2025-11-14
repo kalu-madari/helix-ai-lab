@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-10-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9556`
 - `2025-10-29` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2025-10-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9580`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9595`
 - `2025-11-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9613`
 - `2025-11-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9567`
+- `2025-11-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9590`
