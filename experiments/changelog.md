@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-10-30` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9484`
 - `2025-10-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2025-10-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-11-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9615`
 - `2025-11-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9620`
+- `2025-11-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9618`
