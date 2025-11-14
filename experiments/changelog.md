@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-10-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9617`
 - `2025-10-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-10-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9556`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9593`
 - `2025-11-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9629`
 - `2025-11-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9595`
+- `2025-11-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9613`
