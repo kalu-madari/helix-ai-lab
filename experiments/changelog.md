@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-30` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9613`
 - `2025-10-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9481`
 - `2025-10-30` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9646`
 - `2025-10-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-14` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9574`
 - `2025-11-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9645`
 - `2025-11-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9598`
+- `2025-11-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9607`
