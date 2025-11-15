@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-31` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9640`
 - `2025-10-31` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9632`
 - `2025-10-31` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-10-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-11-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
 - `2025-11-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9636`
+- `2025-11-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9626`
