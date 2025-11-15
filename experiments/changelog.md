@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-10-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9481`
 - `2025-10-31` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9645`
 - `2025-10-31` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9493`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-15` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-11-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9615`
+- `2025-11-15` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9578`
