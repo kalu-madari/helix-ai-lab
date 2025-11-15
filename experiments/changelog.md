@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-31` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-10-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9634`
 - `2025-10-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-10-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9481`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9636`
 - `2025-11-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9626`
 - `2025-11-15` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2025-11-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
