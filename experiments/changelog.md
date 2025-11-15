@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-31` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9645`
 - `2025-10-31` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9493`
 - `2025-10-31` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9628`
 - `2025-10-31` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9615`
 - `2025-11-15` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9578`
 - `2025-11-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9613`
+- `2025-11-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9642`
