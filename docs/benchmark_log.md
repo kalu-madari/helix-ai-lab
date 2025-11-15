@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-26 | drug | pearson_r_pKd | 0.9607 | update Lipinski/Veber screening thresholds for macrocycles (dru-12835) |
 | 2025-09-27 | protein | contact_precision@L | 0.9602 | refine dropout schedule on CAMEO validation split (pro-12845) |
 | 2025-09-27 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-12854) |
 | 2025-09-28 | clinical | c_index | 0.9626 | tune L2 penalty for high-dimensional gene signature Cox model (cli-12877) |
@@ -122,3 +121,4 @@
 | 2025-11-13 | protein | contact_precision@L | 0.9576 | tune MSA depth ceiling for orphan target families (pro-14455) |
 | 2025-11-13 | protein | contact_precision@L | 0.9559 | update recycle count preset for multimer evaluation (pro-14458) |
 | 2025-11-14 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-14460) |
+| 2025-11-15 | genomics | variant_f1 | 0.9629 | tighten strand bias ceiling for low-VAF somatic calls (gen-14493) |
