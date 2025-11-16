@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-31` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9579`
 - `2025-10-31` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9601`
 - `2025-11-01` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9510`
 - `2025-11-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9640`
 - `2025-11-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
 - `2025-11-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2025-11-16` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9640`
