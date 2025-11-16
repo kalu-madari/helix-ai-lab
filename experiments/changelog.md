@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9501`
 - `2025-11-01` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9572`
 - `2025-11-01` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-11-01` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9629`
 - `2025-11-16` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9623`
 - `2025-11-16` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9601`
+- `2025-11-16` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
