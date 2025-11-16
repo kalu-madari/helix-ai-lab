@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-10-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-10-31` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9607`
 - `2025-10-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9516`
 - `2025-10-31` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9579`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9608`
 - `2025-11-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9613`
 - `2025-11-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9546`
+- `2025-11-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9640`
