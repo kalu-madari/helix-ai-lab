@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9575`
 - `2025-11-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-11-01` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9620`
 - `2025-11-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-11-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9620`
 - `2025-11-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2025-11-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
