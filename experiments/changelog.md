@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-11-01` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9640`
 - `2025-11-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-11-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9537`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9649`
 - `2025-11-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-11-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9631`
+- `2025-11-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
