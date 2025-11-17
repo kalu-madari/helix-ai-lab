@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-11-01` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9620`
 - `2025-11-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-11-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9599`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9620`
 - `2025-11-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-11-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2025-11-17` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9624`
