@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-28 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-12880) |
 | 2025-09-28 | bio_rag | recall@10 | 0.9641 | adjust abstract chunk overlap for method-section context (bio-12885) |
 | 2025-09-28 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-12886) |
 | 2025-09-28 | bio_rag | recall@10 | 0.9633 | benchmark token chunking latency on baseline corpus (bio-12889) |
@@ -122,3 +121,4 @@
 | 2025-11-15 | drug | pearson_r_pKd | 0.9532 | update Lipinski/Veber screening thresholds for macrocycles (dru-14527) |
 | 2025-11-16 | protein | contact_precision@L | 0.9573 | tune MSA depth ceiling for orphan target families (pro-14549) |
 | 2025-11-17 | imaging | dice_score | 0.9562 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14568) |
+| 2025-11-18 | clinical | c_index | 0.9604 | re-evaluate proportional hazards residuals after scaling (cli-14603) |
