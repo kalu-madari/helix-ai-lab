@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-28 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-12904) |
 | 2025-09-28 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-12913) |
 | 2025-09-29 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-12920) |
 | 2025-09-29 | protein | contact_precision@L | 0.9645 | calibrate pLDDT confidence threshold for disordered loops (pro-12938) |
@@ -122,3 +121,4 @@
 | 2025-11-18 | bio_rag | recall@10 | 0.9621 | expand MeSH synonym matching for oncology drug aliases (bio-14625) |
 | 2025-11-18 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-14626) |
 | 2025-11-18 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14627) |
+| 2025-11-18 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-14632) |
