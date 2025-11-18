@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2025-11-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-11-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2025-11-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-11-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
 - `2025-11-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9586`
+- `2025-11-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9617`
