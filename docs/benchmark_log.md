@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-09-30 | scrna | silhouette_score | 0.9635 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-12950) |
 | 2025-10-01 | scrna | silhouette_score | 0.9631 | update HVG selection budget for atlas integration (scr-13000) |
 | 2025-10-01 | scrna | silhouette_score | 0.9576 | tighten mitochondrial fraction cutoff for PBMC batches (scr-13008) |
 | 2025-10-01 | clinical | c_index | 0.9506 | adjust Brier calibration horizon to 36-month survival (cli-13018) |
@@ -122,3 +121,4 @@
 | 2025-11-19 | drug | pearson_r_pKd | 0.9626 | tune Morgan fingerprint radius for kinase scaffold split (dru-14643) |
 | 2025-11-19 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-14667) |
 | 2025-11-19 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14668) |
+| 2025-11-19 | protein | contact_precision@L | 0.9587 | refine dropout schedule on CAMEO validation split (pro-14671) |
