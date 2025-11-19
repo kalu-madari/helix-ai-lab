@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9621`
 - `2025-11-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9544`
 - `2025-11-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-11-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9597`
 - `2025-11-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-11-19` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9627`
+- `2025-11-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
