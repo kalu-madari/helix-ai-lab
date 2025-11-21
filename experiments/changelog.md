@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-11-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9637`
 - `2025-11-04` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9621`
 - `2025-11-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-19` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9627`
 - `2025-11-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
 - `2025-11-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9586`
+- `2025-11-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
