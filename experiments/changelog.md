@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9629`
 - `2025-11-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-11-05` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-11-05` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-11-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-11-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2025-11-21` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
