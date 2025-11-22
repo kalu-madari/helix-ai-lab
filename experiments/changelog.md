@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9628`
 - `2025-11-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9609`
 - `2025-11-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-11-07` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2025-11-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9540`
 - `2025-11-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9646`
+- `2025-11-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
