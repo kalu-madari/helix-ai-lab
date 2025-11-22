@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-02 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-13036) |
 | 2025-10-02 | clinical | c_index | 0.9568 | re-evaluate proportional hazards residuals after scaling (cli-13050) |
 | 2025-10-03 | clinical | c_index | 0.9566 | handle tied censoring timestamps in C-index numerator (cli-13062) |
 | 2025-10-03 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-13068) |
@@ -122,3 +121,4 @@
 | 2025-11-21 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14686) |
 | 2025-11-21 | imaging | dice_score | 0.9616 | refine Otsu histogram bins for low-contrast nuclei (ima-14699) |
 | 2025-11-21 | genomics | variant_f1 | 0.9641 | refine CpG observed/expected ratio cutoff (gen-14703) |
+| 2025-11-22 | imaging | dice_score | 0.9616 | update intensity clipping quantiles for stain normalization (ima-14725) |
