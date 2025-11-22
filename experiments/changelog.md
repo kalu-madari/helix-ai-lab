@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2025-11-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9636`
 - `2025-11-06` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-11-06` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9636`
 - `2025-11-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9621`
 - `2025-11-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9578`
+- `2025-11-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
