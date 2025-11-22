@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9612`
 - `2025-11-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9649`
 - `2025-11-06` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9649`
 - `2025-11-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9549`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9596`
 - `2025-11-22` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9488`
 - `2025-11-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2025-11-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9561`
