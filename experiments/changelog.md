@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9595`
 - `2025-11-05` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9623`
 - `2025-11-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-11-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-21` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9499`
 - `2025-11-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-11-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9606`
+- `2025-11-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9636`
