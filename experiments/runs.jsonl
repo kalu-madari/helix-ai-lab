@@ -1,4 +1,3 @@
-{"run_id": "ima-13669", "date": "2025-10-20", "module": "imaging", "metric": "dice_score", "value": 0.9585, "seed": 21, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "bio-13674", "date": "2025-10-20", "module": "bio_rag", "metric": "recall@10", "value": 0.9568, "seed": 2024, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "scr-13680", "date": "2025-10-20", "module": "scrna", "metric": "silhouette_score", "value": 0.9643, "seed": 21, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "cli-13686", "date": "2025-10-21", "module": "clinical", "metric": "c_index", "value": 0.9588, "seed": 2024, "notes": "handle tied censoring timestamps in C-index numerator"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-14690", "date": "2025-11-21", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 77, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "pro-14696", "date": "2025-11-21", "module": "protein", "metric": "contact_precision@L", "value": 0.9572, "seed": 2025, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "cli-14697", "date": "2025-11-21", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2024, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
+{"run_id": "scr-14712", "date": "2025-11-22", "module": "scrna", "metric": "silhouette_score", "value": 0.9509, "seed": 21, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
