@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-11-07` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-11-07` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9603`
 - `2025-11-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9523`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9646`
 - `2025-11-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-11-22` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9632`
+- `2025-11-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9647`
