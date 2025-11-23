@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-04 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-13104) |
 | 2025-10-04 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-13107) |
 | 2025-10-04 | clinical | c_index | 0.9613 | re-evaluate proportional hazards residuals after scaling (cli-13109) |
 | 2025-10-04 | bio_rag | recall@10 | 0.9631 | benchmark token chunking latency on baseline corpus (bio-13114) |
@@ -122,3 +121,4 @@
 | 2025-11-22 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14743) |
 | 2025-11-22 | imaging | dice_score | 0.9640 | tune min cell area filter for confluent brightfield frames (ima-14753) |
 | 2025-11-23 | imaging | dice_score | 0.9627 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14762) |
+| 2025-11-23 | protein | contact_precision@L | 0.9622 | tune MSA depth ceiling for orphan target families (pro-14763) |
