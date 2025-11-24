@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-11-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9502`
 - `2025-11-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9621`
 - `2025-11-08` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9603`
 - `2025-11-23` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9602`
 - `2025-11-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9552`
+- `2025-11-24` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9620`
