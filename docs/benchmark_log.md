@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-04 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-13132) |
 | 2025-10-04 | protein | contact_precision@L | 0.9632 | calibrate pLDDT confidence threshold for disordered loops (pro-13138) |
 | 2025-10-05 | genomics | variant_f1 | 0.9647 | tighten strand bias ceiling for low-VAF somatic calls (gen-13146) |
 | 2025-10-05 | scrna | silhouette_score | 0.9648 | refine ambient RNA threshold on tumor microenvironment split (scr-13157) |
@@ -122,3 +121,4 @@
 | 2025-11-24 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-14796) |
 | 2025-11-24 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-14797) |
 | 2025-11-24 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-14803) |
+| 2025-11-24 | scrna | silhouette_score | 0.9641 | tighten mitochondrial fraction cutoff for PBMC batches (scr-14806) |
