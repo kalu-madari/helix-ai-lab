@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-05 | genomics | variant_f1 | 0.9647 | tighten strand bias ceiling for low-VAF somatic calls (gen-13146) |
 | 2025-10-05 | scrna | silhouette_score | 0.9648 | refine ambient RNA threshold on tumor microenvironment split (scr-13157) |
 | 2025-10-05 | protein | contact_precision@L | 0.9618 | tune MSA depth ceiling for orphan target families (pro-13160) |
 | 2025-10-05 | imaging | dice_score | 0.9556 | tighten circularity threshold for mitotic cell rejection (ima-13162) |
@@ -122,3 +121,4 @@
 | 2025-11-24 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-14803) |
 | 2025-11-24 | scrna | silhouette_score | 0.9641 | tighten mitochondrial fraction cutoff for PBMC batches (scr-14806) |
 | 2025-11-24 | clinical | c_index | 0.9618 | adjust Brier calibration horizon to 36-month survival (cli-14807) |
+| 2025-11-24 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-14815) |
