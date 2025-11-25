@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9438`
 - `2025-11-09` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
 - `2025-11-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9636`
 - `2025-11-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9475`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-11-25` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9637`
 - `2025-11-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9545`
+- `2025-11-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
