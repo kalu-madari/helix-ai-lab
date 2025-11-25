@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-05 | scrna | silhouette_score | 0.9648 | refine ambient RNA threshold on tumor microenvironment split (scr-13157) |
 | 2025-10-05 | protein | contact_precision@L | 0.9618 | tune MSA depth ceiling for orphan target families (pro-13160) |
 | 2025-10-05 | imaging | dice_score | 0.9556 | tighten circularity threshold for mitotic cell rejection (ima-13162) |
 | 2025-10-06 | imaging | dice_score | 0.9611 | adjust tile overlap to eliminate boundary segmentation seams (ima-13191) |
@@ -122,3 +121,4 @@
 | 2025-11-24 | scrna | silhouette_score | 0.9641 | tighten mitochondrial fraction cutoff for PBMC batches (scr-14806) |
 | 2025-11-24 | clinical | c_index | 0.9618 | adjust Brier calibration horizon to 36-month survival (cli-14807) |
 | 2025-11-24 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-14815) |
+| 2025-11-25 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-14824) |
