@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9636`
 - `2025-11-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-11-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9635`
 - `2025-11-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-11-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9586`
 - `2025-11-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
+- `2025-11-25` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9626`
