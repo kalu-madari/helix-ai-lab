@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-09` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9612`
 - `2025-11-09` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-11-09` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-11-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9438`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9646`
 - `2025-11-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9636`
 - `2025-11-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2025-11-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
