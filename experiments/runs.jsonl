@@ -1,4 +1,3 @@
-{"run_id": "pro-13760", "date": "2025-10-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9601, "seed": 77, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "pro-13762", "date": "2025-10-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9615, "seed": 101, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "gen-13769", "date": "2025-10-23", "module": "genomics", "metric": "variant_f1", "value": 0.9642, "seed": 2026, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "dru-13773", "date": "2025-10-23", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9555, "seed": 7, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-14802", "date": "2025-11-24", "module": "clinical", "metric": "c_index", "value": 0.9626, "seed": 1337, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "scr-14809", "date": "2025-11-24", "module": "scrna", "metric": "silhouette_score", "value": 0.9624, "seed": 77, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "dru-14818", "date": "2025-11-25", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 2024, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
+{"run_id": "gen-14821", "date": "2025-11-25", "module": "genomics", "metric": "variant_f1", "value": 0.9568, "seed": 101, "notes": "refine CpG observed/expected ratio cutoff"}
