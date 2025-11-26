@@ -1,4 +1,3 @@
-{"run_id": "ima-13781", "date": "2025-10-23", "module": "imaging", "metric": "dice_score", "value": 0.9563, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "scr-13783", "date": "2025-10-23", "module": "scrna", "metric": "silhouette_score", "value": 0.9603, "seed": 77, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "ima-13784", "date": "2025-10-23", "module": "imaging", "metric": "dice_score", "value": 0.9574, "seed": 7, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "cli-13795", "date": "2025-10-23", "module": "clinical", "metric": "c_index", "value": 0.9623, "seed": 1337, "notes": "refine minimum cohort size check for subgroup analysis"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-14827", "date": "2025-11-25", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 21, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "scr-14831", "date": "2025-11-25", "module": "scrna", "metric": "silhouette_score", "value": 0.9593, "seed": 13, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "pro-14851", "date": "2025-11-26", "module": "protein", "metric": "contact_precision@L", "value": 0.9623, "seed": 1337, "notes": "sweep learning rate decay for evoformer lite block"}
+{"run_id": "scr-14862", "date": "2025-11-26", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2026, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
