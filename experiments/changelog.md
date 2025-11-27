@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9481`
 - `2025-11-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9506`
 - `2025-11-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9556`
 - `2025-11-12` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9647`
 - `2025-11-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9616`
 - `2025-11-27` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2025-11-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9580`
