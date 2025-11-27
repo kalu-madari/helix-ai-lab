@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-12` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9623`
 - `2025-11-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9599`
 - `2025-11-12` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9641`
 - `2025-11-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9580`
 - `2025-11-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-11-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9633`
+- `2025-11-27` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9599`
