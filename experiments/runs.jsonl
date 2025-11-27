@@ -1,4 +1,3 @@
-{"run_id": "ima-13804", "date": "2025-10-25", "module": "imaging", "metric": "dice_score", "value": 0.9630, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-13807", "date": "2025-10-25", "module": "genomics", "metric": "variant_f1", "value": 0.9574, "seed": 2026, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "cli-13817", "date": "2025-10-25", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 42, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "ima-13818", "date": "2025-10-25", "module": "imaging", "metric": "dice_score", "value": 0.9597, "seed": 21, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-14867", "date": "2025-11-26", "module": "protein", "metric": "contact_precision@L", "value": 0.9614, "seed": 42, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "pro-14873", "date": "2025-11-27", "module": "protein", "metric": "contact_precision@L", "value": 0.9629, "seed": 21, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "ima-14877", "date": "2025-11-27", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
+{"run_id": "bio-14881", "date": "2025-11-27", "module": "bio_rag", "metric": "recall@10", "value": 0.9619, "seed": 1337, "notes": "benchmark token chunking latency on baseline corpus"}
