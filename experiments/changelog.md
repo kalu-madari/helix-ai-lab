@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-11-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9537`
 - `2025-11-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9617`
 - `2025-11-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9562`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-27` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9599`
 - `2025-11-27` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9625`
 - `2025-11-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9646`
+- `2025-11-27` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9600`
