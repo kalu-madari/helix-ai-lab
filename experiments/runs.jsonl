@@ -1,4 +1,3 @@
-{"run_id": "dru-13831", "date": "2025-10-25", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9589, "seed": 7, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
 {"run_id": "bio-13834", "date": "2025-10-25", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 13, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "cli-13844", "date": "2025-10-25", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 13, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "dru-13849", "date": "2025-10-26", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9623, "seed": 101, "notes": "calibrate learning rate on PDBbind refined set"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-14893", "date": "2025-11-27", "module": "genomics", "metric": "variant_f1", "value": 0.9619, "seed": 1337, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "gen-14894", "date": "2025-11-27", "module": "genomics", "metric": "variant_f1", "value": 0.9601, "seed": 7, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "gen-14895", "date": "2025-11-27", "module": "genomics", "metric": "variant_f1", "value": 0.9567, "seed": 2026, "notes": "profile Smith-Waterman banding for indel flank checks"}
+{"run_id": "scr-14896", "date": "2025-11-27", "module": "scrna", "metric": "silhouette_score", "value": 0.9632, "seed": 2024, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
