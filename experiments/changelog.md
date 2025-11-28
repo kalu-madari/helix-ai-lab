@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-13` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9574`
 - `2025-11-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9626`
 - `2025-11-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2025-11-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-28` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9635`
 - `2025-11-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-11-28` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9586`
