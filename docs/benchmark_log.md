@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-06 | drug | pearson_r_pKd | 0.9644 | calibrate learning rate on PDBbind refined set (dru-13215) |
 | 2025-10-06 | protein | contact_precision@L | 0.9618 | sweep learning rate decay for evoformer lite block (pro-13225) |
 | 2025-10-07 | protein | contact_precision@L | 0.9589 | sweep learning rate decay for evoformer lite block (pro-13240) |
 | 2025-10-07 | clinical | c_index | 0.9596 | refine minimum cohort size check for subgroup analysis (cli-13249) |
@@ -122,3 +121,4 @@
 | 2025-11-27 | imaging | dice_score | 0.9640 | tighten circularity threshold for mitotic cell rejection (ima-14879) |
 | 2025-11-27 | drug | pearson_r_pKd | 0.9609 | sweep batch size for DTI cross-attention baseline (dru-14885) |
 | 2025-11-28 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-14916) |
+| 2025-11-29 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-14945) |
