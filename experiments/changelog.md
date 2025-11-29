@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9620`
 - `2025-11-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9618`
 - `2025-11-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9591`
 - `2025-11-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9593`
 - `2025-11-29` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-11-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
+- `2025-11-29` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
