@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-11-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9615`
 - `2025-11-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9606`
 - `2025-11-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9600`
 - `2025-11-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9563`
+- `2025-11-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9593`
