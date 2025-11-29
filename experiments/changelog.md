@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-11-14` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9574`
 - `2025-11-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9645`
 - `2025-11-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9598`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-29` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-11-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9648`
 - `2025-11-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2025-11-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9625`
