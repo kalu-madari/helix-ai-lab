@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9607`
 - `2025-11-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9645`
 - `2025-11-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9582`
 - `2025-11-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9618`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-11-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-11-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9595`
+- `2025-11-30` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9633`
