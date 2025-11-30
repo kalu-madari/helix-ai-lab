@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-07 | protein | contact_precision@L | 0.9589 | sweep learning rate decay for evoformer lite block (pro-13240) |
 | 2025-10-07 | clinical | c_index | 0.9596 | refine minimum cohort size check for subgroup analysis (cli-13249) |
 | 2025-10-07 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-13253) |
 | 2025-10-08 | scrna | silhouette_score | 0.9646 | tighten mitochondrial fraction cutoff for PBMC batches (scr-13258) |
@@ -122,3 +121,4 @@
 | 2025-11-28 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-14916) |
 | 2025-11-29 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-14945) |
 | 2025-11-29 | genomics | variant_f1 | 0.9639 | profile Smith-Waterman banding for indel flank checks (gen-14972) |
+| 2025-11-30 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-14988) |
