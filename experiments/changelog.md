@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-15` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-11-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9615`
 - `2025-11-15` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9578`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-11-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9633`
 - `2025-11-30` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9626`
 - `2025-12-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2025-12-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9614`
