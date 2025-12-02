@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9613`
 - `2025-11-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9642`
 - `2025-11-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9608`
 - `2025-11-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
 - `2025-12-02` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9625`
 - `2025-12-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2025-12-02` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9620`
