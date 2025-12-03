@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-16` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9640`
 - `2025-11-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9629`
 - `2025-11-16` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9623`
 - `2025-11-16` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9512`
 - `2025-12-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-12-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9555`
+- `2025-12-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9626`
