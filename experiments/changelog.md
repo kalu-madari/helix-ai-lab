@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-17` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9624`
 - `2025-11-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9617`
 - `2025-11-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9629`
 - `2025-11-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-04` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9626`
 - `2025-12-04` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9569`
 - `2025-12-04` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9588`
+- `2025-12-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9628`
