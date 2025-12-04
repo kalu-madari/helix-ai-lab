@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9620`
 - `2025-11-17` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-11-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-11-17` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-12-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-12-04` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9600`
+- `2025-12-04` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9626`
