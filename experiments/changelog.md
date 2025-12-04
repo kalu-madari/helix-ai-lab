@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2025-11-17` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-11-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9649`
 - `2025-11-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9628`
 - `2025-12-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9624`
 - `2025-12-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2025-12-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9590`
