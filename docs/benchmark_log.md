@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-09 | genomics | variant_f1 | 0.9595 | tune k-mer window size for promoter methylation scan (gen-13298) |
 | 2025-10-09 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-13306) |
 | 2025-10-09 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-13310) |
 | 2025-10-11 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-13358) |
@@ -122,3 +121,4 @@
 | 2025-12-03 | imaging | dice_score | 0.9606 | adjust tile overlap to eliminate boundary segmentation seams (ima-15043) |
 | 2025-12-04 | genomics | variant_f1 | 0.9531 | tune k-mer window size for promoter methylation scan (gen-15076) |
 | 2025-12-04 | protein | contact_precision@L | 0.9627 | adjust CA distance cutoff for long-range contact recall (pro-15107) |
+| 2025-12-05 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-15118) |
