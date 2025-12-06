@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-09 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-13310) |
 | 2025-10-11 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-13358) |
 | 2025-10-12 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-13384) |
 | 2025-10-12 | protein | contact_precision@L | 0.9585 | tune MSA depth ceiling for orphan target families (pro-13419) |
@@ -122,3 +121,4 @@
 | 2025-12-04 | protein | contact_precision@L | 0.9627 | adjust CA distance cutoff for long-range contact recall (pro-15107) |
 | 2025-12-05 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-15118) |
 | 2025-12-06 | clinical | c_index | 0.9639 | handle tied censoring timestamps in C-index numerator (cli-15139) |
+| 2025-12-06 | bio_rag | recall@10 | 0.9583 | tune BM25 k1/b saturation params for PubMed abstracts (bio-15150) |
