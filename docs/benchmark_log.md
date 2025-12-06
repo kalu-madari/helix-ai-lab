@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-12 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-13384) |
 | 2025-10-12 | protein | contact_precision@L | 0.9585 | tune MSA depth ceiling for orphan target families (pro-13419) |
 | 2025-10-13 | scrna | silhouette_score | 0.9591 | guard z-score scaling against zero-variance genes (scr-13447) |
 | 2025-10-13 | bio_rag | recall@10 | 0.9553 | refine top-k cutoff for citation grounding verifier (bio-13457) |
@@ -122,3 +121,4 @@
 | 2025-12-06 | clinical | c_index | 0.9639 | handle tied censoring timestamps in C-index numerator (cli-15139) |
 | 2025-12-06 | bio_rag | recall@10 | 0.9583 | tune BM25 k1/b saturation params for PubMed abstracts (bio-15150) |
 | 2025-12-06 | protein | contact_precision@L | 0.9602 | refine dropout schedule on CAMEO validation split (pro-15152) |
+| 2025-12-06 | drug | pearson_r_pKd | 0.9537 | tune Morgan fingerprint radius for kinase scaffold split (dru-15159) |
