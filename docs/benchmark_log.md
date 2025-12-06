@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-13 | scrna | silhouette_score | 0.9591 | guard z-score scaling against zero-variance genes (scr-13447) |
 | 2025-10-13 | bio_rag | recall@10 | 0.9553 | refine top-k cutoff for citation grounding verifier (bio-13457) |
 | 2025-10-13 | drug | pearson_r_pKd | 0.9602 | update Lipinski/Veber screening thresholds for macrocycles (dru-13463) |
 | 2025-10-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-13473) |
@@ -122,3 +121,4 @@
 | 2025-12-06 | protein | contact_precision@L | 0.9602 | refine dropout schedule on CAMEO validation split (pro-15152) |
 | 2025-12-06 | drug | pearson_r_pKd | 0.9537 | tune Morgan fingerprint radius for kinase scaffold split (dru-15159) |
 | 2025-12-06 | bio_rag | recall@10 | 0.9582 | adjust abstract chunk overlap for method-section context (bio-15167) |
+| 2025-12-06 | protein | contact_precision@L | 0.9600 | update recycle count preset for multimer evaluation (pro-15171) |
