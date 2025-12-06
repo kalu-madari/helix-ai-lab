@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-18` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9581`
 - `2025-11-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9564`
 - `2025-11-18` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9621`
 - `2025-11-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9493`
 - `2025-12-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9615`
 - `2025-12-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9622`
+- `2025-12-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9606`
