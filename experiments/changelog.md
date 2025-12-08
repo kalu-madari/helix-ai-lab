@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
 - `2025-11-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9586`
 - `2025-11-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-11-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9603`
 - `2025-12-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9592`
 - `2025-12-08` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9582`
+- `2025-12-08` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9563`
