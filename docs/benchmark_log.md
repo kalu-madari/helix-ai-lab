@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-13 | drug | pearson_r_pKd | 0.9602 | update Lipinski/Veber screening thresholds for macrocycles (dru-13463) |
 | 2025-10-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-13473) |
 | 2025-10-14 | clinical | c_index | 0.9620 | re-evaluate proportional hazards residuals after scaling (cli-13496) |
 | 2025-10-15 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-13512) |
@@ -122,3 +121,4 @@
 | 2025-12-06 | bio_rag | recall@10 | 0.9582 | adjust abstract chunk overlap for method-section context (bio-15167) |
 | 2025-12-06 | protein | contact_precision@L | 0.9600 | update recycle count preset for multimer evaluation (pro-15171) |
 | 2025-12-06 | scrna | silhouette_score | 0.9546 | adjust min_genes filter to drop empty droplets (scr-15177) |
+| 2025-12-08 | clinical | c_index | 0.9588 | tune L2 penalty for high-dimensional gene signature Cox model (cli-15220) |
