@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-11-19` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9627`
 - `2025-11-19` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
 - `2025-11-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9609`
 - `2025-12-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9546`
 - `2025-12-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9603`
+- `2025-12-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9592`
