@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-21` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-11-21` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9499`
 - `2025-11-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-11-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9540`
 - `2025-12-08` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-12-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9564`
+- `2025-12-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9634`
