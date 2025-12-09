@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9606`
 - `2025-11-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9636`
 - `2025-11-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9621`
 - `2025-11-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9578`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9634`
 - `2025-12-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-12-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9604`
+- `2025-12-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
