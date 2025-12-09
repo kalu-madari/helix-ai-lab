@@ -1,4 +1,3 @@
-{"run_id": "bio-14184", "date": "2025-11-04", "module": "bio_rag", "metric": "recall@10", "value": 0.9555, "seed": 77, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "scr-14186", "date": "2025-11-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9612, "seed": 1337, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "cli-14188", "date": "2025-11-04", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2026, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "bio-14189", "date": "2025-11-04", "module": "bio_rag", "metric": "recall@10", "value": 0.9574, "seed": 2024, "notes": "expand MeSH synonym matching for oncology drug aliases"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-15240", "date": "2025-12-09", "module": "clinical", "metric": "c_index", "value": 0.9544, "seed": 1337, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "ima-15245", "date": "2025-12-09", "module": "imaging", "metric": "dice_score", "value": 0.9593, "seed": 13, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "bio-15247", "date": "2025-12-09", "module": "bio_rag", "metric": "recall@10", "value": 0.9594, "seed": 2024, "notes": "expand MeSH synonym matching for oncology drug aliases"}
+{"run_id": "ima-15249", "date": "2025-12-09", "module": "imaging", "metric": "dice_score", "value": 0.9612, "seed": 42, "notes": "tune min cell area filter for confluent brightfield frames"}
