@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-16 | clinical | c_index | 0.9631 | refine minimum cohort size check for subgroup analysis (cli-13559) |
 | 2025-10-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-13566) |
 | 2025-10-16 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-13570) |
 | 2025-10-17 | scrna | silhouette_score | 0.9534 | guard z-score scaling against zero-variance genes (scr-13600) |
@@ -122,3 +121,4 @@
 | 2025-12-11 | protein | contact_precision@L | 0.9579 | update recycle count preset for multimer evaluation (pro-15278) |
 | 2025-12-11 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15289) |
 | 2025-12-11 | clinical | c_index | 0.9587 | handle tied censoring timestamps in C-index numerator (cli-15293) |
+| 2025-12-11 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-15298) |
