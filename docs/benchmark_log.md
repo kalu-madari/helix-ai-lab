@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-15 | bio_rag | recall@10 | 0.9507 | tune BM25 k1/b saturation params for PubMed abstracts (bio-13537) |
 | 2025-10-16 | clinical | c_index | 0.9631 | refine minimum cohort size check for subgroup analysis (cli-13559) |
 | 2025-10-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-13566) |
 | 2025-10-16 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-13570) |
@@ -122,3 +121,4 @@
 | 2025-12-09 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-15241) |
 | 2025-12-11 | protein | contact_precision@L | 0.9579 | update recycle count preset for multimer evaluation (pro-15278) |
 | 2025-12-11 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15289) |
+| 2025-12-11 | clinical | c_index | 0.9587 | handle tied censoring timestamps in C-index numerator (cli-15293) |
