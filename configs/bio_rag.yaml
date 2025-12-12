@@ -1,8 +1,8 @@
 pipeline: pubmed_bm25_hybrid
 chunk_size_words: 160
-chunk_overlap_words: 20
-bm25_k1: 1.5
+chunk_overlap_words: 30
+bm25_k1: 1.2
 bm25_b: 0.8
-top_k: 5
+top_k: 10
 rerank_alpha: 0.55
-seed: 21
+seed: 42
