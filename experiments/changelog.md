@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-23` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9604`
 - `2025-11-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9588`
 - `2025-11-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-12` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9615`
 - `2025-12-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9639`
 - `2025-12-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9607`
+- `2025-12-12` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9613`
