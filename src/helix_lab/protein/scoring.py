@@ -6,7 +6,7 @@ import math
 from typing import Dict, Sequence, Tuple
 
 PLDDT_VERY_HIGH = 90.0
-PLDDT_CONFIDENT = 72.0
+PLDDT_CONFIDENT = 70.0
 PLDDT_LOW = 50.0
 
 
