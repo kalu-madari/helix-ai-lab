@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-24` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9597`
 - `2025-11-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9646`
 - `2025-11-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9636`
 - `2025-11-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-13` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-12-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9632`
 - `2025-12-13` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9638`
+- `2025-12-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9637`
