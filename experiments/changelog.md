@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-23` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9603`
 - `2025-11-23` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9602`
 - `2025-11-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9552`
 - `2025-11-24` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-12` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9592`
 - `2025-12-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9567`
 - `2025-12-13` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9611`
+- `2025-12-13` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9637`
