@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-19 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-13626) |
 | 2025-10-20 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-13637) |
 | 2025-10-20 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-13666) |
 | 2025-10-21 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-13700) |
@@ -122,3 +121,4 @@
 | 2025-12-13 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15334) |
 | 2025-12-13 | protein | contact_precision@L | 0.9615 | calibrate pLDDT confidence threshold for disordered loops (pro-15353) |
 | 2025-12-13 | scrna | silhouette_score | 0.9597 | adjust min_genes filter to drop empty droplets (scr-15361) |
+| 2025-12-13 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-15374) |
