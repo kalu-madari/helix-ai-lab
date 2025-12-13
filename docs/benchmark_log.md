@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-17 | scrna | silhouette_score | 0.9534 | guard z-score scaling against zero-variance genes (scr-13600) |
 | 2025-10-17 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-13610) |
 | 2025-10-19 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-13626) |
 | 2025-10-20 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-13637) |
@@ -122,3 +121,4 @@
 | 2025-12-11 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-15298) |
 | 2025-12-13 | protein | contact_precision@L | 0.9607 | update recycle count preset for multimer evaluation (pro-15333) |
 | 2025-12-13 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15334) |
+| 2025-12-13 | protein | contact_precision@L | 0.9615 | calibrate pLDDT confidence threshold for disordered loops (pro-15353) |
