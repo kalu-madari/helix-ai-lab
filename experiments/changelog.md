@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-11-24` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-11-24` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9586`
 - `2025-11-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9568`
 - `2025-12-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-12-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2025-12-13` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
