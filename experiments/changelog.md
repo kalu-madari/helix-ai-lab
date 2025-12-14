@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-11-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-11-25` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9637`
 - `2025-11-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9545`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9637`
 - `2025-12-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9587`
 - `2025-12-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2025-12-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
