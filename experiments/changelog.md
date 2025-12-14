@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9632`
 - `2025-11-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-11-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-11-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9641`
 - `2025-12-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9618`
 - `2025-12-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9628`
+- `2025-12-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
