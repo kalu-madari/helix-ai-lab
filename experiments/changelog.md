@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-25` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-11-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-11-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9609`
 - `2025-12-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-12-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9610`
+- `2025-12-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
