@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-11-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9647`
 - `2025-11-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9616`
 - `2025-11-27` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9628`
 - `2025-12-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-12-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9642`
+- `2025-12-14` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
