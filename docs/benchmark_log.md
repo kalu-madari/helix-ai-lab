@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-20 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-13666) |
 | 2025-10-21 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-13700) |
 | 2025-10-23 | genomics | variant_f1 | 0.9595 | tighten strand bias ceiling for low-VAF somatic calls (gen-13788) |
 | 2025-10-25 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-13822) |
@@ -122,3 +121,4 @@
 | 2025-12-13 | scrna | silhouette_score | 0.9597 | adjust min_genes filter to drop empty droplets (scr-15361) |
 | 2025-12-13 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-15374) |
 | 2025-12-14 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-15395) |
+| 2025-12-14 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-15398) |
