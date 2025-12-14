@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9649`
 - `2025-11-26` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-11-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-11-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-12-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9627`
 - `2025-12-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9618`
+- `2025-12-14` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9597`
