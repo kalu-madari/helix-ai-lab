@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9561`
 - `2025-11-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9641`
 - `2025-11-27` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9583`
 - `2025-11-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-16` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2025-12-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-12-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9614`
+- `2025-12-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9594`
