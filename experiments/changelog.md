@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-28` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9635`
 - `2025-11-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-28` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9591`
 - `2025-12-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9602`
+- `2025-12-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9631`
