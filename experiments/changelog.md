@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-27` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9625`
 - `2025-11-27` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9646`
 - `2025-11-27` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9600`
 - `2025-11-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9561`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-15` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9646`
 - `2025-12-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-12-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9631`
+- `2025-12-16` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
