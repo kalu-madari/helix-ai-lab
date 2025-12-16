@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-23 | genomics | variant_f1 | 0.9595 | tighten strand bias ceiling for low-VAF somatic calls (gen-13788) |
 | 2025-10-25 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-13822) |
 | 2025-10-26 | clinical | c_index | 0.9611 | handle tied censoring timestamps in C-index numerator (cli-13865) |
 | 2025-10-26 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-13866) |
@@ -122,3 +121,4 @@
 | 2025-12-14 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-15395) |
 | 2025-12-14 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-15398) |
 | 2025-12-15 | imaging | dice_score | 0.9613 | adjust tile overlap to eliminate boundary segmentation seams (ima-15435) |
+| 2025-12-16 | protein | contact_precision@L | 0.9597 | calibrate pLDDT confidence threshold for disordered loops (pro-15466) |
