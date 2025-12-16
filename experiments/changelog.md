@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-11-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-28` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9635`
 - `2025-11-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9560`
 - `2025-12-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9591`
+- `2025-12-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9602`
