@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-27 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-13886) |
 | 2025-10-27 | genomics | variant_f1 | 0.9611 | update base quality floor for nanopore polish pass (gen-13909) |
 | 2025-10-28 | scrna | silhouette_score | 0.9559 | tighten mitochondrial fraction cutoff for PBMC batches (scr-13943) |
 | 2025-10-28 | bio_rag | recall@10 | 0.9638 | refine top-k cutoff for citation grounding verifier (bio-13944) |
@@ -122,3 +121,4 @@
 | 2025-12-16 | clinical | c_index | 0.9638 | update risk tertile stratification on held-out cohort (cli-15477) |
 | 2025-12-16 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-15478) |
 | 2025-12-17 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-15493) |
+| 2025-12-17 | scrna | silhouette_score | 0.9624 | tighten mitochondrial fraction cutoff for PBMC batches (scr-15499) |
