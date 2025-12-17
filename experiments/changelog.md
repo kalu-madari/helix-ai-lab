@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-11-28` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9586`
 - `2025-11-28` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-11-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9560`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9602`
 - `2025-12-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9631`
 - `2025-12-17` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9635`
+- `2025-12-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9638`
