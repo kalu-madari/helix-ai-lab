@@ -1,4 +1,3 @@
-{"run_id": "cli-14401", "date": "2025-11-12", "module": "clinical", "metric": "c_index", "value": 0.9532, "seed": 2024, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "ima-14402", "date": "2025-11-12", "module": "imaging", "metric": "dice_score", "value": 0.9594, "seed": 101, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "scr-14404", "date": "2025-11-12", "module": "scrna", "metric": "silhouette_score", "value": 0.9551, "seed": 101, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "ima-14412", "date": "2025-11-12", "module": "imaging", "metric": "dice_score", "value": 0.9588, "seed": 21, "notes": "tighten circularity threshold for mitotic cell rejection"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-15474", "date": "2025-12-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 101, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "cli-15475", "date": "2025-12-16", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2024, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "bio-15479", "date": "2025-12-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9633, "seed": 2024, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
+{"run_id": "pro-15482", "date": "2025-12-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9639, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
