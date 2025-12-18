@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9606`
 - `2025-11-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9600`
 - `2025-11-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9563`
 - `2025-11-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-12-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-12-18` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9633`
+- `2025-12-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9636`
