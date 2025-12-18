@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-29` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-11-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9648`
 - `2025-11-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-11-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9622`
 - `2025-12-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-12-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2025-12-18` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
