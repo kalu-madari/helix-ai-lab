@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-29` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-11-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-11-29` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-11-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-12-18` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9646`
 - `2025-12-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9622`
+- `2025-12-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
