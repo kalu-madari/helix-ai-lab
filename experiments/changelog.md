@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9618`
 - `2025-11-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9636`
 - `2025-11-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9606`
 - `2025-11-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-17` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-12-17` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9625`
 - `2025-12-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
+- `2025-12-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
