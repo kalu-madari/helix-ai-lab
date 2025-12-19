@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-30` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9626`
 - `2025-12-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2025-12-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9614`
 - `2025-12-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9614`
 - `2025-12-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9618`
 - `2025-12-19` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2025-12-19` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9636`
