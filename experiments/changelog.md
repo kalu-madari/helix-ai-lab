@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9640`
 - `2025-11-30` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9600`
 - `2025-11-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-11-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9645`
 - `2025-12-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-12-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
+- `2025-12-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9600`
