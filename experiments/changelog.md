@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-11-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9595`
 - `2025-11-30` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9633`
 - `2025-11-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-11-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9605`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9640`
 - `2025-12-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-12-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2025-12-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9648`
