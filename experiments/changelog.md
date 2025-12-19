@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9614`
 - `2025-12-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9629`
 - `2025-12-02` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9625`
 - `2025-12-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-19` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-12-19` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9636`
 - `2025-12-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9647`
+- `2025-12-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
