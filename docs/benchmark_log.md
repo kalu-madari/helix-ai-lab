@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-28 | bio_rag | recall@10 | 0.9638 | refine top-k cutoff for citation grounding verifier (bio-13944) |
 | 2025-10-29 | scrna | silhouette_score | 0.9539 | update HVG selection budget for atlas integration (scr-13966) |
 | 2025-10-29 | bio_rag | recall@10 | 0.9568 | benchmark token chunking latency on baseline corpus (bio-13968) |
 | 2025-10-29 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-13981) |
@@ -122,3 +121,4 @@
 | 2025-12-17 | scrna | silhouette_score | 0.9624 | tighten mitochondrial fraction cutoff for PBMC batches (scr-15499) |
 | 2025-12-18 | bio_rag | recall@10 | 0.9647 | update hybrid rerank alpha blending MeSH + lexical score (bio-15508) |
 | 2025-12-18 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-15529) |
+| 2025-12-19 | imaging | dice_score | 0.9646 | tighten circularity threshold for mitotic cell rejection (ima-15562) |
