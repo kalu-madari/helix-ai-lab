@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9626`
 - `2025-12-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9519`
 - `2025-12-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9554`
 - `2025-12-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9563`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9533`
 - `2025-12-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-12-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9554`
+- `2025-12-20` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9624`
