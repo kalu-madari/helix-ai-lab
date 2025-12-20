@@ -1,4 +1,3 @@
-{"run_id": "pro-14526", "date": "2025-11-15", "module": "protein", "metric": "contact_precision@L", "value": 0.9611, "seed": 7, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "gen-14528", "date": "2025-11-15", "module": "genomics", "metric": "variant_f1", "value": 0.9595, "seed": 2026, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "bio-14529", "date": "2025-11-15", "module": "bio_rag", "metric": "recall@10", "value": 0.9594, "seed": 42, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "gen-14533", "date": "2025-11-15", "module": "genomics", "metric": "variant_f1", "value": 0.9624, "seed": 13, "notes": "profile Smith-Waterman banding for indel flank checks"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-15577", "date": "2025-12-20", "module": "clinical", "metric": "c_index", "value": 0.9617, "seed": 2025, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "bio-15584", "date": "2025-12-20", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 13, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "ima-15598", "date": "2025-12-20", "module": "imaging", "metric": "dice_score", "value": 0.9627, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
+{"run_id": "gen-15601", "date": "2025-12-20", "module": "genomics", "metric": "variant_f1", "value": 0.9635, "seed": 2026, "notes": "refine CpG observed/expected ratio cutoff"}
