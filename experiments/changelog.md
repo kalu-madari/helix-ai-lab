@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-02` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-12-02` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9620`
 - `2025-12-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9634`
 - `2025-12-02` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-12-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9614`
 - `2025-12-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9633`
+- `2025-12-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9631`
