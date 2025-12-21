@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-30 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-13993) |
 | 2025-10-30 | bio_rag | recall@10 | 0.9565 | update hybrid rerank alpha blending MeSH + lexical score (bio-13994) |
 | 2025-10-31 | scrna | silhouette_score | 0.9493 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-14018) |
 | 2025-10-31 | scrna | silhouette_score | 0.9458 | update HVG selection budget for atlas integration (scr-14039) |
@@ -122,3 +121,4 @@
 | 2025-12-19 | drug | pearson_r_pKd | 0.9633 | adjust Huber delta for noisy BindingDB IC50 labels (dru-15563) |
 | 2025-12-19 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-15567) |
 | 2025-12-21 | drug | pearson_r_pKd | 0.9631 | sweep batch size for DTI cross-attention baseline (dru-15615) |
+| 2025-12-21 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-15616) |
