@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-04` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9588`
 - `2025-12-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9628`
 - `2025-12-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9624`
 - `2025-12-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9620`
 - `2025-12-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9563`
 - `2025-12-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2025-12-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9599`
