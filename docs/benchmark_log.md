@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-10-31 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-14052) |
 | 2025-11-01 | bio_rag | recall@10 | 0.9624 | refine top-k cutoff for citation grounding verifier (bio-14071) |
 | 2025-11-01 | protein | contact_precision@L | 0.9625 | refine dropout schedule on CAMEO validation split (pro-14088) |
 | 2025-11-01 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-14093) |
@@ -122,3 +121,4 @@
 | 2025-12-21 | scrna | silhouette_score | 0.9632 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-15617) |
 | 2025-12-21 | bio_rag | recall@10 | 0.9622 | tune BM25 k1/b saturation params for PubMed abstracts (bio-15623) |
 | 2025-12-22 | clinical | c_index | 0.9628 | re-evaluate proportional hazards residuals after scaling (cli-15647) |
+| 2025-12-22 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-15651) |
