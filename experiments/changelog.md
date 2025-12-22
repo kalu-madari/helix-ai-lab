@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-12-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-12-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9568`
 - `2025-12-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9633`
 - `2025-12-22` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9577`
 - `2025-12-22` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
+- `2025-12-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
