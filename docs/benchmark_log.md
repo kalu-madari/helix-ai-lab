@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-01 | protein | contact_precision@L | 0.9625 | refine dropout schedule on CAMEO validation split (pro-14088) |
 | 2025-11-01 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-14093) |
 | 2025-11-02 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14100) |
 | 2025-11-02 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14113) |
@@ -122,3 +121,4 @@
 | 2025-12-22 | clinical | c_index | 0.9628 | re-evaluate proportional hazards residuals after scaling (cli-15647) |
 | 2025-12-22 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-15651) |
 | 2025-12-22 | genomics | variant_f1 | 0.9603 | tighten strand bias ceiling for low-VAF somatic calls (gen-15653) |
+| 2025-12-23 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-15665) |
