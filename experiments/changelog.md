@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9615`
 - `2025-12-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9622`
 - `2025-12-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9606`
 - `2025-12-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-23` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9625`
 - `2025-12-23` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2025-12-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9625`
+- `2025-12-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
