@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2025-12-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9551`
 - `2025-12-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9640`
 - `2025-12-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9493`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-12-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-12-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9625`
+- `2025-12-23` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9602`
