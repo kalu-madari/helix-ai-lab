@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-02 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14113) |
 | 2025-11-03 | bio_rag | recall@10 | 0.9545 | adjust abstract chunk overlap for method-section context (bio-14159) |
 | 2025-11-04 | scrna | silhouette_score | 0.9513 | refine ambient RNA threshold on tumor microenvironment split (scr-14165) |
 | 2025-11-05 | protein | contact_precision@L | 0.9612 | refine dropout schedule on CAMEO validation split (pro-14193) |
@@ -122,3 +121,4 @@
 | 2025-12-23 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-15665) |
 | 2025-12-24 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-15685) |
 | 2025-12-24 | imaging | dice_score | 0.9604 | tune min cell area filter for confluent brightfield frames (ima-15695) |
+| 2025-12-24 | drug | pearson_r_pKd | 0.9582 | update Lipinski/Veber screening thresholds for macrocycles (dru-15707) |
