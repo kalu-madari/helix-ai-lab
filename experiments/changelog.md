@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-12-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9577`
 - `2025-12-07` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-12-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9627`
 - `2025-12-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-12-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9600`
+- `2025-12-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9593`
