@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-05 | protein | contact_precision@L | 0.9612 | refine dropout schedule on CAMEO validation split (pro-14193) |
 | 2025-11-05 | scrna | silhouette_score | 0.9593 | refine ambient RNA threshold on tumor microenvironment split (scr-14201) |
 | 2025-11-05 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-14222) |
 | 2025-11-05 | bio_rag | recall@10 | 0.9622 | benchmark token chunking latency on baseline corpus (bio-14228) |
@@ -122,3 +121,4 @@
 | 2025-12-24 | drug | pearson_r_pKd | 0.9582 | update Lipinski/Veber screening thresholds for macrocycles (dru-15707) |
 | 2025-12-25 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-15733) |
 | 2025-12-25 | scrna | silhouette_score | 0.9624 | update HVG selection budget for atlas integration (scr-15737) |
+| 2025-12-25 | drug | pearson_r_pKd | 0.9594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-15740) |
