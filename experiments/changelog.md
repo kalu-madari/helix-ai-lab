@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2025-12-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9560`
 - `2025-12-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9540`
 - `2025-12-08` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9619`
 - `2025-12-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9586`
 - `2025-12-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9593`
+- `2025-12-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9589`
