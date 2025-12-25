@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9564`
 - `2025-12-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9634`
 - `2025-12-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-12-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-25` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9602`
 - `2025-12-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9628`
 - `2025-12-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9641`
+- `2025-12-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9631`
