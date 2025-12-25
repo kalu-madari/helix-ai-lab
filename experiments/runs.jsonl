@@ -1,4 +1,3 @@
-{"run_id": "gen-14634", "date": "2025-11-18", "module": "genomics", "metric": "variant_f1", "value": 0.9604, "seed": 77, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "bio-14638", "date": "2025-11-18", "module": "bio_rag", "metric": "recall@10", "value": 0.9639, "seed": 7, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "cli-14639", "date": "2025-11-18", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2026, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "scr-14647", "date": "2025-11-19", "module": "scrna", "metric": "silhouette_score", "value": 0.9578, "seed": 2024, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-15706", "date": "2025-12-24", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2024, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "ima-15709", "date": "2025-12-24", "module": "imaging", "metric": "dice_score", "value": 0.9625, "seed": 77, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "pro-15713", "date": "2025-12-25", "module": "protein", "metric": "contact_precision@L", "value": 0.9649, "seed": 2025, "notes": "update recycle count preset for multimer evaluation"}
+{"run_id": "gen-15721", "date": "2025-12-25", "module": "genomics", "metric": "variant_f1", "value": 0.9630, "seed": 13, "notes": "profile Smith-Waterman banding for indel flank checks"}
