@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-08` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9563`
 - `2025-12-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-12-08` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9574`
 - `2025-12-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9617`
 - `2025-12-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9568`
 - `2025-12-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9617`
+- `2025-12-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9619`
