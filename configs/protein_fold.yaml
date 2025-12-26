@@ -3,7 +3,7 @@ contact_threshold_angstrom: 8.0
 plddt_high_conf: 68.0
 plddt_very_high_conf: 90.0
 msa_max_depth: 512
-recycles: 4
+recycles: 2
 dropout: 0.15
-learning_rate: 0.0005
-seed: 7
+learning_rate: 0.0003
+seed: 21
