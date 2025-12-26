@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9600`
 - `2025-12-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2025-12-11` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2025-12-12` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9592`
 - `2025-12-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9629`
 - `2025-12-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
+- `2025-12-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9649`
