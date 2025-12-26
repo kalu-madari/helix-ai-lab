@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9579`
 - `2025-12-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9630`
 - `2025-12-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9600`
 - `2025-12-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9601`
 - `2025-12-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9625`
 - `2025-12-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9592`
+- `2025-12-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9629`
