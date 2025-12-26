@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-05 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-14222) |
 | 2025-11-05 | bio_rag | recall@10 | 0.9622 | benchmark token chunking latency on baseline corpus (bio-14228) |
 | 2025-11-06 | bio_rag | recall@10 | 0.9629 | refine top-k cutoff for citation grounding verifier (bio-14232) |
 | 2025-11-06 | protein | contact_precision@L | 0.9637 | tune MSA depth ceiling for orphan target families (pro-14248) |
@@ -122,3 +121,4 @@
 | 2025-12-25 | scrna | silhouette_score | 0.9624 | update HVG selection budget for atlas integration (scr-15737) |
 | 2025-12-25 | drug | pearson_r_pKd | 0.9594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-15740) |
 | 2025-12-25 | bio_rag | recall@10 | 0.9646 | tune BM25 k1/b saturation params for PubMed abstracts (bio-15747) |
+| 2025-12-26 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-15767) |
