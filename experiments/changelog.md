@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9604`
 - `2025-12-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-12-09` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-12-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9552`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9631`
 - `2025-12-26` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9633`
 - `2025-12-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9631`
+- `2025-12-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9641`
