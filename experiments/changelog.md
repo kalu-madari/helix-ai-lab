@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-12` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2025-12-12` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2025-12-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9618`
 - `2025-12-12` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9649`
 - `2025-12-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9627`
 - `2025-12-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9638`
+- `2025-12-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
