@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9633`
 - `2025-12-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-12-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2025-12-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-26` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2025-12-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9628`
 - `2025-12-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2025-12-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
