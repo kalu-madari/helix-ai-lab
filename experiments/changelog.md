@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-13` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9637`
 - `2025-12-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9614`
 - `2025-12-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2025-12-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-12-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9639`
 - `2025-12-27` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
+- `2025-12-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
