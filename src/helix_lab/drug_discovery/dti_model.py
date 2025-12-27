@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from typing import Sequence
 
-DEFAULT_HUBER_DELTA = 1.0
+DEFAULT_HUBER_DELTA = 0.8
 
 
 def huber_loss(
