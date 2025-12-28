@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9632`
 - `2025-12-13` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9638`
 - `2025-12-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9637`
 - `2025-12-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9587`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-28` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9619`
 - `2025-12-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2025-12-28` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9639`
+- `2025-12-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9638`
