@@ -1,9 +1,9 @@
 model: evo_contact_lite
-contact_threshold_angstrom: 7.5
-plddt_high_conf: 68.0
+contact_threshold_angstrom: 8.0
+plddt_high_conf: 72.0
 plddt_very_high_conf: 90.0
-msa_max_depth: 256
-recycles: 2
+msa_max_depth: 512
+recycles: 3
 dropout: 0.08
-learning_rate: 0.0002
-seed: 2025
+learning_rate: 0.0001
+seed: 2026
