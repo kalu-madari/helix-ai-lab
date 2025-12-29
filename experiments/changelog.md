@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9587`
 - `2025-12-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-12-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-12-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9638`
 - `2025-12-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9502`
 - `2025-12-29` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9426`
+- `2025-12-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
