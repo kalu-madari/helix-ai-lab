@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9608`
 - `2025-12-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-12-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-12-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9645`
 - `2025-12-29` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9456`
 - `2025-12-29` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9612`
+- `2025-12-29` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
