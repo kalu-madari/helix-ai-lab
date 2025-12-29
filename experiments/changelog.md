@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2025-12-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9627`
 - `2025-12-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9618`
 - `2025-12-14` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-29` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9612`
 - `2025-12-29` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
 - `2025-12-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9626`
+- `2025-12-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9633`
