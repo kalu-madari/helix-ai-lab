@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-12-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9610`
 - `2025-12-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2025-12-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-12-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9637`
 - `2025-12-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
+- `2025-12-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9645`
