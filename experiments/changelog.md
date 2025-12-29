@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-12-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-12-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9609`
 - `2025-12-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9502`
 - `2025-12-29` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9426`
 - `2025-12-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
+- `2025-12-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
