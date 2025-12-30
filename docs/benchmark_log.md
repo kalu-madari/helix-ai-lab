@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-07 | bio_rag | recall@10 | 0.9645 | update hybrid rerank alpha blending MeSH + lexical score (bio-14263) |
 | 2025-11-07 | clinical | c_index | 0.9516 | update risk tertile stratification on held-out cohort (cli-14282) |
 | 2025-11-07 | clinical | c_index | 0.9506 | refine minimum cohort size check for subgroup analysis (cli-14285) |
 | 2025-11-08 | scrna | silhouette_score | 0.9614 | refine ambient RNA threshold on tumor microenvironment split (scr-14311) |
@@ -122,3 +121,4 @@
 | 2025-12-28 | imaging | dice_score | 0.9485 | adjust tile overlap to eliminate boundary segmentation seams (ima-15834) |
 | 2025-12-29 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15869) |
 | 2025-12-29 | scrna | silhouette_score | 0.9563 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-15893) |
+| 2025-12-30 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-15912) |
