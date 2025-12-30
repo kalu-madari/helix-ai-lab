@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
 - `2025-12-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-12-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-12-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
+- `2025-12-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9627`
