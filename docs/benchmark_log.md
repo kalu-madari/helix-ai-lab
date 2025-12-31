@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-07 | clinical | c_index | 0.9516 | update risk tertile stratification on held-out cohort (cli-14282) |
 | 2025-11-07 | clinical | c_index | 0.9506 | refine minimum cohort size check for subgroup analysis (cli-14285) |
 | 2025-11-08 | scrna | silhouette_score | 0.9614 | refine ambient RNA threshold on tumor microenvironment split (scr-14311) |
 | 2025-11-08 | imaging | dice_score | 0.9603 | tighten circularity threshold for mitotic cell rejection (ima-14315) |
@@ -122,3 +121,4 @@
 | 2025-12-29 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15869) |
 | 2025-12-29 | scrna | silhouette_score | 0.9563 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-15893) |
 | 2025-12-30 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-15912) |
+| 2025-12-31 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-15939) |
