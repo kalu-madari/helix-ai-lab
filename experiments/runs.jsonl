@@ -1,4 +1,3 @@
-{"run_id": "cli-14934", "date": "2025-11-29", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 42, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "bio-14951", "date": "2025-11-29", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 21, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "pro-14953", "date": "2025-11-29", "module": "protein", "metric": "contact_precision@L", "value": 0.9606, "seed": 21, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "bio-14968", "date": "2025-11-29", "module": "bio_rag", "metric": "recall@10", "value": 0.9632, "seed": 1337, "notes": "adjust abstract chunk overlap for method-section context"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-15953", "date": "2025-12-31", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 13, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "bio-15960", "date": "2025-12-31", "module": "bio_rag", "metric": "recall@10", "value": 0.9597, "seed": 2024, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "bio-15962", "date": "2025-12-31", "module": "bio_rag", "metric": "recall@10", "value": 0.9635, "seed": 1337, "notes": "refine top-k cutoff for citation grounding verifier"}
+{"run_id": "bio-15964", "date": "2025-12-31", "module": "bio_rag", "metric": "recall@10", "value": 0.9599, "seed": 7, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
