@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2025-12-15` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9646`
 - `2025-12-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-12-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9627`
 - `2025-12-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9447`
+- `2025-12-31` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9425`
