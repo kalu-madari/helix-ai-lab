@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9591`
 - `2025-12-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9602`
 - `2025-12-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9631`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2025-12-31` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9642`
 - `2025-12-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9585`
 - `2026-01-02` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
+- `2026-01-02` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9415`
