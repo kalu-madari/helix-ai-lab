@@ -1,4 +1,3 @@
-{"run_id": "pro-15037", "date": "2025-12-03", "module": "protein", "metric": "contact_precision@L", "value": 0.9646, "seed": 21, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "pro-15041", "date": "2025-12-03", "module": "protein", "metric": "contact_precision@L", "value": 0.9635, "seed": 2025, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "pro-15042", "date": "2025-12-03", "module": "protein", "metric": "contact_precision@L", "value": 0.9614, "seed": 101, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "scr-15045", "date": "2025-12-03", "module": "scrna", "metric": "silhouette_score", "value": 0.9639, "seed": 101, "notes": "guard z-score scaling against zero-variance genes"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-16021", "date": "2026-01-03", "module": "protein", "metric": "contact_precision@L", "value": 0.9642, "seed": 2026, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "pro-16022", "date": "2026-01-03", "module": "protein", "metric": "contact_precision@L", "value": 0.9611, "seed": 7, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-16027", "date": "2026-01-03", "module": "genomics", "metric": "variant_f1", "value": 0.9632, "seed": 101, "notes": "adjust read depth gate for amplicon hotspot panels"}
+{"run_id": "bio-16029", "date": "2026-01-03", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
