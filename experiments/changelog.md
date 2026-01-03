@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2025-12-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-12-18` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9633`
 - `2025-12-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-01-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9614`
 - `2026-01-03` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9631`
+- `2026-01-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
