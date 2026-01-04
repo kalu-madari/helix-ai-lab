@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9622`
 - `2025-12-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-12-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2025-12-18` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9613`
 - `2026-01-03` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9392`
 - `2026-01-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9549`
+- `2026-01-04` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9575`
