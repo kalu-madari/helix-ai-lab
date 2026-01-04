@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-11 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-14363) |
 | 2025-11-11 | imaging | dice_score | 0.9634 | tune min cell area filter for confluent brightfield frames (ima-14366) |
 | 2025-11-12 | clinical | c_index | 0.9440 | handle tied censoring timestamps in C-index numerator (cli-14386) |
 | 2025-11-12 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-14408) |
@@ -122,3 +121,4 @@
 | 2026-01-02 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-15990) |
 | 2026-01-03 | scrna | silhouette_score | 0.9580 | tighten mitochondrial fraction cutoff for PBMC batches (scr-16036) |
 | 2026-01-04 | scrna | silhouette_score | 0.9625 | update HVG selection budget for atlas integration (scr-16075) |
+| 2026-01-04 | imaging | dice_score | 0.9512 | adjust tile overlap to eliminate boundary segmentation seams (ima-16076) |
