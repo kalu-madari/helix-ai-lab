@@ -1,5 +1,4 @@
 run_id,date,module,config,metric,value,delta
-scr-15266,2025-12-11,scrna,default,silhouette_score,0.9633,-0.0017
 cli-15273,2025-12-11,clinical,default,c_index,0.9605,+0.0020
 scr-15277,2025-12-11,scrna,default,silhouette_score,0.9650,+0.0017
 scr-15283,2025-12-11,scrna,default,silhouette_score,0.9650,+0.0003
@@ -199,3 +198,4 @@ pro-16064,2026-01-04,protein,default,contact_precision@L,0.9450,-0.0014
 cli-16066,2026-01-04,clinical,default,c_index,0.9648,-0.0002
 scr-16071,2026-01-04,scrna,default,silhouette_score,0.9649,+0.0030
 ima-16082,2026-01-05,imaging,default,dice_score,0.9497,-0.0033
+pro-16085,2026-01-05,protein,default,contact_precision@L,0.9613,+0.0037
