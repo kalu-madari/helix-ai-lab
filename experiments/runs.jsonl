@@ -1,4 +1,3 @@
-{"run_id": "scr-15100", "date": "2025-12-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9647, "seed": 13, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "ima-15109", "date": "2025-12-04", "module": "imaging", "metric": "dice_score", "value": 0.9611, "seed": 21, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "scr-15111", "date": "2025-12-05", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 42, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "cli-15113", "date": "2025-12-05", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 42, "notes": "re-evaluate proportional hazards residuals after scaling"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-16089", "date": "2026-01-05", "module": "protein", "metric": "contact_precision@L", "value": 0.9609, "seed": 2026, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "cli-16092", "date": "2026-01-05", "module": "clinical", "metric": "c_index", "value": 0.9633, "seed": 7, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "cli-16093", "date": "2026-01-05", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 101, "notes": "handle tied censoring timestamps in C-index numerator"}
+{"run_id": "pro-16094", "date": "2026-01-05", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
