@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-12-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9648`
 - `2025-12-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9645`
 - `2025-12-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-01-04` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-01-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9512`
+- `2026-01-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9529`
