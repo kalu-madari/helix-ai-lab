@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9542`
 - `2025-12-20` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2025-12-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9533`
 - `2025-12-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9638`
 - `2026-01-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9645`
 - `2026-01-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9634`
+- `2026-01-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9606`
