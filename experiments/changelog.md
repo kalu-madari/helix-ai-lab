@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9633`
 - `2025-12-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9631`
 - `2025-12-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9635`
 - `2025-12-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9602`
 - `2026-01-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9601`
 - `2026-01-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
+- `2026-01-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9624`
