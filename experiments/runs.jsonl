@@ -1,4 +1,3 @@
-{"run_id": "bio-15138", "date": "2025-12-05", "module": "bio_rag", "metric": "recall@10", "value": 0.9612, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "pro-15149", "date": "2025-12-06", "module": "protein", "metric": "contact_precision@L", "value": 0.9632, "seed": 7, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "cli-15151", "date": "2025-12-06", "module": "clinical", "metric": "c_index", "value": 0.9644, "seed": 2024, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "bio-15154", "date": "2025-12-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9605, "seed": 21, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-16115", "date": "2026-01-05", "module": "scrna", "metric": "silhouette_score", "value": 0.9648, "seed": 1337, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "ima-16126", "date": "2026-01-06", "module": "imaging", "metric": "dice_score", "value": 0.9480, "seed": 21, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "pro-16130", "date": "2026-01-06", "module": "protein", "metric": "contact_precision@L", "value": 0.9594, "seed": 77, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
+{"run_id": "ima-16137", "date": "2026-01-06", "module": "imaging", "metric": "dice_score", "value": 0.9491, "seed": 101, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
