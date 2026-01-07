@@ -1,4 +1,3 @@
-{"run_id": "bio-15185", "date": "2025-12-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9601, "seed": 2024, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "gen-15192", "date": "2025-12-07", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2026, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "ima-15195", "date": "2025-12-07", "module": "imaging", "metric": "dice_score", "value": 0.9560, "seed": 101, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "gen-15199", "date": "2025-12-07", "module": "genomics", "metric": "variant_f1", "value": 0.9631, "seed": 2024, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-16160", "date": "2026-01-07", "module": "clinical", "metric": "c_index", "value": 0.9632, "seed": 2025, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "scr-16161", "date": "2026-01-07", "module": "scrna", "metric": "silhouette_score", "value": 0.9631, "seed": 101, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "cli-16164", "date": "2026-01-07", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 21, "notes": "refine minimum cohort size check for subgroup analysis"}
+{"run_id": "ima-16171", "date": "2026-01-07", "module": "imaging", "metric": "dice_score", "value": 0.9559, "seed": 7, "notes": "tighten circularity threshold for mitotic cell rejection"}
