@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9563`
 - `2025-12-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-12-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9599`
 - `2025-12-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9573`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9619`
 - `2026-01-07` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9528`
 - `2026-01-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9649`
+- `2026-01-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
