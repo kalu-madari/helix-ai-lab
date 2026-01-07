@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-21` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-12-21` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9606`
 - `2025-12-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-12-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-07` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9629`
 - `2026-01-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-01-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9563`
+- `2026-01-07` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
