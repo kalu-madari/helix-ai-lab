@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-12 | clinical | c_index | 0.9440 | handle tied censoring timestamps in C-index numerator (cli-14386) |
 | 2025-11-12 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-14408) |
 | 2025-11-13 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-14423) |
 | 2025-11-13 | scrna | silhouette_score | 0.9563 | tighten mitochondrial fraction cutoff for PBMC batches (scr-14425) |
@@ -122,3 +121,4 @@
 | 2026-01-04 | scrna | silhouette_score | 0.9625 | update HVG selection budget for atlas integration (scr-16075) |
 | 2026-01-04 | imaging | dice_score | 0.9512 | adjust tile overlap to eliminate boundary segmentation seams (ima-16076) |
 | 2026-01-06 | protein | contact_precision@L | 0.9635 | calibrate pLDDT confidence threshold for disordered loops (pro-16144) |
+| 2026-01-07 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-16167) |
