@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-22` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9577`
 - `2025-12-22` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2025-12-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2025-12-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9605`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-08` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9620`
 - `2026-01-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-01-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9632`
+- `2026-01-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9605`
