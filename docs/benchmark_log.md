@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-13 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-14423) |
 | 2025-11-13 | scrna | silhouette_score | 0.9563 | tighten mitochondrial fraction cutoff for PBMC batches (scr-14425) |
 | 2025-11-13 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14429) |
 | 2025-11-13 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-14434) |
@@ -122,3 +121,4 @@
 | 2026-01-06 | protein | contact_precision@L | 0.9635 | calibrate pLDDT confidence threshold for disordered loops (pro-16144) |
 | 2026-01-07 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-16167) |
 | 2026-01-08 | clinical | c_index | 0.9600 | refine minimum cohort size check for subgroup analysis (cli-16221) |
+| 2026-01-09 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-16244) |
