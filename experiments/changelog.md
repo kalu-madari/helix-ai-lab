@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9625`
 - `2025-12-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-12-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-12-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-01-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-01-09` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9627`
+- `2026-01-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
