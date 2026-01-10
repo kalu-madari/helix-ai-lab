@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9600`
 - `2025-12-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9593`
 - `2025-12-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9639`
 - `2025-12-24` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-10` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-01-10` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-01-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9592`
+- `2026-01-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9561`
