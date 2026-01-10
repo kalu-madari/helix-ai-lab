@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-24` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9598`
 - `2025-12-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9627`
 - `2025-12-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2025-12-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-09` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9369`
 - `2026-01-10` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-01-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9593`
+- `2026-01-10` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
