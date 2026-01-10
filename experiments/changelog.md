@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-24` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2025-12-24` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9637`
 - `2025-12-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9639`
 - `2025-12-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9561`
 - `2026-01-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9564`
 - `2026-01-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9600`
+- `2026-01-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9580`
