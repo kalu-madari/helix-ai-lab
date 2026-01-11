@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9639`
 - `2025-12-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9637`
 - `2025-12-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9601`
 - `2025-12-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9600`
 - `2026-01-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9580`
 - `2026-01-10` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2026-01-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
