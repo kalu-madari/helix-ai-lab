@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-13 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14429) |
 | 2025-11-13 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-14434) |
 | 2025-11-13 | genomics | variant_f1 | 0.9632 | profile Smith-Waterman banding for indel flank checks (gen-14442) |
 | 2025-11-13 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-14449) |
@@ -122,3 +121,4 @@
 | 2026-01-08 | clinical | c_index | 0.9600 | refine minimum cohort size check for subgroup analysis (cli-16221) |
 | 2026-01-09 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-16244) |
 | 2026-01-10 | drug | pearson_r_pKd | 0.9589 | update Lipinski/Veber screening thresholds for macrocycles (dru-16264) |
+| 2026-01-11 | clinical | c_index | 0.9611 | refine minimum cohort size check for subgroup analysis (cli-16297) |
