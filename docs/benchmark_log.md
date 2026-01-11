@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-13 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-14434) |
 | 2025-11-13 | genomics | variant_f1 | 0.9632 | profile Smith-Waterman banding for indel flank checks (gen-14442) |
 | 2025-11-13 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-14449) |
 | 2025-11-13 | protein | contact_precision@L | 0.9576 | tune MSA depth ceiling for orphan target families (pro-14455) |
@@ -122,3 +121,4 @@
 | 2026-01-09 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-16244) |
 | 2026-01-10 | drug | pearson_r_pKd | 0.9589 | update Lipinski/Veber screening thresholds for macrocycles (dru-16264) |
 | 2026-01-11 | clinical | c_index | 0.9611 | refine minimum cohort size check for subgroup analysis (cli-16297) |
+| 2026-01-11 | clinical | c_index | 0.9599 | tune L2 penalty for high-dimensional gene signature Cox model (cli-16307) |
