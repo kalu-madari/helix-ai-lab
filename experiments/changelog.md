@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9601`
 - `2025-12-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9617`
 - `2025-12-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9568`
 - `2025-12-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-10` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-01-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-01-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9592`
+- `2026-01-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9580`
