@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9568`
 - `2025-12-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9617`
 - `2025-12-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9619`
 - `2025-12-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9592`
 - `2026-01-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9580`
 - `2026-01-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9633`
+- `2026-01-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9600`
