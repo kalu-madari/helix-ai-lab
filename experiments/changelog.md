@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9589`
 - `2025-12-25` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9602`
 - `2025-12-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9628`
 - `2025-12-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9530`
 - `2026-01-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9625`
 - `2026-01-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9619`
+- `2026-01-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9499`
