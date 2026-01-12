@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9631`
 - `2025-12-26` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9633`
 - `2025-12-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9631`
 - `2025-12-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-11` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9645`
 - `2026-01-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9625`
 - `2026-01-12` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
+- `2026-01-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
