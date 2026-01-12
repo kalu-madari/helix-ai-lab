@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-13 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-14449) |
 | 2025-11-13 | protein | contact_precision@L | 0.9576 | tune MSA depth ceiling for orphan target families (pro-14455) |
 | 2025-11-13 | protein | contact_precision@L | 0.9559 | update recycle count preset for multimer evaluation (pro-14458) |
 | 2025-11-14 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-14460) |
@@ -122,3 +121,4 @@
 | 2026-01-11 | clinical | c_index | 0.9611 | refine minimum cohort size check for subgroup analysis (cli-16297) |
 | 2026-01-11 | clinical | c_index | 0.9599 | tune L2 penalty for high-dimensional gene signature Cox model (cli-16307) |
 | 2026-01-11 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-16315) |
+| 2026-01-12 | protein | contact_precision@L | 0.9525 | adjust CA distance cutoff for long-range contact recall (pro-16330) |
