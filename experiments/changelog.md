@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2025-12-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9649`
 - `2025-12-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9627`
 - `2025-12-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-12` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9637`
 - `2026-01-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9475`
 - `2026-01-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2026-01-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
