@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-14 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-14460) |
 | 2025-11-15 | genomics | variant_f1 | 0.9629 | tighten strand bias ceiling for low-VAF somatic calls (gen-14493) |
 | 2025-11-15 | drug | pearson_r_pKd | 0.9532 | update Lipinski/Veber screening thresholds for macrocycles (dru-14527) |
 | 2025-11-16 | protein | contact_precision@L | 0.9573 | tune MSA depth ceiling for orphan target families (pro-14549) |
@@ -122,3 +121,4 @@
 | 2026-01-12 | protein | contact_precision@L | 0.9525 | adjust CA distance cutoff for long-range contact recall (pro-16330) |
 | 2026-01-12 | imaging | dice_score | 0.9618 | tighten circularity threshold for mitotic cell rejection (ima-16342) |
 | 2026-01-12 | protein | contact_precision@L | 0.9621 | calibrate pLDDT confidence threshold for disordered loops (pro-16343) |
+| 2026-01-12 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-16349) |
