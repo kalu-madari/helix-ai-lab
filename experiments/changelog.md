@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9649`
 - `2025-12-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9627`
 - `2025-12-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9638`
 - `2025-12-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9475`
 - `2026-01-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-01-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2026-01-12` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
