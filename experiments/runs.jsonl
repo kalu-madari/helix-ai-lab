@@ -1,4 +1,3 @@
-{"run_id": "bio-15464", "date": "2025-12-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9613, "seed": 21, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "pro-15474", "date": "2025-12-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 101, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "cli-15475", "date": "2025-12-16", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2024, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "bio-15479", "date": "2025-12-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9633, "seed": 2024, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-16384", "date": "2026-01-13", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2024, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "scr-16388", "date": "2026-01-13", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 13, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "ima-16390", "date": "2026-01-13", "module": "imaging", "metric": "dice_score", "value": 0.9626, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
+{"run_id": "cli-16396", "date": "2026-01-13", "module": "clinical", "metric": "c_index", "value": 0.9621, "seed": 77, "notes": "update risk tertile stratification on held-out cohort"}
