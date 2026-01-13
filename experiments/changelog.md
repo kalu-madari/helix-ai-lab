@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2025-12-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9560`
 - `2025-12-27` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-13` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9623`
 - `2026-01-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9647`
 - `2026-01-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9616`
+- `2026-01-13` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
