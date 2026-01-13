@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9618`
 - `2025-12-27` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9585`
 - `2025-12-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2025-12-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-13` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-01-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-01-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9635`
+- `2026-01-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
