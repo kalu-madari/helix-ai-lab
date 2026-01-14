@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-12-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2025-12-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9637`
 - `2025-12-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9611`
 - `2026-01-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9584`
 - `2026-01-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2026-01-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9616`
