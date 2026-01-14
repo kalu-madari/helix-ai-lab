@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-18 | clinical | c_index | 0.9604 | re-evaluate proportional hazards residuals after scaling (cli-14603) |
 | 2025-11-18 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-14619) |
 | 2025-11-18 | bio_rag | recall@10 | 0.9621 | expand MeSH synonym matching for oncology drug aliases (bio-14625) |
 | 2025-11-18 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-14626) |
@@ -122,3 +121,4 @@
 | 2026-01-13 | protein | contact_precision@L | 0.9625 | update recycle count preset for multimer evaluation (pro-16371) |
 | 2026-01-13 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16374) |
 | 2026-01-14 | imaging | dice_score | 0.9640 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16413) |
+| 2026-01-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-16414) |
