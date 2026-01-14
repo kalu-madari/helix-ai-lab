@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9502`
 - `2025-12-29` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9426`
 - `2025-12-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2025-12-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-01-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9644`
 - `2026-01-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9611`
+- `2026-01-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9584`
