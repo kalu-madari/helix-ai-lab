@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2025-12-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-28` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-01-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9634`
 - `2026-01-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9587`
+- `2026-01-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
