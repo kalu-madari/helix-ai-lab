@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-29` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9456`
 - `2025-12-29` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9612`
 - `2025-12-29` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
 - `2025-12-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9578`
 - `2026-01-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9568`
 - `2026-01-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2026-01-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
