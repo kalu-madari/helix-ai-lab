@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2025-12-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9612`
 - `2025-12-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2025-12-30` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9414`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9517`
 - `2026-01-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9616`
 - `2026-01-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9614`
+- `2026-01-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9619`
