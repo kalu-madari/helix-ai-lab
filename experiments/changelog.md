@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9626`
 - `2025-12-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9633`
 - `2025-12-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9553`
 - `2025-12-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
 - `2026-01-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9638`
 - `2026-01-15` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9526`
+- `2026-01-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9517`
