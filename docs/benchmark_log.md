@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-18 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-14626) |
 | 2025-11-18 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14627) |
 | 2025-11-18 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-14632) |
 | 2025-11-18 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-14642) |
@@ -122,3 +121,4 @@
 | 2026-01-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-16414) |
 | 2026-01-14 | clinical | c_index | 0.9636 | refine minimum cohort size check for subgroup analysis (cli-16432) |
 | 2026-01-15 | drug | pearson_r_pKd | 0.9587 | sweep batch size for DTI cross-attention baseline (dru-16453) |
+| 2026-01-15 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-16458) |
