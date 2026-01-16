@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-19 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-14667) |
 | 2025-11-19 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14668) |
 | 2025-11-19 | protein | contact_precision@L | 0.9587 | refine dropout schedule on CAMEO validation split (pro-14671) |
 | 2025-11-21 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14686) |
@@ -122,3 +121,4 @@
 | 2026-01-15 | drug | pearson_r_pKd | 0.9556 | tune Morgan fingerprint radius for kinase scaffold split (dru-16480) |
 | 2026-01-15 | protein | contact_precision@L | 0.9632 | sweep learning rate decay for evoformer lite block (pro-16485) |
 | 2026-01-16 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-16495) |
+| 2026-01-16 | clinical | c_index | 0.9607 | adjust Brier calibration horizon to 36-month survival (cli-16496) |
