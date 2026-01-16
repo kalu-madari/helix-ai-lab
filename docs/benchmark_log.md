@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-19 | drug | pearson_r_pKd | 0.9626 | tune Morgan fingerprint radius for kinase scaffold split (dru-14643) |
 | 2025-11-19 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-14667) |
 | 2025-11-19 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14668) |
 | 2025-11-19 | protein | contact_precision@L | 0.9587 | refine dropout schedule on CAMEO validation split (pro-14671) |
@@ -122,3 +121,4 @@
 | 2026-01-15 | imaging | dice_score | 0.9646 | refine Otsu histogram bins for low-contrast nuclei (ima-16462) |
 | 2026-01-15 | drug | pearson_r_pKd | 0.9556 | tune Morgan fingerprint radius for kinase scaffold split (dru-16480) |
 | 2026-01-15 | protein | contact_precision@L | 0.9632 | sweep learning rate decay for evoformer lite block (pro-16485) |
+| 2026-01-16 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-16495) |
