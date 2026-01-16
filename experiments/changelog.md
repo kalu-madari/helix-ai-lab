@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2025-12-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2025-12-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9627`
 - `2025-12-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9447`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9606`
 - `2026-01-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9593`
 - `2026-01-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9566`
+- `2026-01-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
