@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9447`
 - `2025-12-31` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9425`
 - `2025-12-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9647`
 - `2025-12-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-01-16` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-01-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
+- `2026-01-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9630`
