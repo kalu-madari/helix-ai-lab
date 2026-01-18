@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2025-12-31` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9630`
 - `2025-12-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9618`
 - `2025-12-31` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9588`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-01-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9620`
 - `2026-01-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9632`
+- `2026-01-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9639`
