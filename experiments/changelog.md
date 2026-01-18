@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2025-12-31` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9588`
 - `2025-12-31` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9642`
 - `2025-12-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9585`
 - `2026-01-02` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9639`
 - `2026-01-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
 - `2026-01-18` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9645`
+- `2026-01-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
