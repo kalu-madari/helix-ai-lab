@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-01-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9642`
 - `2026-01-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-01-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9530`
 - `2026-01-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9640`
 - `2026-01-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9638`
+- `2026-01-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9523`
