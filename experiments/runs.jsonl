@@ -1,4 +1,3 @@
-{"run_id": "ima-15673", "date": "2025-12-23", "module": "imaging", "metric": "dice_score", "value": 0.9634, "seed": 2024, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "scr-15683", "date": "2025-12-23", "module": "scrna", "metric": "silhouette_score", "value": 0.9629, "seed": 1337, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "ima-15684", "date": "2025-12-24", "module": "imaging", "metric": "dice_score", "value": 0.9614, "seed": 101, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "ima-15686", "date": "2025-12-24", "module": "imaging", "metric": "dice_score", "value": 0.9627, "seed": 2026, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-16564", "date": "2026-01-19", "module": "clinical", "metric": "c_index", "value": 0.9562, "seed": 2024, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "bio-16571", "date": "2026-01-19", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 7, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "ima-16579", "date": "2026-01-19", "module": "imaging", "metric": "dice_score", "value": 0.9639, "seed": 101, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
+{"run_id": "cli-16582", "date": "2026-01-19", "module": "clinical", "metric": "c_index", "value": 0.9559, "seed": 1337, "notes": "re-evaluate proportional hazards residuals after scaling"}
