@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-21 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-14686) |
 | 2025-11-21 | imaging | dice_score | 0.9616 | refine Otsu histogram bins for low-contrast nuclei (ima-14699) |
 | 2025-11-21 | genomics | variant_f1 | 0.9641 | refine CpG observed/expected ratio cutoff (gen-14703) |
 | 2025-11-22 | imaging | dice_score | 0.9616 | update intensity clipping quantiles for stain normalization (ima-14725) |
@@ -122,3 +121,4 @@
 | 2026-01-16 | clinical | c_index | 0.9607 | adjust Brier calibration horizon to 36-month survival (cli-16496) |
 | 2026-01-16 | scrna | silhouette_score | 0.9629 | guard z-score scaling against zero-variance genes (scr-16503) |
 | 2026-01-19 | scrna | silhouette_score | 0.9602 | refine ambient RNA threshold on tumor microenvironment split (scr-16550) |
+| 2026-01-19 | imaging | dice_score | 0.9636 | refine Otsu histogram bins for low-contrast nuclei (ima-16572) |
