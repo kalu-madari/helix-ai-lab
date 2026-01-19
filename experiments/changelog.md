@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-01-03` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-01-03` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9642`
 - `2026-01-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9638`
 - `2026-01-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9523`
 - `2026-01-19` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2026-01-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
