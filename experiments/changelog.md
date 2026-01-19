@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-02` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9421`
 - `2026-01-02` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-01-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-01-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9562`
 - `2026-01-18` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9613`
 - `2026-01-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9639`
+- `2026-01-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9530`
