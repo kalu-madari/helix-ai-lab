@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-01-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9614`
 - `2026-01-03` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9631`
 - `2026-01-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-01-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9647`
 - `2026-01-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2026-01-20` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9598`
