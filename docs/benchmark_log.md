@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-22 | imaging | dice_score | 0.9616 | update intensity clipping quantiles for stain normalization (ima-14725) |
 | 2025-11-22 | drug | pearson_r_pKd | 0.9638 | update Lipinski/Veber screening thresholds for macrocycles (dru-14730) |
 | 2025-11-22 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14743) |
 | 2025-11-22 | imaging | dice_score | 0.9640 | tune min cell area filter for confluent brightfield frames (ima-14753) |
@@ -122,3 +121,4 @@
 | 2026-01-19 | imaging | dice_score | 0.9636 | refine Otsu histogram bins for low-contrast nuclei (ima-16572) |
 | 2026-01-19 | drug | pearson_r_pKd | 0.9639 | calibrate learning rate on PDBbind refined set (dru-16573) |
 | 2026-01-20 | imaging | dice_score | 0.9597 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16597) |
+| 2026-01-20 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-16598) |
