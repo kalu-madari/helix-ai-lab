@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9613`
 - `2026-01-03` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9392`
 - `2026-01-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9549`
 - `2026-01-04` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9575`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
 - `2026-01-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-01-20` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9582`
+- `2026-01-20` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
