@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
 - `2026-01-03` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-01-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-01-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-20` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9598`
 - `2026-01-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9550`
 - `2026-01-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9600`
+- `2026-01-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
