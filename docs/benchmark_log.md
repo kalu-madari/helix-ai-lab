@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-23 | protein | contact_precision@L | 0.9622 | tune MSA depth ceiling for orphan target families (pro-14763) |
 | 2025-11-24 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-14793) |
 | 2025-11-24 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-14796) |
 | 2025-11-24 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-14797) |
@@ -122,3 +121,4 @@
 | 2026-01-20 | imaging | dice_score | 0.9591 | refine Otsu histogram bins for low-contrast nuclei (ima-16607) |
 | 2026-01-21 | imaging | dice_score | 0.9644 | tighten circularity threshold for mitotic cell rejection (ima-16621) |
 | 2026-01-21 | clinical | c_index | 0.9583 | refine minimum cohort size check for subgroup analysis (cli-16624) |
+| 2026-01-21 | drug | pearson_r_pKd | 0.9644 | adjust Huber delta for noisy BindingDB IC50 labels (dru-16641) |
