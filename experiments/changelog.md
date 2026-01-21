@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-04` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9575`
 - `2026-01-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-01-04` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-01-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-20` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-01-21` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9613`
 - `2026-01-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9621`
+- `2026-01-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9617`
