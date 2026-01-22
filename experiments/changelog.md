@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-05` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9641`
 - `2026-01-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9602`
 - `2026-01-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9601`
 - `2026-01-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9633`
 - `2026-01-22` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9645`
 - `2026-01-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9641`
+- `2026-01-22` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9602`
