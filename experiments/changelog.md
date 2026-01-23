@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9515`
 - `2026-01-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-01-07` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9594`
 - `2026-01-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
 - `2026-01-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9619`
 - `2026-01-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9623`
+- `2026-01-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
