@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-24 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-14796) |
 | 2025-11-24 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-14797) |
 | 2025-11-24 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-14803) |
 | 2025-11-24 | scrna | silhouette_score | 0.9641 | tighten mitochondrial fraction cutoff for PBMC batches (scr-14806) |
@@ -122,3 +121,4 @@
 | 2026-01-21 | clinical | c_index | 0.9583 | refine minimum cohort size check for subgroup analysis (cli-16624) |
 | 2026-01-21 | drug | pearson_r_pKd | 0.9644 | adjust Huber delta for noisy BindingDB IC50 labels (dru-16641) |
 | 2026-01-23 | protein | contact_precision@L | 0.9589 | tune MSA depth ceiling for orphan target families (pro-16689) |
+| 2026-01-23 | clinical | c_index | 0.9591 | handle tied censoring timestamps in C-index numerator (cli-16703) |
