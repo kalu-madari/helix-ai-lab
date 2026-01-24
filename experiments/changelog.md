@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-01-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
 - `2026-01-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9463`
 - `2026-01-08` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9398`
 - `2026-01-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9610`
 - `2026-01-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9594`
+- `2026-01-24` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9381`
