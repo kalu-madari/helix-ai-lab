@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-24 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-14803) |
 | 2025-11-24 | scrna | silhouette_score | 0.9641 | tighten mitochondrial fraction cutoff for PBMC batches (scr-14806) |
 | 2025-11-24 | clinical | c_index | 0.9618 | adjust Brier calibration horizon to 36-month survival (cli-14807) |
 | 2025-11-24 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-14815) |
@@ -122,3 +121,4 @@
 | 2026-01-23 | protein | contact_precision@L | 0.9589 | tune MSA depth ceiling for orphan target families (pro-16689) |
 | 2026-01-23 | clinical | c_index | 0.9591 | handle tied censoring timestamps in C-index numerator (cli-16703) |
 | 2026-01-24 | genomics | variant_f1 | 0.9613 | tune k-mer window size for promoter methylation scan (gen-16713) |
+| 2026-01-24 | drug | pearson_r_pKd | 0.9560 | sweep batch size for DTI cross-attention baseline (dru-16744) |
