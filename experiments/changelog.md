@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9600`
 - `2026-01-08` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9620`
 - `2026-01-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-01-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9423`
 - `2026-01-24` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9356`
 - `2026-01-24` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9621`
+- `2026-01-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9401`
