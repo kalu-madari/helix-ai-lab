@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9563`
 - `2026-01-07` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-01-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9619`
 - `2026-01-07` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9528`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-24` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9630`
 - `2026-01-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9646`
 - `2026-01-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9642`
+- `2026-01-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9616`
