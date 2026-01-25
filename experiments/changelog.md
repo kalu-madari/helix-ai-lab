@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-01-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9619`
 - `2026-01-09` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9369`
 - `2026-01-10` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-01-25` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-01-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2026-01-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
