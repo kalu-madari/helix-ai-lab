@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-01-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-01-09` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9627`
 - `2026-01-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-25` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9508`
 - `2026-01-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-01-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9597`
+- `2026-01-25` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9613`
