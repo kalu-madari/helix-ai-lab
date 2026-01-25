@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-08` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9622`
 - `2026-01-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9630`
 - `2026-01-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9623`
 - `2026-01-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9572`
 - `2026-01-24` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-01-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9387`
+- `2026-01-25` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
