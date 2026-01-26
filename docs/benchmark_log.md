@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-24 | clinical | c_index | 0.9618 | adjust Brier calibration horizon to 36-month survival (cli-14807) |
 | 2025-11-24 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-14815) |
 | 2025-11-25 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-14824) |
 | 2025-11-25 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14842) |
@@ -122,3 +121,4 @@
 | 2026-01-24 | genomics | variant_f1 | 0.9613 | tune k-mer window size for promoter methylation scan (gen-16713) |
 | 2026-01-24 | drug | pearson_r_pKd | 0.9560 | sweep batch size for DTI cross-attention baseline (dru-16744) |
 | 2026-01-25 | genomics | variant_f1 | 0.9624 | profile Smith-Waterman banding for indel flank checks (gen-16753) |
+| 2026-01-26 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-16789) |
