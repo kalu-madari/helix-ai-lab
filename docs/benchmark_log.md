@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-27 | imaging | dice_score | 0.9640 | tighten circularity threshold for mitotic cell rejection (ima-14879) |
 | 2025-11-27 | drug | pearson_r_pKd | 0.9609 | sweep batch size for DTI cross-attention baseline (dru-14885) |
 | 2025-11-28 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-14916) |
 | 2025-11-29 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-14945) |
@@ -122,3 +121,4 @@
 | 2026-01-27 | protein | contact_precision@L | 0.9423 | refine dropout schedule on CAMEO validation split (pro-16819) |
 | 2026-01-27 | scrna | silhouette_score | 0.9550 | tighten mitochondrial fraction cutoff for PBMC batches (scr-16834) |
 | 2026-01-27 | scrna | silhouette_score | 0.9520 | guard z-score scaling against zero-variance genes (scr-16835) |
+| 2026-01-27 | bio_rag | recall@10 | 0.9622 | update hybrid rerank alpha blending MeSH + lexical score (bio-16841) |
