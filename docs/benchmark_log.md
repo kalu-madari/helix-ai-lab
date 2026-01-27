@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-25 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-14842) |
 | 2025-11-26 | protein | contact_precision@L | 0.9611 | sweep learning rate decay for evoformer lite block (pro-14846) |
 | 2025-11-27 | protein | contact_precision@L | 0.9612 | adjust CA distance cutoff for long-range contact recall (pro-14875) |
 | 2025-11-27 | imaging | dice_score | 0.9640 | tighten circularity threshold for mitotic cell rejection (ima-14879) |
@@ -122,3 +121,4 @@
 | 2026-01-26 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-16789) |
 | 2026-01-26 | imaging | dice_score | 0.9615 | tune min cell area filter for confluent brightfield frames (ima-16796) |
 | 2026-01-26 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-16800) |
+| 2026-01-27 | protein | contact_precision@L | 0.9423 | refine dropout schedule on CAMEO validation split (pro-16819) |
