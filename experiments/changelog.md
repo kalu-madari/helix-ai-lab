@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9625`
 - `2026-01-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9619`
 - `2026-01-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9499`
 - `2026-01-11` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-01-27` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-01-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2026-01-27` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9470`
