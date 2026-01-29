@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-12` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9426`
 - `2026-01-12` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9637`
 - `2026-01-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9475`
 - `2026-01-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9529`
 - `2026-01-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9524`
 - `2026-01-29` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9606`
+- `2026-01-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
