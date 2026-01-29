@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9625`
 - `2026-01-12` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-01-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-01-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2026-01-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9633`
 - `2026-01-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9582`
+- `2026-01-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9609`
