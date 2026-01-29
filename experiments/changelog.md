@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-01-12` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-01-12` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-01-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9573`
 - `2026-01-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9626`
 - `2026-01-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9589`
+- `2026-01-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9597`
