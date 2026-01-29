@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9475`
 - `2026-01-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-01-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-01-12` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-29` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9606`
 - `2026-01-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-01-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9573`
+- `2026-01-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9626`
