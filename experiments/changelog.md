@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9641`
 - `2026-01-13` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-01-13` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9623`
 - `2026-01-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9542`
 - `2026-01-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9537`
 - `2026-01-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9591`
+- `2026-01-30` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9602`
