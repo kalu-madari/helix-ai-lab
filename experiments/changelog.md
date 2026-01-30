@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9647`
 - `2026-01-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9616`
 - `2026-01-13` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-01-13` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-30` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9602`
 - `2026-01-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9609`
 - `2026-01-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9560`
+- `2026-01-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9620`
