@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-11-30 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-14988) |
 | 2025-11-30 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-14991) |
 | 2025-12-02 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-15004) |
 | 2025-12-02 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-15010) |
@@ -122,3 +121,4 @@
 | 2026-01-29 | genomics | variant_f1 | 0.9610 | update base quality floor for nanopore polish pass (gen-16863) |
 | 2026-01-29 | genomics | variant_f1 | 0.9589 | tune k-mer window size for promoter methylation scan (gen-16886) |
 | 2026-01-30 | bio_rag | recall@10 | 0.9581 | refine top-k cutoff for citation grounding verifier (bio-16889) |
+| 2026-01-30 | imaging | dice_score | 0.9624 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16905) |
