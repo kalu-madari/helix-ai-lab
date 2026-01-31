@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-05 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-15118) |
 | 2025-12-06 | clinical | c_index | 0.9639 | handle tied censoring timestamps in C-index numerator (cli-15139) |
 | 2025-12-06 | bio_rag | recall@10 | 0.9583 | tune BM25 k1/b saturation params for PubMed abstracts (bio-15150) |
 | 2025-12-06 | protein | contact_precision@L | 0.9602 | refine dropout schedule on CAMEO validation split (pro-15152) |
@@ -122,3 +121,4 @@
 | 2026-01-31 | protein | contact_precision@L | 0.9611 | sweep learning rate decay for evoformer lite block (pro-16938) |
 | 2026-01-31 | drug | pearson_r_pKd | 0.9633 | optimize bitmask Tanimoto screen for virtual library pass (dru-16957) |
 | 2026-01-31 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-16970) |
+| 2026-01-31 | protein | contact_precision@L | 0.9630 | calibrate pLDDT confidence threshold for disordered loops (pro-16971) |
