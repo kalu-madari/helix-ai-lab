@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-02 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-15010) |
 | 2025-12-02 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-15021) |
 | 2025-12-03 | imaging | dice_score | 0.9606 | adjust tile overlap to eliminate boundary segmentation seams (ima-15043) |
 | 2025-12-04 | genomics | variant_f1 | 0.9531 | tune k-mer window size for promoter methylation scan (gen-15076) |
@@ -122,3 +121,4 @@
 | 2026-01-30 | imaging | dice_score | 0.9624 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16905) |
 | 2026-01-30 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-16922) |
 | 2026-01-30 | genomics | variant_f1 | 0.9644 | tune k-mer window size for promoter methylation scan (gen-16928) |
+| 2026-01-31 | bio_rag | recall@10 | 0.9484 | tune BM25 k1/b saturation params for PubMed abstracts (bio-16934) |
