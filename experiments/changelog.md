@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-01-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9643`
 - `2026-01-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-01-14` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-31` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9634`
 - `2026-01-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9630`
 - `2026-01-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2026-01-31` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9615`
