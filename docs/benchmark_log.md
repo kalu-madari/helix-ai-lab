@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-03 | imaging | dice_score | 0.9606 | adjust tile overlap to eliminate boundary segmentation seams (ima-15043) |
 | 2025-12-04 | genomics | variant_f1 | 0.9531 | tune k-mer window size for promoter methylation scan (gen-15076) |
 | 2025-12-04 | protein | contact_precision@L | 0.9627 | adjust CA distance cutoff for long-range contact recall (pro-15107) |
 | 2025-12-05 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-15118) |
@@ -122,3 +121,4 @@
 | 2026-01-30 | genomics | variant_f1 | 0.9644 | tune k-mer window size for promoter methylation scan (gen-16928) |
 | 2026-01-31 | bio_rag | recall@10 | 0.9484 | tune BM25 k1/b saturation params for PubMed abstracts (bio-16934) |
 | 2026-01-31 | bio_rag | recall@10 | 0.9535 | tune BM25 k1/b saturation params for PubMed abstracts (bio-16937) |
+| 2026-01-31 | protein | contact_precision@L | 0.9611 | sweep learning rate decay for evoformer lite block (pro-16938) |
