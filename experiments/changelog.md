@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9584`
 - `2026-01-14` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-01-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9616`
 - `2026-01-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9546`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9640`
 - `2026-02-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-02-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
+- `2026-02-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9644`
