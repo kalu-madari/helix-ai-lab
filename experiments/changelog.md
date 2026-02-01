@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9634`
 - `2026-01-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9587`
 - `2026-01-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-01-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-01-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9634`
 - `2026-01-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9582`
 - `2026-01-31` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9505`
+- `2026-02-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
