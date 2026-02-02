@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-06 | protein | contact_precision@L | 0.9600 | update recycle count preset for multimer evaluation (pro-15171) |
 | 2025-12-06 | scrna | silhouette_score | 0.9546 | adjust min_genes filter to drop empty droplets (scr-15177) |
 | 2025-12-08 | clinical | c_index | 0.9588 | tune L2 penalty for high-dimensional gene signature Cox model (cli-15220) |
 | 2025-12-08 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-15236) |
@@ -122,3 +121,4 @@
 | 2026-02-02 | bio_rag | recall@10 | 0.9585 | benchmark token chunking latency on baseline corpus (bio-17002) |
 | 2026-02-02 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-17012) |
 | 2026-02-02 | clinical | c_index | 0.9575 | adjust Brier calibration horizon to 36-month survival (cli-17019) |
+| 2026-02-02 | clinical | c_index | 0.9557 | refine minimum cohort size check for subgroup analysis (cli-17021) |
