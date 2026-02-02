@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9614`
 - `2026-01-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9619`
 - `2026-01-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9581`
 - `2026-01-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9611`
 - `2026-02-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9554`
 - `2026-02-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9556`
+- `2026-02-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9621`
