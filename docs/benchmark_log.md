@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-06 | scrna | silhouette_score | 0.9546 | adjust min_genes filter to drop empty droplets (scr-15177) |
 | 2025-12-08 | clinical | c_index | 0.9588 | tune L2 penalty for high-dimensional gene signature Cox model (cli-15220) |
 | 2025-12-08 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-15236) |
 | 2025-12-09 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-15241) |
@@ -122,3 +121,4 @@
 | 2026-02-02 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-17012) |
 | 2026-02-02 | clinical | c_index | 0.9575 | adjust Brier calibration horizon to 36-month survival (cli-17019) |
 | 2026-02-02 | clinical | c_index | 0.9557 | refine minimum cohort size check for subgroup analysis (cli-17021) |
+| 2026-02-02 | drug | pearson_r_pKd | 0.9616 | tune Morgan fingerprint radius for kinase scaffold split (dru-17030) |
