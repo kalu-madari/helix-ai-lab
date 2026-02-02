@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9638`
 - `2026-01-15` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9526`
 - `2026-01-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9517`
 - `2026-01-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-02` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-02-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-02-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9634`
+- `2026-02-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9627`
