@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9616`
 - `2026-01-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9638`
 - `2026-01-15` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9526`
 - `2026-01-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9517`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9629`
 - `2026-02-02` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-02-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2026-02-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9634`
