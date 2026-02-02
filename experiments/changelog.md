@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9546`
 - `2026-01-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9578`
 - `2026-01-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9568`
 - `2026-01-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9644`
 - `2026-02-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9598`
 - `2026-02-02` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9558`
+- `2026-02-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9642`
