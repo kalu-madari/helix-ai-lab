@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-06 | drug | pearson_r_pKd | 0.9537 | tune Morgan fingerprint radius for kinase scaffold split (dru-15159) |
 | 2025-12-06 | bio_rag | recall@10 | 0.9582 | adjust abstract chunk overlap for method-section context (bio-15167) |
 | 2025-12-06 | protein | contact_precision@L | 0.9600 | update recycle count preset for multimer evaluation (pro-15171) |
 | 2025-12-06 | scrna | silhouette_score | 0.9546 | adjust min_genes filter to drop empty droplets (scr-15177) |
@@ -122,3 +121,4 @@
 | 2026-02-01 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16976) |
 | 2026-02-02 | protein | contact_precision@L | 0.9537 | calibrate pLDDT confidence threshold for disordered loops (pro-17001) |
 | 2026-02-02 | bio_rag | recall@10 | 0.9585 | benchmark token chunking latency on baseline corpus (bio-17002) |
+| 2026-02-02 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-17012) |
