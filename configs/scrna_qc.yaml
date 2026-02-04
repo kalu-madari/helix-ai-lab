@@ -5,4 +5,4 @@ max_mito_pct: 20.0
 min_cells_per_gene: 5
 target_sum: 10000.0
 n_top_hvgs: 1500
-seed: 2024
+seed: 101
