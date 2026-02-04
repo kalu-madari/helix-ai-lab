@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9620`
 - `2026-01-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9632`
 - `2026-01-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9639`
 - `2026-01-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-02-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-02-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9558`
+- `2026-02-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9528`
