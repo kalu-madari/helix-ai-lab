@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9593`
 - `2026-01-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9566`
 - `2026-01-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-01-16` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9618`
 - `2026-02-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-02-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9563`
+- `2026-02-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
