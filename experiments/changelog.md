@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9630`
 - `2026-01-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9625`
 - `2026-01-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-01-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-04` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9639`
 - `2026-02-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-02-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9621`
+- `2026-02-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
