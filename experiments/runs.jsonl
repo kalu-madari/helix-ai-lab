@@ -1,4 +1,3 @@
-{"run_id": "ima-16059", "date": "2026-01-04", "module": "imaging", "metric": "dice_score", "value": 0.9465, "seed": 7, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "scr-16061", "date": "2026-01-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2026, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "scr-16062", "date": "2026-01-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9619, "seed": 7, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "pro-16064", "date": "2026-01-04", "module": "protein", "metric": "contact_precision@L", "value": 0.9450, "seed": 7, "notes": "tune MSA depth ceiling for orphan target families"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-17060", "date": "2026-02-04", "module": "clinical", "metric": "c_index", "value": 0.9590, "seed": 42, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "ima-17073", "date": "2026-02-04", "module": "imaging", "metric": "dice_score", "value": 0.9547, "seed": 13, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "gen-17074", "date": "2026-02-06", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 101, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "cli-17080", "date": "2026-02-06", "module": "clinical", "metric": "c_index", "value": 0.9640, "seed": 2026, "notes": "update risk tertile stratification on held-out cohort"}
