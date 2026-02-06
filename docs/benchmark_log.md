@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-11 | protein | contact_precision@L | 0.9579 | update recycle count preset for multimer evaluation (pro-15278) |
 | 2025-12-11 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15289) |
 | 2025-12-11 | clinical | c_index | 0.9587 | handle tied censoring timestamps in C-index numerator (cli-15293) |
 | 2025-12-11 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-15298) |
@@ -122,3 +121,4 @@
 | 2026-02-04 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-17047) |
 | 2026-02-04 | imaging | dice_score | 0.9502 | tighten circularity threshold for mitotic cell rejection (ima-17061) |
 | 2026-02-04 | protein | contact_precision@L | 0.9489 | tune MSA depth ceiling for orphan target families (pro-17069) |
+| 2026-02-06 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-17094) |
