@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-18` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9645`
 - `2026-01-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9562`
 - `2026-01-18` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9613`
 - `2026-01-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9501`
 - `2026-02-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9508`
 - `2026-02-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9629`
+- `2026-02-06` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
