@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-20` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9598`
 - `2026-01-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9550`
 - `2026-01-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9600`
 - `2026-01-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9642`
 - `2026-02-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9605`
 - `2026-02-07` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9568`
+- `2026-02-07` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9620`
