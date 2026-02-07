@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9647`
 - `2026-01-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-01-20` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9598`
 - `2026-01-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9550`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9568`
 - `2026-02-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-02-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9642`
+- `2026-02-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9605`
