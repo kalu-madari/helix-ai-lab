@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-19` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-01-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-01-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9647`
 - `2026-01-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9589`
 - `2026-02-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9556`
 - `2026-02-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9568`
+- `2026-02-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
