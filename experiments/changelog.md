@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-21` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9600`
 - `2026-01-21` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9610`
 - `2026-01-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-01-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9610`
 - `2026-02-08` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9648`
 - `2026-02-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9511`
+- `2026-02-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9603`
