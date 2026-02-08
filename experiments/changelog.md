@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9644`
 - `2026-01-21` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9641`
 - `2026-01-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9619`
 - `2026-01-21` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9599`
 - `2026-02-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
 - `2026-02-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-02-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9629`
