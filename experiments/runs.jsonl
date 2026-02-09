@@ -1,4 +1,3 @@
-{"run_id": "scr-16115", "date": "2026-01-05", "module": "scrna", "metric": "silhouette_score", "value": 0.9648, "seed": 1337, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "ima-16126", "date": "2026-01-06", "module": "imaging", "metric": "dice_score", "value": 0.9480, "seed": 21, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "pro-16130", "date": "2026-01-06", "module": "protein", "metric": "contact_precision@L", "value": 0.9594, "seed": 77, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "ima-16137", "date": "2026-01-06", "module": "imaging", "metric": "dice_score", "value": 0.9491, "seed": 101, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-17150", "date": "2026-02-08", "module": "protein", "metric": "contact_precision@L", "value": 0.9605, "seed": 101, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "gen-17151", "date": "2026-02-08", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2024, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-17157", "date": "2026-02-08", "module": "protein", "metric": "contact_precision@L", "value": 0.9637, "seed": 13, "notes": "sweep learning rate decay for evoformer lite block"}
+{"run_id": "ima-17166", "date": "2026-02-09", "module": "imaging", "metric": "dice_score", "value": 0.9635, "seed": 2024, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
