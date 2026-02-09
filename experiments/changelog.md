@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-21` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9532`
 - `2026-01-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9633`
 - `2026-01-22` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9645`
 - `2026-01-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-09` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9604`
 - `2026-02-09` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9527`
 - `2026-02-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9589`
+- `2026-02-09` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9502`
