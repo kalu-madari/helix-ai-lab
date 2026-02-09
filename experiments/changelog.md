@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9621`
 - `2026-01-21` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-01-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9599`
 - `2026-01-21` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9532`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-02-08` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9517`
 - `2026-02-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9639`
+- `2026-02-09` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9604`
