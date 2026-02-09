@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-22` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9602`
 - `2026-01-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9640`
 - `2026-01-22` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-01-22` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-09` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9463`
 - `2026-02-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-02-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9584`
+- `2026-02-09` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9614`
