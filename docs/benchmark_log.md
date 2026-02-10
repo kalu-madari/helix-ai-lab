@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-13 | protein | contact_precision@L | 0.9607 | update recycle count preset for multimer evaluation (pro-15333) |
 | 2025-12-13 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15334) |
 | 2025-12-13 | protein | contact_precision@L | 0.9615 | calibrate pLDDT confidence threshold for disordered loops (pro-15353) |
 | 2025-12-13 | scrna | silhouette_score | 0.9597 | adjust min_genes filter to drop empty droplets (scr-15361) |
@@ -122,3 +121,4 @@
 | 2026-02-08 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-17152) |
 | 2026-02-09 | clinical | c_index | 0.9648 | tune L2 penalty for high-dimensional gene signature Cox model (cli-17194) |
 | 2026-02-10 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-17209) |
+| 2026-02-10 | scrna | silhouette_score | 0.9598 | update HVG selection budget for atlas integration (scr-17236) |
