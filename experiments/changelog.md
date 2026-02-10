@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-24` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9648`
 - `2026-01-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9616`
 - `2026-01-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9423`
 - `2026-01-24` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9356`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9636`
 - `2026-02-10` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9610`
 - `2026-02-10` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9614`
+- `2026-02-10` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9631`
