@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9576`
 - `2026-01-24` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9630`
 - `2026-01-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9646`
 - `2026-01-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9644`
 - `2026-02-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-02-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2026-02-10` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9599`
