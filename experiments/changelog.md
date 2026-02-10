@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
 - `2026-01-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9619`
 - `2026-01-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9623`
 - `2026-01-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-02-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-02-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9626`
+- `2026-02-10` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9581`
