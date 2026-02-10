@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
 - `2026-01-22` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9627`
 - `2026-01-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9637`
 - `2026-01-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9641`
 - `2026-02-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9589`
 - `2026-02-10` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9635`
+- `2026-02-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
