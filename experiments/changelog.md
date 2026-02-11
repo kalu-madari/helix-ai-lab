@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-25` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-01-25` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9508`
 - `2026-01-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-01-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9628`
 - `2026-02-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9639`
 - `2026-02-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-02-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9644`
