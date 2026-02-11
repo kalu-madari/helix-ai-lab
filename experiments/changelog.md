@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-24` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9621`
 - `2026-01-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9401`
 - `2026-01-24` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9627`
 - `2026-01-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9398`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-02-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-02-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-02-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
