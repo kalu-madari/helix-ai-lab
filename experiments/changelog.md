@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-24` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-01-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9387`
 - `2026-01-25` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-01-25` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9508`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9641`
 - `2026-02-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9612`
 - `2026-02-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9628`
+- `2026-02-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9639`
