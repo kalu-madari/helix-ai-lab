@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-14 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-15395) |
 | 2025-12-14 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-15398) |
 | 2025-12-15 | imaging | dice_score | 0.9613 | adjust tile overlap to eliminate boundary segmentation seams (ima-15435) |
 | 2025-12-16 | protein | contact_precision@L | 0.9597 | calibrate pLDDT confidence threshold for disordered loops (pro-15466) |
@@ -122,3 +121,4 @@
 | 2026-02-11 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-17256) |
 | 2026-02-12 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-17289) |
 | 2026-02-12 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-17310) |
+| 2026-02-12 | genomics | variant_f1 | 0.9606 | tighten strand bias ceiling for low-VAF somatic calls (gen-17315) |
