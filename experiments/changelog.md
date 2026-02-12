@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-01-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-01-26` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-01-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9631`
 - `2026-02-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9571`
 - `2026-02-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
+- `2026-02-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9519`
