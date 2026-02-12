@@ -1,4 +1,3 @@
-{"run_id": "pro-16233", "date": "2026-01-08", "module": "protein", "metric": "contact_precision@L", "value": 0.9405, "seed": 7, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "pro-16235", "date": "2026-01-08", "module": "protein", "metric": "contact_precision@L", "value": 0.9422, "seed": 42, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "gen-16242", "date": "2026-01-09", "module": "genomics", "metric": "variant_f1", "value": 0.9648, "seed": 21, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "bio-16243", "date": "2026-01-09", "module": "bio_rag", "metric": "recall@10", "value": 0.9645, "seed": 77, "notes": "expand MeSH synonym matching for oncology drug aliases"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-17313", "date": "2026-02-12", "module": "protein", "metric": "contact_precision@L", "value": 0.9628, "seed": 101, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "bio-17319", "date": "2026-02-12", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2026, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "pro-17324", "date": "2026-02-12", "module": "protein", "metric": "contact_precision@L", "value": 0.9636, "seed": 21, "notes": "refine dropout schedule on CAMEO validation split"}
+{"run_id": "cli-17329", "date": "2026-02-12", "module": "clinical", "metric": "c_index", "value": 0.9485, "seed": 77, "notes": "update risk tertile stratification on held-out cohort"}
