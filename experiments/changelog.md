@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-01-26` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-01-26` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9347`
 - `2026-01-26` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-12` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9603`
 - `2026-02-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9523`
 - `2026-02-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-02-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9610`
