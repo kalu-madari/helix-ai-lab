@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9638`
 - `2026-01-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9644`
 - `2026-01-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9648`
 - `2026-01-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-13` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9578`
 - `2026-02-13` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-02-13` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9616`
+- `2026-02-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
