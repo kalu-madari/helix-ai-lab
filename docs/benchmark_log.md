@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-16 | protein | contact_precision@L | 0.9597 | calibrate pLDDT confidence threshold for disordered loops (pro-15466) |
 | 2025-12-16 | clinical | c_index | 0.9638 | update risk tertile stratification on held-out cohort (cli-15477) |
 | 2025-12-16 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-15478) |
 | 2025-12-17 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-15493) |
@@ -122,3 +121,4 @@
 | 2026-02-12 | genomics | variant_f1 | 0.9606 | tighten strand bias ceiling for low-VAF somatic calls (gen-17315) |
 | 2026-02-12 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-17327) |
 | 2026-02-13 | genomics | variant_f1 | 0.9574 | update base quality floor for nanopore polish pass (gen-17335) |
+| 2026-02-13 | clinical | c_index | 0.9504 | handle tied censoring timestamps in C-index numerator (cli-17348) |
