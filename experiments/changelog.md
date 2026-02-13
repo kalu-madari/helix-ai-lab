@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-27` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9470`
 - `2026-01-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2026-01-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9633`
 - `2026-01-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9582`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9543`
 - `2026-02-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-02-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2026-02-13` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9631`
