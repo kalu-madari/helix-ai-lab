@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-26` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-01-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
 - `2026-01-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-01-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-02-12` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9541`
 - `2026-02-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9571`
+- `2026-02-13` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9578`
