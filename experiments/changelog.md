@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2026-01-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9633`
 - `2026-01-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9582`
 - `2026-01-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-02-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-02-13` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9631`
+- `2026-02-13` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
