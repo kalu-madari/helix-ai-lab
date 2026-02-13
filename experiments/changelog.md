@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-01-27` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9470`
 - `2026-01-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2026-01-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9633`
@@ -181,4 +180,5 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9520`
 - `2026-02-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9612`
 - `2026-02-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9543`
+- `2026-02-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-02-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
