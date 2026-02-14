@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9628`
 - `2026-01-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9542`
 - `2026-01-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9537`
 - `2026-01-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9591`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-02-14` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9603`
 - `2026-02-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2026-02-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9614`
