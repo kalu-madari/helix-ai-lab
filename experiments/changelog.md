@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-01-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9573`
 - `2026-01-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9626`
 - `2026-01-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9589`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-13` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9616`
 - `2026-02-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9617`
 - `2026-02-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9643`
+- `2026-02-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9642`
