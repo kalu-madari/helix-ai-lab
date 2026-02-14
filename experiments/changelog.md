@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9537`
 - `2026-01-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9591`
 - `2026-01-30` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9602`
 - `2026-01-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-02-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9614`
 - `2026-02-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9615`
+- `2026-02-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9482`
