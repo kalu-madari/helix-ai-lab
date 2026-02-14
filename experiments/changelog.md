@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9524`
 - `2026-01-29` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9606`
 - `2026-01-29` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-01-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9573`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-02-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-02-13` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9616`
+- `2026-02-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9617`
