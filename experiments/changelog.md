@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9630`
 - `2026-01-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-01-31` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9615`
 - `2026-01-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9576`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-02-15` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9561`
 - `2026-02-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9566`
+- `2026-02-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
