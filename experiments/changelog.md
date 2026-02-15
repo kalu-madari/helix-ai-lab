@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9576`
 - `2026-01-31` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9634`
 - `2026-01-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9582`
 - `2026-01-31` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9505`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
 - `2026-02-15` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9531`
 - `2026-02-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9576`
+- `2026-02-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9588`
