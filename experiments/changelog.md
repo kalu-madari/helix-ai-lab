@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-31` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9634`
 - `2026-01-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9630`
 - `2026-01-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-01-31` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9576`
 - `2026-02-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-02-15` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9561`
+- `2026-02-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9566`
