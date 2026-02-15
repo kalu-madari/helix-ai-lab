@@ -1,4 +1,3 @@
-{"run_id": "ima-16370", "date": "2026-01-13", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2026, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "pro-16372", "date": "2026-01-13", "module": "protein", "metric": "contact_precision@L", "value": 0.9600, "seed": 1337, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "ima-16375", "date": "2026-01-13", "module": "imaging", "metric": "dice_score", "value": 0.9611, "seed": 77, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "gen-16379", "date": "2026-01-13", "module": "genomics", "metric": "variant_f1", "value": 0.9611, "seed": 21, "notes": "update base quality floor for nanopore polish pass"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-17453", "date": "2026-02-15", "module": "bio_rag", "metric": "recall@10", "value": 0.9555, "seed": 1337, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "scr-17456", "date": "2026-02-15", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 42, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "cli-17460", "date": "2026-02-15", "module": "clinical", "metric": "c_index", "value": 0.9618, "seed": 2024, "notes": "update risk tertile stratification on held-out cohort"}
+{"run_id": "ima-17462", "date": "2026-02-15", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 1337, "notes": "update intensity clipping quantiles for stain normalization"}
