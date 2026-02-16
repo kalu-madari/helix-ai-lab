@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9583`
 - `2026-02-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9626`
 - `2026-02-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
 - `2026-02-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9571`
 - `2026-02-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9596`
 - `2026-02-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9569`
+- `2026-02-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9564`
