@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-19 | imaging | dice_score | 0.9646 | tighten circularity threshold for mitotic cell rejection (ima-15562) |
 | 2025-12-19 | drug | pearson_r_pKd | 0.9633 | adjust Huber delta for noisy BindingDB IC50 labels (dru-15563) |
 | 2025-12-19 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-15567) |
 | 2025-12-21 | drug | pearson_r_pKd | 0.9631 | sweep batch size for DTI cross-attention baseline (dru-15615) |
@@ -122,3 +121,4 @@
 | 2026-02-14 | bio_rag | recall@10 | 0.9557 | tune BM25 k1/b saturation params for PubMed abstracts (bio-17398) |
 | 2026-02-14 | protein | contact_precision@L | 0.9634 | refine dropout schedule on CAMEO validation split (pro-17417) |
 | 2026-02-15 | clinical | c_index | 0.9550 | adjust Brier calibration horizon to 36-month survival (cli-17426) |
+| 2026-02-16 | imaging | dice_score | 0.9648 | benchmark 256px vs 384px patch throughput on WSI crops (ima-17487) |
