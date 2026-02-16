@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
 - `2026-02-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9584`
 - `2026-02-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9640`
 - `2026-02-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9569`
 - `2026-02-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9564`
 - `2026-02-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9597`
+- `2026-02-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9553`
