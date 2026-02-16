@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-01-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9582`
 - `2026-01-31` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9505`
 - `2026-02-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
 - `2026-02-01` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9576`
 - `2026-02-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9588`
 - `2026-02-16` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9559`
+- `2026-02-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9543`
