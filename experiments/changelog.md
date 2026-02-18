@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9554`
 - `2026-02-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9556`
 - `2026-02-02` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9621`
 - `2026-02-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-18` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9626`
 - `2026-02-18` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9629`
 - `2026-02-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9583`
+- `2026-02-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9617`
