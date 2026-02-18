@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-02` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9642`
 - `2026-02-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9629`
 - `2026-02-02` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-02-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9631`
 - `2026-02-18` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9611`
 - `2026-02-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9545`
+- `2026-02-18` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9647`
