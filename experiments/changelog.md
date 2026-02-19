@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-02` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9648`
 - `2026-02-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9618`
 - `2026-02-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-02-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9563`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-18` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9590`
 - `2026-02-18` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-02-18` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9587`
+- `2026-02-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9632`
