@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-21 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-15616) |
 | 2025-12-21 | scrna | silhouette_score | 0.9632 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-15617) |
 | 2025-12-21 | bio_rag | recall@10 | 0.9622 | tune BM25 k1/b saturation params for PubMed abstracts (bio-15623) |
 | 2025-12-22 | clinical | c_index | 0.9628 | re-evaluate proportional hazards residuals after scaling (cli-15647) |
@@ -122,3 +121,4 @@
 | 2026-02-16 | protein | contact_precision@L | 0.9574 | adjust CA distance cutoff for long-range contact recall (pro-17499) |
 | 2026-02-18 | drug | pearson_r_pKd | 0.9601 | adjust Huber delta for noisy BindingDB IC50 labels (dru-17511) |
 | 2026-02-18 | clinical | c_index | 0.9577 | handle tied censoring timestamps in C-index numerator (cli-17531) |
+| 2026-02-19 | protein | contact_precision@L | 0.9597 | sweep learning rate decay for evoformer lite block (pro-17548) |
