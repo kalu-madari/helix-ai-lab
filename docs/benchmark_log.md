@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-21 | bio_rag | recall@10 | 0.9622 | tune BM25 k1/b saturation params for PubMed abstracts (bio-15623) |
 | 2025-12-22 | clinical | c_index | 0.9628 | re-evaluate proportional hazards residuals after scaling (cli-15647) |
 | 2025-12-22 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-15651) |
 | 2025-12-22 | genomics | variant_f1 | 0.9603 | tighten strand bias ceiling for low-VAF somatic calls (gen-15653) |
@@ -122,3 +121,4 @@
 | 2026-02-18 | clinical | c_index | 0.9577 | handle tied censoring timestamps in C-index numerator (cli-17531) |
 | 2026-02-19 | protein | contact_precision@L | 0.9597 | sweep learning rate decay for evoformer lite block (pro-17548) |
 | 2026-02-19 | genomics | variant_f1 | 0.9518 | adjust read depth gate for amplicon hotspot panels (gen-17554) |
+| 2026-02-19 | genomics | variant_f1 | 0.9516 | refine CpG observed/expected ratio cutoff (gen-17563) |
