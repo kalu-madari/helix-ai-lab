@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-02-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-02-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9558`
 - `2026-02-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9528`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-20` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9549`
 - `2026-02-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9559`
 - `2026-02-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9599`
+- `2026-02-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9625`
