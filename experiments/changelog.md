@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9563`
 - `2026-02-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-02-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-02-04` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9632`
 - `2026-02-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9624`
 - `2026-02-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9631`
+- `2026-02-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
