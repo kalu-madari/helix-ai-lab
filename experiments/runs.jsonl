@@ -1,4 +1,3 @@
-{"run_id": "pro-16504", "date": "2026-01-16", "module": "protein", "metric": "contact_precision@L", "value": 0.9609, "seed": 77, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "ima-16507", "date": "2026-01-16", "module": "imaging", "metric": "dice_score", "value": 0.9649, "seed": 1337, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "cli-16510", "date": "2026-01-16", "module": "clinical", "metric": "c_index", "value": 0.9646, "seed": 2026, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "gen-16513", "date": "2026-01-16", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 1337, "notes": "tune k-mer window size for promoter methylation scan"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-17568", "date": "2026-02-19", "module": "clinical", "metric": "c_index", "value": 0.9648, "seed": 77, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "scr-17570", "date": "2026-02-19", "module": "scrna", "metric": "silhouette_score", "value": 0.9586, "seed": 101, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "gen-17577", "date": "2026-02-20", "module": "genomics", "metric": "variant_f1", "value": 0.9533, "seed": 77, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "scr-17586", "date": "2026-02-20", "module": "scrna", "metric": "silhouette_score", "value": 0.9588, "seed": 101, "notes": "guard z-score scaling against zero-variance genes"}
