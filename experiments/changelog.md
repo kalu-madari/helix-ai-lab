@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9621`
 - `2026-02-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-02-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-02-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9558`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9614`
 - `2026-02-20` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9549`
 - `2026-02-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9559`
+- `2026-02-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9599`
