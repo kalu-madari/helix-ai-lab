@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-02-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-02-04` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9639`
 - `2026-02-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9624`
 - `2026-02-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9631`
 - `2026-02-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-02-20` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
