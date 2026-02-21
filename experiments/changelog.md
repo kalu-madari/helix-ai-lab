@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9501`
 - `2026-02-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9508`
 - `2026-02-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9629`
 - `2026-02-06` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9613`
 - `2026-02-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9582`
 - `2026-02-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9629`
+- `2026-02-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
