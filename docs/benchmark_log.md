@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-22 | genomics | variant_f1 | 0.9603 | tighten strand bias ceiling for low-VAF somatic calls (gen-15653) |
 | 2025-12-23 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-15665) |
 | 2025-12-24 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-15685) |
 | 2025-12-24 | imaging | dice_score | 0.9604 | tune min cell area filter for confluent brightfield frames (ima-15695) |
@@ -122,3 +121,4 @@
 | 2026-02-19 | genomics | variant_f1 | 0.9516 | refine CpG observed/expected ratio cutoff (gen-17563) |
 | 2026-02-19 | protein | contact_precision@L | 0.9615 | calibrate pLDDT confidence threshold for disordered loops (pro-17564) |
 | 2026-02-20 | scrna | silhouette_score | 0.9615 | tighten mitochondrial fraction cutoff for PBMC batches (scr-17588) |
+| 2026-02-21 | scrna | silhouette_score | 0.9576 | adjust min_genes filter to drop empty droplets (scr-17601) |
