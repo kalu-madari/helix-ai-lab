@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-25 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-15733) |
 | 2025-12-25 | scrna | silhouette_score | 0.9624 | update HVG selection budget for atlas integration (scr-15737) |
 | 2025-12-25 | drug | pearson_r_pKd | 0.9594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-15740) |
 | 2025-12-25 | bio_rag | recall@10 | 0.9646 | tune BM25 k1/b saturation params for PubMed abstracts (bio-15747) |
@@ -122,3 +121,4 @@
 | 2026-02-21 | genomics | variant_f1 | 0.9477 | refine CpG observed/expected ratio cutoff (gen-17611) |
 | 2026-02-22 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-17631) |
 | 2026-02-22 | clinical | c_index | 0.9628 | handle tied censoring timestamps in C-index numerator (cli-17632) |
+| 2026-02-22 | bio_rag | recall@10 | 0.9576 | expand MeSH synonym matching for oncology drug aliases (bio-17636) |
