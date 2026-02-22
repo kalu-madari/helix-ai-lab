@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-25 | drug | pearson_r_pKd | 0.9594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-15740) |
 | 2025-12-25 | bio_rag | recall@10 | 0.9646 | tune BM25 k1/b saturation params for PubMed abstracts (bio-15747) |
 | 2025-12-26 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-15767) |
 | 2025-12-26 | imaging | dice_score | 0.9606 | benchmark 256px vs 384px patch throughput on WSI crops (ima-15785) |
@@ -122,3 +121,4 @@
 | 2026-02-22 | clinical | c_index | 0.9628 | handle tied censoring timestamps in C-index numerator (cli-17632) |
 | 2026-02-22 | bio_rag | recall@10 | 0.9576 | expand MeSH synonym matching for oncology drug aliases (bio-17636) |
 | 2026-02-22 | scrna | silhouette_score | 0.9636 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-17650) |
+| 2026-02-22 | clinical | c_index | 0.9634 | tune L2 penalty for high-dimensional gene signature Cox model (cli-17660) |
