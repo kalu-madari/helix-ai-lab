@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-24 | imaging | dice_score | 0.9604 | tune min cell area filter for confluent brightfield frames (ima-15695) |
 | 2025-12-24 | drug | pearson_r_pKd | 0.9582 | update Lipinski/Veber screening thresholds for macrocycles (dru-15707) |
 | 2025-12-25 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-15733) |
 | 2025-12-25 | scrna | silhouette_score | 0.9624 | update HVG selection budget for atlas integration (scr-15737) |
@@ -122,3 +121,4 @@
 | 2026-02-21 | scrna | silhouette_score | 0.9576 | adjust min_genes filter to drop empty droplets (scr-17601) |
 | 2026-02-21 | genomics | variant_f1 | 0.9485 | adjust read depth gate for amplicon hotspot panels (gen-17602) |
 | 2026-02-21 | genomics | variant_f1 | 0.9477 | refine CpG observed/expected ratio cutoff (gen-17611) |
+| 2026-02-22 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-17631) |
