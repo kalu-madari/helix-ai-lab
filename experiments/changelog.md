@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9556`
 - `2026-02-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9568`
 - `2026-02-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-02-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9592`
 - `2026-02-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-02-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9614`
+- `2026-02-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
