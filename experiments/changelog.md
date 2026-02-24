@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9614`
 - `2026-02-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-02-08` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9526`
 - `2026-02-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9631`
 - `2026-02-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9617`
 - `2026-02-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9598`
+- `2026-02-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
