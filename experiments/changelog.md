@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-07` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9536`
 - `2026-02-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9603`
 - `2026-02-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9614`
 - `2026-02-07` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-02-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-02-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9631`
+- `2026-02-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9617`
