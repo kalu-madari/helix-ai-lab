@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-02-07` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9536`
 - `2026-02-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9603`
 - `2026-02-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-02-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-02-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
+- `2026-02-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9631`
