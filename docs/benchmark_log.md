@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-26 | imaging | dice_score | 0.9606 | benchmark 256px vs 384px patch throughput on WSI crops (ima-15785) |
 | 2025-12-27 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-15828) |
 | 2025-12-28 | imaging | dice_score | 0.9485 | adjust tile overlap to eliminate boundary segmentation seams (ima-15834) |
 | 2025-12-29 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15869) |
@@ -122,3 +121,4 @@
 | 2026-02-22 | clinical | c_index | 0.9634 | tune L2 penalty for high-dimensional gene signature Cox model (cli-17660) |
 | 2026-02-24 | genomics | variant_f1 | 0.9560 | adjust read depth gate for amplicon hotspot panels (gen-17714) |
 | 2026-02-24 | drug | pearson_r_pKd | 0.9648 | sweep batch size for DTI cross-attention baseline (dru-17715) |
+| 2026-02-25 | clinical | c_index | 0.9619 | refine minimum cohort size check for subgroup analysis (cli-17742) |
