@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-09` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9604`
 - `2026-02-09` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9527`
 - `2026-02-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9589`
 - `2026-02-09` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9502`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9584`
 - `2026-02-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-02-25` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
+- `2026-02-25` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
