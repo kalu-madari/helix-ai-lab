@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9629`
 - `2026-02-08` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9547`
 - `2026-02-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-02-08` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9517`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9559`
 - `2026-02-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-02-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2026-02-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9603`
