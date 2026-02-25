@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-09` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9502`
 - `2026-02-09` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9463`
 - `2026-02-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-02-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-25` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-02-25` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9520`
 - `2026-02-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9630`
+- `2026-02-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
