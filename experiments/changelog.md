@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-08` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9511`
 - `2026-02-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9603`
 - `2026-02-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9599`
 - `2026-02-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9615`
 - `2026-02-24` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-02-24` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9635`
+- `2026-02-25` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9604`
