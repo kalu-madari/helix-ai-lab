@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9630`
 - `2026-02-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-02-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9629`
 - `2026-02-08` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9547`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-25` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9604`
 - `2026-02-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9578`
 - `2026-02-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9559`
+- `2026-02-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
