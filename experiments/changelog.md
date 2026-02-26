@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-10` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9635`
 - `2026-02-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-02-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-02-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-26` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-02-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9632`
 - `2026-02-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
+- `2026-02-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9582`
