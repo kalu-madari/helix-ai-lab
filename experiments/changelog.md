@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-09` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9614`
 - `2026-02-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9558`
 - `2026-02-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9641`
 - `2026-02-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9589`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-02-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9606`
 - `2026-02-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9626`
+- `2026-02-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9589`
