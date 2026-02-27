@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-11` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9645`
 - `2026-02-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9648`
 - `2026-02-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9649`
 - `2026-02-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-27` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9596`
 - `2026-02-27` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9614`
 - `2026-02-27` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9582`
+- `2026-02-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9591`
