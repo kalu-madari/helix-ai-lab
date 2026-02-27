@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9612`
 - `2026-02-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9628`
 - `2026-02-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9639`
 - `2026-02-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9630`
 - `2026-02-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9620`
 - `2026-02-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9552`
+- `2026-02-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9609`
