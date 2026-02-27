@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-29 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-15869) |
 | 2025-12-29 | scrna | silhouette_score | 0.9563 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-15893) |
 | 2025-12-30 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-15912) |
 | 2025-12-31 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-15939) |
@@ -122,3 +121,4 @@
 | 2026-02-25 | clinical | c_index | 0.9619 | refine minimum cohort size check for subgroup analysis (cli-17742) |
 | 2026-02-25 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-17760) |
 | 2026-02-26 | bio_rag | recall@10 | 0.9637 | expand MeSH synonym matching for oncology drug aliases (bio-17801) |
+| 2026-02-27 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-17833) |
