@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2025-12-30 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-15912) |
 | 2025-12-31 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-15939) |
 | 2026-01-02 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-15990) |
 | 2026-01-03 | scrna | silhouette_score | 0.9580 | tighten mitochondrial fraction cutoff for PBMC batches (scr-16036) |
@@ -122,3 +121,4 @@
 | 2026-02-26 | bio_rag | recall@10 | 0.9637 | expand MeSH synonym matching for oncology drug aliases (bio-17801) |
 | 2026-02-27 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-17833) |
 | 2026-02-27 | imaging | dice_score | 0.9634 | tighten circularity threshold for mitotic cell rejection (ima-17839) |
+| 2026-02-27 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-17840) |
