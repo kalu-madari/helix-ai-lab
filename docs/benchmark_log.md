@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-03 | scrna | silhouette_score | 0.9580 | tighten mitochondrial fraction cutoff for PBMC batches (scr-16036) |
 | 2026-01-04 | scrna | silhouette_score | 0.9625 | update HVG selection budget for atlas integration (scr-16075) |
 | 2026-01-04 | imaging | dice_score | 0.9512 | adjust tile overlap to eliminate boundary segmentation seams (ima-16076) |
 | 2026-01-06 | protein | contact_precision@L | 0.9635 | calibrate pLDDT confidence threshold for disordered loops (pro-16144) |
@@ -122,3 +121,4 @@
 | 2026-02-27 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-17840) |
 | 2026-02-28 | protein | contact_precision@L | 0.9649 | sweep learning rate decay for evoformer lite block (pro-17848) |
 | 2026-02-28 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-17852) |
+| 2026-02-28 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-17854) |
