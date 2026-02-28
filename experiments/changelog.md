@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9622`
 - `2026-02-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-02-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9597`
 - `2026-02-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-28` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9584`
 - `2026-02-28` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-02-28` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9618`
+- `2026-02-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9648`
