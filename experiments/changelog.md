@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-02-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9644`
 - `2026-02-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9622`
 - `2026-02-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9609`
 - `2026-02-27` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9645`
 - `2026-02-28` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9584`
+- `2026-02-28` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
