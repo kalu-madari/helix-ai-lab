@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-02 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-15990) |
 | 2026-01-03 | scrna | silhouette_score | 0.9580 | tighten mitochondrial fraction cutoff for PBMC batches (scr-16036) |
 | 2026-01-04 | scrna | silhouette_score | 0.9625 | update HVG selection budget for atlas integration (scr-16075) |
 | 2026-01-04 | imaging | dice_score | 0.9512 | adjust tile overlap to eliminate boundary segmentation seams (ima-16076) |
@@ -122,3 +121,4 @@
 | 2026-02-27 | imaging | dice_score | 0.9634 | tighten circularity threshold for mitotic cell rejection (ima-17839) |
 | 2026-02-27 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-17840) |
 | 2026-02-28 | protein | contact_precision@L | 0.9649 | sweep learning rate decay for evoformer lite block (pro-17848) |
+| 2026-02-28 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-17852) |
