@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9597`
 - `2026-02-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-02-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9631`
 - `2026-02-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9571`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-28` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9618`
 - `2026-02-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9648`
 - `2026-02-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2026-02-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
