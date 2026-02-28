@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-02-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9631`
 - `2026-02-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9571`
 - `2026-02-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9648`
 - `2026-02-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-02-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2026-02-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9551`
