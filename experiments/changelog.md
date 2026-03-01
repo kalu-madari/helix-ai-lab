@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
 - `2026-02-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9523`
 - `2026-02-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9620`
 - `2026-02-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9520`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-01` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9595`
 - `2026-03-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9607`
 - `2026-03-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9615`
+- `2026-03-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9581`
