@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-02-12` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9541`
 - `2026-02-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9571`
 - `2026-02-13` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9578`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-01` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9644`
 - `2026-03-01` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9611`
 - `2026-03-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-03-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9626`
