@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-02-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9610`
 - `2026-02-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-02-12` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9541`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-02-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9517`
 - `2026-02-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9555`
 - `2026-03-01` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9644`
+- `2026-03-01` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9611`
