@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-13` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9632`
 - `2026-02-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-02-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-02-13` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9648`
 - `2026-03-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9639`
 - `2026-03-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2026-03-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
