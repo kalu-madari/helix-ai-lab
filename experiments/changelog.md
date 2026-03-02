@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-02-13` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9631`
 - `2026-02-13` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-02-13` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9576`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9641`
 - `2026-03-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-03-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
+- `2026-03-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9598`
