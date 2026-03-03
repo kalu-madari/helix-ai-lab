@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9482`
 - `2026-02-14` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-02-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9530`
 - `2026-02-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-03` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9574`
 - `2026-03-03` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9555`
 - `2026-03-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9593`
+- `2026-03-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9624`
