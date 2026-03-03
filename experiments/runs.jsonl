@@ -1,4 +1,3 @@
-{"run_id": "pro-16869", "date": "2026-01-29", "module": "protein", "metric": "contact_precision@L", "value": 0.9497, "seed": 101, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "pro-16874", "date": "2026-01-29", "module": "protein", "metric": "contact_precision@L", "value": 0.9530, "seed": 2024, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "scr-16884", "date": "2026-01-29", "module": "scrna", "metric": "silhouette_score", "value": 0.9535, "seed": 2025, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "ima-16892", "date": "2026-01-30", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2024, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-17965", "date": "2026-03-03", "module": "genomics", "metric": "variant_f1", "value": 0.9577, "seed": 13, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "ima-17973", "date": "2026-03-03", "module": "imaging", "metric": "dice_score", "value": 0.9638, "seed": 101, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "pro-17974", "date": "2026-03-03", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2025, "notes": "tune MSA depth ceiling for orphan target families"}
+{"run_id": "scr-17975", "date": "2026-03-03", "module": "scrna", "metric": "silhouette_score", "value": 0.9588, "seed": 7, "notes": "update HVG selection budget for atlas integration"}
