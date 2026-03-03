@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-06 | protein | contact_precision@L | 0.9635 | calibrate pLDDT confidence threshold for disordered loops (pro-16144) |
 | 2026-01-07 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-16167) |
 | 2026-01-08 | clinical | c_index | 0.9600 | refine minimum cohort size check for subgroup analysis (cli-16221) |
 | 2026-01-09 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-16244) |
@@ -122,3 +121,4 @@
 | 2026-02-28 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-17854) |
 | 2026-02-28 | imaging | dice_score | 0.9644 | update intensity clipping quantiles for stain normalization (ima-17859) |
 | 2026-03-01 | genomics | variant_f1 | 0.9591 | tune k-mer window size for promoter methylation scan (gen-17882) |
+| 2026-03-03 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-17958) |
