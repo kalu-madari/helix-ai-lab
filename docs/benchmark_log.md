@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-09 | genomics | variant_f1 | 0.9640 | tighten strand bias ceiling for low-VAF somatic calls (gen-16244) |
 | 2026-01-10 | drug | pearson_r_pKd | 0.9589 | update Lipinski/Veber screening thresholds for macrocycles (dru-16264) |
 | 2026-01-11 | clinical | c_index | 0.9611 | refine minimum cohort size check for subgroup analysis (cli-16297) |
 | 2026-01-11 | clinical | c_index | 0.9599 | tune L2 penalty for high-dimensional gene signature Cox model (cli-16307) |
@@ -122,3 +121,4 @@
 | 2026-03-03 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-17958) |
 | 2026-03-03 | protein | contact_precision@L | 0.9648 | calibrate pLDDT confidence threshold for disordered loops (pro-17962) |
 | 2026-03-03 | imaging | dice_score | 0.9620 | tune min cell area filter for confluent brightfield frames (ima-17966) |
+| 2026-03-04 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-17988) |
