@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-15` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-02-15` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9561`
 - `2026-02-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9566`
 - `2026-02-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-04` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9633`
 - `2026-03-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-03-04` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9626`
+- `2026-03-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
