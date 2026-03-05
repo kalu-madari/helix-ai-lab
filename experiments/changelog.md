@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9549`
 - `2026-02-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-02-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9602`
 - `2026-02-16` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-05` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-03-05` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9643`
 - `2026-03-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2026-03-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
