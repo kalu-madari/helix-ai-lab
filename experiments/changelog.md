@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9596`
 - `2026-02-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9569`
 - `2026-02-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9564`
 - `2026-02-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-05` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9602`
 - `2026-03-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-03-05` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9574`
+- `2026-03-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
