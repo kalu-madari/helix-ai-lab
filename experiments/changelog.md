@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9631`
 - `2026-02-18` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9611`
 - `2026-02-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9545`
 - `2026-02-18` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9638`
 - `2026-03-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9646`
 - `2026-03-05` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2026-03-05` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9606`
