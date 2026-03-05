@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-11 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-16315) |
 | 2026-01-12 | protein | contact_precision@L | 0.9525 | adjust CA distance cutoff for long-range contact recall (pro-16330) |
 | 2026-01-12 | imaging | dice_score | 0.9618 | tighten circularity threshold for mitotic cell rejection (ima-16342) |
 | 2026-01-12 | protein | contact_precision@L | 0.9621 | calibrate pLDDT confidence threshold for disordered loops (pro-16343) |
@@ -122,3 +121,4 @@
 | 2026-03-04 | imaging | dice_score | 0.9645 | adjust tile overlap to eliminate boundary segmentation seams (ima-17994) |
 | 2026-03-04 | genomics | variant_f1 | 0.9545 | tune k-mer window size for promoter methylation scan (gen-17999) |
 | 2026-03-05 | genomics | variant_f1 | 0.9624 | update base quality floor for nanopore polish pass (gen-18008) |
+| 2026-03-05 | drug | pearson_r_pKd | 0.9638 | update Lipinski/Veber screening thresholds for macrocycles (dru-18016) |
