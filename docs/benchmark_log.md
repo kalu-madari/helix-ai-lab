@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-12 | protein | contact_precision@L | 0.9621 | calibrate pLDDT confidence threshold for disordered loops (pro-16343) |
 | 2026-01-12 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-16349) |
 | 2026-01-13 | genomics | variant_f1 | 0.9639 | update base quality floor for nanopore polish pass (gen-16367) |
 | 2026-01-13 | protein | contact_precision@L | 0.9625 | update recycle count preset for multimer evaluation (pro-16371) |
@@ -122,3 +121,4 @@
 | 2026-03-05 | drug | pearson_r_pKd | 0.9638 | update Lipinski/Veber screening thresholds for macrocycles (dru-18016) |
 | 2026-03-05 | protein | contact_precision@L | 0.9549 | tune MSA depth ceiling for orphan target families (pro-18026) |
 | 2026-03-05 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-18037) |
+| 2026-03-05 | drug | pearson_r_pKd | 0.9578 | tune Morgan fingerprint radius for kinase scaffold split (dru-18041) |
