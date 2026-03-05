@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9553`
 - `2026-02-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9549`
 - `2026-02-16` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-02-16` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-05` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-03-05` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-03-05` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9643`
+- `2026-03-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
