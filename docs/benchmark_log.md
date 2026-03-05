@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-11 | clinical | c_index | 0.9599 | tune L2 penalty for high-dimensional gene signature Cox model (cli-16307) |
 | 2026-01-11 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-16315) |
 | 2026-01-12 | protein | contact_precision@L | 0.9525 | adjust CA distance cutoff for long-range contact recall (pro-16330) |
 | 2026-01-12 | imaging | dice_score | 0.9618 | tighten circularity threshold for mitotic cell rejection (ima-16342) |
@@ -122,3 +121,4 @@
 | 2026-03-04 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-17988) |
 | 2026-03-04 | imaging | dice_score | 0.9645 | adjust tile overlap to eliminate boundary segmentation seams (ima-17994) |
 | 2026-03-04 | genomics | variant_f1 | 0.9545 | tune k-mer window size for promoter methylation scan (gen-17999) |
+| 2026-03-05 | genomics | variant_f1 | 0.9624 | update base quality floor for nanopore polish pass (gen-18008) |
