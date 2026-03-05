@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9543`
 - `2026-02-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9571`
 - `2026-02-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9596`
 - `2026-02-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9569`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-05` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-03-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9641`
 - `2026-03-05` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9602`
+- `2026-03-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
