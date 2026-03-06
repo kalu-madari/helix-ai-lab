@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9545`
 - `2026-02-18` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9647`
 - `2026-02-18` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9620`
 - `2026-02-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-05` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-03-05` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9606`
 - `2026-03-06` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2026-03-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9636`
