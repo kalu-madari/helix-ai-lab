@@ -1,4 +1,3 @@
-{"run_id": "bio-17034", "date": "2026-02-02", "module": "bio_rag", "metric": "recall@10", "value": 0.9567, "seed": 2024, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "pro-17040", "date": "2026-02-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9627, "seed": 1337, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "cli-17045", "date": "2026-02-04", "module": "clinical", "metric": "c_index", "value": 0.9620, "seed": 42, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "ima-17051", "date": "2026-02-04", "module": "imaging", "metric": "dice_score", "value": 0.9517, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-18092", "date": "2026-03-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9601, "seed": 2024, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "bio-18094", "date": "2026-03-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9594, "seed": 42, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "ima-18100", "date": "2026-03-07", "module": "imaging", "metric": "dice_score", "value": 0.9648, "seed": 21, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
+{"run_id": "gen-18103", "date": "2026-03-07", "module": "genomics", "metric": "variant_f1", "value": 0.9620, "seed": 2024, "notes": "update base quality floor for nanopore polish pass"}
