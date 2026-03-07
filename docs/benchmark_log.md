@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-14 | imaging | dice_score | 0.9640 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16413) |
 | 2026-01-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-16414) |
 | 2026-01-14 | clinical | c_index | 0.9636 | refine minimum cohort size check for subgroup analysis (cli-16432) |
 | 2026-01-15 | drug | pearson_r_pKd | 0.9587 | sweep batch size for DTI cross-attention baseline (dru-16453) |
@@ -122,3 +121,4 @@
 | 2026-03-06 | imaging | dice_score | 0.9617 | benchmark 256px vs 384px patch throughput on WSI crops (ima-18067) |
 | 2026-03-07 | imaging | dice_score | 0.9631 | adjust tile overlap to eliminate boundary segmentation seams (ima-18077) |
 | 2026-03-07 | imaging | dice_score | 0.9586 | update intensity clipping quantiles for stain normalization (ima-18086) |
+| 2026-03-07 | genomics | variant_f1 | 0.9592 | update base quality floor for nanopore polish pass (gen-18093) |
