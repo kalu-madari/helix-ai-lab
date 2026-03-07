@@ -1,4 +1,3 @@
-{"run_id": "bio-16990", "date": "2026-02-01", "module": "bio_rag", "metric": "recall@10", "value": 0.9557, "seed": 7, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "ima-17004", "date": "2026-02-02", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2025, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "dru-17014", "date": "2026-02-02", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9646, "seed": 101, "notes": "calibrate learning rate on PDBbind refined set"}
 {"run_id": "cli-17015", "date": "2026-02-02", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2026, "notes": "refine minimum cohort size check for subgroup analysis"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-18059", "date": "2026-03-06", "module": "clinical", "metric": "c_index", "value": 0.9646, "seed": 2024, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "pro-18068", "date": "2026-03-06", "module": "protein", "metric": "contact_precision@L", "value": 0.9552, "seed": 21, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "scr-18073", "date": "2026-03-06", "module": "scrna", "metric": "silhouette_score", "value": 0.9618, "seed": 2024, "notes": "update HVG selection budget for atlas integration"}
+{"run_id": "ima-18078", "date": "2026-03-07", "module": "imaging", "metric": "dice_score", "value": 0.9597, "seed": 2026, "notes": "tighten circularity threshold for mitotic cell rejection"}
