@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-13 | protein | contact_precision@L | 0.9625 | update recycle count preset for multimer evaluation (pro-16371) |
 | 2026-01-13 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16374) |
 | 2026-01-14 | imaging | dice_score | 0.9640 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16413) |
 | 2026-01-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-16414) |
@@ -122,3 +121,4 @@
 | 2026-03-05 | drug | pearson_r_pKd | 0.9578 | tune Morgan fingerprint radius for kinase scaffold split (dru-18041) |
 | 2026-03-05 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-18048) |
 | 2026-03-06 | imaging | dice_score | 0.9617 | benchmark 256px vs 384px patch throughput on WSI crops (ima-18067) |
+| 2026-03-07 | imaging | dice_score | 0.9631 | adjust tile overlap to eliminate boundary segmentation seams (ima-18077) |
