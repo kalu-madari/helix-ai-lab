@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-18` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-02-18` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9587`
 - `2026-02-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9632`
 - `2026-02-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-08` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-03-08` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-03-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9637`
+- `2026-03-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
