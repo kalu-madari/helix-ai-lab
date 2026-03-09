@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-20` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9549`
 - `2026-02-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9559`
 - `2026-02-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9599`
 - `2026-02-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9613`
 - `2026-03-09` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-03-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9559`
+- `2026-03-09` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
