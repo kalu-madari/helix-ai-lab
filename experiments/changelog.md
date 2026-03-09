@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9625`
 - `2026-02-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9585`
 - `2026-02-21` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-02-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-09` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-03-09` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9643`
 - `2026-03-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2026-03-09` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9493`
