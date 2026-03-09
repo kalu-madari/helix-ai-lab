@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9624`
 - `2026-02-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9631`
 - `2026-02-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-02-20` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-03-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9642`
 - `2026-03-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
+- `2026-03-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9633`
