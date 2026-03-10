@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-21` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-02-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9613`
 - `2026-02-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9582`
 - `2026-02-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-03-09` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9493`
 - `2026-03-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9515`
+- `2026-03-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
