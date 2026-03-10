@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9582`
 - `2026-02-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9629`
 - `2026-02-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-02-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9515`
 - `2026-03-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-03-10` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9533`
+- `2026-03-10` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
