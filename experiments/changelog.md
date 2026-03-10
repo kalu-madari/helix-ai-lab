@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-02-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9583`
 - `2026-02-22` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-02-22` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-10` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9533`
 - `2026-03-10` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-03-10` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9593`
+- `2026-03-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9599`
