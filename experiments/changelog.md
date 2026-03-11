@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9632`
 - `2026-02-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9629`
 - `2026-02-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9592`
 - `2026-02-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-10` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9574`
 - `2026-03-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9604`
 - `2026-03-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9621`
+- `2026-03-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9647`
