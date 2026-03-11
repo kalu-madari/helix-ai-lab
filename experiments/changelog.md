@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9592`
 - `2026-02-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-02-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9614`
 - `2026-02-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9621`
 - `2026-03-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9647`
 - `2026-03-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9619`
+- `2026-03-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9643`
