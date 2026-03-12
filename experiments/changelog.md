@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-25` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9559`
 - `2026-02-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-02-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-02-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9603`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-03-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-03-12` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2026-03-12` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
