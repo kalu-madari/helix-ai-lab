@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-02-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-02-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9631`
 - `2026-02-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9587`
 - `2026-03-11` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9598`
 - `2026-03-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9616`
+- `2026-03-12` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
