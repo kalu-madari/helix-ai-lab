@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-16 | clinical | c_index | 0.9607 | adjust Brier calibration horizon to 36-month survival (cli-16496) |
 | 2026-01-16 | scrna | silhouette_score | 0.9629 | guard z-score scaling against zero-variance genes (scr-16503) |
 | 2026-01-19 | scrna | silhouette_score | 0.9602 | refine ambient RNA threshold on tumor microenvironment split (scr-16550) |
 | 2026-01-19 | imaging | dice_score | 0.9636 | refine Otsu histogram bins for low-contrast nuclei (ima-16572) |
@@ -122,3 +121,4 @@
 | 2026-03-11 | imaging | dice_score | 0.9626 | benchmark 256px vs 384px patch throughput on WSI crops (ima-18220) |
 | 2026-03-12 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-18240) |
 | 2026-03-12 | clinical | c_index | 0.9624 | refine minimum cohort size check for subgroup analysis (cli-18257) |
+| 2026-03-12 | protein | contact_precision@L | 0.9589 | update recycle count preset for multimer evaluation (pro-18263) |
