@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-25` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9520`
 - `2026-02-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9630`
 - `2026-02-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9626`
 - `2026-02-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-13` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-03-13` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-03-13` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2026-03-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
