@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9626`
 - `2026-02-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9589`
 - `2026-02-26` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-02-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9624`
 - `2026-03-13` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-03-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9613`
+- `2026-03-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
