@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-19 | scrna | silhouette_score | 0.9602 | refine ambient RNA threshold on tumor microenvironment split (scr-16550) |
 | 2026-01-19 | imaging | dice_score | 0.9636 | refine Otsu histogram bins for low-contrast nuclei (ima-16572) |
 | 2026-01-19 | drug | pearson_r_pKd | 0.9639 | calibrate learning rate on PDBbind refined set (dru-16573) |
 | 2026-01-20 | imaging | dice_score | 0.9597 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16597) |
@@ -122,3 +121,4 @@
 | 2026-03-12 | clinical | c_index | 0.9624 | refine minimum cohort size check for subgroup analysis (cli-18257) |
 | 2026-03-12 | protein | contact_precision@L | 0.9589 | update recycle count preset for multimer evaluation (pro-18263) |
 | 2026-03-12 | bio_rag | recall@10 | 0.9634 | expand MeSH synonym matching for oncology drug aliases (bio-18269) |
+| 2026-03-13 | scrna | silhouette_score | 0.9627 | guard z-score scaling against zero-variance genes (scr-18298) |
