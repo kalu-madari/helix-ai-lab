@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9644`
 - `2026-02-26` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-02-26` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9604`
 - `2026-02-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9572`
 - `2026-03-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
 - `2026-03-14` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9610`
+- `2026-03-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9573`
