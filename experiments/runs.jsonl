@@ -1,4 +1,3 @@
-{"run_id": "pro-17272", "date": "2026-02-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9647, "seed": 13, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "cli-17278", "date": "2026-02-11", "module": "clinical", "metric": "c_index", "value": 0.9613, "seed": 7, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "gen-17281", "date": "2026-02-11", "module": "genomics", "metric": "variant_f1", "value": 0.9611, "seed": 77, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "bio-17283", "date": "2026-02-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2024, "notes": "expand MeSH synonym matching for oncology drug aliases"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-18309", "date": "2026-03-14", "module": "genomics", "metric": "variant_f1", "value": 0.9644, "seed": 1337, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "bio-18311", "date": "2026-03-14", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2026, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "scr-18314", "date": "2026-03-14", "module": "scrna", "metric": "silhouette_score", "value": 0.9616, "seed": 2025, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
+{"run_id": "bio-18317", "date": "2026-03-14", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2025, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
