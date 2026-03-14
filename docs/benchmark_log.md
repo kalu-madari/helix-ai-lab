@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-19 | drug | pearson_r_pKd | 0.9639 | calibrate learning rate on PDBbind refined set (dru-16573) |
 | 2026-01-20 | imaging | dice_score | 0.9597 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16597) |
 | 2026-01-20 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-16598) |
 | 2026-01-20 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-16604) |
@@ -122,3 +121,4 @@
 | 2026-03-12 | bio_rag | recall@10 | 0.9634 | expand MeSH synonym matching for oncology drug aliases (bio-18269) |
 | 2026-03-13 | scrna | silhouette_score | 0.9627 | guard z-score scaling against zero-variance genes (scr-18298) |
 | 2026-03-14 | protein | contact_precision@L | 0.9550 | tune MSA depth ceiling for orphan target families (pro-18310) |
+| 2026-03-14 | genomics | variant_f1 | 0.9615 | tune k-mer window size for promoter methylation scan (gen-18321) |
