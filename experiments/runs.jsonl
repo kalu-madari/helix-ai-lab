@@ -1,4 +1,3 @@
-{"run_id": "cli-17306", "date": "2026-02-12", "module": "clinical", "metric": "c_index", "value": 0.9535, "seed": 2026, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "ima-17311", "date": "2026-02-12", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 13, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "cli-17312", "date": "2026-02-12", "module": "clinical", "metric": "c_index", "value": 0.9509, "seed": 2026, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "pro-17313", "date": "2026-02-12", "module": "protein", "metric": "contact_precision@L", "value": 0.9628, "seed": 101, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-18339", "date": "2026-03-14", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 1337, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "ima-18342", "date": "2026-03-14", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2026, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "bio-18343", "date": "2026-03-14", "module": "bio_rag", "metric": "recall@10", "value": 0.9646, "seed": 42, "notes": "expand MeSH synonym matching for oncology drug aliases"}
+{"run_id": "ima-18344", "date": "2026-03-14", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2025, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
