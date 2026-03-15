@@ -1,4 +1,3 @@
-{"run_id": "cli-17329", "date": "2026-02-12", "module": "clinical", "metric": "c_index", "value": 0.9485, "seed": 77, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "cli-17330", "date": "2026-02-12", "module": "clinical", "metric": "c_index", "value": 0.9536, "seed": 101, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "bio-17333", "date": "2026-02-12", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 101, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "gen-17340", "date": "2026-02-13", "module": "genomics", "metric": "variant_f1", "value": 0.9601, "seed": 7, "notes": "profile Smith-Waterman banding for indel flank checks"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-18360", "date": "2026-03-15", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2024, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "gen-18372", "date": "2026-03-15", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2026, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "pro-18373", "date": "2026-03-15", "module": "protein", "metric": "contact_precision@L", "value": 0.9648, "seed": 2024, "notes": "sweep learning rate decay for evoformer lite block"}
+{"run_id": "scr-18380", "date": "2026-03-15", "module": "scrna", "metric": "silhouette_score", "value": 0.9562, "seed": 2026, "notes": "guard z-score scaling against zero-variance genes"}
