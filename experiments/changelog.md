@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
 - `2026-02-27` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9596`
 - `2026-02-27` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9614`
 - `2026-02-27` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9582`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9649`
 - `2026-03-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9632`
 - `2026-03-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9570`
+- `2026-03-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9596`
