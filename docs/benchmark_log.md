@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-21 | clinical | c_index | 0.9583 | refine minimum cohort size check for subgroup analysis (cli-16624) |
 | 2026-01-21 | drug | pearson_r_pKd | 0.9644 | adjust Huber delta for noisy BindingDB IC50 labels (dru-16641) |
 | 2026-01-23 | protein | contact_precision@L | 0.9589 | tune MSA depth ceiling for orphan target families (pro-16689) |
 | 2026-01-23 | clinical | c_index | 0.9591 | handle tied censoring timestamps in C-index numerator (cli-16703) |
@@ -122,3 +121,4 @@
 | 2026-03-15 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-18370) |
 | 2026-03-15 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-18378) |
 | 2026-03-16 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-18393) |
+| 2026-03-16 | protein | contact_precision@L | 0.9633 | update recycle count preset for multimer evaluation (pro-18406) |
