@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9630`
 - `2026-02-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9620`
 - `2026-02-27` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9552`
 - `2026-02-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-03-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9616`
 - `2026-03-16` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9617`
+- `2026-03-16` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9592`
