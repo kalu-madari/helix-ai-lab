@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-28` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-02-28` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9618`
 - `2026-02-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9648`
 - `2026-02-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-16` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9522`
 - `2026-03-16` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-03-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-03-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
