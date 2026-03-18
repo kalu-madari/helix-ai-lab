@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9635`
 - `2026-03-01` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9583`
 - `2026-03-01` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9595`
 - `2026-03-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9626`
 - `2026-03-18` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9628`
 - `2026-03-18` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9646`
+- `2026-03-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9624`
