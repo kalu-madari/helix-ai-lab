@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-02-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9555`
 - `2026-03-01` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9644`
 - `2026-03-01` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9611`
 - `2026-03-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9592`
 - `2026-03-18` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-03-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9617`
+- `2026-03-18` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9593`
