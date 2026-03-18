@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-23 | clinical | c_index | 0.9591 | handle tied censoring timestamps in C-index numerator (cli-16703) |
 | 2026-01-24 | genomics | variant_f1 | 0.9613 | tune k-mer window size for promoter methylation scan (gen-16713) |
 | 2026-01-24 | drug | pearson_r_pKd | 0.9560 | sweep batch size for DTI cross-attention baseline (dru-16744) |
 | 2026-01-25 | genomics | variant_f1 | 0.9624 | profile Smith-Waterman banding for indel flank checks (gen-16753) |
@@ -122,3 +121,4 @@
 | 2026-03-16 | protein | contact_precision@L | 0.9633 | update recycle count preset for multimer evaluation (pro-18406) |
 | 2026-03-17 | genomics | variant_f1 | 0.9546 | profile Smith-Waterman banding for indel flank checks (gen-18417) |
 | 2026-03-17 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-18432) |
+| 2026-03-18 | scrna | silhouette_score | 0.9637 | tighten mitochondrial fraction cutoff for PBMC batches (scr-18454) |
