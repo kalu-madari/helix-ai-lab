@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9615`
 - `2026-03-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9581`
 - `2026-03-01` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9634`
 - `2026-03-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9562`
 - `2026-03-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9611`
+- `2026-03-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9601`
