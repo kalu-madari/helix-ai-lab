@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9598`
 - `2026-03-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-03-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9648`
 - `2026-03-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-19` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9631`
 - `2026-03-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-03-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-03-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
