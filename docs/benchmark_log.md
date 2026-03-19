@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-25 | genomics | variant_f1 | 0.9624 | profile Smith-Waterman banding for indel flank checks (gen-16753) |
 | 2026-01-26 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-16789) |
 | 2026-01-26 | imaging | dice_score | 0.9615 | tune min cell area filter for confluent brightfield frames (ima-16796) |
 | 2026-01-26 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-16800) |
@@ -122,3 +121,4 @@
 | 2026-03-18 | scrna | silhouette_score | 0.9637 | tighten mitochondrial fraction cutoff for PBMC batches (scr-18454) |
 | 2026-03-19 | protein | contact_precision@L | 0.9631 | adjust CA distance cutoff for long-range contact recall (pro-18505) |
 | 2026-03-19 | protein | contact_precision@L | 0.9642 | update recycle count preset for multimer evaluation (pro-18512) |
+| 2026-03-19 | genomics | variant_f1 | 0.9505 | refine CpG observed/expected ratio cutoff (gen-18515) |
