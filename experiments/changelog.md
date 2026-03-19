@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9641`
 - `2026-03-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-03-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
 - `2026-03-02` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9598`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-03-19` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-03-19` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
+- `2026-03-19` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9631`
