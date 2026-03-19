@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-03-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
 - `2026-03-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9641`
 - `2026-03-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9601`
 - `2026-03-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9591`
 - `2026-03-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2026-03-19` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
