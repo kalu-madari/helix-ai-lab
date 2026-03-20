@@ -1,4 +1,3 @@
-{"run_id": "cli-17425", "date": "2026-02-15", "module": "clinical", "metric": "c_index", "value": 0.9551, "seed": 13, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "gen-17428", "date": "2026-02-15", "module": "genomics", "metric": "variant_f1", "value": 0.9618, "seed": 21, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "scr-17430", "date": "2026-02-15", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2025, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "bio-17432", "date": "2026-02-15", "module": "bio_rag", "metric": "recall@10", "value": 0.9505, "seed": 2025, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-18499", "date": "2026-03-19", "module": "genomics", "metric": "variant_f1", "value": 0.9548, "seed": 7, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "bio-18517", "date": "2026-03-19", "module": "bio_rag", "metric": "recall@10", "value": 0.9566, "seed": 13, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "scr-18520", "date": "2026-03-19", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2025, "notes": "adjust min_genes filter to drop empty droplets"}
+{"run_id": "gen-18525", "date": "2026-03-20", "module": "genomics", "metric": "variant_f1", "value": 0.9531, "seed": 2024, "notes": "update base quality floor for nanopore polish pass"}
