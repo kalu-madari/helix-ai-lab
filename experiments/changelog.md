@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-03` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9593`
 - `2026-03-03` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-03-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9620`
 - `2026-03-03` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
 - `2026-03-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-03-20` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9616`
+- `2026-03-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9504`
