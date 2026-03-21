@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-03` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9555`
 - `2026-03-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9593`
 - `2026-03-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9624`
 - `2026-03-03` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9627`
 - `2026-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9589`
 - `2026-03-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
+- `2026-03-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9632`
