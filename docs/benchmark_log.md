@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-26 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-16800) |
 | 2026-01-27 | protein | contact_precision@L | 0.9423 | refine dropout schedule on CAMEO validation split (pro-16819) |
 | 2026-01-27 | scrna | silhouette_score | 0.9550 | tighten mitochondrial fraction cutoff for PBMC batches (scr-16834) |
 | 2026-01-27 | scrna | silhouette_score | 0.9520 | guard z-score scaling against zero-variance genes (scr-16835) |
@@ -122,3 +121,4 @@
 | 2026-03-19 | genomics | variant_f1 | 0.9505 | refine CpG observed/expected ratio cutoff (gen-18515) |
 | 2026-03-20 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-18534) |
 | 2026-03-21 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-18550) |
+| 2026-03-21 | bio_rag | recall@10 | 0.9555 | update hybrid rerank alpha blending MeSH + lexical score (bio-18565) |
