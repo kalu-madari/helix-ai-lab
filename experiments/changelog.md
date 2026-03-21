@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-03-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-03-03` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-03-04` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9567`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9635`
 - `2026-03-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-03-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9610`
+- `2026-03-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9588`
