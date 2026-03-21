@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-03` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9645`
 - `2026-03-03` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9574`
 - `2026-03-03` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9555`
 - `2026-03-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9504`
 - `2026-03-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9595`
 - `2026-03-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9627`
+- `2026-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9589`
