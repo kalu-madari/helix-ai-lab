@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-27 | scrna | silhouette_score | 0.9550 | tighten mitochondrial fraction cutoff for PBMC batches (scr-16834) |
 | 2026-01-27 | scrna | silhouette_score | 0.9520 | guard z-score scaling against zero-variance genes (scr-16835) |
 | 2026-01-27 | bio_rag | recall@10 | 0.9622 | update hybrid rerank alpha blending MeSH + lexical score (bio-16841) |
 | 2026-01-29 | scrna | silhouette_score | 0.9533 | refine ambient RNA threshold on tumor microenvironment split (scr-16848) |
@@ -122,3 +121,4 @@
 | 2026-03-21 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-18550) |
 | 2026-03-21 | bio_rag | recall@10 | 0.9555 | update hybrid rerank alpha blending MeSH + lexical score (bio-18565) |
 | 2026-03-21 | drug | pearson_r_pKd | 0.9626 | update Lipinski/Veber screening thresholds for macrocycles (dru-18568) |
+| 2026-03-21 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-18575) |
