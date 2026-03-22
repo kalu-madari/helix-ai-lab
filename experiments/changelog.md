@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-03-05` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-03-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9641`
 - `2026-03-05` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9649`
 - `2026-03-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9628`
 - `2026-03-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9607`
+- `2026-03-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9562`
