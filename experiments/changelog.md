@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-04` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9626`
 - `2026-03-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-03-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9621`
 - `2026-03-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9613`
 - `2026-03-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9581`
 - `2026-03-22` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
+- `2026-03-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9617`
