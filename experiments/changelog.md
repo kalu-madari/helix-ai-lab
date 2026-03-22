@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9641`
 - `2026-03-05` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9602`
 - `2026-03-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-03-05` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9607`
 - `2026-03-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9562`
 - `2026-03-22` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
+- `2026-03-22` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9578`
