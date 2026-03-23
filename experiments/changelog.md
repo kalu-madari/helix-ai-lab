@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-05` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-03-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-03-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9638`
 - `2026-03-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9629`
 - `2026-03-23` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9615`
 - `2026-03-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-03-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
