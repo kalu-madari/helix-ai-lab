@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9636`
 - `2026-03-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-03-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-03-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9595`
 - `2026-03-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9587`
 - `2026-03-24` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9574`
+- `2026-03-24` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9626`
