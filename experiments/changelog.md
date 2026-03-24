@@ -3,7 +3,6 @@
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
 - `2026-03-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
-- `2026-03-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-03-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9642`
 - `2026-03-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-03-08` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9587`
 - `2026-03-24` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9574`
 - `2026-03-24` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9626`
+- `2026-03-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9563`
