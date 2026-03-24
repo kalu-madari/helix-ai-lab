@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-29 | scrna | silhouette_score | 0.9533 | refine ambient RNA threshold on tumor microenvironment split (scr-16848) |
 | 2026-01-29 | genomics | variant_f1 | 0.9610 | update base quality floor for nanopore polish pass (gen-16863) |
 | 2026-01-29 | genomics | variant_f1 | 0.9589 | tune k-mer window size for promoter methylation scan (gen-16886) |
 | 2026-01-30 | bio_rag | recall@10 | 0.9581 | refine top-k cutoff for citation grounding verifier (bio-16889) |
@@ -122,3 +121,4 @@
 | 2026-03-21 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-18575) |
 | 2026-03-22 | imaging | dice_score | 0.9578 | update intensity clipping quantiles for stain normalization (ima-18602) |
 | 2026-03-23 | bio_rag | recall@10 | 0.9558 | expand MeSH synonym matching for oncology drug aliases (bio-18635) |
+| 2026-03-24 | imaging | dice_score | 0.9554 | refine Otsu histogram bins for low-contrast nuclei (ima-18657) |
