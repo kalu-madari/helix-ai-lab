@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-10` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9574`
 - `2026-03-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9604`
 - `2026-03-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9621`
 - `2026-03-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9631`
 - `2026-03-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-03-26` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
+- `2026-03-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
