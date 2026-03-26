@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-09` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9493`
 - `2026-03-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9515`
 - `2026-03-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-03-10` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9533`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9627`
 - `2026-03-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9622`
 - `2026-03-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9644`
+- `2026-03-26` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9629`
