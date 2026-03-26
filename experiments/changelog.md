@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-09` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9643`
 - `2026-03-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-03-09` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9493`
 - `2026-03-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9515`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9600`
 - `2026-03-25` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-03-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9627`
+- `2026-03-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9622`
