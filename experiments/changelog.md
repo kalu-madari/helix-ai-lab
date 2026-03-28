@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9614`
 - `2026-03-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9587`
 - `2026-03-11` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9598`
 - `2026-03-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9574`
 - `2026-03-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9612`
 - `2026-03-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9582`
+- `2026-03-28` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9626`
