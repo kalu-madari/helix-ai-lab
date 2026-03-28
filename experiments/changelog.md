@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-11` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9598`
 - `2026-03-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9616`
 - `2026-03-12` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-03-12` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9582`
 - `2026-03-28` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9626`
 - `2026-03-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
+- `2026-03-28` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
