@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9621`
 - `2026-03-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9647`
 - `2026-03-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9619`
 - `2026-03-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-26` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-03-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-03-28` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9601`
+- `2026-03-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
