@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-11` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9647`
 - `2026-03-11` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9617`
 - `2026-03-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9614`
 - `2026-03-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9587`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9602`
 - `2026-03-28` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-03-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9574`
+- `2026-03-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9612`
