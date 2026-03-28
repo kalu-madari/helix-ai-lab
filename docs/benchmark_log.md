@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-30 | imaging | dice_score | 0.9624 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16905) |
 | 2026-01-30 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-16922) |
 | 2026-01-30 | genomics | variant_f1 | 0.9644 | tune k-mer window size for promoter methylation scan (gen-16928) |
 | 2026-01-31 | bio_rag | recall@10 | 0.9484 | tune BM25 k1/b saturation params for PubMed abstracts (bio-16934) |
@@ -122,3 +121,4 @@
 | 2026-03-25 | protein | contact_precision@L | 0.9590 | sweep learning rate decay for evoformer lite block (pro-18702) |
 | 2026-03-28 | protein | contact_precision@L | 0.9633 | adjust CA distance cutoff for long-range contact recall (pro-18760) |
 | 2026-03-28 | drug | pearson_r_pKd | 0.9609 | update Lipinski/Veber screening thresholds for macrocycles (dru-18764) |
+| 2026-03-28 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18774) |
