@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9617`
 - `2026-03-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-03-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-03-12` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9595`
 - `2026-03-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9617`
 - `2026-03-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9617`
+- `2026-03-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
