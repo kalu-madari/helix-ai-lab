@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-12` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-03-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9630`
 - `2026-03-12` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9632`
 - `2026-03-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9632`
 - `2026-03-28` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9606`
 - `2026-03-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9639`
+- `2026-03-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9595`
