@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-14` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-03-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9572`
 - `2026-03-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
 - `2026-03-14` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-31` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-03-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-03-31` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2026-03-31` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9646`
