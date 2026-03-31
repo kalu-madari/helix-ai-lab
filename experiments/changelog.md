@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9573`
 - `2026-03-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9609`
 - `2026-03-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9636`
 - `2026-03-14` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-31` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-03-31` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9609`
 - `2026-03-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9632`
+- `2026-03-31` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
