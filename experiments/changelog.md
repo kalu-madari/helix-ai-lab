@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-03-14` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-03-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9572`
 - `2026-03-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-31` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-03-31` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-03-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2026-03-31` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
