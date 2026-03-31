@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-03-13` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-03-13` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-03-13` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-03-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9645`
 - `2026-03-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9630`
 - `2026-03-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9646`
+- `2026-03-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9619`
