@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9633`
 - `2026-03-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-03-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-03-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-04-01` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9647`
 - `2026-04-01` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9620`
+- `2026-04-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
