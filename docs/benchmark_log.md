@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-01-31 | protein | contact_precision@L | 0.9611 | sweep learning rate decay for evoformer lite block (pro-16938) |
 | 2026-01-31 | drug | pearson_r_pKd | 0.9633 | optimize bitmask Tanimoto screen for virtual library pass (dru-16957) |
 | 2026-01-31 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-16970) |
 | 2026-01-31 | protein | contact_precision@L | 0.9630 | calibrate pLDDT confidence threshold for disordered loops (pro-16971) |
@@ -122,3 +121,4 @@
 | 2026-03-29 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-18801) |
 | 2026-03-29 | imaging | dice_score | 0.9649 | update intensity clipping quantiles for stain normalization (ima-18813) |
 | 2026-04-01 | protein | contact_precision@L | 0.9638 | refine dropout schedule on CAMEO validation split (pro-18863) |
+| 2026-04-01 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-18864) |
