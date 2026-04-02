@@ -1,5 +1,4 @@
 run_id,date,module,config,metric,value,delta
-scr-18005,2026-03-05,scrna,default,silhouette_score,0.9596,-0.0031
 scr-18006,2026-03-05,scrna,default,silhouette_score,0.9646,+0.0051
 gen-18007,2026-03-05,genomics,default,variant_f1,0.9618,+0.0032
 scr-18014,2026-03-05,scrna,default,silhouette_score,0.9650,+0.0000
@@ -199,3 +198,4 @@ scr-18860,2026-04-01,scrna,default,silhouette_score,0.9650,+0.0000
 bio-18861,2026-04-01,bio_rag,default,recall@10,0.9622,-0.0028
 scr-18865,2026-04-01,scrna,default,silhouette_score,0.9650,+0.0000
 dru-18869,2026-04-01,drug,default,pearson_r_pKd,0.9620,+0.0001
+gen-18874,2026-04-02,genomics,default,variant_f1,0.9650,+0.0000
