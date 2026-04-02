@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-03-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9614`
 - `2026-03-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-03-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-04-01` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9619`
 - `2026-04-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9588`
+- `2026-04-02` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9583`
