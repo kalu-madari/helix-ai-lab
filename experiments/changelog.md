@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-03-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9649`
 - `2026-03-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9632`
 - `2026-03-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9570`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9588`
 - `2026-04-02` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9583`
 - `2026-04-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2026-04-02` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9643`
