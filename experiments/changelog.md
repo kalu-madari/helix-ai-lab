@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9570`
 - `2026-03-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9596`
 - `2026-03-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-03-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-02` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9643`
 - `2026-04-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-04-02` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9645`
+- `2026-04-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9553`
