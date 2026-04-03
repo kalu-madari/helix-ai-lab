@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-01 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-16976) |
 | 2026-02-02 | protein | contact_precision@L | 0.9537 | calibrate pLDDT confidence threshold for disordered loops (pro-17001) |
 | 2026-02-02 | bio_rag | recall@10 | 0.9585 | benchmark token chunking latency on baseline corpus (bio-17002) |
 | 2026-02-02 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-17012) |
@@ -122,3 +121,4 @@
 | 2026-04-01 | drug | pearson_r_pKd | 0.9624 | calibrate learning rate on PDBbind refined set (dru-18871) |
 | 2026-04-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-18875) |
 | 2026-04-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-18876) |
+| 2026-04-03 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18911) |
