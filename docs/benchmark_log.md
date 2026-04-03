@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-02 | clinical | c_index | 0.9575 | adjust Brier calibration horizon to 36-month survival (cli-17019) |
 | 2026-02-02 | clinical | c_index | 0.9557 | refine minimum cohort size check for subgroup analysis (cli-17021) |
 | 2026-02-02 | drug | pearson_r_pKd | 0.9616 | tune Morgan fingerprint radius for kinase scaffold split (dru-17030) |
 | 2026-02-04 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-17047) |
@@ -122,3 +121,4 @@
 | 2026-04-03 | imaging | dice_score | 0.9632 | update intensity clipping quantiles for stain normalization (ima-18930) |
 | 2026-04-03 | bio_rag | recall@10 | 0.9595 | tune BM25 k1/b saturation params for PubMed abstracts (bio-18933) |
 | 2026-04-03 | clinical | c_index | 0.9635 | refine minimum cohort size check for subgroup analysis (cli-18940) |
+| 2026-04-03 | drug | pearson_r_pKd | 0.9614 | optimize bitmask Tanimoto screen for virtual library pass (dru-18941) |
