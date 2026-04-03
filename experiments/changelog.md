@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-03-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9616`
 - `2026-03-16` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9617`
 - `2026-03-16` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9592`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9592`
 - `2026-04-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9623`
 - `2026-04-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
+- `2026-04-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
