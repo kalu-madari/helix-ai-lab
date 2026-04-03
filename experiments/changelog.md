@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9626`
 - `2026-03-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-03-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9638`
 - `2026-03-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9615`
 - `2026-04-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9629`
 - `2026-04-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9644`
+- `2026-04-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9648`
