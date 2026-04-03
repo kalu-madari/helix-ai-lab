@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-16` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9592`
 - `2026-03-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9624`
 - `2026-03-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9644`
 - `2026-03-16` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9522`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9611`
 - `2026-04-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
+- `2026-04-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
