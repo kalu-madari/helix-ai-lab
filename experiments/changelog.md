@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-16` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9617`
 - `2026-03-16` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9592`
 - `2026-03-16` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9624`
 - `2026-03-16` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
 - `2026-04-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9611`
+- `2026-04-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
