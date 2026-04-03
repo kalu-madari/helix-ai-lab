@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-02 | bio_rag | recall@10 | 0.9585 | benchmark token chunking latency on baseline corpus (bio-17002) |
 | 2026-02-02 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-17012) |
 | 2026-02-02 | clinical | c_index | 0.9575 | adjust Brier calibration horizon to 36-month survival (cli-17019) |
 | 2026-02-02 | clinical | c_index | 0.9557 | refine minimum cohort size check for subgroup analysis (cli-17021) |
@@ -122,3 +121,4 @@
 | 2026-04-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-18876) |
 | 2026-04-03 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18911) |
 | 2026-04-03 | imaging | dice_score | 0.9632 | update intensity clipping quantiles for stain normalization (ima-18930) |
+| 2026-04-03 | bio_rag | recall@10 | 0.9595 | tune BM25 k1/b saturation params for PubMed abstracts (bio-18933) |
