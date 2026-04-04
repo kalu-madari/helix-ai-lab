@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9638`
 - `2026-03-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-03-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9628`
 - `2026-03-17` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9644`
 - `2026-04-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9648`
 - `2026-04-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
+- `2026-04-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
