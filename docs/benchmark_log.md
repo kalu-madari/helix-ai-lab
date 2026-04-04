@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-02 | drug | pearson_r_pKd | 0.9616 | tune Morgan fingerprint radius for kinase scaffold split (dru-17030) |
 | 2026-02-04 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-17047) |
 | 2026-02-04 | imaging | dice_score | 0.9502 | tighten circularity threshold for mitotic cell rejection (ima-17061) |
 | 2026-02-04 | protein | contact_precision@L | 0.9489 | tune MSA depth ceiling for orphan target families (pro-17069) |
@@ -122,3 +121,4 @@
 | 2026-04-03 | clinical | c_index | 0.9635 | refine minimum cohort size check for subgroup analysis (cli-18940) |
 | 2026-04-03 | drug | pearson_r_pKd | 0.9614 | optimize bitmask Tanimoto screen for virtual library pass (dru-18941) |
 | 2026-04-04 | scrna | silhouette_score | 0.9615 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-18949) |
+| 2026-04-04 | bio_rag | recall@10 | 0.9626 | refine top-k cutoff for citation grounding verifier (bio-18955) |
