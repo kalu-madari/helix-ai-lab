@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-18` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-03-18` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9617`
 - `2026-03-18` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9593`
 - `2026-03-18` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-04-04` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9629`
 - `2026-04-04` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9608`
+- `2026-04-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
