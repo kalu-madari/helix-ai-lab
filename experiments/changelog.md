@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9624`
 - `2026-03-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9562`
 - `2026-03-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9604`
 - `2026-04-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-04-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9625`
+- `2026-04-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
