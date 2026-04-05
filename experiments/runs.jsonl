@@ -1,4 +1,3 @@
-{"run_id": "bio-17916", "date": "2026-03-02", "module": "bio_rag", "metric": "recall@10", "value": 0.9595, "seed": 2024, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "pro-17917", "date": "2026-03-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9631, "seed": 7, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "cli-17923", "date": "2026-03-02", "module": "clinical", "metric": "c_index", "value": 0.9614, "seed": 2025, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "gen-17948", "date": "2026-03-03", "module": "genomics", "metric": "variant_f1", "value": 0.9561, "seed": 7, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-18980", "date": "2026-04-05", "module": "genomics", "metric": "variant_f1", "value": 0.9618, "seed": 21, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "scr-18983", "date": "2026-04-05", "module": "scrna", "metric": "silhouette_score", "value": 0.9639, "seed": 2024, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "cli-18984", "date": "2026-04-05", "module": "clinical", "metric": "c_index", "value": 0.9641, "seed": 21, "notes": "refine minimum cohort size check for subgroup analysis"}
+{"run_id": "cli-18995", "date": "2026-04-05", "module": "clinical", "metric": "c_index", "value": 0.9622, "seed": 1337, "notes": "handle tied censoring timestamps in C-index numerator"}
