@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-04 | imaging | dice_score | 0.9502 | tighten circularity threshold for mitotic cell rejection (ima-17061) |
 | 2026-02-04 | protein | contact_precision@L | 0.9489 | tune MSA depth ceiling for orphan target families (pro-17069) |
 | 2026-02-06 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-17094) |
 | 2026-02-08 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-17152) |
@@ -122,3 +121,4 @@
 | 2026-04-04 | scrna | silhouette_score | 0.9615 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-18949) |
 | 2026-04-04 | bio_rag | recall@10 | 0.9626 | refine top-k cutoff for citation grounding verifier (bio-18955) |
 | 2026-04-04 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-18966) |
+| 2026-04-05 | drug | pearson_r_pKd | 0.9645 | adjust Huber delta for noisy BindingDB IC50 labels (dru-18977) |
