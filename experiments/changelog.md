@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-19` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9611`
 - `2026-03-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9601`
 - `2026-03-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9591`
 - `2026-03-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-04-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9607`
 - `2026-04-05` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2026-04-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9611`
