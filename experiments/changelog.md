@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
 - `2026-03-19` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-03-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9624`
 - `2026-03-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-04-06` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-04-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9569`
+- `2026-04-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9598`
