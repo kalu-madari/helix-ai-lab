@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9595`
 - `2026-03-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9627`
 - `2026-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9589`
 - `2026-03-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9576`
 - `2026-04-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-04-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9619`
+- `2026-04-06` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9629`
