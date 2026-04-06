@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-04 | protein | contact_precision@L | 0.9489 | tune MSA depth ceiling for orphan target families (pro-17069) |
 | 2026-02-06 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-17094) |
 | 2026-02-08 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-17152) |
 | 2026-02-09 | clinical | c_index | 0.9648 | tune L2 penalty for high-dimensional gene signature Cox model (cli-17194) |
@@ -122,3 +121,4 @@
 | 2026-04-04 | bio_rag | recall@10 | 0.9626 | refine top-k cutoff for citation grounding verifier (bio-18955) |
 | 2026-04-04 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-18966) |
 | 2026-04-05 | drug | pearson_r_pKd | 0.9645 | adjust Huber delta for noisy BindingDB IC50 labels (dru-18977) |
+| 2026-04-06 | imaging | dice_score | 0.9593 | benchmark 256px vs 384px patch throughput on WSI crops (ima-19005) |
