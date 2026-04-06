@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-20` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9647`
 - `2026-03-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
 - `2026-03-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-03-20` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9590`
 - `2026-04-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-04-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-04-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
