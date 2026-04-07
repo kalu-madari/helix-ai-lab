@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-03-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9610`
 - `2026-03-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9588`
 - `2026-03-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-04-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9633`
 - `2026-04-07` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9605`
+- `2026-04-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9622`
