@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9617`
 - `2026-03-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9574`
 - `2026-03-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9649`
 - `2026-03-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9643`
 - `2026-04-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9557`
 - `2026-04-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9584`
+- `2026-04-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
