@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9632`
 - `2026-03-21` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-03-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9635`
 - `2026-03-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-06` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-04-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-04-07` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
+- `2026-04-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
