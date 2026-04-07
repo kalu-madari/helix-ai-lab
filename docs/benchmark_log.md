@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-10 | scrna | silhouette_score | 0.9598 | update HVG selection budget for atlas integration (scr-17236) |
 | 2026-02-10 | bio_rag | recall@10 | 0.9612 | benchmark token chunking latency on baseline corpus (bio-17239) |
 | 2026-02-11 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-17256) |
 | 2026-02-12 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-17289) |
@@ -122,3 +121,4 @@
 | 2026-04-06 | imaging | dice_score | 0.9605 | update intensity clipping quantiles for stain normalization (ima-19038) |
 | 2026-04-07 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-19058) |
 | 2026-04-07 | clinical | c_index | 0.9612 | adjust Brier calibration horizon to 36-month survival (cli-19079) |
+| 2026-04-07 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19081) |
