@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-12 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-17289) |
 | 2026-02-12 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-17310) |
 | 2026-02-12 | genomics | variant_f1 | 0.9606 | tighten strand bias ceiling for low-VAF somatic calls (gen-17315) |
 | 2026-02-12 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-17327) |
@@ -122,3 +121,4 @@
 | 2026-04-07 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19081) |
 | 2026-04-08 | drug | pearson_r_pKd | 0.9597 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19110) |
 | 2026-04-08 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-19112) |
+| 2026-04-08 | drug | pearson_r_pKd | 0.9550 | sweep batch size for DTI cross-attention baseline (dru-19120) |
