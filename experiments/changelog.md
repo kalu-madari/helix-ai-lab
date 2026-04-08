@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-03-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-03-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-03-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9505`
 - `2026-04-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9589`
 - `2026-04-08` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9479`
+- `2026-04-08` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
