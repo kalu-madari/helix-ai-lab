@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
 - `2026-03-23` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9628`
 - `2026-03-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9595`
 - `2026-03-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9587`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-08` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-04-08` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9449`
 - `2026-04-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2026-04-09` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9619`
