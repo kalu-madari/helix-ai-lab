@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-13 | genomics | variant_f1 | 0.9574 | update base quality floor for nanopore polish pass (gen-17335) |
 | 2026-02-13 | clinical | c_index | 0.9504 | handle tied censoring timestamps in C-index numerator (cli-17348) |
 | 2026-02-13 | bio_rag | recall@10 | 0.9612 | benchmark token chunking latency on baseline corpus (bio-17360) |
 | 2026-02-13 | clinical | c_index | 0.9503 | handle tied censoring timestamps in C-index numerator (cli-17379) |
@@ -122,3 +121,4 @@
 | 2026-04-09 | imaging | dice_score | 0.9400 | update intensity clipping quantiles for stain normalization (ima-19143) |
 | 2026-04-09 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-19147) |
 | 2026-04-09 | clinical | c_index | 0.9614 | re-evaluate proportional hazards residuals after scaling (cli-19163) |
+| 2026-04-09 | drug | pearson_r_pKd | 0.9642 | calibrate learning rate on PDBbind refined set (dru-19164) |
