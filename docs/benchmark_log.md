@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-12 | genomics | variant_f1 | 0.9606 | tighten strand bias ceiling for low-VAF somatic calls (gen-17315) |
 | 2026-02-12 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-17327) |
 | 2026-02-13 | genomics | variant_f1 | 0.9574 | update base quality floor for nanopore polish pass (gen-17335) |
 | 2026-02-13 | clinical | c_index | 0.9504 | handle tied censoring timestamps in C-index numerator (cli-17348) |
@@ -122,3 +121,4 @@
 | 2026-04-08 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-19112) |
 | 2026-04-08 | drug | pearson_r_pKd | 0.9550 | sweep batch size for DTI cross-attention baseline (dru-19120) |
 | 2026-04-09 | imaging | dice_score | 0.9400 | update intensity clipping quantiles for stain normalization (ima-19143) |
+| 2026-04-09 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-19147) |
