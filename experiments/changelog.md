@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9586`
 - `2026-03-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9614`
 - `2026-03-24` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-03-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9599`
 - `2026-04-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9629`
+- `2026-04-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9593`
