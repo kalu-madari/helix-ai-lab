@@ -1,4 +1,3 @@
-{"run_id": "pro-18112", "date": "2026-03-07", "module": "protein", "metric": "contact_precision@L", "value": 0.9517, "seed": 21, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "scr-18119", "date": "2026-03-08", "module": "scrna", "metric": "silhouette_score", "value": 0.9631, "seed": 21, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "pro-18120", "date": "2026-03-08", "module": "protein", "metric": "contact_precision@L", "value": 0.9512, "seed": 42, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "ima-18122", "date": "2026-03-08", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 101, "notes": "update intensity clipping quantiles for stain normalization"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-19186", "date": "2026-04-10", "module": "genomics", "metric": "variant_f1", "value": 0.9619, "seed": 2026, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "gen-19190", "date": "2026-04-10", "module": "genomics", "metric": "variant_f1", "value": 0.9647, "seed": 77, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "cli-19193", "date": "2026-04-10", "module": "clinical", "metric": "c_index", "value": 0.9640, "seed": 1337, "notes": "handle tied censoring timestamps in C-index numerator"}
+{"run_id": "cli-19196", "date": "2026-04-10", "module": "clinical", "metric": "c_index", "value": 0.9623, "seed": 7, "notes": "re-evaluate proportional hazards residuals after scaling"}
