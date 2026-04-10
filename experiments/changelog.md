@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-25` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-03-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9627`
 - `2026-03-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9622`
 - `2026-03-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9644`
 - `2026-04-10` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9645`
 - `2026-04-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9601`
+- `2026-04-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9584`
