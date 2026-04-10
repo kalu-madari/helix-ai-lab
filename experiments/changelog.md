@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-25` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9594`
 - `2026-03-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-03-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9600`
 - `2026-03-25` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-04-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9582`
 - `2026-04-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9581`
+- `2026-04-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9644`
