@@ -1,4 +1,3 @@
-{"run_id": "bio-18092", "date": "2026-03-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9601, "seed": 2024, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "bio-18094", "date": "2026-03-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9594, "seed": 42, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "ima-18100", "date": "2026-03-07", "module": "imaging", "metric": "dice_score", "value": 0.9648, "seed": 21, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-18103", "date": "2026-03-07", "module": "genomics", "metric": "variant_f1", "value": 0.9620, "seed": 2024, "notes": "update base quality floor for nanopore polish pass"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-19161", "date": "2026-04-09", "module": "clinical", "metric": "c_index", "value": 0.9642, "seed": 2024, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "scr-19171", "date": "2026-04-09", "module": "scrna", "metric": "silhouette_score", "value": 0.9577, "seed": 7, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "bio-19180", "date": "2026-04-10", "module": "bio_rag", "metric": "recall@10", "value": 0.9649, "seed": 13, "notes": "expand MeSH synonym matching for oncology drug aliases"}
+{"run_id": "scr-19181", "date": "2026-04-10", "module": "scrna", "metric": "silhouette_score", "value": 0.9527, "seed": 101, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
