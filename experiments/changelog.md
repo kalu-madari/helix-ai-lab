@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9631`
 - `2026-03-26` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-03-26` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-03-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-04-11` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-04-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9620`
+- `2026-04-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9605`
