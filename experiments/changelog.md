@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9612`
 - `2026-03-28` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9582`
 - `2026-03-28` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9626`
 - `2026-03-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-04-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9587`
 - `2026-04-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9636`
+- `2026-04-13` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
