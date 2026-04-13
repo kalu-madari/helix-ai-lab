@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-28` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-03-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
 - `2026-03-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9645`
 - `2026-03-28` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-04-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
 - `2026-04-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9604`
+- `2026-04-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9595`
