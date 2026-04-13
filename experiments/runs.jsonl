@@ -1,4 +1,3 @@
-{"run_id": "cli-18201", "date": "2026-03-10", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 13, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "bio-18202", "date": "2026-03-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 101, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "cli-18204", "date": "2026-03-11", "module": "clinical", "metric": "c_index", "value": 0.9643, "seed": 2025, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "gen-18215", "date": "2026-03-11", "module": "genomics", "metric": "variant_f1", "value": 0.9640, "seed": 7, "notes": "refine CpG observed/expected ratio cutoff"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-19265", "date": "2026-04-13", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 101, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "pro-19266", "date": "2026-04-13", "module": "protein", "metric": "contact_precision@L", "value": 0.9632, "seed": 101, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "pro-19269", "date": "2026-04-13", "module": "protein", "metric": "contact_precision@L", "value": 0.9606, "seed": 101, "notes": "update recycle count preset for multimer evaluation"}
+{"run_id": "bio-19276", "date": "2026-04-13", "module": "bio_rag", "metric": "recall@10", "value": 0.9646, "seed": 13, "notes": "adjust abstract chunk overlap for method-section context"}
