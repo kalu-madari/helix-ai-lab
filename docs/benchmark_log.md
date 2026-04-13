@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-15 | clinical | c_index | 0.9550 | adjust Brier calibration horizon to 36-month survival (cli-17426) |
 | 2026-02-16 | imaging | dice_score | 0.9648 | benchmark 256px vs 384px patch throughput on WSI crops (ima-17487) |
 | 2026-02-16 | protein | contact_precision@L | 0.9574 | adjust CA distance cutoff for long-range contact recall (pro-17499) |
 | 2026-02-18 | drug | pearson_r_pKd | 0.9601 | adjust Huber delta for noisy BindingDB IC50 labels (dru-17511) |
@@ -122,3 +121,4 @@
 | 2026-04-10 | scrna | silhouette_score | 0.9624 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19208) |
 | 2026-04-10 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-19219) |
 | 2026-04-11 | drug | pearson_r_pKd | 0.9605 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19243) |
+| 2026-04-13 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-19258) |
