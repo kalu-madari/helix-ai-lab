@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9617`
 - `2026-03-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9617`
 - `2026-03-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-03-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9624`
 - `2026-04-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9587`
 - `2026-04-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-04-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9536`
