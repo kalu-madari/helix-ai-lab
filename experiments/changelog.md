@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-03-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9645`
 - `2026-03-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9630`
 - `2026-03-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9616`
 - `2026-04-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9447`
 - `2026-04-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9566`
+- `2026-04-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9484`
