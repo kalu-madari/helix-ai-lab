@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-29` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9633`
 - `2026-03-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-03-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9621`
 - `2026-03-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9536`
 - `2026-04-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-04-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9574`
+- `2026-04-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9539`
