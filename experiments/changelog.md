@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9630`
 - `2026-03-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9646`
 - `2026-03-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9619`
 - `2026-03-31` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9566`
 - `2026-04-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9484`
 - `2026-04-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-04-15` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9531`
