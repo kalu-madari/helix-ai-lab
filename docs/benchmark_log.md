@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-18 | drug | pearson_r_pKd | 0.9601 | adjust Huber delta for noisy BindingDB IC50 labels (dru-17511) |
 | 2026-02-18 | clinical | c_index | 0.9577 | handle tied censoring timestamps in C-index numerator (cli-17531) |
 | 2026-02-19 | protein | contact_precision@L | 0.9597 | sweep learning rate decay for evoformer lite block (pro-17548) |
 | 2026-02-19 | genomics | variant_f1 | 0.9518 | adjust read depth gate for amplicon hotspot panels (gen-17554) |
@@ -122,3 +121,4 @@
 | 2026-04-13 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-19258) |
 | 2026-04-13 | imaging | dice_score | 0.9508 | tighten circularity threshold for mitotic cell rejection (ima-19281) |
 | 2026-04-14 | imaging | dice_score | 0.9476 | refine Otsu histogram bins for low-contrast nuclei (ima-19302) |
+| 2026-04-15 | bio_rag | recall@10 | 0.9624 | update hybrid rerank alpha blending MeSH + lexical score (bio-19325) |
