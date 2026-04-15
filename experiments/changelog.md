@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-31` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9609`
 - `2026-03-31` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-03-31` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-03-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-15` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9531`
 - `2026-04-15` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9411`
 - `2026-04-15` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9618`
+- `2026-04-15` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
