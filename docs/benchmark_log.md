@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-19 | protein | contact_precision@L | 0.9597 | sweep learning rate decay for evoformer lite block (pro-17548) |
 | 2026-02-19 | genomics | variant_f1 | 0.9518 | adjust read depth gate for amplicon hotspot panels (gen-17554) |
 | 2026-02-19 | genomics | variant_f1 | 0.9516 | refine CpG observed/expected ratio cutoff (gen-17563) |
 | 2026-02-19 | protein | contact_precision@L | 0.9615 | calibrate pLDDT confidence threshold for disordered loops (pro-17564) |
@@ -122,3 +121,4 @@
 | 2026-04-14 | imaging | dice_score | 0.9476 | refine Otsu histogram bins for low-contrast nuclei (ima-19302) |
 | 2026-04-15 | bio_rag | recall@10 | 0.9624 | update hybrid rerank alpha blending MeSH + lexical score (bio-19325) |
 | 2026-04-15 | clinical | c_index | 0.9578 | handle tied censoring timestamps in C-index numerator (cli-19332) |
+| 2026-04-16 | scrna | silhouette_score | 0.9493 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19345) |
