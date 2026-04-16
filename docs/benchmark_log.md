@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-19 | protein | contact_precision@L | 0.9615 | calibrate pLDDT confidence threshold for disordered loops (pro-17564) |
 | 2026-02-20 | scrna | silhouette_score | 0.9615 | tighten mitochondrial fraction cutoff for PBMC batches (scr-17588) |
 | 2026-02-21 | scrna | silhouette_score | 0.9576 | adjust min_genes filter to drop empty droplets (scr-17601) |
 | 2026-02-21 | genomics | variant_f1 | 0.9485 | adjust read depth gate for amplicon hotspot panels (gen-17602) |
@@ -122,3 +121,4 @@
 | 2026-04-16 | scrna | silhouette_score | 0.9493 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19345) |
 | 2026-04-16 | scrna | silhouette_score | 0.9553 | guard z-score scaling against zero-variance genes (scr-19360) |
 | 2026-04-16 | imaging | dice_score | 0.9434 | adjust tile overlap to eliminate boundary segmentation seams (ima-19361) |
+| 2026-04-16 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-19385) |
