@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-19 | genomics | variant_f1 | 0.9516 | refine CpG observed/expected ratio cutoff (gen-17563) |
 | 2026-02-19 | protein | contact_precision@L | 0.9615 | calibrate pLDDT confidence threshold for disordered loops (pro-17564) |
 | 2026-02-20 | scrna | silhouette_score | 0.9615 | tighten mitochondrial fraction cutoff for PBMC batches (scr-17588) |
 | 2026-02-21 | scrna | silhouette_score | 0.9576 | adjust min_genes filter to drop empty droplets (scr-17601) |
@@ -122,3 +121,4 @@
 | 2026-04-15 | clinical | c_index | 0.9578 | handle tied censoring timestamps in C-index numerator (cli-19332) |
 | 2026-04-16 | scrna | silhouette_score | 0.9493 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19345) |
 | 2026-04-16 | scrna | silhouette_score | 0.9553 | guard z-score scaling against zero-variance genes (scr-19360) |
+| 2026-04-16 | imaging | dice_score | 0.9434 | adjust tile overlap to eliminate boundary segmentation seams (ima-19361) |
