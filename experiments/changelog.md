@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-03-31` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9627`
 - `2026-03-31` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-03-31` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-03-31` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9618`
 - `2026-04-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9562`
 - `2026-04-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9623`
+- `2026-04-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
