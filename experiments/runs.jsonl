@@ -1,4 +1,3 @@
-{"run_id": "dru-18296", "date": "2026-03-13", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9626, "seed": 2024, "notes": "update Lipinski/Veber screening thresholds for macrocycles"}
 {"run_id": "gen-18303", "date": "2026-03-13", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2026, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "gen-18304", "date": "2026-03-13", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 13, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "gen-18309", "date": "2026-03-14", "module": "genomics", "metric": "variant_f1", "value": 0.9644, "seed": 1337, "notes": "update base quality floor for nanopore polish pass"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-19367", "date": "2026-04-16", "module": "clinical", "metric": "c_index", "value": 0.9612, "seed": 2024, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "cli-19368", "date": "2026-04-16", "module": "clinical", "metric": "c_index", "value": 0.9610, "seed": 1337, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "dru-19374", "date": "2026-04-16", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9542, "seed": 7, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
+{"run_id": "cli-19377", "date": "2026-04-16", "module": "clinical", "metric": "c_index", "value": 0.9611, "seed": 21, "notes": "update risk tertile stratification on held-out cohort"}
