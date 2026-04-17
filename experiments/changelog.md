@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9553`
 - `2026-04-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9592`
 - `2026-04-02` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9623`
 - `2026-04-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9621`
 - `2026-04-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9537`
 - `2026-04-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9623`
+- `2026-04-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9593`
