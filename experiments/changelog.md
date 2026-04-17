@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-04-02` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9645`
 - `2026-04-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9553`
 - `2026-04-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9592`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9578`
 - `2026-04-17` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9597`
 - `2026-04-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9621`
+- `2026-04-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9537`
