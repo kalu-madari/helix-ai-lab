@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9611`
 - `2026-04-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-04-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-17` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9591`
 - `2026-04-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9611`
 - `2026-04-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9610`
+- `2026-04-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9642`
