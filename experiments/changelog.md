@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-03` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9622`
 - `2026-04-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9590`
 - `2026-04-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9633`
 - `2026-04-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9588`
 - `2026-04-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9568`
 - `2026-04-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9633`
+- `2026-04-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
