@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-21 | scrna | silhouette_score | 0.9576 | adjust min_genes filter to drop empty droplets (scr-17601) |
 | 2026-02-21 | genomics | variant_f1 | 0.9485 | adjust read depth gate for amplicon hotspot panels (gen-17602) |
 | 2026-02-21 | genomics | variant_f1 | 0.9477 | refine CpG observed/expected ratio cutoff (gen-17611) |
 | 2026-02-22 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-17631) |
@@ -122,3 +121,4 @@
 | 2026-04-16 | imaging | dice_score | 0.9434 | adjust tile overlap to eliminate boundary segmentation seams (ima-19361) |
 | 2026-04-16 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-19385) |
 | 2026-04-17 | drug | pearson_r_pKd | 0.9639 | sweep batch size for DTI cross-attention baseline (dru-19396) |
+| 2026-04-18 | drug | pearson_r_pKd | 0.9598 | update Lipinski/Veber screening thresholds for macrocycles (dru-19420) |
