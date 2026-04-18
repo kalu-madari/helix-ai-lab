@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-04-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9612`
 - `2026-04-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-18` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9600`
 - `2026-04-18` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9596`
 - `2026-04-18` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9640`
+- `2026-04-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
