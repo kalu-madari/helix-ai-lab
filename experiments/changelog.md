@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9629`
 - `2026-04-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9644`
 - `2026-04-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9648`
 - `2026-04-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9627`
 - `2026-04-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9647`
 - `2026-04-18` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-04-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9648`
