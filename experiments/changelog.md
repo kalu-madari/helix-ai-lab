@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9613`
 - `2026-04-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9632`
 - `2026-04-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9600`
 - `2026-04-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9627`
 - `2026-04-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9517`
 - `2026-04-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9592`
+- `2026-04-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9514`
