@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-21 | genomics | variant_f1 | 0.9477 | refine CpG observed/expected ratio cutoff (gen-17611) |
 | 2026-02-22 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-17631) |
 | 2026-02-22 | clinical | c_index | 0.9628 | handle tied censoring timestamps in C-index numerator (cli-17632) |
 | 2026-02-22 | bio_rag | recall@10 | 0.9576 | expand MeSH synonym matching for oncology drug aliases (bio-17636) |
@@ -122,3 +121,4 @@
 | 2026-04-17 | drug | pearson_r_pKd | 0.9639 | sweep batch size for DTI cross-attention baseline (dru-19396) |
 | 2026-04-18 | drug | pearson_r_pKd | 0.9598 | update Lipinski/Veber screening thresholds for macrocycles (dru-19420) |
 | 2026-04-18 | drug | pearson_r_pKd | 0.9639 | update Lipinski/Veber screening thresholds for macrocycles (dru-19423) |
+| 2026-04-19 | imaging | dice_score | 0.9624 | refine Otsu histogram bins for low-contrast nuclei (ima-19490) |
