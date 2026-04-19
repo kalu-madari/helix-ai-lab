@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9598`
 - `2026-04-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-04-04` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9629`
 - `2026-04-04` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
 - `2026-04-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9646`
 - `2026-04-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2026-04-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9619`
