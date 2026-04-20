@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9607`
 - `2026-04-05` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-04-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9611`
 - `2026-04-05` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9605`
 - `2026-04-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9636`
 - `2026-04-20` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9603`
+- `2026-04-20` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9571`
