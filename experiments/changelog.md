@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-06` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-04-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9569`
 - `2026-04-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9598`
 - `2026-04-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-21` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-04-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9634`
+- `2026-04-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
