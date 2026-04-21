@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-04-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-04-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
 - `2026-04-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-04-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-04-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2026-04-21` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9618`
