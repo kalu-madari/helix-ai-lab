@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-22 | scrna | silhouette_score | 0.9636 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-17650) |
 | 2026-02-22 | clinical | c_index | 0.9634 | tune L2 penalty for high-dimensional gene signature Cox model (cli-17660) |
 | 2026-02-24 | genomics | variant_f1 | 0.9560 | adjust read depth gate for amplicon hotspot panels (gen-17714) |
 | 2026-02-24 | drug | pearson_r_pKd | 0.9648 | sweep batch size for DTI cross-attention baseline (dru-17715) |
@@ -122,3 +121,4 @@
 | 2026-04-20 | bio_rag | recall@10 | 0.9622 | update hybrid rerank alpha blending MeSH + lexical score (bio-19513) |
 | 2026-04-20 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19518) |
 | 2026-04-21 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-19539) |
+| 2026-04-21 | protein | contact_precision@L | 0.9626 | sweep learning rate decay for evoformer lite block (pro-19553) |
