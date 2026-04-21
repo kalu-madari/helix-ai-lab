@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-05` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9587`
 - `2026-04-05` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-04-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9646`
 - `2026-04-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9625`
 - `2026-04-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-04-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9527`
+- `2026-04-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9613`
