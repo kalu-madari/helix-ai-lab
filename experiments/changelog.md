@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9576`
 - `2026-04-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-04-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9619`
 - `2026-04-06` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9567`
 - `2026-04-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9495`
 - `2026-04-23` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9632`
+- `2026-04-23` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9615`
