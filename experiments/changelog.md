@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-04-06` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9604`
 - `2026-04-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9576`
 - `2026-04-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-23` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-04-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-04-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9567`
+- `2026-04-23` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9495`
