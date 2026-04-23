@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-24 | drug | pearson_r_pKd | 0.9648 | sweep batch size for DTI cross-attention baseline (dru-17715) |
 | 2026-02-25 | clinical | c_index | 0.9619 | refine minimum cohort size check for subgroup analysis (cli-17742) |
 | 2026-02-25 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-17760) |
 | 2026-02-26 | bio_rag | recall@10 | 0.9637 | expand MeSH synonym matching for oncology drug aliases (bio-17801) |
@@ -122,3 +121,4 @@
 | 2026-04-21 | protein | contact_precision@L | 0.9626 | sweep learning rate decay for evoformer lite block (pro-19553) |
 | 2026-04-21 | scrna | silhouette_score | 0.9610 | refine ambient RNA threshold on tumor microenvironment split (scr-19555) |
 | 2026-04-23 | protein | contact_precision@L | 0.9595 | update recycle count preset for multimer evaluation (pro-19564) |
+| 2026-04-23 | protein | contact_precision@L | 0.9567 | sweep learning rate decay for evoformer lite block (pro-19565) |
