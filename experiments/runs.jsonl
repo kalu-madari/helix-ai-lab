@@ -1,4 +1,3 @@
-{"run_id": "ima-18551", "date": "2026-03-21", "module": "imaging", "metric": "dice_score", "value": 0.9647, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "ima-18558", "date": "2026-03-21", "module": "imaging", "metric": "dice_score", "value": 0.9635, "seed": 2025, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "pro-18563", "date": "2026-03-21", "module": "protein", "metric": "contact_precision@L", "value": 0.9619, "seed": 42, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "pro-18564", "date": "2026-03-21", "module": "protein", "metric": "contact_precision@L", "value": 0.9605, "seed": 42, "notes": "update recycle count preset for multimer evaluation"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-19559", "date": "2026-04-21", "module": "imaging", "metric": "dice_score", "value": 0.9630, "seed": 7, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "scr-19562", "date": "2026-04-23", "module": "scrna", "metric": "silhouette_score", "value": 0.9590, "seed": 77, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "gen-19579", "date": "2026-04-23", "module": "genomics", "metric": "variant_f1", "value": 0.9516, "seed": 2025, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "ima-19585", "date": "2026-04-23", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2025, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
