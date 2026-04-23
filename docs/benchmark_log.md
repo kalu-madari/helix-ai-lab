@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-25 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-17760) |
 | 2026-02-26 | bio_rag | recall@10 | 0.9637 | expand MeSH synonym matching for oncology drug aliases (bio-17801) |
 | 2026-02-27 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-17833) |
 | 2026-02-27 | imaging | dice_score | 0.9634 | tighten circularity threshold for mitotic cell rejection (ima-17839) |
@@ -122,3 +121,4 @@
 | 2026-04-23 | protein | contact_precision@L | 0.9595 | update recycle count preset for multimer evaluation (pro-19564) |
 | 2026-04-23 | protein | contact_precision@L | 0.9567 | sweep learning rate decay for evoformer lite block (pro-19565) |
 | 2026-04-23 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-19578) |
+| 2026-04-23 | imaging | dice_score | 0.9643 | tighten circularity threshold for mitotic cell rejection (ima-19587) |
