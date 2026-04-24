@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-07` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9605`
 - `2026-04-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9622`
 - `2026-04-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-04-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9640`
 - `2026-04-24` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9613`
 - `2026-04-24` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9628`
+- `2026-04-24` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9530`
