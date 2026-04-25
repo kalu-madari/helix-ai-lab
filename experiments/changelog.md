@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9589`
 - `2026-04-08` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9479`
 - `2026-04-08` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-04-08` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9449`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-04-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-04-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
+- `2026-04-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9594`
