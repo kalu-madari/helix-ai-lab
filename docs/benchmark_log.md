@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-27 | imaging | dice_score | 0.9634 | tighten circularity threshold for mitotic cell rejection (ima-17839) |
 | 2026-02-27 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-17840) |
 | 2026-02-28 | protein | contact_precision@L | 0.9649 | sweep learning rate decay for evoformer lite block (pro-17848) |
 | 2026-02-28 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-17852) |
@@ -122,3 +121,4 @@
 | 2026-04-23 | imaging | dice_score | 0.9643 | tighten circularity threshold for mitotic cell rejection (ima-19587) |
 | 2026-04-23 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-19588) |
 | 2026-04-23 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-19589) |
+| 2026-04-25 | protein | contact_precision@L | 0.9601 | update recycle count preset for multimer evaluation (pro-19633) |
