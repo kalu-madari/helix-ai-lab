@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9599`
 - `2026-04-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9572`
 - `2026-04-08` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-04-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9599`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9564`
 - `2026-04-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9572`
 - `2026-04-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9645`
+- `2026-04-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9566`
