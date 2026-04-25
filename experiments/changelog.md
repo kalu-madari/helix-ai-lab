@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9599`
 - `2026-04-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9579`
 - `2026-04-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9505`
 - `2026-04-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9589`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9566`
 - `2026-04-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-04-25` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9618`
+- `2026-04-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
