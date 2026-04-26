@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-02-28 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-17854) |
 | 2026-02-28 | imaging | dice_score | 0.9644 | update intensity clipping quantiles for stain normalization (ima-17859) |
 | 2026-03-01 | genomics | variant_f1 | 0.9591 | tune k-mer window size for promoter methylation scan (gen-17882) |
 | 2026-03-03 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-17958) |
@@ -122,3 +121,4 @@
 | 2026-04-25 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-19645) |
 | 2026-04-25 | genomics | variant_f1 | 0.9605 | update base quality floor for nanopore polish pass (gen-19666) |
 | 2026-04-26 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-19685) |
+| 2026-04-26 | imaging | dice_score | 0.9612 | refine Otsu histogram bins for low-contrast nuclei (ima-19686) |
