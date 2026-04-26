@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-09` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9615`
 - `2026-04-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9599`
 - `2026-04-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2026-04-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9642`
 - `2026-04-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2026-04-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9620`
