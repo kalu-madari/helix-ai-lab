@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-04-09` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9619`
 - `2026-04-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9633`
 - `2026-04-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-04-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-04-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2026-04-26` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
