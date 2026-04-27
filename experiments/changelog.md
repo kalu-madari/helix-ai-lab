@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-09` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9635`
 - `2026-04-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9626`
 - `2026-04-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9609`
 - `2026-04-09` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9385`
 - `2026-04-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-04-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9649`
+- `2026-04-27` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
