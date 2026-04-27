@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9609`
 - `2026-04-09` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-04-09` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9608`
 - `2026-04-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9649`
 - `2026-04-27` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-04-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2026-04-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
