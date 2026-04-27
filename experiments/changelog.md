@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-09` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9608`
 - `2026-04-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-04-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9582`
 - `2026-04-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9581`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-04-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-27` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
+- `2026-04-27` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
