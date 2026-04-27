@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9584`
 - `2026-04-10` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-04-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9619`
 - `2026-04-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9559`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9636`
 - `2026-04-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-04-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9643`
+- `2026-04-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
