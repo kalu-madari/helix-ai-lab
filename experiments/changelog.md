@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-11` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-04-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9620`
 - `2026-04-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9605`
 - `2026-04-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9591`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-28` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
 - `2026-04-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9648`
 - `2026-04-28` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
+- `2026-04-28` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
