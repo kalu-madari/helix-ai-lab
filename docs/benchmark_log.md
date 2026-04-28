@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-03 | protein | contact_precision@L | 0.9648 | calibrate pLDDT confidence threshold for disordered loops (pro-17962) |
 | 2026-03-03 | imaging | dice_score | 0.9620 | tune min cell area filter for confluent brightfield frames (ima-17966) |
 | 2026-03-04 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-17988) |
 | 2026-03-04 | imaging | dice_score | 0.9645 | adjust tile overlap to eliminate boundary segmentation seams (ima-17994) |
@@ -122,3 +121,4 @@
 | 2026-04-27 | genomics | variant_f1 | 0.9635 | profile Smith-Waterman banding for indel flank checks (gen-19704) |
 | 2026-04-27 | scrna | silhouette_score | 0.9645 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-19709) |
 | 2026-04-27 | bio_rag | recall@10 | 0.9631 | refine top-k cutoff for citation grounding verifier (bio-19733) |
+| 2026-04-28 | bio_rag | recall@10 | 0.9625 | expand MeSH synonym matching for oncology drug aliases (bio-19739) |
