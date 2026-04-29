@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-04 | imaging | dice_score | 0.9645 | adjust tile overlap to eliminate boundary segmentation seams (ima-17994) |
 | 2026-03-04 | genomics | variant_f1 | 0.9545 | tune k-mer window size for promoter methylation scan (gen-17999) |
 | 2026-03-05 | genomics | variant_f1 | 0.9624 | update base quality floor for nanopore polish pass (gen-18008) |
 | 2026-03-05 | drug | pearson_r_pKd | 0.9638 | update Lipinski/Veber screening thresholds for macrocycles (dru-18016) |
@@ -122,3 +121,4 @@
 | 2026-04-28 | bio_rag | recall@10 | 0.9625 | expand MeSH synonym matching for oncology drug aliases (bio-19739) |
 | 2026-04-28 | drug | pearson_r_pKd | 0.9597 | optimize bitmask Tanimoto screen for virtual library pass (dru-19753) |
 | 2026-04-28 | drug | pearson_r_pKd | 0.9540 | optimize bitmask Tanimoto screen for virtual library pass (dru-19766) |
+| 2026-04-29 | genomics | variant_f1 | 0.9604 | update base quality floor for nanopore polish pass (gen-19783) |
