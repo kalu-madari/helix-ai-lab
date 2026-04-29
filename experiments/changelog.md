@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9601`
 - `2026-04-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9563`
 - `2026-04-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-04-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9587`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-04-28` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9565`
 - `2026-04-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9592`
+- `2026-04-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9613`
