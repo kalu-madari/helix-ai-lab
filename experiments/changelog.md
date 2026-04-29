@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-13` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
 - `2026-04-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-04-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
 - `2026-04-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-29` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9591`
 - `2026-04-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-04-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9580`
+- `2026-04-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9589`
