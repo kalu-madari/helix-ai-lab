@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9641`
 - `2026-04-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9595`
 - `2026-04-14` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9639`
 - `2026-04-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9475`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-04-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9645`
 - `2026-04-29` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9618`
+- `2026-04-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9528`
