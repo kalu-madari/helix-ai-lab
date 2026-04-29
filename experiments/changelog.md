@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9563`
 - `2026-04-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-04-11` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9587`
 - `2026-04-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-28` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9565`
 - `2026-04-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9592`
 - `2026-04-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9613`
+- `2026-04-29` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9633`
