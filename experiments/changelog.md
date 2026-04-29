@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9636`
 - `2026-04-13` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
 - `2026-04-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-04-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-29` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9633`
 - `2026-04-29` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9591`
 - `2026-04-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2026-04-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9580`
