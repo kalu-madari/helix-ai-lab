@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9536`
 - `2026-04-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-04-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9573`
 - `2026-04-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9461`
 - `2026-04-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9459`
+- `2026-04-30` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
