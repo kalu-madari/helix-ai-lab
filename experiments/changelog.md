@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9484`
 - `2026-04-15` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-04-15` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9531`
 - `2026-04-15` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9411`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9489`
 - `2026-04-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-04-30` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2026-04-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9570`
