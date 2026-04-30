@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9574`
 - `2026-04-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9539`
 - `2026-04-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9616`
 - `2026-04-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9447`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-30` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-04-30` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-04-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9621`
+- `2026-04-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
