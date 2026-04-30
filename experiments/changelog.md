@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-15` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9411`
 - `2026-04-15` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9618`
 - `2026-04-15` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-04-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9570`
 - `2026-04-30` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9641`
 - `2026-04-30` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2026-04-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9567`
