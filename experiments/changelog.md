@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9616`
 - `2026-04-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9447`
 - `2026-04-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9566`
 - `2026-04-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9484`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9621`
 - `2026-04-30` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-04-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9464`
+- `2026-04-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9489`
