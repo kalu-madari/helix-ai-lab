@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-14` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9639`
 - `2026-04-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9475`
 - `2026-04-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9624`
 - `2026-04-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9587`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-29` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9618`
 - `2026-04-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9528`
 - `2026-04-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9499`
+- `2026-04-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
