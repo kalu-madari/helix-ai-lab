@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9623`
 - `2026-04-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-04-16` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9388`
 - `2026-04-16` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9621`
 - `2026-05-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9644`
 - `2026-05-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-05-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9500`
