@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9627`
 - `2026-04-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9492`
 - `2026-04-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9622`
 - `2026-04-16` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9487`
 - `2026-05-01` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9589`
 - `2026-05-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9517`
+- `2026-05-01` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
