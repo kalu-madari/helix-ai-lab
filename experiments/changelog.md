@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-15` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-04-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-04-15` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9618`
 - `2026-04-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9562`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-04-30` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-04-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9567`
 - `2026-05-01` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9540`
+- `2026-05-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
