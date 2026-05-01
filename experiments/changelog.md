@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-16` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-04-16` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9462`
 - `2026-04-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9627`
 - `2026-04-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9492`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-01` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9627`
 - `2026-05-01` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9637`
 - `2026-05-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9487`
+- `2026-05-01` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9589`
