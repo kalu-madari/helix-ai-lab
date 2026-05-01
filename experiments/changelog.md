@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9600`
 - `2026-04-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-04-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9638`
 - `2026-04-16` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-01` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9648`
 - `2026-05-01` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-05-01` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
+- `2026-05-01` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9627`
