@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9593`
 - `2026-04-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9578`
 - `2026-04-17` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9597`
 - `2026-04-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-02` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-05-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-05-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9603`
+- `2026-05-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9610`
