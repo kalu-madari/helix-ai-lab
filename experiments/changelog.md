@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9621`
 - `2026-04-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9537`
 - `2026-04-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9623`
 - `2026-04-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9610`
 - `2026-05-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9477`
 - `2026-05-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9536`
+- `2026-05-02` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9599`
