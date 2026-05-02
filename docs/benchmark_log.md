@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-05 | drug | pearson_r_pKd | 0.9638 | update Lipinski/Veber screening thresholds for macrocycles (dru-18016) |
 | 2026-03-05 | protein | contact_precision@L | 0.9549 | tune MSA depth ceiling for orphan target families (pro-18026) |
 | 2026-03-05 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-18037) |
 | 2026-03-05 | drug | pearson_r_pKd | 0.9578 | tune Morgan fingerprint radius for kinase scaffold split (dru-18041) |
@@ -122,3 +121,4 @@
 | 2026-04-29 | genomics | variant_f1 | 0.9604 | update base quality floor for nanopore polish pass (gen-19783) |
 | 2026-04-30 | drug | pearson_r_pKd | 0.9604 | update Lipinski/Veber screening thresholds for macrocycles (dru-19817) |
 | 2026-05-01 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-19882) |
+| 2026-05-02 | protein | contact_precision@L | 0.9577 | update recycle count preset for multimer evaluation (pro-19910) |
