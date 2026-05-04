@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-04-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9627`
 - `2026-04-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9647`
 - `2026-04-18` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9618`
 - `2026-05-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9439`
 - `2026-05-04` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9593`
+- `2026-05-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9436`
