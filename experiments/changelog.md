@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-18` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9596`
 - `2026-04-18` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9640`
 - `2026-04-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
 - `2026-04-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9522`
 - `2026-05-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9494`
 - `2026-05-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9561`
+- `2026-05-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9617`
