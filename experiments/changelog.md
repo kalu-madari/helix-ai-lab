@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9568`
 - `2026-04-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9633`
 - `2026-04-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-04-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9462`
 - `2026-05-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-05-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9618`
+- `2026-05-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9439`
