@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9642`
 - `2026-04-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9588`
 - `2026-04-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9568`
 - `2026-04-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9584`
 - `2026-05-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-05-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9462`
+- `2026-05-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
