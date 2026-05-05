@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9619`
 - `2026-04-19` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9608`
 - `2026-04-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9627`
 - `2026-04-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9517`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-05` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9607`
 - `2026-05-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9557`
 - `2026-05-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9593`
+- `2026-05-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
