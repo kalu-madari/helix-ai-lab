@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9592`
 - `2026-04-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9514`
 - `2026-04-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-04-19` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-05` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9621`
 - `2026-05-05` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9649`
 - `2026-05-05` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
+- `2026-05-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9636`
