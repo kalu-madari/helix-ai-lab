@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9527`
 - `2026-04-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9613`
 - `2026-04-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-21` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9447`
 - `2026-05-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9613`
 - `2026-05-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9477`
+- `2026-05-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9536`
