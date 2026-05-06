@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-20` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9571`
 - `2026-04-20` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9580`
 - `2026-04-20` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9625`
 - `2026-04-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-05-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9468`
 - `2026-05-06` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
+- `2026-05-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9600`
