@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-21` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-04-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9634`
 - `2026-04-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-04-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9536`
 - `2026-05-06` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9642`
 - `2026-05-06` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9641`
+- `2026-05-06` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9578`
