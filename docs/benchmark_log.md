@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-05 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-18048) |
 | 2026-03-06 | imaging | dice_score | 0.9617 | benchmark 256px vs 384px patch throughput on WSI crops (ima-18067) |
 | 2026-03-07 | imaging | dice_score | 0.9631 | adjust tile overlap to eliminate boundary segmentation seams (ima-18077) |
 | 2026-03-07 | imaging | dice_score | 0.9586 | update intensity clipping quantiles for stain normalization (ima-18086) |
@@ -122,3 +121,4 @@
 | 2026-05-02 | genomics | variant_f1 | 0.9591 | tune k-mer window size for promoter methylation scan (gen-19915) |
 | 2026-05-04 | imaging | dice_score | 0.9606 | update intensity clipping quantiles for stain normalization (ima-19940) |
 | 2026-05-06 | genomics | variant_f1 | 0.9619 | profile Smith-Waterman banding for indel flank checks (gen-20016) |
+| 2026-05-06 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-20041) |
