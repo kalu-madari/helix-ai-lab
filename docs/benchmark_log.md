@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-07 | genomics | variant_f1 | 0.9592 | update base quality floor for nanopore polish pass (gen-18093) |
 | 2026-03-08 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18129) |
 | 2026-03-09 | clinical | c_index | 0.9633 | adjust Brier calibration horizon to 36-month survival (cli-18162) |
 | 2026-03-09 | genomics | variant_f1 | 0.9611 | profile Smith-Waterman banding for indel flank checks (gen-18171) |
@@ -122,3 +121,4 @@
 | 2026-05-07 | imaging | dice_score | 0.9543 | update intensity clipping quantiles for stain normalization (ima-20054) |
 | 2026-05-07 | imaging | dice_score | 0.9595 | benchmark 256px vs 384px patch throughput on WSI crops (ima-20061) |
 | 2026-05-07 | clinical | c_index | 0.9523 | re-evaluate proportional hazards residuals after scaling (cli-20062) |
+| 2026-05-07 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-20070) |
