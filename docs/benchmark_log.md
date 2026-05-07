@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-07 | imaging | dice_score | 0.9631 | adjust tile overlap to eliminate boundary segmentation seams (ima-18077) |
 | 2026-03-07 | imaging | dice_score | 0.9586 | update intensity clipping quantiles for stain normalization (ima-18086) |
 | 2026-03-07 | genomics | variant_f1 | 0.9592 | update base quality floor for nanopore polish pass (gen-18093) |
 | 2026-03-08 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18129) |
@@ -122,3 +121,4 @@
 | 2026-05-06 | genomics | variant_f1 | 0.9619 | profile Smith-Waterman banding for indel flank checks (gen-20016) |
 | 2026-05-06 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-20041) |
 | 2026-05-07 | imaging | dice_score | 0.9543 | update intensity clipping quantiles for stain normalization (ima-20054) |
+| 2026-05-07 | imaging | dice_score | 0.9595 | benchmark 256px vs 384px patch throughput on WSI crops (ima-20061) |
