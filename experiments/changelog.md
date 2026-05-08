@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-24` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9613`
 - `2026-04-24` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9628`
 - `2026-04-24` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9530`
 - `2026-04-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9510`
 - `2026-05-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9559`
 - `2026-05-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2026-05-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9634`
