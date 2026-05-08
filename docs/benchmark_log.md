@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-09 | clinical | c_index | 0.9633 | adjust Brier calibration horizon to 36-month survival (cli-18162) |
 | 2026-03-09 | genomics | variant_f1 | 0.9611 | profile Smith-Waterman banding for indel flank checks (gen-18171) |
 | 2026-03-10 | bio_rag | recall@10 | 0.9606 | adjust abstract chunk overlap for method-section context (bio-18172) |
 | 2026-03-10 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18199) |
@@ -122,3 +121,4 @@
 | 2026-05-07 | clinical | c_index | 0.9523 | re-evaluate proportional hazards residuals after scaling (cli-20062) |
 | 2026-05-07 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-20070) |
 | 2026-05-07 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-20079) |
+| 2026-05-08 | clinical | c_index | 0.9513 | refine minimum cohort size check for subgroup analysis (cli-20097) |
