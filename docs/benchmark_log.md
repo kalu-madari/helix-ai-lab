@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-10 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18199) |
 | 2026-03-11 | imaging | dice_score | 0.9626 | benchmark 256px vs 384px patch throughput on WSI crops (ima-18220) |
 | 2026-03-12 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-18240) |
 | 2026-03-12 | clinical | c_index | 0.9624 | refine minimum cohort size check for subgroup analysis (cli-18257) |
@@ -122,3 +121,4 @@
 | 2026-05-08 | clinical | c_index | 0.9513 | refine minimum cohort size check for subgroup analysis (cli-20097) |
 | 2026-05-08 | clinical | c_index | 0.9591 | re-evaluate proportional hazards residuals after scaling (cli-20102) |
 | 2026-05-08 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-20103) |
+| 2026-05-08 | protein | contact_precision@L | 0.9612 | tune MSA depth ceiling for orphan target families (pro-20113) |
