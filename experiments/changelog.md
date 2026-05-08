@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-23` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9615`
 - `2026-04-23` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9606`
 - `2026-04-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9572`
 - `2026-04-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9515`
 - `2026-05-07` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
 - `2026-05-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
+- `2026-05-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9622`
