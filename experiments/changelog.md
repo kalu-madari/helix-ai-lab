@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-24` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9530`
 - `2026-04-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9623`
 - `2026-04-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9639`
 - `2026-04-24` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9591`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-05-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9634`
 - `2026-05-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
+- `2026-05-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
