@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-04-25` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9601`
 - `2026-04-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-04-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-09` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9604`
 - `2026-05-09` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9645`
 - `2026-05-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9640`
+- `2026-05-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9626`
