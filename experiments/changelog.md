@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-25` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9618`
 - `2026-04-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-04-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-04-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-10` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9646`
 - `2026-05-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-05-10` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
+- `2026-05-10` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9611`
