@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9572`
 - `2026-04-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9645`
 - `2026-04-25` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9566`
 - `2026-04-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-09` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9626`
 - `2026-05-09` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-05-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9644`
+- `2026-05-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9614`
