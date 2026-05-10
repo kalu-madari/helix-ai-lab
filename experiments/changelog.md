@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-04-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9594`
 - `2026-04-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-04-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-10` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9611`
 - `2026-05-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9614`
 - `2026-05-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9646`
+- `2026-05-10` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
