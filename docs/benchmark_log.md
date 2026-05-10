@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-12 | clinical | c_index | 0.9624 | refine minimum cohort size check for subgroup analysis (cli-18257) |
 | 2026-03-12 | protein | contact_precision@L | 0.9589 | update recycle count preset for multimer evaluation (pro-18263) |
 | 2026-03-12 | bio_rag | recall@10 | 0.9634 | expand MeSH synonym matching for oncology drug aliases (bio-18269) |
 | 2026-03-13 | scrna | silhouette_score | 0.9627 | guard z-score scaling against zero-variance genes (scr-18298) |
@@ -122,3 +121,4 @@
 | 2026-05-08 | protein | contact_precision@L | 0.9612 | tune MSA depth ceiling for orphan target families (pro-20113) |
 | 2026-05-08 | protein | contact_precision@L | 0.9581 | sweep learning rate decay for evoformer lite block (pro-20116) |
 | 2026-05-09 | scrna | silhouette_score | 0.9645 | update HVG selection budget for atlas integration (scr-20138) |
+| 2026-05-10 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-20179) |
