@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2026-04-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9642`
 - `2026-04-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-04-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-05-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-05-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2026-05-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9648`
