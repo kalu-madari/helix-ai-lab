@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-04-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9628`
 - `2026-04-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2026-04-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-05-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9647`
 - `2026-05-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-05-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
