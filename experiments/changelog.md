@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9400`
 - `2026-04-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-04-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9385`
 - `2026-04-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9618`
 - `2026-05-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-05-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2026-05-11` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9594`
