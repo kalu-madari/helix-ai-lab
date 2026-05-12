@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-27` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-04-27` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-04-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-27` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
 - `2026-05-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9604`
 - `2026-05-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
+- `2026-05-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9633`
