@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9636`
 - `2026-04-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-04-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9643`
 - `2026-04-27` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-12` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-05-12` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9649`
 - `2026-05-12` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2026-05-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9617`
