@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-04-27` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-04-27` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-04-27` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-05-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9633`
 - `2026-05-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
+- `2026-05-12` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
