@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-28` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9590`
 - `2026-04-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9609`
 - `2026-04-28` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
 - `2026-04-28` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-05-12` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9643`
 - `2026-05-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2026-05-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
