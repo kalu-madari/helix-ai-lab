@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-13 | scrna | silhouette_score | 0.9627 | guard z-score scaling against zero-variance genes (scr-18298) |
 | 2026-03-14 | protein | contact_precision@L | 0.9550 | tune MSA depth ceiling for orphan target families (pro-18310) |
 | 2026-03-14 | genomics | variant_f1 | 0.9615 | tune k-mer window size for promoter methylation scan (gen-18321) |
 | 2026-03-14 | scrna | silhouette_score | 0.9555 | update HVG selection budget for atlas integration (scr-18331) |
@@ -122,3 +121,4 @@
 | 2026-05-10 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-20179) |
 | 2026-05-11 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-20212) |
 | 2026-05-12 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-20223) |
+| 2026-05-12 | scrna | silhouette_score | 0.9615 | adjust min_genes filter to drop empty droplets (scr-20238) |
