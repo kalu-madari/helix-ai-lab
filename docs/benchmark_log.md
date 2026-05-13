@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-14 | genomics | variant_f1 | 0.9615 | tune k-mer window size for promoter methylation scan (gen-18321) |
 | 2026-03-14 | scrna | silhouette_score | 0.9555 | update HVG selection budget for atlas integration (scr-18331) |
 | 2026-03-15 | drug | pearson_r_pKd | 0.9583 | calibrate learning rate on PDBbind refined set (dru-18367) |
 | 2026-03-15 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-18370) |
@@ -122,3 +121,4 @@
 | 2026-05-12 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-20223) |
 | 2026-05-12 | scrna | silhouette_score | 0.9615 | adjust min_genes filter to drop empty droplets (scr-20238) |
 | 2026-05-13 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-20273) |
+| 2026-05-13 | scrna | silhouette_score | 0.9643 | tighten mitochondrial fraction cutoff for PBMC batches (scr-20304) |
