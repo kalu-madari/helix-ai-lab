@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9592`
 - `2026-04-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9613`
 - `2026-04-29` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9633`
 - `2026-04-29` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9591`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-05-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9624`
 - `2026-05-13` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9590`
+- `2026-05-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
