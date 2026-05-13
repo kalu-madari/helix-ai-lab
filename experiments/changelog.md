@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-29` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9633`
 - `2026-04-29` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9591`
 - `2026-04-29` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-04-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9580`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-13` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9590`
 - `2026-05-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
 - `2026-05-13` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9633`
+- `2026-05-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9599`
