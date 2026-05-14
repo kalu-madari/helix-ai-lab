@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-15 | drug | pearson_r_pKd | 0.9583 | calibrate learning rate on PDBbind refined set (dru-18367) |
 | 2026-03-15 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-18370) |
 | 2026-03-15 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-18378) |
 | 2026-03-16 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-18393) |
@@ -122,3 +121,4 @@
 | 2026-05-13 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-20273) |
 | 2026-05-13 | scrna | silhouette_score | 0.9643 | tighten mitochondrial fraction cutoff for PBMC batches (scr-20304) |
 | 2026-05-14 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-20310) |
+| 2026-05-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-20326) |
