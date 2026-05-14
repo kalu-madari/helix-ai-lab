@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9528`
 - `2026-04-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9499`
 - `2026-04-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-04-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9573`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-05-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9632`
 - `2026-05-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
+- `2026-05-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9640`
