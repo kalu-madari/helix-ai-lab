@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-04-30` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-04-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9570`
 - `2026-04-30` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-05-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9636`
 - `2026-05-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9594`
+- `2026-05-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9639`
