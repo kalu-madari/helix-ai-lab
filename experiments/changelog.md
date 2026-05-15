@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9461`
 - `2026-04-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9459`
 - `2026-04-30` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-04-30` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-14` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9628`
 - `2026-05-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-05-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9643`
+- `2026-05-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9610`
