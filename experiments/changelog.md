@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-04-30` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-04-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9567`
 - `2026-05-01` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9540`
 - `2026-05-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9640`
 - `2026-05-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9610`
 - `2026-05-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2026-05-16` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9604`
