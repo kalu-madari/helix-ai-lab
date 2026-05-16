@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-05-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9621`
 - `2026-05-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9644`
 - `2026-05-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-16` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9604`
 - `2026-05-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9635`
 - `2026-05-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
+- `2026-05-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9636`
