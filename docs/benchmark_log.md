@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-16 | protein | contact_precision@L | 0.9633 | update recycle count preset for multimer evaluation (pro-18406) |
 | 2026-03-17 | genomics | variant_f1 | 0.9546 | profile Smith-Waterman banding for indel flank checks (gen-18417) |
 | 2026-03-17 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-18432) |
 | 2026-03-18 | scrna | silhouette_score | 0.9637 | tighten mitochondrial fraction cutoff for PBMC batches (scr-18454) |
@@ -122,3 +121,4 @@
 | 2026-05-16 | drug | pearson_r_pKd | 0.9642 | calibrate learning rate on PDBbind refined set (dru-20364) |
 | 2026-05-16 | protein | contact_precision@L | 0.9588 | calibrate pLDDT confidence threshold for disordered loops (pro-20367) |
 | 2026-05-16 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-20376) |
+| 2026-05-16 | genomics | variant_f1 | 0.9634 | tighten strand bias ceiling for low-VAF somatic calls (gen-20378) |
