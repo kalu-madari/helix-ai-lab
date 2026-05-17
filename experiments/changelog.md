@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9647`
 - `2026-05-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9574`
 - `2026-05-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9481`
 - `2026-05-01` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-17` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-05-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
 - `2026-05-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9635`
+- `2026-05-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9583`
