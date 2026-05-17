@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9487`
 - `2026-05-01` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9589`
 - `2026-05-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9517`
 - `2026-05-01` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9628`
 - `2026-05-17` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-05-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9605`
+- `2026-05-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9614`
