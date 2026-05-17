@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-19 | protein | contact_precision@L | 0.9631 | adjust CA distance cutoff for long-range contact recall (pro-18505) |
 | 2026-03-19 | protein | contact_precision@L | 0.9642 | update recycle count preset for multimer evaluation (pro-18512) |
 | 2026-03-19 | genomics | variant_f1 | 0.9505 | refine CpG observed/expected ratio cutoff (gen-18515) |
 | 2026-03-20 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-18534) |
@@ -122,3 +121,4 @@
 | 2026-05-17 | protein | contact_precision@L | 0.9468 | adjust CA distance cutoff for long-range contact recall (pro-20389) |
 | 2026-05-17 | protein | contact_precision@L | 0.9487 | calibrate pLDDT confidence threshold for disordered loops (pro-20390) |
 | 2026-05-17 | imaging | dice_score | 0.9635 | refine Otsu histogram bins for low-contrast nuclei (ima-20398) |
+| 2026-05-17 | clinical | c_index | 0.9604 | adjust Brier calibration horizon to 36-month survival (cli-20399) |
