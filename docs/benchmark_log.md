@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-21 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-18550) |
 | 2026-03-21 | bio_rag | recall@10 | 0.9555 | update hybrid rerank alpha blending MeSH + lexical score (bio-18565) |
 | 2026-03-21 | drug | pearson_r_pKd | 0.9626 | update Lipinski/Veber screening thresholds for macrocycles (dru-18568) |
 | 2026-03-21 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-18575) |
@@ -122,3 +121,4 @@
 | 2026-05-17 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-20404) |
 | 2026-05-17 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-20408) |
 | 2026-05-17 | imaging | dice_score | 0.9573 | benchmark 256px vs 384px patch throughput on WSI crops (ima-20424) |
+| 2026-05-18 | bio_rag | recall@10 | 0.9513 | adjust abstract chunk overlap for method-section context (bio-20455) |
