@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9603`
 - `2026-05-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9610`
 - `2026-05-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9477`
 - `2026-05-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9536`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-05-18` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9588`
 - `2026-05-18` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9615`
+- `2026-05-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
