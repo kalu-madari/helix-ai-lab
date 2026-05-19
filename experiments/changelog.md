@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9617`
 - `2026-05-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9590`
 - `2026-05-05` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9607`
 - `2026-05-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9557`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9618`
 - `2026-05-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-05-19` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
+- `2026-05-19` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9555`
