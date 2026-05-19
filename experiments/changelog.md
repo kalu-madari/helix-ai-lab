@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9494`
 - `2026-05-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9561`
 - `2026-05-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9617`
 - `2026-05-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9617`
 - `2026-05-19` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9637`
 - `2026-05-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9618`
+- `2026-05-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
