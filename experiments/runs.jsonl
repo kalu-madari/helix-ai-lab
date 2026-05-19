@@ -1,4 +1,3 @@
-{"run_id": "gen-19431", "date": "2026-04-18", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 101, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "bio-19433", "date": "2026-04-18", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "gen-19434", "date": "2026-04-18", "module": "genomics", "metric": "variant_f1", "value": 0.9632, "seed": 77, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "bio-19437", "date": "2026-04-18", "module": "bio_rag", "metric": "recall@10", "value": 0.9606, "seed": 2024, "notes": "adjust abstract chunk overlap for method-section context"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-20445", "date": "2026-05-18", "module": "protein", "metric": "contact_precision@L", "value": 0.9610, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-20450", "date": "2026-05-18", "module": "genomics", "metric": "variant_f1", "value": 0.9583, "seed": 13, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "ima-20456", "date": "2026-05-18", "module": "imaging", "metric": "dice_score", "value": 0.9603, "seed": 2025, "notes": "tighten circularity threshold for mitotic cell rejection"}
+{"run_id": "scr-20477", "date": "2026-05-19", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2024, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
