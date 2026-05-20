@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9593`
 - `2026-05-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-05-05` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9621`
 - `2026-05-05` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-20` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-05-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-05-20` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9525`
+- `2026-05-20` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9629`
