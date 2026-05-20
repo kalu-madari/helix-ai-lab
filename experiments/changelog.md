@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-05` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9607`
 - `2026-05-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9557`
 - `2026-05-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9593`
 - `2026-05-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-19` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
 - `2026-05-19` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9555`
 - `2026-05-20` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2026-05-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
