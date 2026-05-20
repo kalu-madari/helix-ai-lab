@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-05` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9649`
 - `2026-05-05` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-05-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9636`
 - `2026-05-06` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-20` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9629`
 - `2026-05-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-05-20` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2026-05-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9595`
