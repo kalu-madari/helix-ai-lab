@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9636`
 - `2026-05-06` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9594`
 - `2026-05-06` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-05-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-20` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-05-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9595`
 - `2026-05-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9623`
+- `2026-05-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9605`
