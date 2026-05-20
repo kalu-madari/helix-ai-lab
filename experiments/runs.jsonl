@@ -1,4 +1,3 @@
-{"run_id": "bio-19455", "date": "2026-04-18", "module": "bio_rag", "metric": "recall@10", "value": 0.9649, "seed": 13, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "ima-19457", "date": "2026-04-18", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 77, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "pro-19461", "date": "2026-04-19", "module": "protein", "metric": "contact_precision@L", "value": 0.9527, "seed": 2025, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "scr-19462", "date": "2026-04-19", "module": "scrna", "metric": "silhouette_score", "value": 0.9632, "seed": 42, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-20493", "date": "2026-05-19", "module": "bio_rag", "metric": "recall@10", "value": 0.9590, "seed": 101, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "gen-20499", "date": "2026-05-19", "module": "genomics", "metric": "variant_f1", "value": 0.9626, "seed": 1337, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "cli-20502", "date": "2026-05-19", "module": "clinical", "metric": "c_index", "value": 0.9637, "seed": 21, "notes": "adjust Brier calibration horizon to 36-month survival"}
+{"run_id": "scr-20504", "date": "2026-05-20", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 101, "notes": "update HVG selection budget for atlas integration"}
