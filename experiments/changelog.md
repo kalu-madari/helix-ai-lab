@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9468`
 - `2026-05-06` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-05-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9600`
 - `2026-05-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9447`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9646`
 - `2026-05-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9640`
 - `2026-05-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
+- `2026-05-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
