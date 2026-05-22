@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9639`
 - `2026-05-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-05-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9515`
 - `2026-05-07` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9602`
 - `2026-05-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9610`
 - `2026-05-22` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9617`
+- `2026-05-22` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9556`
