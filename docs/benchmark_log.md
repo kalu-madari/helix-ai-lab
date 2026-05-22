@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-28 | protein | contact_precision@L | 0.9633 | adjust CA distance cutoff for long-range contact recall (pro-18760) |
 | 2026-03-28 | drug | pearson_r_pKd | 0.9609 | update Lipinski/Veber screening thresholds for macrocycles (dru-18764) |
 | 2026-03-28 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18774) |
 | 2026-03-28 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-18778) |
@@ -122,3 +121,4 @@
 | 2026-05-22 | drug | pearson_r_pKd | 0.9612 | adjust Huber delta for noisy BindingDB IC50 labels (dru-20577) |
 | 2026-05-22 | genomics | variant_f1 | 0.9633 | adjust read depth gate for amplicon hotspot panels (gen-20579) |
 | 2026-05-22 | drug | pearson_r_pKd | 0.9584 | tune Morgan fingerprint radius for kinase scaffold split (dru-20600) |
+| 2026-05-22 | bio_rag | recall@10 | 0.9640 | adjust abstract chunk overlap for method-section context (bio-20608) |
