@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9622`
 - `2026-05-09` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9604`
 - `2026-05-09` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9645`
 - `2026-05-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-05-23` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-05-23` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9647`
+- `2026-05-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9643`
