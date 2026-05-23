@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-09` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-05-09` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9633`
 - `2026-05-09` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9642`
 - `2026-05-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-23` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9573`
 - `2026-05-23` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9639`
 - `2026-05-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2026-05-23` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9617`
