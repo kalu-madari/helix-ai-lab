@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9634`
 - `2026-05-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-05-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-05-09` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-05-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9564`
 - `2026-05-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9632`
+- `2026-05-23` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9573`
