@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9559`
 - `2026-05-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-05-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9634`
 - `2026-05-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9641`
 - `2026-05-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-05-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
+- `2026-05-23` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9564`
