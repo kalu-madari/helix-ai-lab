@@ -1,4 +1,3 @@
-{"run_id": "pro-19657", "date": "2026-04-25", "module": "protein", "metric": "contact_precision@L", "value": 0.9629, "seed": 77, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "pro-19660", "date": "2026-04-25", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 42, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "scr-19661", "date": "2026-04-25", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 21, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "gen-19662", "date": "2026-04-25", "module": "genomics", "metric": "variant_f1", "value": 0.9644, "seed": 101, "notes": "adjust read depth gate for amplicon hotspot panels"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-20657", "date": "2026-05-23", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 13, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "cli-20663", "date": "2026-05-23", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2026, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "scr-20666", "date": "2026-05-23", "module": "scrna", "metric": "silhouette_score", "value": 0.9539, "seed": 1337, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
+{"run_id": "pro-20671", "date": "2026-05-24", "module": "protein", "metric": "contact_precision@L", "value": 0.9500, "seed": 2024, "notes": "adjust CA distance cutoff for long-range contact recall"}
