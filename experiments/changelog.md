@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9640`
 - `2026-05-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9626`
 - `2026-05-09` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9626`
 - `2026-05-09` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9643`
 - `2026-05-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9620`
 - `2026-05-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9510`
+- `2026-05-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9635`
