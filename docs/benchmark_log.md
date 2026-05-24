@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-03-29 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-18801) |
 | 2026-03-29 | imaging | dice_score | 0.9649 | update intensity clipping quantiles for stain normalization (ima-18813) |
 | 2026-04-01 | protein | contact_precision@L | 0.9638 | refine dropout schedule on CAMEO validation split (pro-18863) |
 | 2026-04-01 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-18864) |
@@ -122,3 +121,4 @@
 | 2026-05-22 | drug | pearson_r_pKd | 0.9593 | tune Morgan fingerprint radius for kinase scaffold split (dru-20618) |
 | 2026-05-24 | genomics | variant_f1 | 0.9605 | tighten strand bias ceiling for low-VAF somatic calls (gen-20685) |
 | 2026-05-24 | genomics | variant_f1 | 0.9593 | tighten strand bias ceiling for low-VAF somatic calls (gen-20698) |
+| 2026-05-24 | drug | pearson_r_pKd | 0.9624 | tune Morgan fingerprint radius for kinase scaffold split (dru-20700) |
