@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-05-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
 - `2026-05-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9604`
 - `2026-05-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9594`
 - `2026-05-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9596`
 - `2026-05-25` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9584`
+- `2026-05-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
