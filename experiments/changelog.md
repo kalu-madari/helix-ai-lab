@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-11` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-05-11` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9594`
 - `2026-05-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-05-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9643`
 - `2026-05-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-05-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9594`
+- `2026-05-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9596`
