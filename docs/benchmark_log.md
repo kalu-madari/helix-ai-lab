@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-01 | drug | pearson_r_pKd | 0.9624 | calibrate learning rate on PDBbind refined set (dru-18871) |
 | 2026-04-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-18875) |
 | 2026-04-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-18876) |
 | 2026-04-03 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18911) |
@@ -122,3 +121,4 @@
 | 2026-05-25 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-20713) |
 | 2026-05-25 | imaging | dice_score | 0.9611 | benchmark 256px vs 384px patch throughput on WSI crops (ima-20719) |
 | 2026-05-25 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-20735) |
+| 2026-05-25 | bio_rag | recall@10 | 0.9633 | adjust abstract chunk overlap for method-section context (bio-20737) |
