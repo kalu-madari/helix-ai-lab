@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-05-10` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9647`
 - `2026-05-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-05-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9477`
 - `2026-05-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-05-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9500`
+- `2026-05-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9601`
