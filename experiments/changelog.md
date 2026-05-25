@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-05-10` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-05-10` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9611`
 - `2026-05-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-05-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9627`
 - `2026-05-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9612`
+- `2026-05-25` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9506`
