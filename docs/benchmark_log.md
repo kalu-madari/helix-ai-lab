@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-02 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-18876) |
 | 2026-04-03 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-18911) |
 | 2026-04-03 | imaging | dice_score | 0.9632 | update intensity clipping quantiles for stain normalization (ima-18930) |
 | 2026-04-03 | bio_rag | recall@10 | 0.9595 | tune BM25 k1/b saturation params for PubMed abstracts (bio-18933) |
@@ -122,3 +121,4 @@
 | 2026-05-25 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-20735) |
 | 2026-05-25 | bio_rag | recall@10 | 0.9633 | adjust abstract chunk overlap for method-section context (bio-20737) |
 | 2026-05-25 | protein | contact_precision@L | 0.9558 | refine dropout schedule on CAMEO validation split (pro-20743) |
+| 2026-05-26 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-20748) |
