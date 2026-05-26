@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-12` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-05-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9617`
 - `2026-05-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-05-12` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9571`
 - `2026-05-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9639`
 - `2026-05-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9648`
+- `2026-05-26` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9640`
