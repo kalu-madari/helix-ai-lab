@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9604`
 - `2026-05-12` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-05-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9633`
 - `2026-05-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-25` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9584`
 - `2026-05-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-05-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9637`
+- `2026-05-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
