@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-05-12` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-05-12` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9649`
 - `2026-05-12` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-05-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9633`
 - `2026-05-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
+- `2026-05-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9571`
