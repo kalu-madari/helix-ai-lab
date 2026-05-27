@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-03 | drug | pearson_r_pKd | 0.9614 | optimize bitmask Tanimoto screen for virtual library pass (dru-18941) |
 | 2026-04-04 | scrna | silhouette_score | 0.9615 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-18949) |
 | 2026-04-04 | bio_rag | recall@10 | 0.9626 | refine top-k cutoff for citation grounding verifier (bio-18955) |
 | 2026-04-04 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-18966) |
@@ -122,3 +121,4 @@
 | 2026-05-26 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-20761) |
 | 2026-05-26 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-20762) |
 | 2026-05-26 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-20763) |
+| 2026-05-27 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-20799) |
