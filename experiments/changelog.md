@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-05-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-05-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9636`
 - `2026-05-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-05-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-05-27` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9500`
+- `2026-05-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
