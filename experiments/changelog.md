@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9644`
 - `2026-05-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-05-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-05-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-27` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-05-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9518`
 - `2026-05-27` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9615`
+- `2026-05-27` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9593`
