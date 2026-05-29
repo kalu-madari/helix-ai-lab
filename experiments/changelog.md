@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9643`
 - `2026-05-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9610`
 - `2026-05-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-05-15` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9620`
 - `2026-05-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-05-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9611`
+- `2026-05-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9625`
