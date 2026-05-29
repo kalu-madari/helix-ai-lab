@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-13` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9624`
 - `2026-05-13` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9590`
 - `2026-05-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9620`
 - `2026-05-13` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-27` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9497`
 - `2026-05-27` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9631`
 - `2026-05-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9600`
+- `2026-05-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
