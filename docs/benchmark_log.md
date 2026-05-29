@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-06 | imaging | dice_score | 0.9593 | benchmark 256px vs 384px patch throughput on WSI crops (ima-19005) |
 | 2026-04-06 | drug | pearson_r_pKd | 0.9611 | calibrate learning rate on PDBbind refined set (dru-19023) |
 | 2026-04-06 | imaging | dice_score | 0.9605 | update intensity clipping quantiles for stain normalization (ima-19038) |
 | 2026-04-07 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-19058) |
@@ -122,3 +121,4 @@
 | 2026-05-29 | drug | pearson_r_pKd | 0.9600 | sweep batch size for DTI cross-attention baseline (dru-20824) |
 | 2026-05-29 | drug | pearson_r_pKd | 0.9589 | calibrate learning rate on PDBbind refined set (dru-20825) |
 | 2026-05-29 | protein | contact_precision@L | 0.9633 | sweep learning rate decay for evoformer lite block (pro-20829) |
+| 2026-05-29 | protein | contact_precision@L | 0.9633 | update recycle count preset for multimer evaluation (pro-20843) |
