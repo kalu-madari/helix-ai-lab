@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-05 | drug | pearson_r_pKd | 0.9645 | adjust Huber delta for noisy BindingDB IC50 labels (dru-18977) |
 | 2026-04-06 | imaging | dice_score | 0.9593 | benchmark 256px vs 384px patch throughput on WSI crops (ima-19005) |
 | 2026-04-06 | drug | pearson_r_pKd | 0.9611 | calibrate learning rate on PDBbind refined set (dru-19023) |
 | 2026-04-06 | imaging | dice_score | 0.9605 | update intensity clipping quantiles for stain normalization (ima-19038) |
@@ -122,3 +121,4 @@
 | 2026-05-27 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-20810) |
 | 2026-05-29 | drug | pearson_r_pKd | 0.9600 | sweep batch size for DTI cross-attention baseline (dru-20824) |
 | 2026-05-29 | drug | pearson_r_pKd | 0.9589 | calibrate learning rate on PDBbind refined set (dru-20825) |
+| 2026-05-29 | protein | contact_precision@L | 0.9633 | sweep learning rate decay for evoformer lite block (pro-20829) |
