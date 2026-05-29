@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-13` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9633`
 - `2026-05-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9599`
 - `2026-05-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-05-13` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-05-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9546`
 - `2026-05-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
+- `2026-05-29` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
