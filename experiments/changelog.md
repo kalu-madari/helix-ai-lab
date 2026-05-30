@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-15` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9610`
 - `2026-05-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-05-16` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9604`
 - `2026-05-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-05-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9632`
 - `2026-05-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2026-05-30` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9643`
