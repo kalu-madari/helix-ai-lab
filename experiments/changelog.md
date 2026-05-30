@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9636`
 - `2026-05-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9594`
 - `2026-05-15` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9639`
 - `2026-05-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-05-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9616`
 - `2026-05-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9596`
+- `2026-05-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
