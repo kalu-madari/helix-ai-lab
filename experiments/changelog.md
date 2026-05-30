@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-05-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9647`
 - `2026-05-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-05-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-05-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9575`
 - `2026-05-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9640`
+- `2026-05-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
