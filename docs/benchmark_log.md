@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-07 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19081) |
 | 2026-04-08 | drug | pearson_r_pKd | 0.9597 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19110) |
 | 2026-04-08 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-19112) |
 | 2026-04-08 | drug | pearson_r_pKd | 0.9550 | sweep batch size for DTI cross-attention baseline (dru-19120) |
@@ -122,3 +121,4 @@
 | 2026-06-01 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-20902) |
 | 2026-06-01 | clinical | c_index | 0.9629 | adjust Brier calibration horizon to 36-month survival (cli-20905) |
 | 2026-06-01 | clinical | c_index | 0.9612 | handle tied censoring timestamps in C-index numerator (cli-20922) |
+| 2026-06-01 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-20923) |
