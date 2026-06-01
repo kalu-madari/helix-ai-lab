@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-16` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9604`
 - `2026-05-16` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9635`
 - `2026-05-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-05-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-05-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-05-30` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9643`
 - `2026-05-30` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9610`
+- `2026-06-01` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
