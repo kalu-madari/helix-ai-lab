@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-17` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9581`
 - `2026-05-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
 - `2026-05-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9628`
 - `2026-05-17` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-06-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9637`
 - `2026-06-01` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
+- `2026-06-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
