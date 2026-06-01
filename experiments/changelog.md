@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-17` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9605`
 - `2026-05-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9614`
 - `2026-05-17` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-05-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-06-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9644`
 - `2026-06-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9627`
+- `2026-06-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
