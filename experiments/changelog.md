@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9636`
 - `2026-05-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-05-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9477`
 - `2026-05-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-01` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-06-01` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9629`
 - `2026-06-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9642`
+- `2026-06-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
