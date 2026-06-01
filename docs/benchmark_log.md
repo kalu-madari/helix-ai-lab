@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-06 | imaging | dice_score | 0.9605 | update intensity clipping quantiles for stain normalization (ima-19038) |
 | 2026-04-07 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-19058) |
 | 2026-04-07 | clinical | c_index | 0.9612 | adjust Brier calibration horizon to 36-month survival (cli-19079) |
 | 2026-04-07 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19081) |
@@ -122,3 +121,4 @@
 | 2026-05-29 | protein | contact_precision@L | 0.9633 | sweep learning rate decay for evoformer lite block (pro-20829) |
 | 2026-05-29 | protein | contact_precision@L | 0.9633 | update recycle count preset for multimer evaluation (pro-20843) |
 | 2026-06-01 | scrna | silhouette_score | 0.9649 | guard z-score scaling against zero-variance genes (scr-20891) |
+| 2026-06-01 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-20902) |
