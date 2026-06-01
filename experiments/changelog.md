@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9477`
 - `2026-05-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-05-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9629`
 - `2026-05-17` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9581`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9642`
 - `2026-06-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-06-01` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2026-06-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
