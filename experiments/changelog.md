@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-18` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9558`
 - `2026-05-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9611`
 - `2026-05-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9589`
 - `2026-05-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-01` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9622`
 - `2026-06-02` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9556`
 - `2026-06-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2026-06-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
