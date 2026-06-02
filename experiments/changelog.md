@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9635`
 - `2026-05-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9583`
 - `2026-05-18` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9558`
 - `2026-05-18` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9638`
 - `2026-06-01` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9621`
 - `2026-06-01` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9622`
+- `2026-06-02` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9556`
