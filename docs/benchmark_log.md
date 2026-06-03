@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-09 | protein | contact_precision@L | 0.9574 | refine dropout schedule on CAMEO validation split (pro-19147) |
 | 2026-04-09 | clinical | c_index | 0.9614 | re-evaluate proportional hazards residuals after scaling (cli-19163) |
 | 2026-04-09 | drug | pearson_r_pKd | 0.9642 | calibrate learning rate on PDBbind refined set (dru-19164) |
 | 2026-04-09 | imaging | dice_score | 0.9528 | refine Otsu histogram bins for low-contrast nuclei (ima-19174) |
@@ -122,3 +121,4 @@
 | 2026-06-02 | bio_rag | recall@10 | 0.9597 | refine top-k cutoff for citation grounding verifier (bio-20932) |
 | 2026-06-02 | genomics | variant_f1 | 0.9531 | tighten strand bias ceiling for low-VAF somatic calls (gen-20951) |
 | 2026-06-02 | bio_rag | recall@10 | 0.9490 | expand MeSH synonym matching for oncology drug aliases (bio-20958) |
+| 2026-06-03 | drug | pearson_r_pKd | 0.9555 | calibrate learning rate on PDBbind refined set (dru-20972) |
