@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-18` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9556`
 - `2026-05-18` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9646`
 - `2026-05-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9598`
 - `2026-05-18` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9646`
 - `2026-06-03` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9607`
 - `2026-06-03` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9633`
+- `2026-06-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9537`
