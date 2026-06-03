@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-09 | clinical | c_index | 0.9614 | re-evaluate proportional hazards residuals after scaling (cli-19163) |
 | 2026-04-09 | drug | pearson_r_pKd | 0.9642 | calibrate learning rate on PDBbind refined set (dru-19164) |
 | 2026-04-09 | imaging | dice_score | 0.9528 | refine Otsu histogram bins for low-contrast nuclei (ima-19174) |
 | 2026-04-10 | clinical | c_index | 0.9606 | handle tied censoring timestamps in C-index numerator (cli-19183) |
@@ -122,3 +121,4 @@
 | 2026-06-02 | genomics | variant_f1 | 0.9531 | tighten strand bias ceiling for low-VAF somatic calls (gen-20951) |
 | 2026-06-02 | bio_rag | recall@10 | 0.9490 | expand MeSH synonym matching for oncology drug aliases (bio-20958) |
 | 2026-06-03 | drug | pearson_r_pKd | 0.9555 | calibrate learning rate on PDBbind refined set (dru-20972) |
+| 2026-06-03 | clinical | c_index | 0.9616 | update risk tertile stratification on held-out cohort (cli-20982) |
