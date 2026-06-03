@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-19` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9560`
 - `2026-05-19` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9585`
 - `2026-05-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9615`
 - `2026-05-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-03` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9534`
 - `2026-06-03` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9412`
 - `2026-06-03` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9534`
+- `2026-06-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9591`
