@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-10 | scrna | silhouette_score | 0.9567 | update HVG selection budget for atlas integration (scr-19197) |
 | 2026-04-10 | scrna | silhouette_score | 0.9624 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19208) |
 | 2026-04-10 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-19219) |
 | 2026-04-11 | drug | pearson_r_pKd | 0.9605 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19243) |
@@ -122,3 +121,4 @@
 | 2026-06-03 | bio_rag | recall@10 | 0.9402 | benchmark token chunking latency on baseline corpus (bio-20998) |
 | 2026-06-04 | genomics | variant_f1 | 0.9514 | adjust read depth gate for amplicon hotspot panels (gen-21018) |
 | 2026-06-04 | protein | contact_precision@L | 0.9625 | tune MSA depth ceiling for orphan target families (pro-21054) |
+| 2026-06-04 | clinical | c_index | 0.9582 | refine minimum cohort size check for subgroup analysis (cli-21056) |
