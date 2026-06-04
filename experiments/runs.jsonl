@@ -1,4 +1,3 @@
-{"run_id": "cli-19979", "date": "2026-05-04", "module": "clinical", "metric": "c_index", "value": 0.9464, "seed": 7, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "cli-19983", "date": "2026-05-05", "module": "clinical", "metric": "c_index", "value": 0.9486, "seed": 7, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "bio-19985", "date": "2026-05-05", "module": "bio_rag", "metric": "recall@10", "value": 0.9605, "seed": 42, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "bio-19987", "date": "2026-05-05", "module": "bio_rag", "metric": "recall@10", "value": 0.9649, "seed": 13, "notes": "adjust abstract chunk overlap for method-section context"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-21029", "date": "2026-06-04", "module": "protein", "metric": "contact_precision@L", "value": 0.9623, "seed": 77, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "scr-21033", "date": "2026-06-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9533, "seed": 13, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "dru-21034", "date": "2026-06-04", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9575, "seed": 2026, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
+{"run_id": "ima-21036", "date": "2026-06-04", "module": "imaging", "metric": "dice_score", "value": 0.9571, "seed": 7, "notes": "tune min cell area filter for confluent brightfield frames"}
