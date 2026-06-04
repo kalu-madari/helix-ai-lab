@@ -1,4 +1,3 @@
-{"run_id": "scr-19966", "date": "2026-05-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9624, "seed": 13, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "ima-19967", "date": "2026-05-04", "module": "imaging", "metric": "dice_score", "value": 0.9530, "seed": 101, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "scr-19972", "date": "2026-05-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 101, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "ima-19974", "date": "2026-05-04", "module": "imaging", "metric": "dice_score", "value": 0.9549, "seed": 21, "notes": "tune min cell area filter for confluent brightfield frames"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-21017", "date": "2026-06-04", "module": "genomics", "metric": "variant_f1", "value": 0.9485, "seed": 42, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "bio-21020", "date": "2026-06-04", "module": "bio_rag", "metric": "recall@10", "value": 0.9389, "seed": 101, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "gen-21021", "date": "2026-06-04", "module": "genomics", "metric": "variant_f1", "value": 0.9443, "seed": 13, "notes": "update base quality floor for nanopore polish pass"}
+{"run_id": "scr-21022", "date": "2026-06-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9515, "seed": 7, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
