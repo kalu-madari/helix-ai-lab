@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-20` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9525`
 - `2026-05-20` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9629`
 - `2026-05-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-05-20` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9552`
 - `2026-06-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9641`
 - `2026-06-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9359`
+- `2026-06-04` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9645`
