@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-19` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9637`
 - `2026-05-19` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9618`
 - `2026-05-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-05-19` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-04` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9442`
 - `2026-06-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9511`
 - `2026-06-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9393`
+- `2026-06-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9428`
