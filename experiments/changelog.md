@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9615`
 - `2026-05-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9641`
 - `2026-05-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9583`
 - `2026-05-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-03` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9534`
 - `2026-06-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9591`
 - `2026-06-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9569`
+- `2026-06-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9550`
