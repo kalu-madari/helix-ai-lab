@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-10 | clinical | c_index | 0.9606 | handle tied censoring timestamps in C-index numerator (cli-19183) |
 | 2026-04-10 | scrna | silhouette_score | 0.9567 | update HVG selection budget for atlas integration (scr-19197) |
 | 2026-04-10 | scrna | silhouette_score | 0.9624 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19208) |
 | 2026-04-10 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-19219) |
@@ -122,3 +121,4 @@
 | 2026-06-03 | clinical | c_index | 0.9616 | update risk tertile stratification on held-out cohort (cli-20982) |
 | 2026-06-03 | bio_rag | recall@10 | 0.9402 | benchmark token chunking latency on baseline corpus (bio-20998) |
 | 2026-06-04 | genomics | variant_f1 | 0.9514 | adjust read depth gate for amplicon hotspot panels (gen-21018) |
+| 2026-06-04 | protein | contact_precision@L | 0.9625 | tune MSA depth ceiling for orphan target families (pro-21054) |
