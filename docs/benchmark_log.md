@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-10 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-19219) |
 | 2026-04-11 | drug | pearson_r_pKd | 0.9605 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19243) |
 | 2026-04-13 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-19258) |
 | 2026-04-13 | imaging | dice_score | 0.9508 | tighten circularity threshold for mitotic cell rejection (ima-19281) |
@@ -122,3 +121,4 @@
 | 2026-06-04 | protein | contact_precision@L | 0.9625 | tune MSA depth ceiling for orphan target families (pro-21054) |
 | 2026-06-04 | clinical | c_index | 0.9582 | refine minimum cohort size check for subgroup analysis (cli-21056) |
 | 2026-06-05 | genomics | variant_f1 | 0.9399 | profile Smith-Waterman banding for indel flank checks (gen-21070) |
+| 2026-06-05 | genomics | variant_f1 | 0.9410 | tune k-mer window size for promoter methylation scan (gen-21075) |
