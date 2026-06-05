@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9623`
 - `2026-05-20` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9605`
 - `2026-05-20` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9530`
 - `2026-05-20` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-05` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9369`
 - `2026-06-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9575`
 - `2026-06-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9556`
+- `2026-06-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
