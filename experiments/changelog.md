@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-20` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9596`
 - `2026-05-20` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9646`
 - `2026-05-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9640`
 - `2026-05-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-06-05` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9423`
 - `2026-06-05` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9599`
+- `2026-06-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
