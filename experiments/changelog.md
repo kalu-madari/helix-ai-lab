@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9592`
 - `2026-05-21` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-05-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9644`
 - `2026-05-21` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9563`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-06` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9574`
 - `2026-06-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9604`
 - `2026-06-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9625`
+- `2026-06-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9531`
