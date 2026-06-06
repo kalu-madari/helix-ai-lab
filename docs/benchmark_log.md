@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-11 | drug | pearson_r_pKd | 0.9605 | adjust Huber delta for noisy BindingDB IC50 labels (dru-19243) |
 | 2026-04-13 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-19258) |
 | 2026-04-13 | imaging | dice_score | 0.9508 | tighten circularity threshold for mitotic cell rejection (ima-19281) |
 | 2026-04-14 | imaging | dice_score | 0.9476 | refine Otsu histogram bins for low-contrast nuclei (ima-19302) |
@@ -122,3 +121,4 @@
 | 2026-06-04 | clinical | c_index | 0.9582 | refine minimum cohort size check for subgroup analysis (cli-21056) |
 | 2026-06-05 | genomics | variant_f1 | 0.9399 | profile Smith-Waterman banding for indel flank checks (gen-21070) |
 | 2026-06-05 | genomics | variant_f1 | 0.9410 | tune k-mer window size for promoter methylation scan (gen-21075) |
+| 2026-06-06 | genomics | variant_f1 | 0.9392 | tune k-mer window size for promoter methylation scan (gen-21107) |
