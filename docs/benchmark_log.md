@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-14 | imaging | dice_score | 0.9476 | refine Otsu histogram bins for low-contrast nuclei (ima-19302) |
 | 2026-04-15 | bio_rag | recall@10 | 0.9624 | update hybrid rerank alpha blending MeSH + lexical score (bio-19325) |
 | 2026-04-15 | clinical | c_index | 0.9578 | handle tied censoring timestamps in C-index numerator (cli-19332) |
 | 2026-04-16 | scrna | silhouette_score | 0.9493 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19345) |
@@ -122,3 +121,4 @@
 | 2026-06-06 | genomics | variant_f1 | 0.9392 | tune k-mer window size for promoter methylation scan (gen-21107) |
 | 2026-06-06 | genomics | variant_f1 | 0.9442 | tighten strand bias ceiling for low-VAF somatic calls (gen-21109) |
 | 2026-06-06 | protein | contact_precision@L | 0.9571 | refine dropout schedule on CAMEO validation split (pro-21123) |
+| 2026-06-06 | protein | contact_precision@L | 0.9571 | adjust CA distance cutoff for long-range contact recall (pro-21124) |
