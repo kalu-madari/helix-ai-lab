@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9612`
 - `2026-05-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-05-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-05-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
 - `2026-06-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9506`
 - `2026-06-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9627`
+- `2026-06-06` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
