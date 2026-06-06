@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-13 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-19258) |
 | 2026-04-13 | imaging | dice_score | 0.9508 | tighten circularity threshold for mitotic cell rejection (ima-19281) |
 | 2026-04-14 | imaging | dice_score | 0.9476 | refine Otsu histogram bins for low-contrast nuclei (ima-19302) |
 | 2026-04-15 | bio_rag | recall@10 | 0.9624 | update hybrid rerank alpha blending MeSH + lexical score (bio-19325) |
@@ -122,3 +121,4 @@
 | 2026-06-05 | genomics | variant_f1 | 0.9399 | profile Smith-Waterman banding for indel flank checks (gen-21070) |
 | 2026-06-05 | genomics | variant_f1 | 0.9410 | tune k-mer window size for promoter methylation scan (gen-21075) |
 | 2026-06-06 | genomics | variant_f1 | 0.9392 | tune k-mer window size for promoter methylation scan (gen-21107) |
+| 2026-06-06 | genomics | variant_f1 | 0.9442 | tighten strand bias ceiling for low-VAF somatic calls (gen-21109) |
