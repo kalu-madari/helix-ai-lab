@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-21` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-05-22` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-05-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9610`
 - `2026-05-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9640`
 - `2026-06-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-06-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9553`
+- `2026-06-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9597`
