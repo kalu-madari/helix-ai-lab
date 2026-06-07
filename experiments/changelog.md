@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-22` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9524`
 - `2026-05-22` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9515`
 - `2026-05-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9646`
 - `2026-05-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9563`
 - `2026-06-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-06-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9606`
+- `2026-06-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9645`
