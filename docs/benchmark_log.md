@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-16 | scrna | silhouette_score | 0.9493 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19345) |
 | 2026-04-16 | scrna | silhouette_score | 0.9553 | guard z-score scaling against zero-variance genes (scr-19360) |
 | 2026-04-16 | imaging | dice_score | 0.9434 | adjust tile overlap to eliminate boundary segmentation seams (ima-19361) |
 | 2026-04-16 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-19385) |
@@ -122,3 +121,4 @@
 | 2026-06-06 | protein | contact_precision@L | 0.9571 | adjust CA distance cutoff for long-range contact recall (pro-21124) |
 | 2026-06-06 | clinical | c_index | 0.9646 | handle tied censoring timestamps in C-index numerator (cli-21126) |
 | 2026-06-07 | protein | contact_precision@L | 0.9544 | refine dropout schedule on CAMEO validation split (pro-21139) |
+| 2026-06-07 | imaging | dice_score | 0.9627 | update intensity clipping quantiles for stain normalization (ima-21155) |
