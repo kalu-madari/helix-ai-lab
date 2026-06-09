@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-17 | drug | pearson_r_pKd | 0.9639 | sweep batch size for DTI cross-attention baseline (dru-19396) |
 | 2026-04-18 | drug | pearson_r_pKd | 0.9598 | update Lipinski/Veber screening thresholds for macrocycles (dru-19420) |
 | 2026-04-18 | drug | pearson_r_pKd | 0.9639 | update Lipinski/Veber screening thresholds for macrocycles (dru-19423) |
 | 2026-04-19 | imaging | dice_score | 0.9624 | refine Otsu histogram bins for low-contrast nuclei (ima-19490) |
@@ -122,3 +121,4 @@
 | 2026-06-07 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-21156) |
 | 2026-06-07 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-21173) |
 | 2026-06-09 | bio_rag | recall@10 | 0.9499 | benchmark token chunking latency on baseline corpus (bio-21183) |
+| 2026-06-09 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-21188) |
