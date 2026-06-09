@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9649`
 - `2026-05-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9641`
 - `2026-05-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-05-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9560`
 - `2026-06-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-06-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-06-09` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9642`
