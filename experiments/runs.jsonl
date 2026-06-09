@@ -1,4 +1,3 @@
-{"run_id": "scr-20210", "date": "2026-05-11", "module": "scrna", "metric": "silhouette_score", "value": 0.9598, "seed": 7, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "gen-20211", "date": "2026-05-11", "module": "genomics", "metric": "variant_f1", "value": 0.9613, "seed": 2025, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "ima-20216", "date": "2026-05-11", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2025, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-20218", "date": "2026-05-11", "module": "genomics", "metric": "variant_f1", "value": 0.9607, "seed": 1337, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-21170", "date": "2026-06-07", "module": "scrna", "metric": "silhouette_score", "value": 0.9628, "seed": 2026, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "scr-21172", "date": "2026-06-07", "module": "scrna", "metric": "silhouette_score", "value": 0.9641, "seed": 2026, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "cli-21180", "date": "2026-06-09", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2026, "notes": "update risk tertile stratification on held-out cohort"}
+{"run_id": "pro-21184", "date": "2026-06-09", "module": "protein", "metric": "contact_precision@L", "value": 0.9642, "seed": 2024, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
