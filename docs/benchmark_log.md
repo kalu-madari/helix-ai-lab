@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-20 | bio_rag | recall@10 | 0.9622 | update hybrid rerank alpha blending MeSH + lexical score (bio-19513) |
 | 2026-04-20 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-19518) |
 | 2026-04-21 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-19539) |
 | 2026-04-21 | protein | contact_precision@L | 0.9626 | sweep learning rate decay for evoformer lite block (pro-19553) |
@@ -122,3 +121,4 @@
 | 2026-06-09 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-21194) |
 | 2026-06-09 | bio_rag | recall@10 | 0.9480 | expand MeSH synonym matching for oncology drug aliases (bio-21200) |
 | 2026-06-09 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-21218) |
+| 2026-06-10 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-21235) |
