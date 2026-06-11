@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-21 | protein | contact_precision@L | 0.9626 | sweep learning rate decay for evoformer lite block (pro-19553) |
 | 2026-04-21 | scrna | silhouette_score | 0.9610 | refine ambient RNA threshold on tumor microenvironment split (scr-19555) |
 | 2026-04-23 | protein | contact_precision@L | 0.9595 | update recycle count preset for multimer evaluation (pro-19564) |
 | 2026-04-23 | protein | contact_precision@L | 0.9567 | sweep learning rate decay for evoformer lite block (pro-19565) |
@@ -122,3 +121,4 @@
 | 2026-06-10 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-21235) |
 | 2026-06-11 | bio_rag | recall@10 | 0.9552 | expand MeSH synonym matching for oncology drug aliases (bio-21255) |
 | 2026-06-11 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-21258) |
+| 2026-06-11 | clinical | c_index | 0.9554 | adjust Brier calibration horizon to 36-month survival (cli-21266) |
