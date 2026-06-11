@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-05-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9500`
 - `2026-05-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9601`
 - `2026-05-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9554`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9628`
 - `2026-06-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-06-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9548`
+- `2026-06-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9646`
