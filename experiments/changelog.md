@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-05-25` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9504`
 - `2026-05-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9599`
 - `2026-05-25` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9552`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-06-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9643`
 - `2026-06-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9633`
+- `2026-06-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9601`
