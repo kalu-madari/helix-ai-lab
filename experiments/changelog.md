@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-24` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9627`
 - `2026-05-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9612`
 - `2026-05-25` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9506`
 - `2026-05-25` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9644`
 - `2026-06-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-06-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
+- `2026-06-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
