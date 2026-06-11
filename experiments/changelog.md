@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9554`
 - `2026-05-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-05-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-05-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9646`
 - `2026-06-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9639`
 - `2026-06-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9590`
+- `2026-06-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9569`
