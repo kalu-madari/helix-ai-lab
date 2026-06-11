@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9633`
 - `2026-05-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9643`
 - `2026-05-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-05-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9569`
 - `2026-06-11` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-06-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9633`
+- `2026-06-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
