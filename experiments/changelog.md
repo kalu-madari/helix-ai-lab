@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9599`
 - `2026-05-25` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9552`
 - `2026-05-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9477`
 - `2026-05-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9633`
 - `2026-06-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9601`
 - `2026-06-11` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9526`
+- `2026-06-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9628`
