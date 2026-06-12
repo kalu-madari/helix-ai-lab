@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9617`
 - `2026-05-26` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-05-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9633`
 - `2026-05-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-12` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-06-12` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9581`
 - `2026-06-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9602`
+- `2026-06-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
