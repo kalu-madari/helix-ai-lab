@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9596`
 - `2026-05-25` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9584`
 - `2026-05-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-05-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-12` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9615`
 - `2026-06-12` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-06-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-06-12` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
