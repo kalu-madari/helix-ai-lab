@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9637`
 - `2026-05-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-05-26` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9644`
 - `2026-05-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-12` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-06-12` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-06-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
+- `2026-06-12` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
