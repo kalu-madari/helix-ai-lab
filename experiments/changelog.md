@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9633`
 - `2026-05-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
 - `2026-05-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9571`
 - `2026-05-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-12` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9602`
 - `2026-06-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-06-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9646`
+- `2026-06-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9612`
