@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9571`
 - `2026-05-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9639`
 - `2026-05-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9648`
 - `2026-05-26` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9646`
 - `2026-06-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9612`
 - `2026-06-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
+- `2026-06-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9636`
