@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-23 | protein | contact_precision@L | 0.9595 | update recycle count preset for multimer evaluation (pro-19564) |
 | 2026-04-23 | protein | contact_precision@L | 0.9567 | sweep learning rate decay for evoformer lite block (pro-19565) |
 | 2026-04-23 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-19578) |
 | 2026-04-23 | imaging | dice_score | 0.9643 | tighten circularity threshold for mitotic cell rejection (ima-19587) |
@@ -122,3 +121,4 @@
 | 2026-06-11 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-21258) |
 | 2026-06-11 | clinical | c_index | 0.9554 | adjust Brier calibration horizon to 36-month survival (cli-21266) |
 | 2026-06-13 | genomics | variant_f1 | 0.9605 | update base quality floor for nanopore polish pass (gen-21329) |
+| 2026-06-13 | bio_rag | recall@10 | 0.9647 | adjust abstract chunk overlap for method-section context (bio-21331) |
