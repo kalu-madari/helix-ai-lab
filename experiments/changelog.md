@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9546`
 - `2026-05-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-05-29` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-05-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9624`
 - `2026-06-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9634`
 - `2026-06-14` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9584`
+- `2026-06-14` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
