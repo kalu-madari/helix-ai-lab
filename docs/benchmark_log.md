@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-23 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-19588) |
 | 2026-04-23 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-19589) |
 | 2026-04-25 | protein | contact_precision@L | 0.9601 | update recycle count preset for multimer evaluation (pro-19633) |
 | 2026-04-25 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-19645) |
@@ -122,3 +121,4 @@
 | 2026-06-14 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-21336) |
 | 2026-06-14 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-21353) |
 | 2026-06-14 | bio_rag | recall@10 | 0.9649 | benchmark token chunking latency on baseline corpus (bio-21356) |
+| 2026-06-14 | protein | contact_precision@L | 0.9622 | refine dropout schedule on CAMEO validation split (pro-21368) |
