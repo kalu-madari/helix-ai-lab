@@ -1,4 +1,3 @@
-{"run_id": "ima-20369", "date": "2026-05-16", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 13, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "cli-20370", "date": "2026-05-16", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 101, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "ima-20375", "date": "2026-05-16", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2025, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-20377", "date": "2026-05-16", "module": "genomics", "metric": "variant_f1", "value": 0.9588, "seed": 2026, "notes": "tune k-mer window size for promoter methylation scan"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-21361", "date": "2026-06-14", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 21, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "pro-21364", "date": "2026-06-14", "module": "protein", "metric": "contact_precision@L", "value": 0.9620, "seed": 13, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-21391", "date": "2026-06-15", "module": "genomics", "metric": "variant_f1", "value": 0.9589, "seed": 21, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
+{"run_id": "bio-21394", "date": "2026-06-15", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2024, "notes": "refine top-k cutoff for citation grounding verifier"}
