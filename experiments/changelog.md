@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9616`
 - `2026-05-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9596`
 - `2026-05-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-05-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9586`
 - `2026-06-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-06-17` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9628`
+- `2026-06-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9554`
