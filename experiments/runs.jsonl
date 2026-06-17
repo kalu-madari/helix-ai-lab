@@ -1,4 +1,3 @@
-{"run_id": "dru-20396", "date": "2026-05-17", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9611, "seed": 1337, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
 {"run_id": "bio-20405", "date": "2026-05-17", "module": "bio_rag", "metric": "recall@10", "value": 0.9612, "seed": 21, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "ima-20409", "date": "2026-05-17", "module": "imaging", "metric": "dice_score", "value": 0.9636, "seed": 2024, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "bio-20414", "date": "2026-05-17", "module": "bio_rag", "metric": "recall@10", "value": 0.9641, "seed": 2025, "notes": "refine top-k cutoff for citation grounding verifier"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-21420", "date": "2026-06-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2024, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "pro-21422", "date": "2026-06-17", "module": "protein", "metric": "contact_precision@L", "value": 0.9608, "seed": 42, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "ima-21429", "date": "2026-06-17", "module": "imaging", "metric": "dice_score", "value": 0.9537, "seed": 13, "notes": "update intensity clipping quantiles for stain normalization"}
+{"run_id": "scr-21432", "date": "2026-06-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 21, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
