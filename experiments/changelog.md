@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9620`
 - `2026-05-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-05-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9611`
 - `2026-05-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9596`
 - `2026-06-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-06-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
+- `2026-06-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9643`
