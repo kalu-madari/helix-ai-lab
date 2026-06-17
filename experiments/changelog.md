@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-05-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9575`
 - `2026-05-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9640`
 - `2026-05-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-17` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9616`
 - `2026-06-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-06-17` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9612`
+- `2026-06-17` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
