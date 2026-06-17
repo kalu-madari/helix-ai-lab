@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-05-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-05-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9632`
 - `2026-05-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-05-30` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9554`
 - `2026-06-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9566`
 - `2026-06-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9604`
+- `2026-06-17` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9641`
