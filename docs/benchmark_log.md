@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-27 | scrna | silhouette_score | 0.9645 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-19709) |
 | 2026-04-27 | bio_rag | recall@10 | 0.9631 | refine top-k cutoff for citation grounding verifier (bio-19733) |
 | 2026-04-28 | bio_rag | recall@10 | 0.9625 | expand MeSH synonym matching for oncology drug aliases (bio-19739) |
 | 2026-04-28 | drug | pearson_r_pKd | 0.9597 | optimize bitmask Tanimoto screen for virtual library pass (dru-19753) |
@@ -122,3 +121,4 @@
 | 2026-06-17 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-21425) |
 | 2026-06-17 | genomics | variant_f1 | 0.9623 | update base quality floor for nanopore polish pass (gen-21426) |
 | 2026-06-17 | drug | pearson_r_pKd | 0.9622 | optimize bitmask Tanimoto screen for virtual library pass (dru-21442) |
+| 2026-06-18 | imaging | dice_score | 0.9636 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21461) |
