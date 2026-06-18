@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9642`
 - `2026-06-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-06-01` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-06-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9621`
 - `2026-06-18` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9585`
 - `2026-06-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9638`
+- `2026-06-18` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
