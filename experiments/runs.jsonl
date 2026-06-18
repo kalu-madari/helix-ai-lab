@@ -1,4 +1,3 @@
-{"run_id": "pro-20445", "date": "2026-05-18", "module": "protein", "metric": "contact_precision@L", "value": 0.9610, "seed": 2025, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-20450", "date": "2026-05-18", "module": "genomics", "metric": "variant_f1", "value": 0.9583, "seed": 13, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "ima-20456", "date": "2026-05-18", "module": "imaging", "metric": "dice_score", "value": 0.9603, "seed": 2025, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "scr-20477", "date": "2026-05-19", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2024, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-21459", "date": "2026-06-18", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 1337, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-21463", "date": "2026-06-18", "module": "genomics", "metric": "variant_f1", "value": 0.9596, "seed": 77, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "gen-21466", "date": "2026-06-18", "module": "genomics", "metric": "variant_f1", "value": 0.9596, "seed": 1337, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "scr-21467", "date": "2026-06-18", "module": "scrna", "metric": "silhouette_score", "value": 0.9615, "seed": 1337, "notes": "guard z-score scaling against zero-variance genes"}
