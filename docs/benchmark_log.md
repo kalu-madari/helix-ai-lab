@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-04-27 | bio_rag | recall@10 | 0.9631 | refine top-k cutoff for citation grounding verifier (bio-19733) |
 | 2026-04-28 | bio_rag | recall@10 | 0.9625 | expand MeSH synonym matching for oncology drug aliases (bio-19739) |
 | 2026-04-28 | drug | pearson_r_pKd | 0.9597 | optimize bitmask Tanimoto screen for virtual library pass (dru-19753) |
 | 2026-04-28 | drug | pearson_r_pKd | 0.9540 | optimize bitmask Tanimoto screen for virtual library pass (dru-19766) |
@@ -122,3 +121,4 @@
 | 2026-06-17 | genomics | variant_f1 | 0.9623 | update base quality floor for nanopore polish pass (gen-21426) |
 | 2026-06-17 | drug | pearson_r_pKd | 0.9622 | optimize bitmask Tanimoto screen for virtual library pass (dru-21442) |
 | 2026-06-18 | imaging | dice_score | 0.9636 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21461) |
+| 2026-06-20 | clinical | c_index | 0.9639 | adjust Brier calibration horizon to 36-month survival (cli-21511) |
