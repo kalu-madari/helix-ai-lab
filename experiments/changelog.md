@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-03` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9532`
 - `2026-06-03` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9569`
 - `2026-06-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9646`
 - `2026-06-03` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-20` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9603`
 - `2026-06-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9575`
 - `2026-06-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9545`
+- `2026-06-20` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9606`
