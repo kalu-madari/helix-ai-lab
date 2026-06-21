@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9537`
 - `2026-06-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9450`
 - `2026-06-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9620`
 - `2026-06-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9523`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9498`
 - `2026-06-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9593`
 - `2026-06-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-06-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9502`
