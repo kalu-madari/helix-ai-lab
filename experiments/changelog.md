@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-03` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9450`
 - `2026-06-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9620`
 - `2026-06-03` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9523`
 - `2026-06-03` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9534`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9593`
 - `2026-06-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-06-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9502`
+- `2026-06-21` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9611`
