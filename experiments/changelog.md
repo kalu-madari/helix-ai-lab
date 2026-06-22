@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9511`
 - `2026-06-04` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9393`
 - `2026-06-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9428`
 - `2026-06-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9498`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9576`
 - `2026-06-21` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-06-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9612`
+- `2026-06-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9600`
