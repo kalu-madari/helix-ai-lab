@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9641`
 - `2026-06-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9359`
 - `2026-06-04` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9645`
 - `2026-06-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9377`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2026-06-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9648`
 - `2026-06-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9595`
+- `2026-06-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9601`
