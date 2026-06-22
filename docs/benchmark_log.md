@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-02 | protein | contact_precision@L | 0.9577 | update recycle count preset for multimer evaluation (pro-19910) |
 | 2026-05-02 | genomics | variant_f1 | 0.9591 | tune k-mer window size for promoter methylation scan (gen-19915) |
 | 2026-05-04 | imaging | dice_score | 0.9606 | update intensity clipping quantiles for stain normalization (ima-19940) |
 | 2026-05-06 | genomics | variant_f1 | 0.9619 | profile Smith-Waterman banding for indel flank checks (gen-20016) |
@@ -122,3 +121,4 @@
 | 2026-06-21 | scrna | silhouette_score | 0.9521 | tighten mitochondrial fraction cutoff for PBMC batches (scr-21559) |
 | 2026-06-21 | scrna | silhouette_score | 0.9576 | refine ambient RNA threshold on tumor microenvironment split (scr-21560) |
 | 2026-06-22 | clinical | c_index | 0.9620 | adjust Brier calibration horizon to 36-month survival (cli-21591) |
+| 2026-06-22 | drug | pearson_r_pKd | 0.9558 | calibrate learning rate on PDBbind refined set (dru-21597) |
