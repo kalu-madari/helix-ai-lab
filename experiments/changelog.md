@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-04` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9604`
 - `2026-06-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9552`
 - `2026-06-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9641`
 - `2026-06-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9359`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9605`
 - `2026-06-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9565`
 - `2026-06-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
+- `2026-06-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9648`
