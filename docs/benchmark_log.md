@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-06 | genomics | variant_f1 | 0.9619 | profile Smith-Waterman banding for indel flank checks (gen-20016) |
 | 2026-05-06 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-20041) |
 | 2026-05-07 | imaging | dice_score | 0.9543 | update intensity clipping quantiles for stain normalization (ima-20054) |
 | 2026-05-07 | imaging | dice_score | 0.9595 | benchmark 256px vs 384px patch throughput on WSI crops (ima-20061) |
@@ -122,3 +121,4 @@
 | 2026-06-22 | drug | pearson_r_pKd | 0.9558 | calibrate learning rate on PDBbind refined set (dru-21597) |
 | 2026-06-23 | protein | contact_precision@L | 0.9618 | adjust CA distance cutoff for long-range contact recall (pro-21606) |
 | 2026-06-23 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-21613) |
+| 2026-06-23 | protein | contact_precision@L | 0.9625 | adjust CA distance cutoff for long-range contact recall (pro-21628) |
