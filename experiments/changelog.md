@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-05` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9369`
 - `2026-06-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9575`
 - `2026-06-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9556`
 - `2026-06-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-22` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9619`
 - `2026-06-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-06-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9596`
+- `2026-06-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9581`
