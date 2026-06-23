@@ -1,5 +1,5 @@
 model: dti_morgan_mlp
-morgan_radius: 2
+morgan_radius: 3
 morgan_nbits: 2048
 max_mw: 550.0
 max_logp: 5.5
@@ -8,4 +8,4 @@ max_hba: 10
 huber_delta: 1.5
 learning_rate: 0.0005
 batch_size: 64
-seed: 1337
+seed: 21
