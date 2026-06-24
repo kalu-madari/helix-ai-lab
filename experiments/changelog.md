@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9587`
 - `2026-06-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-06-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9589`
 - `2026-06-06` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9632`
 - `2026-06-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9599`
 - `2026-06-23` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9565`
+- `2026-06-24` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
