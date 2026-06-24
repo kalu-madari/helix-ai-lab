@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9640`
 - `2026-06-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-06-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9553`
 - `2026-06-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-24` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9577`
 - `2026-06-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-06-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2026-06-24` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
