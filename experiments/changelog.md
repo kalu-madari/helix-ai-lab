@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-07` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9551`
 - `2026-06-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9644`
 - `2026-06-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9563`
 - `2026-06-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9633`
 - `2026-06-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9614`
 - `2026-06-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9549`
+- `2026-06-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9577`
