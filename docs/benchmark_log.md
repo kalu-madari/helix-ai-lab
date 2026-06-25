@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-07 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-20070) |
 | 2026-05-07 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-20079) |
 | 2026-05-08 | clinical | c_index | 0.9513 | refine minimum cohort size check for subgroup analysis (cli-20097) |
 | 2026-05-08 | clinical | c_index | 0.9591 | re-evaluate proportional hazards residuals after scaling (cli-20102) |
@@ -122,3 +121,4 @@
 | 2026-06-24 | genomics | variant_f1 | 0.9631 | refine CpG observed/expected ratio cutoff (gen-21662) |
 | 2026-06-24 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-21670) |
 | 2026-06-24 | bio_rag | recall@10 | 0.9642 | benchmark token chunking latency on baseline corpus (bio-21672) |
+| 2026-06-25 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-21690) |
