@@ -1,4 +1,3 @@
-{"run_id": "cli-20657", "date": "2026-05-23", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 13, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "cli-20663", "date": "2026-05-23", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2026, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "scr-20666", "date": "2026-05-23", "module": "scrna", "metric": "silhouette_score", "value": 0.9539, "seed": 1337, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "pro-20671", "date": "2026-05-24", "module": "protein", "metric": "contact_precision@L", "value": 0.9500, "seed": 2024, "notes": "adjust CA distance cutoff for long-range contact recall"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-21691", "date": "2026-06-25", "module": "protein", "metric": "contact_precision@L", "value": 0.9544, "seed": 77, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-21692", "date": "2026-06-25", "module": "genomics", "metric": "variant_f1", "value": 0.9620, "seed": 2025, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "dru-21696", "date": "2026-06-25", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9625, "seed": 42, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
+{"run_id": "dru-21697", "date": "2026-06-25", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9629, "seed": 77, "notes": "calibrate learning rate on PDBbind refined set"}
