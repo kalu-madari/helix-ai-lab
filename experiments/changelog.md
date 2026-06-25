@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9553`
 - `2026-06-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9597`
 - `2026-06-07` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9549`
 - `2026-06-07` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9551`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-06-24` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-06-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9583`
+- `2026-06-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9633`
