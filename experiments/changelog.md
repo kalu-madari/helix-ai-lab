@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-09` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9506`
 - `2026-06-09` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9579`
 - `2026-06-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-06-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-26` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-06-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-06-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9649`
+- `2026-06-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
