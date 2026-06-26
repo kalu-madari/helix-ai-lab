@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-08 | clinical | c_index | 0.9591 | re-evaluate proportional hazards residuals after scaling (cli-20102) |
 | 2026-05-08 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-20103) |
 | 2026-05-08 | protein | contact_precision@L | 0.9612 | tune MSA depth ceiling for orphan target families (pro-20113) |
 | 2026-05-08 | protein | contact_precision@L | 0.9581 | sweep learning rate decay for evoformer lite block (pro-20116) |
@@ -122,3 +121,4 @@
 | 2026-06-25 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-21690) |
 | 2026-06-25 | scrna | silhouette_score | 0.9623 | refine ambient RNA threshold on tumor microenvironment split (scr-21713) |
 | 2026-06-25 | genomics | variant_f1 | 0.9584 | refine CpG observed/expected ratio cutoff (gen-21715) |
+| 2026-06-26 | imaging | dice_score | 0.9572 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21727) |
