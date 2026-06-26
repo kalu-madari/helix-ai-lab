@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-09` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9579`
 - `2026-06-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-06-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-06-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-06-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9649`
 - `2026-06-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-06-26` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9645`
