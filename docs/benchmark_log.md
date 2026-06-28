@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-08 | protein | contact_precision@L | 0.9612 | tune MSA depth ceiling for orphan target families (pro-20113) |
 | 2026-05-08 | protein | contact_precision@L | 0.9581 | sweep learning rate decay for evoformer lite block (pro-20116) |
 | 2026-05-09 | scrna | silhouette_score | 0.9645 | update HVG selection budget for atlas integration (scr-20138) |
 | 2026-05-10 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-20179) |
@@ -122,3 +121,4 @@
 | 2026-06-25 | genomics | variant_f1 | 0.9584 | refine CpG observed/expected ratio cutoff (gen-21715) |
 | 2026-06-26 | imaging | dice_score | 0.9572 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21727) |
 | 2026-06-28 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-21765) |
+| 2026-06-28 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-21772) |
