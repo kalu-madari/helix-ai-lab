@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-06-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9643`
 - `2026-06-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9633`
 - `2026-06-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-28` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9594`
 - `2026-06-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9593`
 - `2026-06-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9556`
+- `2026-06-28` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
