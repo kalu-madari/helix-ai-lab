@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-09` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9611`
 - `2026-06-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-06-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9632`
 - `2026-06-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9631`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9594`
 - `2026-06-28` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9642`
 - `2026-06-28` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
+- `2026-06-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9591`
