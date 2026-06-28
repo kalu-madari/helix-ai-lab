@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9631`
 - `2026-06-10` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9628`
 - `2026-06-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-06-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9591`
 - `2026-06-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9621`
 - `2026-06-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9625`
+- `2026-06-28` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9602`
