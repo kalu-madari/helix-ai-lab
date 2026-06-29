@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-10 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-20179) |
 | 2026-05-11 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-20212) |
 | 2026-05-12 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-20223) |
 | 2026-05-12 | scrna | silhouette_score | 0.9615 | adjust min_genes filter to drop empty droplets (scr-20238) |
@@ -122,3 +121,4 @@
 | 2026-06-28 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-21772) |
 | 2026-06-28 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-21778) |
 | 2026-06-29 | protein | contact_precision@L | 0.9624 | refine dropout schedule on CAMEO validation split (pro-21797) |
+| 2026-06-29 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-21798) |
