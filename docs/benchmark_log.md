@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-12 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-20223) |
 | 2026-05-12 | scrna | silhouette_score | 0.9615 | adjust min_genes filter to drop empty droplets (scr-20238) |
 | 2026-05-13 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-20273) |
 | 2026-05-13 | scrna | silhouette_score | 0.9643 | tighten mitochondrial fraction cutoff for PBMC batches (scr-20304) |
@@ -122,3 +121,4 @@
 | 2026-06-29 | protein | contact_precision@L | 0.9624 | refine dropout schedule on CAMEO validation split (pro-21797) |
 | 2026-06-29 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-21798) |
 | 2026-06-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-21811) |
+| 2026-06-29 | genomics | variant_f1 | 0.9633 | adjust read depth gate for amplicon hotspot panels (gen-21817) |
