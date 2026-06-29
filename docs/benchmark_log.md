@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-09 | scrna | silhouette_score | 0.9645 | update HVG selection budget for atlas integration (scr-20138) |
 | 2026-05-10 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-20179) |
 | 2026-05-11 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-20212) |
 | 2026-05-12 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-20223) |
@@ -122,3 +121,4 @@
 | 2026-06-28 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-21765) |
 | 2026-06-28 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-21772) |
 | 2026-06-28 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-21778) |
+| 2026-06-29 | protein | contact_precision@L | 0.9624 | refine dropout schedule on CAMEO validation split (pro-21797) |
