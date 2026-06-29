@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-06-11` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9548`
 - `2026-06-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9646`
 - `2026-06-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-28` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9629`
 - `2026-06-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-06-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9538`
+- `2026-06-29` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
