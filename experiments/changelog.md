@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9590`
 - `2026-06-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9569`
 - `2026-06-11` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-06-11` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9572`
 - `2026-06-29` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9613`
 - `2026-06-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2026-06-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
