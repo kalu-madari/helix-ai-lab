@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-06-12` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9646`
 - `2026-06-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9612`
 - `2026-06-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-30` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9583`
 - `2026-06-30` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-06-30` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9642`
+- `2026-06-30` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
