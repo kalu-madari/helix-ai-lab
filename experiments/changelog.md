@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9636`
 - `2026-06-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9622`
 - `2026-06-13` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-06-13` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-30` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9579`
 - `2026-06-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9555`
 - `2026-06-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9546`
+- `2026-06-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
