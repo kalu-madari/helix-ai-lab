@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-06-13` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-06-14` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9619`
 - `2026-06-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-06-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9647`
 - `2026-06-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-06-30` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-06-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
