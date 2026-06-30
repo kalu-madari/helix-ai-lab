@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-13 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-20273) |
 | 2026-05-13 | scrna | silhouette_score | 0.9643 | tighten mitochondrial fraction cutoff for PBMC batches (scr-20304) |
 | 2026-05-14 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-20310) |
 | 2026-05-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-20326) |
@@ -122,3 +121,4 @@
 | 2026-06-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-21811) |
 | 2026-06-29 | genomics | variant_f1 | 0.9633 | adjust read depth gate for amplicon hotspot panels (gen-21817) |
 | 2026-06-29 | protein | contact_precision@L | 0.9540 | tune MSA depth ceiling for orphan target families (pro-21833) |
+| 2026-06-30 | protein | contact_precision@L | 0.9569 | calibrate pLDDT confidence threshold for disordered loops (pro-21853) |
