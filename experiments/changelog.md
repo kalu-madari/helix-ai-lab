@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-06-14` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9617`
 - `2026-06-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9624`
 - `2026-06-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-01` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-07-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9615`
 - `2026-07-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-07-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
