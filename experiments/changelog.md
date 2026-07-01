@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9590`
 - `2026-06-14` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-06-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-06-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-07-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-07-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9611`
+- `2026-07-01` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
