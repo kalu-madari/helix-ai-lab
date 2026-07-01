@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
 - `2026-06-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9588`
 - `2026-06-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9649`
 - `2026-06-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9589`
 - `2026-07-01` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-07-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9640`
+- `2026-07-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9634`
