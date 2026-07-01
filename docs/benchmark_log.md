@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-14 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-20326) |
 | 2026-05-16 | drug | pearson_r_pKd | 0.9642 | calibrate learning rate on PDBbind refined set (dru-20364) |
 | 2026-05-16 | protein | contact_precision@L | 0.9588 | calibrate pLDDT confidence threshold for disordered loops (pro-20367) |
 | 2026-05-16 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-20376) |
@@ -122,3 +121,4 @@
 | 2026-06-30 | protein | contact_precision@L | 0.9569 | calibrate pLDDT confidence threshold for disordered loops (pro-21853) |
 | 2026-06-30 | genomics | variant_f1 | 0.9633 | tune k-mer window size for promoter methylation scan (gen-21861) |
 | 2026-06-30 | genomics | variant_f1 | 0.9567 | adjust read depth gate for amplicon hotspot panels (gen-21866) |
+| 2026-07-01 | protein | contact_precision@L | 0.9560 | calibrate pLDDT confidence threshold for disordered loops (pro-21875) |
