@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-16 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-20376) |
 | 2026-05-16 | genomics | variant_f1 | 0.9634 | tighten strand bias ceiling for low-VAF somatic calls (gen-20378) |
 | 2026-05-17 | protein | contact_precision@L | 0.9468 | adjust CA distance cutoff for long-range contact recall (pro-20389) |
 | 2026-05-17 | protein | contact_precision@L | 0.9487 | calibrate pLDDT confidence threshold for disordered loops (pro-20390) |
@@ -122,3 +121,4 @@
 | 2026-07-01 | protein | contact_precision@L | 0.9560 | calibrate pLDDT confidence threshold for disordered loops (pro-21875) |
 | 2026-07-02 | drug | pearson_r_pKd | 0.9612 | optimize bitmask Tanimoto screen for virtual library pass (dru-21905) |
 | 2026-07-02 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-21909) |
+| 2026-07-02 | drug | pearson_r_pKd | 0.9646 | calibrate learning rate on PDBbind refined set (dru-21925) |
