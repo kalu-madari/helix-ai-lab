@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9649`
 - `2026-06-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9624`
 - `2026-06-15` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9629`
 - `2026-06-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9547`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9640`
 - `2026-07-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9634`
 - `2026-07-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-07-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9614`
