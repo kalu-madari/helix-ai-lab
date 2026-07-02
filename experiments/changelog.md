@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9547`
 - `2026-06-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9596`
 - `2026-06-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-06-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9614`
 - `2026-07-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-07-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
+- `2026-07-02` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9560`
