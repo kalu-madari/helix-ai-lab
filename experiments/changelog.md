@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-06-17` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9628`
 - `2026-06-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9554`
 - `2026-06-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9566`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9607`
 - `2026-07-03` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9602`
 - `2026-07-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9615`
+- `2026-07-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
