@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-17 | imaging | dice_score | 0.9635 | refine Otsu histogram bins for low-contrast nuclei (ima-20398) |
 | 2026-05-17 | clinical | c_index | 0.9604 | adjust Brier calibration horizon to 36-month survival (cli-20399) |
 | 2026-05-17 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-20404) |
 | 2026-05-17 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-20408) |
@@ -122,3 +121,4 @@
 | 2026-07-02 | imaging | dice_score | 0.9610 | tighten circularity threshold for mitotic cell rejection (ima-21933) |
 | 2026-07-03 | imaging | dice_score | 0.9622 | tighten circularity threshold for mitotic cell rejection (ima-21947) |
 | 2026-07-03 | imaging | dice_score | 0.9626 | adjust tile overlap to eliminate boundary segmentation seams (ima-21957) |
+| 2026-07-03 | genomics | variant_f1 | 0.9629 | profile Smith-Waterman banding for indel flank checks (gen-21963) |
