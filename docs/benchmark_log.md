@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-17 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-20404) |
 | 2026-05-17 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-20408) |
 | 2026-05-17 | imaging | dice_score | 0.9573 | benchmark 256px vs 384px patch throughput on WSI crops (ima-20424) |
 | 2026-05-18 | bio_rag | recall@10 | 0.9513 | adjust abstract chunk overlap for method-section context (bio-20455) |
@@ -122,3 +121,4 @@
 | 2026-07-03 | imaging | dice_score | 0.9626 | adjust tile overlap to eliminate boundary segmentation seams (ima-21957) |
 | 2026-07-03 | genomics | variant_f1 | 0.9629 | profile Smith-Waterman banding for indel flank checks (gen-21963) |
 | 2026-07-03 | drug | pearson_r_pKd | 0.9611 | optimize bitmask Tanimoto screen for virtual library pass (dru-21964) |
+| 2026-07-03 | scrna | silhouette_score | 0.9591 | adjust min_genes filter to drop empty droplets (scr-21970) |
