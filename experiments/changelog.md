@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9583`
 - `2026-06-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9621`
 - `2026-06-18` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9585`
 - `2026-06-18` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9638`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-03` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-07-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
 - `2026-07-03` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
+- `2026-07-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9604`
