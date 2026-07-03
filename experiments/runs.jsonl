@@ -1,4 +1,3 @@
-{"run_id": "dru-20927", "date": "2026-06-02", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9615, "seed": 2025, "notes": "tune Morgan fingerprint radius for kinase scaffold split"}
 {"run_id": "cli-20928", "date": "2026-06-02", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 42, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "dru-20930", "date": "2026-06-02", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9583, "seed": 21, "notes": "update Lipinski/Veber screening thresholds for macrocycles"}
 {"run_id": "bio-20933", "date": "2026-06-02", "module": "bio_rag", "metric": "recall@10", "value": 0.9564, "seed": 1337, "notes": "benchmark token chunking latency on baseline corpus"}
@@ -248,3 +247,4 @@
 {"run_id": "dru-21936", "date": "2026-07-02", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9645, "seed": 13, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
 {"run_id": "ima-21938", "date": "2026-07-02", "module": "imaging", "metric": "dice_score", "value": 0.9600, "seed": 13, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "dru-21940", "date": "2026-07-02", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 77, "notes": "update Lipinski/Veber screening thresholds for macrocycles"}
+{"run_id": "cli-21941", "date": "2026-07-03", "module": "clinical", "metric": "c_index", "value": 0.9632, "seed": 2025, "notes": "handle tied censoring timestamps in C-index numerator"}
