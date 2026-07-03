@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-17 | protein | contact_precision@L | 0.9468 | adjust CA distance cutoff for long-range contact recall (pro-20389) |
 | 2026-05-17 | protein | contact_precision@L | 0.9487 | calibrate pLDDT confidence threshold for disordered loops (pro-20390) |
 | 2026-05-17 | imaging | dice_score | 0.9635 | refine Otsu histogram bins for low-contrast nuclei (ima-20398) |
 | 2026-05-17 | clinical | c_index | 0.9604 | adjust Brier calibration horizon to 36-month survival (cli-20399) |
@@ -122,3 +121,4 @@
 | 2026-07-02 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-21909) |
 | 2026-07-02 | drug | pearson_r_pKd | 0.9646 | calibrate learning rate on PDBbind refined set (dru-21925) |
 | 2026-07-02 | imaging | dice_score | 0.9610 | tighten circularity threshold for mitotic cell rejection (ima-21933) |
+| 2026-07-03 | imaging | dice_score | 0.9622 | tighten circularity threshold for mitotic cell rejection (ima-21947) |
