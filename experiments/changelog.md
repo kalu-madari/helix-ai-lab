@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-18` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-06-18` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-06-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9604`
 - `2026-06-19` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9555`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-07-04` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9605`
 - `2026-07-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9597`
+- `2026-07-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9618`
