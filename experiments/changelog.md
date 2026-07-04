@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-18` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9604`
 - `2026-06-19` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9555`
 - `2026-06-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9633`
 - `2026-06-19` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9597`
 - `2026-07-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9618`
 - `2026-07-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9608`
+- `2026-07-04` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
