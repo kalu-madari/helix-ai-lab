@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-18` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-06-18` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9565`
 - `2026-06-18` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9645`
 - `2026-06-18` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9643`
 - `2026-07-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-07-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9634`
+- `2026-07-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
