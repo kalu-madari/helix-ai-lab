@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-20 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-20544) |
 | 2026-05-21 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-20554) |
 | 2026-05-21 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-20562) |
 | 2026-05-22 | drug | pearson_r_pKd | 0.9612 | adjust Huber delta for noisy BindingDB IC50 labels (dru-20577) |
@@ -122,3 +121,4 @@
 | 2026-07-03 | scrna | silhouette_score | 0.9634 | tighten mitochondrial fraction cutoff for PBMC batches (scr-21984) |
 | 2026-07-04 | protein | contact_precision@L | 0.9609 | update recycle count preset for multimer evaluation (pro-21998) |
 | 2026-07-05 | genomics | variant_f1 | 0.9592 | tune k-mer window size for promoter methylation scan (gen-22018) |
+| 2026-07-05 | bio_rag | recall@10 | 0.9611 | benchmark token chunking latency on baseline corpus (bio-22022) |
