@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-21 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-20562) |
 | 2026-05-22 | drug | pearson_r_pKd | 0.9612 | adjust Huber delta for noisy BindingDB IC50 labels (dru-20577) |
 | 2026-05-22 | genomics | variant_f1 | 0.9633 | adjust read depth gate for amplicon hotspot panels (gen-20579) |
 | 2026-05-22 | drug | pearson_r_pKd | 0.9584 | tune Morgan fingerprint radius for kinase scaffold split (dru-20600) |
@@ -122,3 +121,4 @@
 | 2026-07-05 | genomics | variant_f1 | 0.9592 | tune k-mer window size for promoter methylation scan (gen-22018) |
 | 2026-07-05 | bio_rag | recall@10 | 0.9611 | benchmark token chunking latency on baseline corpus (bio-22022) |
 | 2026-07-05 | genomics | variant_f1 | 0.9591 | adjust read depth gate for amplicon hotspot panels (gen-22027) |
+| 2026-07-05 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-22028) |
