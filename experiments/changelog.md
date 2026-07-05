@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9613`
 - `2026-06-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9585`
 - `2026-06-20` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9603`
 - `2026-06-20` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9575`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-05` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9647`
 - `2026-07-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9630`
 - `2026-07-05` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2026-07-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9600`
