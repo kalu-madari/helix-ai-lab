@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-19` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9574`
 - `2026-06-19` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9523`
 - `2026-06-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9600`
 - `2026-06-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9621`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9614`
 - `2026-07-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-07-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9605`
+- `2026-07-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9639`
