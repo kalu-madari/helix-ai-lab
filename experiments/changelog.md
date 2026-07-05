@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9621`
 - `2026-06-19` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
 - `2026-06-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9644`
 - `2026-06-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9639`
 - `2026-07-05` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9644`
 - `2026-07-05` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2026-07-05` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9647`
