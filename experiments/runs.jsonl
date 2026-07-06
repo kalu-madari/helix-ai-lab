@@ -1,4 +1,3 @@
-{"run_id": "ima-20985", "date": "2026-06-03", "module": "imaging", "metric": "dice_score", "value": 0.9507, "seed": 2026, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "scr-20989", "date": "2026-06-03", "module": "scrna", "metric": "silhouette_score", "value": 0.9548, "seed": 77, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "gen-20990", "date": "2026-06-03", "module": "genomics", "metric": "variant_f1", "value": 0.9536, "seed": 101, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "ima-20991", "date": "2026-06-03", "module": "imaging", "metric": "dice_score", "value": 0.9477, "seed": 2026, "notes": "tighten circularity threshold for mitotic cell rejection"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-22030", "date": "2026-07-05", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2026, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "pro-22040", "date": "2026-07-05", "module": "protein", "metric": "contact_precision@L", "value": 0.9634, "seed": 42, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "scr-22044", "date": "2026-07-06", "module": "scrna", "metric": "silhouette_score", "value": 0.9603, "seed": 2026, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
+{"run_id": "bio-22047", "date": "2026-07-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 101, "notes": "adjust abstract chunk overlap for method-section context"}
