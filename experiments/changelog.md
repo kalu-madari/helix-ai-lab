@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9593`
 - `2026-06-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-06-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9502`
 - `2026-06-21` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9616`
 - `2026-07-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9633`
 - `2026-07-06` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9642`
+- `2026-07-06` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9571`
