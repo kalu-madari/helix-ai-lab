@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-21` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9627`
 - `2026-06-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9582`
 - `2026-06-21` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-06-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-06` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9618`
 - `2026-07-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9606`
 - `2026-07-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9611`
+- `2026-07-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9541`
