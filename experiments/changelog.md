@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9545`
 - `2026-06-20` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9606`
 - `2026-06-20` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9639`
 - `2026-06-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9498`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9649`
 - `2026-07-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-07-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9621`
+- `2026-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9596`
