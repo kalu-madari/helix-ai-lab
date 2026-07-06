@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-20` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9639`
 - `2026-06-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9498`
 - `2026-06-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9593`
 - `2026-06-20` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9621`
 - `2026-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9596`
 - `2026-07-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9616`
+- `2026-07-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9633`
