@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2026-06-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9648`
 - `2026-06-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9595`
 - `2026-06-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9627`
 - `2026-07-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9614`
 - `2026-07-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-07-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9612`
