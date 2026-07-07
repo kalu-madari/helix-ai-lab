@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-06-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9628`
 - `2026-06-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-06-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9576`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9541`
 - `2026-07-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9614`
 - `2026-07-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9607`
+- `2026-07-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
