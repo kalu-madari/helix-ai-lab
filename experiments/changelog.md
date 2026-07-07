@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9600`
 - `2026-06-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9630`
 - `2026-06-22` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9605`
 - `2026-06-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9565`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9551`
 - `2026-07-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9583`
 - `2026-07-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9614`
+- `2026-07-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9621`
