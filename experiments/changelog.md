@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9648`
 - `2026-06-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9595`
 - `2026-06-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9601`
 - `2026-06-22` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9614`
 - `2026-07-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-07-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9612`
+- `2026-07-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9645`
