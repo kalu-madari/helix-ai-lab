@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-21` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9576`
 - `2026-06-21` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-06-21` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9612`
 - `2026-06-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
 - `2026-07-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9619`
 - `2026-07-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9626`
+- `2026-07-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9551`
