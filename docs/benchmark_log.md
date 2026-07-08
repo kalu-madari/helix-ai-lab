@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-22 | bio_rag | recall@10 | 0.9640 | adjust abstract chunk overlap for method-section context (bio-20608) |
 | 2026-05-22 | drug | pearson_r_pKd | 0.9593 | tune Morgan fingerprint radius for kinase scaffold split (dru-20618) |
 | 2026-05-24 | genomics | variant_f1 | 0.9605 | tighten strand bias ceiling for low-VAF somatic calls (gen-20685) |
 | 2026-05-24 | genomics | variant_f1 | 0.9593 | tighten strand bias ceiling for low-VAF somatic calls (gen-20698) |
@@ -122,3 +121,4 @@
 | 2026-07-05 | scrna | silhouette_score | 0.9634 | guard z-score scaling against zero-variance genes (scr-22035) |
 | 2026-07-06 | scrna | silhouette_score | 0.9568 | adjust min_genes filter to drop empty droplets (scr-22049) |
 | 2026-07-07 | protein | contact_precision@L | 0.9588 | adjust CA distance cutoff for long-range contact recall (pro-22120) |
+| 2026-07-08 | scrna | silhouette_score | 0.9565 | update HVG selection budget for atlas integration (scr-22126) |
