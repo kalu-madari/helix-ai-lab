@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-06-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9595`
 - `2026-06-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9621`
 - `2026-06-23` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9630`
 - `2026-07-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9628`
 - `2026-07-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9528`
+- `2026-07-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
