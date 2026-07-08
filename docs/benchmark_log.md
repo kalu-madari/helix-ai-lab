@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-22 | drug | pearson_r_pKd | 0.9593 | tune Morgan fingerprint radius for kinase scaffold split (dru-20618) |
 | 2026-05-24 | genomics | variant_f1 | 0.9605 | tighten strand bias ceiling for low-VAF somatic calls (gen-20685) |
 | 2026-05-24 | genomics | variant_f1 | 0.9593 | tighten strand bias ceiling for low-VAF somatic calls (gen-20698) |
 | 2026-05-24 | drug | pearson_r_pKd | 0.9624 | tune Morgan fingerprint radius for kinase scaffold split (dru-20700) |
@@ -122,3 +121,4 @@
 | 2026-07-06 | scrna | silhouette_score | 0.9568 | adjust min_genes filter to drop empty droplets (scr-22049) |
 | 2026-07-07 | protein | contact_precision@L | 0.9588 | adjust CA distance cutoff for long-range contact recall (pro-22120) |
 | 2026-07-08 | scrna | silhouette_score | 0.9565 | update HVG selection budget for atlas integration (scr-22126) |
+| 2026-07-08 | scrna | silhouette_score | 0.9571 | update HVG selection budget for atlas integration (scr-22154) |
