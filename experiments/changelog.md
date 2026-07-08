@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9596`
 - `2026-06-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9581`
 - `2026-06-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9604`
 - `2026-06-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-07` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9640`
 - `2026-07-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-07-08` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9534`
+- `2026-07-08` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9549`
