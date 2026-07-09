@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-06-24` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-06-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9583`
 - `2026-06-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-07-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9623`
 - `2026-07-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9628`
+- `2026-07-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
