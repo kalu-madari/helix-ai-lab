@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-24` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-06-24` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9636`
 - `2026-06-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9602`
 - `2026-06-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-07-08` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9505`
 - `2026-07-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9630`
+- `2026-07-09` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9597`
