@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9629`
 - `2026-06-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9647`
 - `2026-06-24` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9577`
 - `2026-06-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-09` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9597`
 - `2026-07-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-07-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9608`
+- `2026-07-09` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
