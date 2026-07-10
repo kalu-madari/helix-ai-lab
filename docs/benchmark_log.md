@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-25 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-20713) |
 | 2026-05-25 | imaging | dice_score | 0.9611 | benchmark 256px vs 384px patch throughput on WSI crops (ima-20719) |
 | 2026-05-25 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-20735) |
 | 2026-05-25 | bio_rag | recall@10 | 0.9633 | adjust abstract chunk overlap for method-section context (bio-20737) |
@@ -122,3 +121,4 @@
 | 2026-07-09 | scrna | silhouette_score | 0.9563 | refine ambient RNA threshold on tumor microenvironment split (scr-22202) |
 | 2026-07-09 | clinical | c_index | 0.9626 | refine minimum cohort size check for subgroup analysis (cli-22203) |
 | 2026-07-10 | imaging | dice_score | 0.9620 | benchmark 256px vs 384px patch throughput on WSI crops (ima-22210) |
+| 2026-07-10 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-22218) |
