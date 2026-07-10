@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-25 | imaging | dice_score | 0.9611 | benchmark 256px vs 384px patch throughput on WSI crops (ima-20719) |
 | 2026-05-25 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-20735) |
 | 2026-05-25 | bio_rag | recall@10 | 0.9633 | adjust abstract chunk overlap for method-section context (bio-20737) |
 | 2026-05-25 | protein | contact_precision@L | 0.9558 | refine dropout schedule on CAMEO validation split (pro-20743) |
@@ -122,3 +121,4 @@
 | 2026-07-09 | clinical | c_index | 0.9626 | refine minimum cohort size check for subgroup analysis (cli-22203) |
 | 2026-07-10 | imaging | dice_score | 0.9620 | benchmark 256px vs 384px patch throughput on WSI crops (ima-22210) |
 | 2026-07-10 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-22218) |
+| 2026-07-10 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-22229) |
