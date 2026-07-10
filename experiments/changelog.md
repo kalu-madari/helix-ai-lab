@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9549`
 - `2026-06-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9577`
 - `2026-06-25` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9593`
 - `2026-06-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9582`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9540`
 - `2026-07-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-07-10` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-07-10` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9637`
