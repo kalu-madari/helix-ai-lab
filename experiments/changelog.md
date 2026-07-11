@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
 - `2026-06-28` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9615`
 - `2026-06-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9612`
 - `2026-06-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-07-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-07-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9564`
+- `2026-07-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
