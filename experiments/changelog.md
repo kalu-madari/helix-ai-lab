@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9649`
 - `2026-06-26` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-06-26` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9645`
 - `2026-06-28` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9608`
 - `2026-07-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9643`
 - `2026-07-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
+- `2026-07-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
