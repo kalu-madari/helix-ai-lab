@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-26` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9594`
 - `2026-06-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-06-26` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-06-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-10` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9637`
 - `2026-07-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9647`
 - `2026-07-10` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2026-07-11` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
