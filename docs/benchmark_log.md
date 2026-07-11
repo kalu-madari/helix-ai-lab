@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-25 | bio_rag | recall@10 | 0.9633 | adjust abstract chunk overlap for method-section context (bio-20737) |
 | 2026-05-25 | protein | contact_precision@L | 0.9558 | refine dropout schedule on CAMEO validation split (pro-20743) |
 | 2026-05-26 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-20748) |
 | 2026-05-26 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-20751) |
@@ -122,3 +121,4 @@
 | 2026-07-10 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-22218) |
 | 2026-07-10 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-22229) |
 | 2026-07-10 | scrna | silhouette_score | 0.9561 | adjust min_genes filter to drop empty droplets (scr-22231) |
+| 2026-07-11 | protein | contact_precision@L | 0.9595 | update recycle count preset for multimer evaluation (pro-22270) |
