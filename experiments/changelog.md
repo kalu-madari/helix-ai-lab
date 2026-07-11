@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-06-26` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-06-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-06-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9647`
 - `2026-07-10` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-07-11` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2026-07-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9608`
