@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9625`
 - `2026-06-28` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9602`
 - `2026-06-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9645`
 - `2026-06-28` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-12` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9634`
 - `2026-07-12` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-07-12` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
+- `2026-07-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9638`
