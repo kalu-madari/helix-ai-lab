@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9645`
 - `2026-06-28` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9649`
 - `2026-06-28` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9594`
 - `2026-06-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-12` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-07-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9638`
 - `2026-07-12` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2026-07-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
