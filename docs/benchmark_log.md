@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-26 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-20748) |
 | 2026-05-26 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-20751) |
 | 2026-05-26 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-20761) |
 | 2026-05-26 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-20762) |
@@ -122,3 +121,4 @@
 | 2026-07-10 | scrna | silhouette_score | 0.9561 | adjust min_genes filter to drop empty droplets (scr-22231) |
 | 2026-07-11 | protein | contact_precision@L | 0.9595 | update recycle count preset for multimer evaluation (pro-22270) |
 | 2026-07-12 | imaging | dice_score | 0.9647 | refine Otsu histogram bins for low-contrast nuclei (ima-22285) |
+| 2026-07-12 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-22297) |
