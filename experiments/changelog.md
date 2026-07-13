@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-28` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9603`
 - `2026-06-28` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9629`
 - `2026-06-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-06-29` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9538`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9623`
 - `2026-07-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-07-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-07-13` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9648`
