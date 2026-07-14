@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-26 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-20763) |
 | 2026-05-27 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-20799) |
 | 2026-05-27 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-20810) |
 | 2026-05-29 | drug | pearson_r_pKd | 0.9600 | sweep batch size for DTI cross-attention baseline (dru-20824) |
@@ -122,3 +121,4 @@
 | 2026-07-13 | clinical | c_index | 0.9622 | tune L2 penalty for high-dimensional gene signature Cox model (cli-22300) |
 | 2026-07-13 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-22315) |
 | 2026-07-14 | clinical | c_index | 0.9621 | tune L2 penalty for high-dimensional gene signature Cox model (cli-22330) |
+| 2026-07-14 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-22337) |
