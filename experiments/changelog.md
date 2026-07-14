@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-29` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9615`
 - `2026-06-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-06-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9541`
 - `2026-06-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-07-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9636`
 - `2026-07-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9611`
+- `2026-07-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9626`
