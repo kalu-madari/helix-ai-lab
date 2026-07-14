@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-29` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9524`
 - `2026-06-29` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9622`
 - `2026-06-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-06-29` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-14` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-07-14` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-07-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9612`
+- `2026-07-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
