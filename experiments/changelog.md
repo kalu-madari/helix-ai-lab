@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-06-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-06-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9560`
 - `2026-06-29` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9524`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-13` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9617`
 - `2026-07-13` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-07-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
+- `2026-07-14` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
