@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9541`
 - `2026-06-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-06-29` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-06-30` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9532`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9611`
 - `2026-07-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9626`
 - `2026-07-14` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2026-07-15` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9627`
