@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-06-30` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9579`
 - `2026-06-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9555`
 - `2026-06-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9546`
 - `2026-06-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-07-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9608`
 - `2026-07-15` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9634`
+- `2026-07-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
