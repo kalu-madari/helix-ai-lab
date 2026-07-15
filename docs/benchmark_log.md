@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-05-29 | protein | contact_precision@L | 0.9633 | sweep learning rate decay for evoformer lite block (pro-20829) |
 | 2026-05-29 | protein | contact_precision@L | 0.9633 | update recycle count preset for multimer evaluation (pro-20843) |
 | 2026-06-01 | scrna | silhouette_score | 0.9649 | guard z-score scaling against zero-variance genes (scr-20891) |
 | 2026-06-01 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-20902) |
@@ -122,3 +121,4 @@
 | 2026-07-15 | bio_rag | recall@10 | 0.9616 | expand MeSH synonym matching for oncology drug aliases (bio-22358) |
 | 2026-07-15 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-22362) |
 | 2026-07-15 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-22365) |
+| 2026-07-15 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-22371) |
