@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-01 | scrna | silhouette_score | 0.9649 | guard z-score scaling against zero-variance genes (scr-20891) |
 | 2026-06-01 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-20902) |
 | 2026-06-01 | clinical | c_index | 0.9629 | adjust Brier calibration horizon to 36-month survival (cli-20905) |
 | 2026-06-01 | clinical | c_index | 0.9612 | handle tied censoring timestamps in C-index numerator (cli-20922) |
@@ -122,3 +121,4 @@
 | 2026-07-15 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-22365) |
 | 2026-07-15 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-22371) |
 | 2026-07-16 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-22400) |
+| 2026-07-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-22419) |
