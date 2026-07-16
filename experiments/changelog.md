@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9611`
 - `2026-07-01` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-07-01` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-07-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-07-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-07-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
+- `2026-07-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
