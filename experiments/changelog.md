@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-07-01` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9611`
 - `2026-07-01` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-07-01` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-16` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9637`
 - `2026-07-16` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-07-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2026-07-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
