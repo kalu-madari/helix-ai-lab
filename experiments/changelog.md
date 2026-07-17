@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9634`
 - `2026-07-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-07-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9614`
 - `2026-07-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-07-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-07-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
+- `2026-07-17` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
