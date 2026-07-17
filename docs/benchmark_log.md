@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-01 | clinical | c_index | 0.9612 | handle tied censoring timestamps in C-index numerator (cli-20922) |
 | 2026-06-01 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-20923) |
 | 2026-06-02 | genomics | variant_f1 | 0.9523 | refine CpG observed/expected ratio cutoff (gen-20931) |
 | 2026-06-02 | bio_rag | recall@10 | 0.9597 | refine top-k cutoff for citation grounding verifier (bio-20932) |
@@ -122,3 +121,4 @@
 | 2026-07-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-22419) |
 | 2026-07-16 | clinical | c_index | 0.9639 | re-evaluate proportional hazards residuals after scaling (cli-22430) |
 | 2026-07-16 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-22436) |
+| 2026-07-17 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-22440) |
