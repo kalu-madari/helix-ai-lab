@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-01` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-07-01` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9640`
 - `2026-07-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9634`
 - `2026-07-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-07-16` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-07-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-07-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
