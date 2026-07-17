@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-01 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-20923) |
 | 2026-06-02 | genomics | variant_f1 | 0.9523 | refine CpG observed/expected ratio cutoff (gen-20931) |
 | 2026-06-02 | bio_rag | recall@10 | 0.9597 | refine top-k cutoff for citation grounding verifier (bio-20932) |
 | 2026-06-02 | genomics | variant_f1 | 0.9531 | tighten strand bias ceiling for low-VAF somatic calls (gen-20951) |
@@ -122,3 +121,4 @@
 | 2026-07-16 | clinical | c_index | 0.9639 | re-evaluate proportional hazards residuals after scaling (cli-22430) |
 | 2026-07-16 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-22436) |
 | 2026-07-17 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-22440) |
+| 2026-07-17 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-22443) |
