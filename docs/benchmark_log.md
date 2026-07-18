@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-03 | clinical | c_index | 0.9616 | update risk tertile stratification on held-out cohort (cli-20982) |
 | 2026-06-03 | bio_rag | recall@10 | 0.9402 | benchmark token chunking latency on baseline corpus (bio-20998) |
 | 2026-06-04 | genomics | variant_f1 | 0.9514 | adjust read depth gate for amplicon hotspot panels (gen-21018) |
 | 2026-06-04 | protein | contact_precision@L | 0.9625 | tune MSA depth ceiling for orphan target families (pro-21054) |
@@ -122,3 +121,4 @@
 | 2026-07-17 | protein | contact_precision@L | 0.9629 | tune MSA depth ceiling for orphan target families (pro-22465) |
 | 2026-07-17 | protein | contact_precision@L | 0.9643 | sweep learning rate decay for evoformer lite block (pro-22474) |
 | 2026-07-18 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-22490) |
+| 2026-07-18 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-22501) |
