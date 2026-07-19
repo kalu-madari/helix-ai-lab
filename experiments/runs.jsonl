@@ -1,4 +1,3 @@
-{"run_id": "pro-21455", "date": "2026-06-18", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 77, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "bio-21458", "date": "2026-06-18", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2026, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "ima-21459", "date": "2026-06-18", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 1337, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-21463", "date": "2026-06-18", "module": "genomics", "metric": "variant_f1", "value": 0.9596, "seed": 77, "notes": "adjust read depth gate for amplicon hotspot panels"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-22502", "date": "2026-07-18", "module": "genomics", "metric": "variant_f1", "value": 0.9569, "seed": 2025, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "ima-22505", "date": "2026-07-18", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 101, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "scr-22516", "date": "2026-07-19", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2024, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
+{"run_id": "bio-22519", "date": "2026-07-19", "module": "bio_rag", "metric": "recall@10", "value": 0.9641, "seed": 2026, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
