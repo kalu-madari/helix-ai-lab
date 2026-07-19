@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-04 | genomics | variant_f1 | 0.9514 | adjust read depth gate for amplicon hotspot panels (gen-21018) |
 | 2026-06-04 | protein | contact_precision@L | 0.9625 | tune MSA depth ceiling for orphan target families (pro-21054) |
 | 2026-06-04 | clinical | c_index | 0.9582 | refine minimum cohort size check for subgroup analysis (cli-21056) |
 | 2026-06-05 | genomics | variant_f1 | 0.9399 | profile Smith-Waterman banding for indel flank checks (gen-21070) |
@@ -122,3 +121,4 @@
 | 2026-07-18 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-22490) |
 | 2026-07-18 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-22501) |
 | 2026-07-19 | drug | pearson_r_pKd | 0.9587 | calibrate learning rate on PDBbind refined set (dru-22534) |
+| 2026-07-19 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-22538) |
