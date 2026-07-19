@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
 - `2026-07-03` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-07-03` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9604`
 - `2026-07-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-07-19` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-07-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9625`
+- `2026-07-19` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9646`
