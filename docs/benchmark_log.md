@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-04 | clinical | c_index | 0.9582 | refine minimum cohort size check for subgroup analysis (cli-21056) |
 | 2026-06-05 | genomics | variant_f1 | 0.9399 | profile Smith-Waterman banding for indel flank checks (gen-21070) |
 | 2026-06-05 | genomics | variant_f1 | 0.9410 | tune k-mer window size for promoter methylation scan (gen-21075) |
 | 2026-06-06 | genomics | variant_f1 | 0.9392 | tune k-mer window size for promoter methylation scan (gen-21107) |
@@ -122,3 +121,4 @@
 | 2026-07-19 | drug | pearson_r_pKd | 0.9587 | calibrate learning rate on PDBbind refined set (dru-22534) |
 | 2026-07-19 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-22538) |
 | 2026-07-20 | drug | pearson_r_pKd | 0.9644 | sweep batch size for DTI cross-attention baseline (dru-22543) |
+| 2026-07-20 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-22554) |
