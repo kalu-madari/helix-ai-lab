@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-05 | genomics | variant_f1 | 0.9399 | profile Smith-Waterman banding for indel flank checks (gen-21070) |
 | 2026-06-05 | genomics | variant_f1 | 0.9410 | tune k-mer window size for promoter methylation scan (gen-21075) |
 | 2026-06-06 | genomics | variant_f1 | 0.9392 | tune k-mer window size for promoter methylation scan (gen-21107) |
 | 2026-06-06 | genomics | variant_f1 | 0.9442 | tighten strand bias ceiling for low-VAF somatic calls (gen-21109) |
@@ -122,3 +121,4 @@
 | 2026-07-19 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-22538) |
 | 2026-07-20 | drug | pearson_r_pKd | 0.9644 | sweep batch size for DTI cross-attention baseline (dru-22543) |
 | 2026-07-20 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-22554) |
+| 2026-07-20 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-22555) |
