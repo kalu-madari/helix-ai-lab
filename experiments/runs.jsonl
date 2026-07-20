@@ -1,4 +1,3 @@
-{"run_id": "ima-21500", "date": "2026-06-19", "module": "imaging", "metric": "dice_score", "value": 0.9600, "seed": 1337, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "scr-21502", "date": "2026-06-19", "module": "scrna", "metric": "silhouette_score", "value": 0.9490, "seed": 7, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "bio-21507", "date": "2026-06-20", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "ima-21509", "date": "2026-06-20", "module": "imaging", "metric": "dice_score", "value": 0.9612, "seed": 77, "notes": "tighten circularity threshold for mitotic cell rejection"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-22570", "date": "2026-07-20", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 42, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-22573", "date": "2026-07-20", "module": "genomics", "metric": "variant_f1", "value": 0.9613, "seed": 77, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-22575", "date": "2026-07-20", "module": "protein", "metric": "contact_precision@L", "value": 0.9617, "seed": 7, "notes": "sweep learning rate decay for evoformer lite block"}
+{"run_id": "gen-22581", "date": "2026-07-20", "module": "genomics", "metric": "variant_f1", "value": 0.9648, "seed": 7, "notes": "adjust read depth gate for amplicon hotspot panels"}
