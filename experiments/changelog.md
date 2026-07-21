@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-06` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9642`
 - `2026-07-06` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9571`
 - `2026-07-06` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9618`
 - `2026-07-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9590`
 - `2026-07-21` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9629`
 - `2026-07-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
+- `2026-07-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9644`
