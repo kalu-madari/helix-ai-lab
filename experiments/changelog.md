@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-05` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9644`
 - `2026-07-05` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-07-05` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9647`
 - `2026-07-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-07-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-07-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9639`
+- `2026-07-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9607`
