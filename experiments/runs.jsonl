@@ -1,4 +1,3 @@
-{"run_id": "bio-21507", "date": "2026-06-20", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "ima-21509", "date": "2026-06-20", "module": "imaging", "metric": "dice_score", "value": 0.9612, "seed": 77, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "scr-21517", "date": "2026-06-20", "module": "scrna", "metric": "silhouette_score", "value": 0.9480, "seed": 7, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "ima-21519", "date": "2026-06-20", "module": "imaging", "metric": "dice_score", "value": 0.9635, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-22575", "date": "2026-07-20", "module": "protein", "metric": "contact_precision@L", "value": 0.9617, "seed": 7, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "gen-22581", "date": "2026-07-20", "module": "genomics", "metric": "variant_f1", "value": 0.9648, "seed": 7, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "ima-22583", "date": "2026-07-21", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2024, "notes": "tune min cell area filter for confluent brightfield frames"}
+{"run_id": "ima-22589", "date": "2026-07-21", "module": "imaging", "metric": "dice_score", "value": 0.9632, "seed": 101, "notes": "tune min cell area filter for confluent brightfield frames"}
