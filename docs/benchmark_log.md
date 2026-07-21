@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-06 | genomics | variant_f1 | 0.9442 | tighten strand bias ceiling for low-VAF somatic calls (gen-21109) |
 | 2026-06-06 | protein | contact_precision@L | 0.9571 | refine dropout schedule on CAMEO validation split (pro-21123) |
 | 2026-06-06 | protein | contact_precision@L | 0.9571 | adjust CA distance cutoff for long-range contact recall (pro-21124) |
 | 2026-06-06 | clinical | c_index | 0.9646 | handle tied censoring timestamps in C-index numerator (cli-21126) |
@@ -122,3 +121,4 @@
 | 2026-07-20 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-22555) |
 | 2026-07-20 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-22556) |
 | 2026-07-20 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-22571) |
+| 2026-07-21 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-22611) |
