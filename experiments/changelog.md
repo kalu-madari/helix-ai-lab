@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9596`
 - `2026-07-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9616`
 - `2026-07-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9633`
 - `2026-07-06` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9591`
 - `2026-07-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9619`
 - `2026-07-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9566`
+- `2026-07-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9590`
