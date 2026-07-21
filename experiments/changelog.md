@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9649`
 - `2026-07-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-07-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9621`
 - `2026-07-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9596`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9619`
 - `2026-07-21` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9601`
 - `2026-07-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2026-07-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9591`
