@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9614`
 - `2026-07-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9607`
 - `2026-07-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9608`
 - `2026-07-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-07-23` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9614`
 - `2026-07-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9460`
+- `2026-07-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9614`
