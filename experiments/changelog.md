@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-06` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9618`
 - `2026-07-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9606`
 - `2026-07-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9611`
 - `2026-07-06` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9541`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-07-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9644`
 - `2026-07-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9556`
+- `2026-07-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9497`
