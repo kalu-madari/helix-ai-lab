@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-07 | protein | contact_precision@L | 0.9544 | refine dropout schedule on CAMEO validation split (pro-21139) |
 | 2026-06-07 | imaging | dice_score | 0.9627 | update intensity clipping quantiles for stain normalization (ima-21155) |
 | 2026-06-07 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-21156) |
 | 2026-06-07 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-21173) |
@@ -122,3 +121,4 @@
 | 2026-07-21 | clinical | c_index | 0.9532 | re-evaluate proportional hazards residuals after scaling (cli-22616) |
 | 2026-07-23 | bio_rag | recall@10 | 0.9614 | expand MeSH synonym matching for oncology drug aliases (bio-22645) |
 | 2026-07-25 | drug | pearson_r_pKd | 0.9633 | tune Morgan fingerprint radius for kinase scaffold split (dru-22665) |
+| 2026-07-25 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-22667) |
