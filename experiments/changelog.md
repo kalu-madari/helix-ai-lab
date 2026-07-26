@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-08` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9628`
 - `2026-07-08` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9528`
 - `2026-07-08` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-07-08` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9641`
 - `2026-07-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9648`
 - `2026-07-26` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9625`
+- `2026-07-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9426`
