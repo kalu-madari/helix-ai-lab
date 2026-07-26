@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9630`
 - `2026-07-09` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9597`
 - `2026-07-09` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-07-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9602`
 - `2026-07-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9581`
 - `2026-07-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9602`
+- `2026-07-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
