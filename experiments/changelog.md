@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-08` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9556`
 - `2026-07-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-07-08` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9505`
 - `2026-07-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-07-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-07-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2026-07-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9602`
