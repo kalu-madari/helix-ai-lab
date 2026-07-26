@@ -1,4 +1,3 @@
-{"run_id": "pro-21652", "date": "2026-06-24", "module": "protein", "metric": "contact_precision@L", "value": 0.9615, "seed": 42, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "bio-21654", "date": "2026-06-24", "module": "bio_rag", "metric": "recall@10", "value": 0.9636, "seed": 1337, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "ima-21655", "date": "2026-06-24", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "ima-21659", "date": "2026-06-24", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 42, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
@@ -248,3 +247,4 @@
 {"run_id": "dru-22688", "date": "2026-07-25", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9619, "seed": 101, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
 {"run_id": "cli-22696", "date": "2026-07-25", "module": "clinical", "metric": "c_index", "value": 0.9400, "seed": 21, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "bio-22703", "date": "2026-07-26", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
+{"run_id": "gen-22708", "date": "2026-07-26", "module": "genomics", "metric": "variant_f1", "value": 0.9630, "seed": 7, "notes": "update base quality floor for nanopore polish pass"}
