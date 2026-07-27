@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-07 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-21156) |
 | 2026-06-07 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-21173) |
 | 2026-06-09 | bio_rag | recall@10 | 0.9499 | benchmark token chunking latency on baseline corpus (bio-21183) |
 | 2026-06-09 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-21188) |
@@ -122,3 +121,4 @@
 | 2026-07-25 | drug | pearson_r_pKd | 0.9633 | tune Morgan fingerprint radius for kinase scaffold split (dru-22665) |
 | 2026-07-25 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-22667) |
 | 2026-07-26 | drug | pearson_r_pKd | 0.9615 | sweep batch size for DTI cross-attention baseline (dru-22721) |
+| 2026-07-27 | drug | pearson_r_pKd | 0.9607 | optimize bitmask Tanimoto screen for virtual library pass (dru-22732) |
