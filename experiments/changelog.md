@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-11` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-07-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9608`
 - `2026-07-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9643`
 - `2026-07-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-07-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9648`
 - `2026-07-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9648`
+- `2026-07-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9516`
