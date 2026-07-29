@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-09 | protein | contact_precision@L | 0.9650 | tune MSA depth ceiling for orphan target families (pro-21188) |
 | 2026-06-09 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-21194) |
 | 2026-06-09 | bio_rag | recall@10 | 0.9480 | expand MeSH synonym matching for oncology drug aliases (bio-21200) |
 | 2026-06-09 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-21218) |
@@ -122,3 +121,4 @@
 | 2026-07-27 | drug | pearson_r_pKd | 0.9607 | optimize bitmask Tanimoto screen for virtual library pass (dru-22732) |
 | 2026-07-27 | clinical | c_index | 0.9434 | adjust Brier calibration horizon to 36-month survival (cli-22733) |
 | 2026-07-28 | genomics | variant_f1 | 0.9647 | update base quality floor for nanopore polish pass (gen-22769) |
+| 2026-07-29 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-22786) |
