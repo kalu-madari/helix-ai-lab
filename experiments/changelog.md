@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-10` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9597`
 - `2026-07-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9605`
 - `2026-07-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9633`
 - `2026-07-10` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9493`
 - `2026-07-28` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9639`
 - `2026-07-29` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2026-07-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
