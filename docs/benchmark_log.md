@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-10 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-21235) |
 | 2026-06-11 | bio_rag | recall@10 | 0.9552 | expand MeSH synonym matching for oncology drug aliases (bio-21255) |
 | 2026-06-11 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-21258) |
 | 2026-06-11 | clinical | c_index | 0.9554 | adjust Brier calibration horizon to 36-month survival (cli-21266) |
@@ -122,3 +121,4 @@
 | 2026-07-29 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-22797) |
 | 2026-07-29 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-22801) |
 | 2026-07-30 | clinical | c_index | 0.9555 | adjust Brier calibration horizon to 36-month survival (cli-22828) |
+| 2026-07-30 | genomics | variant_f1 | 0.9636 | refine CpG observed/expected ratio cutoff (gen-22832) |
