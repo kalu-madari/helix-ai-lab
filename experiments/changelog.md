@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9564`
 - `2026-07-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-07-11` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-07-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-30` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-07-30` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-07-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9630`
+- `2026-07-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9518`
