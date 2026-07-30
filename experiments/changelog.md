@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-07-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-07-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-07-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9516`
 - `2026-07-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9586`
 - `2026-07-30` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9612`
+- `2026-07-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9625`
