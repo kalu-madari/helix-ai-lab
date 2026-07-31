@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-13` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-07-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9623`
 - `2026-07-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-07-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-07-31` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9572`
 - `2026-07-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9613`
 - `2026-07-31` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9586`
+- `2026-07-31` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9564`
