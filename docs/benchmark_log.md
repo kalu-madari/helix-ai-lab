@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-11 | clinical | c_index | 0.9554 | adjust Brier calibration horizon to 36-month survival (cli-21266) |
 | 2026-06-13 | genomics | variant_f1 | 0.9605 | update base quality floor for nanopore polish pass (gen-21329) |
 | 2026-06-13 | bio_rag | recall@10 | 0.9647 | adjust abstract chunk overlap for method-section context (bio-21331) |
 | 2026-06-14 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-21336) |
@@ -122,3 +121,4 @@
 | 2026-07-30 | genomics | variant_f1 | 0.9636 | refine CpG observed/expected ratio cutoff (gen-22832) |
 | 2026-07-30 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-22835) |
 | 2026-07-31 | clinical | c_index | 0.9547 | adjust Brier calibration horizon to 36-month survival (cli-22872) |
+| 2026-08-01 | protein | contact_precision@L | 0.9533 | sweep learning rate decay for evoformer lite block (pro-22897) |
