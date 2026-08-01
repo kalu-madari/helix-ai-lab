@@ -1,4 +1,3 @@
-{"run_id": "bio-21910", "date": "2026-07-02", "module": "bio_rag", "metric": "recall@10", "value": 0.9645, "seed": 2025, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "scr-21917", "date": "2026-07-02", "module": "scrna", "metric": "silhouette_score", "value": 0.9642, "seed": 21, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "gen-21920", "date": "2026-07-02", "module": "genomics", "metric": "variant_f1", "value": 0.9642, "seed": 2026, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "gen-21926", "date": "2026-07-02", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2025, "notes": "tune k-mer window size for promoter methylation scan"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-22906", "date": "2026-08-01", "module": "protein", "metric": "contact_precision@L", "value": 0.9546, "seed": 77, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "ima-22908", "date": "2026-08-01", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2026, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "cli-22910", "date": "2026-08-01", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 101, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
+{"run_id": "pro-22913", "date": "2026-08-01", "module": "protein", "metric": "contact_precision@L", "value": 0.9551, "seed": 77, "notes": "tune MSA depth ceiling for orphan target families"}
