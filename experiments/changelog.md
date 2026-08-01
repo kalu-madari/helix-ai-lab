@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-14` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-07-14` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-07-14` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-07-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9578`
 - `2026-08-01` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-08-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9588`
+- `2026-08-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9615`
