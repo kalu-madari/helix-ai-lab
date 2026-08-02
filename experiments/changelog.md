@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9611`
 - `2026-07-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9626`
 - `2026-07-14` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-07-15` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9504`
 - `2026-08-02` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9604`
 - `2026-08-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9639`
+- `2026-08-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9548`
