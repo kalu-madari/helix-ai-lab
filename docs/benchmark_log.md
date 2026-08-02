@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-14 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-21336) |
 | 2026-06-14 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-21353) |
 | 2026-06-14 | bio_rag | recall@10 | 0.9649 | benchmark token chunking latency on baseline corpus (bio-21356) |
 | 2026-06-14 | protein | contact_precision@L | 0.9622 | refine dropout schedule on CAMEO validation split (pro-21368) |
@@ -122,3 +121,4 @@
 | 2026-08-01 | protein | contact_precision@L | 0.9533 | sweep learning rate decay for evoformer lite block (pro-22897) |
 | 2026-08-01 | drug | pearson_r_pKd | 0.9586 | calibrate learning rate on PDBbind refined set (dru-22916) |
 | 2026-08-02 | clinical | c_index | 0.9613 | refine minimum cohort size check for subgroup analysis (cli-22930) |
+| 2026-08-02 | imaging | dice_score | 0.9610 | refine Otsu histogram bins for low-contrast nuclei (ima-22932) |
