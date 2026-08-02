@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-07-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9636`
 - `2026-07-14` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9611`
 - `2026-07-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9626`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-01` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9570`
 - `2026-08-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9635`
 - `2026-08-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9504`
+- `2026-08-02` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9604`
