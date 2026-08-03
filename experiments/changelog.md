@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-15` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-07-15` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-07-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-07-15` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2026-08-03` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9622`
 - `2026-08-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9531`
+- `2026-08-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9563`
