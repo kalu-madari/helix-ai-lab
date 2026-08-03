@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-07-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-07-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9608`
 - `2026-07-15` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-08-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9635`
 - `2026-08-03` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9572`
+- `2026-08-03` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
