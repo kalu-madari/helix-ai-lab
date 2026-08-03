@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9600`
 - `2026-07-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9625`
 - `2026-07-15` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-07-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-08-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9646`
 - `2026-08-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-08-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9635`
