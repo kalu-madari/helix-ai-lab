@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-15` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-07-15` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-07-15` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9629`
 - `2026-07-16` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9531`
 - `2026-08-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9563`
 - `2026-08-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9588`
+- `2026-08-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9585`
