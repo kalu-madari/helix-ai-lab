@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-07-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-07-17` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-07-17` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9638`
 - `2026-08-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-08-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9623`
+- `2026-08-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9610`
