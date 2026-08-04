@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-07-16` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-07-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-07-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-04` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9567`
 - `2026-08-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9588`
 - `2026-08-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9638`
+- `2026-08-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
