@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-14 | bio_rag | recall@10 | 0.9649 | benchmark token chunking latency on baseline corpus (bio-21356) |
 | 2026-06-14 | protein | contact_precision@L | 0.9622 | refine dropout schedule on CAMEO validation split (pro-21368) |
 | 2026-06-14 | clinical | c_index | 0.9617 | adjust Brier calibration horizon to 36-month survival (cli-21373) |
 | 2026-06-14 | bio_rag | recall@10 | 0.9630 | adjust abstract chunk overlap for method-section context (bio-21374) |
@@ -122,3 +121,4 @@
 | 2026-08-02 | clinical | c_index | 0.9613 | refine minimum cohort size check for subgroup analysis (cli-22930) |
 | 2026-08-02 | imaging | dice_score | 0.9610 | refine Otsu histogram bins for low-contrast nuclei (ima-22932) |
 | 2026-08-04 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-22978) |
+| 2026-08-04 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-23007) |
