@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9625`
 - `2026-07-17` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9632`
 - `2026-07-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-07-17` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9644`
 - `2026-08-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9577`
 - `2026-08-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9649`
+- `2026-08-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
