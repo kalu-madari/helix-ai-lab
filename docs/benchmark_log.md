@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-17 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-21425) |
 | 2026-06-17 | genomics | variant_f1 | 0.9623 | update base quality floor for nanopore polish pass (gen-21426) |
 | 2026-06-17 | drug | pearson_r_pKd | 0.9622 | optimize bitmask Tanimoto screen for virtual library pass (dru-21442) |
 | 2026-06-18 | imaging | dice_score | 0.9636 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21461) |
@@ -122,3 +121,4 @@
 | 2026-08-05 | protein | contact_precision@L | 0.9632 | tune MSA depth ceiling for orphan target families (pro-23030) |
 | 2026-08-05 | imaging | dice_score | 0.9600 | update intensity clipping quantiles for stain normalization (ima-23031) |
 | 2026-08-05 | genomics | variant_f1 | 0.9627 | tighten strand bias ceiling for low-VAF somatic calls (gen-23036) |
+| 2026-08-05 | bio_rag | recall@10 | 0.9618 | expand MeSH synonym matching for oncology drug aliases (bio-23041) |
