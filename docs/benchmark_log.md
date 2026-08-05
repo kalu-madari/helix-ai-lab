@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-15 | protein | contact_precision@L | 0.9647 | update recycle count preset for multimer evaluation (pro-21380) |
 | 2026-06-17 | imaging | dice_score | 0.9552 | refine Otsu histogram bins for low-contrast nuclei (ima-21424) |
 | 2026-06-17 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-21425) |
 | 2026-06-17 | genomics | variant_f1 | 0.9623 | update base quality floor for nanopore polish pass (gen-21426) |
@@ -122,3 +121,4 @@
 | 2026-08-04 | scrna | silhouette_score | 0.9576 | guard z-score scaling against zero-variance genes (scr-23019) |
 | 2026-08-05 | drug | pearson_r_pKd | 0.9552 | calibrate learning rate on PDBbind refined set (dru-23024) |
 | 2026-08-05 | protein | contact_precision@L | 0.9632 | tune MSA depth ceiling for orphan target families (pro-23030) |
+| 2026-08-05 | imaging | dice_score | 0.9600 | update intensity clipping quantiles for stain normalization (ima-23031) |
