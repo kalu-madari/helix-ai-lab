@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-07-17` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9635`
 - `2026-07-18` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9648`
 - `2026-07-18` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9649`
 - `2026-08-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-08-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9640`
+- `2026-08-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9646`
