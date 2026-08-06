@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-18 | imaging | dice_score | 0.9636 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21461) |
 | 2026-06-20 | clinical | c_index | 0.9639 | adjust Brier calibration horizon to 36-month survival (cli-21511) |
 | 2026-06-20 | imaging | dice_score | 0.9598 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21532) |
 | 2026-06-21 | scrna | silhouette_score | 0.9513 | adjust min_genes filter to drop empty droplets (scr-21537) |
@@ -122,3 +121,4 @@
 | 2026-08-05 | bio_rag | recall@10 | 0.9618 | expand MeSH synonym matching for oncology drug aliases (bio-23041) |
 | 2026-08-06 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-23066) |
 | 2026-08-06 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-23073) |
+| 2026-08-06 | protein | contact_precision@L | 0.9547 | refine dropout schedule on CAMEO validation split (pro-23081) |
