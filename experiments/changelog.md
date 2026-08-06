@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9587`
 - `2026-07-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9646`
 - `2026-07-19` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9620`
 - `2026-07-20` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9630`
 - `2026-08-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
 - `2026-08-06` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
+- `2026-08-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9578`
