@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-19` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-07-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-07-19` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-07-19` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-06` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9578`
 - `2026-08-06` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-08-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2026-08-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9649`
