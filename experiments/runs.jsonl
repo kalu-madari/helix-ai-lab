@@ -1,4 +1,3 @@
-{"run_id": "bio-22047", "date": "2026-07-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 101, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "bio-22054", "date": "2026-07-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 21, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "scr-22061", "date": "2026-07-06", "module": "scrna", "metric": "silhouette_score", "value": 0.9547, "seed": 77, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "bio-22062", "date": "2026-07-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 7, "notes": "benchmark token chunking latency on baseline corpus"}
@@ -248,3 +247,4 @@
 {"run_id": "dru-23049", "date": "2026-08-05", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 2024, "notes": "sweep batch size for DTI cross-attention baseline"}
 {"run_id": "ima-23052", "date": "2026-08-05", "module": "imaging", "metric": "dice_score", "value": 0.9603, "seed": 42, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "dru-23060", "date": "2026-08-05", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9645, "seed": 2025, "notes": "sweep batch size for DTI cross-attention baseline"}
+{"run_id": "gen-23065", "date": "2026-08-06", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2024, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
