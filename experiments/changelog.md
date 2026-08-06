@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-07-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9633`
 - `2026-07-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-07-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-08-06` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-08-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2026-08-06` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9609`
