@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-21 | scrna | silhouette_score | 0.9513 | adjust min_genes filter to drop empty droplets (scr-21537) |
 | 2026-06-21 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-21545) |
 | 2026-06-21 | scrna | silhouette_score | 0.9521 | tighten mitochondrial fraction cutoff for PBMC batches (scr-21559) |
 | 2026-06-21 | scrna | silhouette_score | 0.9576 | refine ambient RNA threshold on tumor microenvironment split (scr-21560) |
@@ -122,3 +121,4 @@
 | 2026-08-06 | protein | contact_precision@L | 0.9547 | refine dropout schedule on CAMEO validation split (pro-23081) |
 | 2026-08-06 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-23086) |
 | 2026-08-06 | genomics | variant_f1 | 0.9628 | profile Smith-Waterman banding for indel flank checks (gen-23088) |
+| 2026-08-06 | scrna | silhouette_score | 0.9648 | guard z-score scaling against zero-variance genes (scr-23093) |
