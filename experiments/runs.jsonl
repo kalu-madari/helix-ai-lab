@@ -1,4 +1,3 @@
-{"run_id": "pro-22072", "date": "2026-07-06", "module": "protein", "metric": "contact_precision@L", "value": 0.9634, "seed": 101, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "bio-22078", "date": "2026-07-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9553, "seed": 1337, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "ima-22083", "date": "2026-07-06", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 101, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "scr-22084", "date": "2026-07-07", "module": "scrna", "metric": "silhouette_score", "value": 0.9592, "seed": 77, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-23089", "date": "2026-08-06", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 1337, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "pro-23090", "date": "2026-08-06", "module": "protein", "metric": "contact_precision@L", "value": 0.9575, "seed": 2024, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "bio-23095", "date": "2026-08-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9598, "seed": 21, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
+{"run_id": "gen-23096", "date": "2026-08-06", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2024, "notes": "refine CpG observed/expected ratio cutoff"}
