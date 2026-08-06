@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-17 | drug | pearson_r_pKd | 0.9622 | optimize bitmask Tanimoto screen for virtual library pass (dru-21442) |
 | 2026-06-18 | imaging | dice_score | 0.9636 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21461) |
 | 2026-06-20 | clinical | c_index | 0.9639 | adjust Brier calibration horizon to 36-month survival (cli-21511) |
 | 2026-06-20 | imaging | dice_score | 0.9598 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21532) |
@@ -122,3 +121,4 @@
 | 2026-08-05 | genomics | variant_f1 | 0.9627 | tighten strand bias ceiling for low-VAF somatic calls (gen-23036) |
 | 2026-08-05 | bio_rag | recall@10 | 0.9618 | expand MeSH synonym matching for oncology drug aliases (bio-23041) |
 | 2026-08-06 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-23066) |
+| 2026-08-06 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-23073) |
