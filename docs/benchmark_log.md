@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-21 | scrna | silhouette_score | 0.9521 | tighten mitochondrial fraction cutoff for PBMC batches (scr-21559) |
 | 2026-06-21 | scrna | silhouette_score | 0.9576 | refine ambient RNA threshold on tumor microenvironment split (scr-21560) |
 | 2026-06-22 | clinical | c_index | 0.9620 | adjust Brier calibration horizon to 36-month survival (cli-21591) |
 | 2026-06-22 | drug | pearson_r_pKd | 0.9558 | calibrate learning rate on PDBbind refined set (dru-21597) |
@@ -122,3 +121,4 @@
 | 2026-08-06 | genomics | variant_f1 | 0.9628 | profile Smith-Waterman banding for indel flank checks (gen-23088) |
 | 2026-08-06 | scrna | silhouette_score | 0.9648 | guard z-score scaling against zero-variance genes (scr-23093) |
 | 2026-08-06 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-23094) |
+| 2026-08-07 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-23124) |
