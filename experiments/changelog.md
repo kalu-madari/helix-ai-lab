@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9591`
 - `2026-07-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9619`
 - `2026-07-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9566`
 - `2026-07-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-08-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9568`
 - `2026-08-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9494`
+- `2026-08-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
