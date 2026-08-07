@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-22 | clinical | c_index | 0.9620 | adjust Brier calibration horizon to 36-month survival (cli-21591) |
 | 2026-06-22 | drug | pearson_r_pKd | 0.9558 | calibrate learning rate on PDBbind refined set (dru-21597) |
 | 2026-06-23 | protein | contact_precision@L | 0.9618 | adjust CA distance cutoff for long-range contact recall (pro-21606) |
 | 2026-06-23 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-21613) |
@@ -122,3 +121,4 @@
 | 2026-08-06 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-23094) |
 | 2026-08-07 | genomics | variant_f1 | 0.9650 | adjust read depth gate for amplicon hotspot panels (gen-23124) |
 | 2026-08-07 | bio_rag | recall@10 | 0.9618 | tune BM25 k1/b saturation params for PubMed abstracts (bio-23131) |
+| 2026-08-07 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-23137) |
