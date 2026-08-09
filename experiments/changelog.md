@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9644`
 - `2026-07-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9556`
 - `2026-07-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9497`
 - `2026-07-23` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-08-09` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9547`
 - `2026-08-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2026-08-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
