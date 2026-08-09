@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9460`
 - `2026-07-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9614`
 - `2026-07-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9426`
 - `2026-07-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9427`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-09` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9643`
 - `2026-08-09` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-08-09` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9632`
+- `2026-08-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9603`
