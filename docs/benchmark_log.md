@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-23 | protein | contact_precision@L | 0.9618 | adjust CA distance cutoff for long-range contact recall (pro-21606) |
 | 2026-06-23 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-21613) |
 | 2026-06-23 | protein | contact_precision@L | 0.9625 | adjust CA distance cutoff for long-range contact recall (pro-21628) |
 | 2026-06-24 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-21656) |
@@ -122,3 +121,4 @@
 | 2026-08-07 | bio_rag | recall@10 | 0.9618 | tune BM25 k1/b saturation params for PubMed abstracts (bio-23131) |
 | 2026-08-07 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-23137) |
 | 2026-08-09 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-23166) |
+| 2026-08-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23168) |
