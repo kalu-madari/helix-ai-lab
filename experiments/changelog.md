@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9427`
 - `2026-07-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-07-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9395`
 - `2026-07-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9411`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9603`
 - `2026-08-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9640`
 - `2026-08-09` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9629`
+- `2026-08-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9612`
