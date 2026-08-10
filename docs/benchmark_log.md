@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-23 | protein | contact_precision@L | 0.9625 | adjust CA distance cutoff for long-range contact recall (pro-21628) |
 | 2026-06-24 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-21656) |
 | 2026-06-24 | genomics | variant_f1 | 0.9631 | refine CpG observed/expected ratio cutoff (gen-21662) |
 | 2026-06-24 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-21670) |
@@ -122,3 +121,4 @@
 | 2026-08-09 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-23166) |
 | 2026-08-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23168) |
 | 2026-08-09 | imaging | dice_score | 0.9639 | adjust tile overlap to eliminate boundary segmentation seams (ima-23177) |
+| 2026-08-10 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23202) |
