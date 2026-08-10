@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-25` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9640`
 - `2026-07-25` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9641`
 - `2026-07-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9386`
 - `2026-07-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9377`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-10` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-08-10` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-08-10` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
+- `2026-08-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9467`
