@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9581`
 - `2026-07-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9602`
 - `2026-07-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-07-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-08-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-08-11` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9489`
+- `2026-08-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9564`
