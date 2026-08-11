@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9641`
 - `2026-07-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9648`
 - `2026-07-26` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9625`
 - `2026-07-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9426`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9639`
 - `2026-08-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-08-11` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
+- `2026-08-11` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
