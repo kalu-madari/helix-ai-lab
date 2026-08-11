@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-24 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-21670) |
 | 2026-06-24 | bio_rag | recall@10 | 0.9642 | benchmark token chunking latency on baseline corpus (bio-21672) |
 | 2026-06-25 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-21690) |
 | 2026-06-25 | scrna | silhouette_score | 0.9623 | refine ambient RNA threshold on tumor microenvironment split (scr-21713) |
@@ -122,3 +121,4 @@
 | 2026-08-10 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23202) |
 | 2026-08-11 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-23214) |
 | 2026-08-11 | protein | contact_precision@L | 0.9479 | sweep learning rate decay for evoformer lite block (pro-23218) |
+| 2026-08-11 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-23219) |
