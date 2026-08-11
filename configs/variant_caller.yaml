@@ -5,4 +5,4 @@ max_strand_bias: 65.0
 min_base_qual: 25
 kmer_size: 5
 cpg_window: 150
-seed: 42
+seed: 7

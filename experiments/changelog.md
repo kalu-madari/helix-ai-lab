@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-07-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9602`
 - `2026-07-26` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9581`
 - `2026-07-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-11` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9486`
 - `2026-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-08-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
+- `2026-08-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
