@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-07-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-07-26` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-07-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9602`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9435`
 - `2026-08-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9639`
 - `2026-08-11` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9486`
+- `2026-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
