@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9416`
 - `2026-07-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9406`
 - `2026-07-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9420`
 - `2026-07-25` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2026-08-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-08-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9611`
+- `2026-08-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9639`
