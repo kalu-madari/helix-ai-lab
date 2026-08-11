@@ -2,6 +2,6 @@ model: cox_ph_lite
 censor_tie_epsilon: 1.0e-6
 brier_horizon_months: 60.0
 n_risk_strata: 3
-l2_penalty: 0.005
-min_cohort_size: 75
-seed: 2025
+l2_penalty: 0.001
+min_cohort_size: 40
+seed: 2026
