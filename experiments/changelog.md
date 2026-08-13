@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-27` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-07-27` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9449`
 - `2026-07-27` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-07-27` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
 - `2026-08-13` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9642`
 - `2026-08-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9614`
+- `2026-08-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
