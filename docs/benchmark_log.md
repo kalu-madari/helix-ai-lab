@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-25 | scrna | silhouette_score | 0.9623 | refine ambient RNA threshold on tumor microenvironment split (scr-21713) |
 | 2026-06-25 | genomics | variant_f1 | 0.9584 | refine CpG observed/expected ratio cutoff (gen-21715) |
 | 2026-06-26 | imaging | dice_score | 0.9572 | benchmark 256px vs 384px patch throughput on WSI crops (ima-21727) |
 | 2026-06-28 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-21765) |
@@ -122,3 +121,4 @@
 | 2026-08-11 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-23219) |
 | 2026-08-11 | protein | contact_precision@L | 0.9488 | calibrate pLDDT confidence threshold for disordered loops (pro-23245) |
 | 2026-08-11 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-23246) |
+| 2026-08-13 | protein | contact_precision@L | 0.9502 | update recycle count preset for multimer evaluation (pro-23276) |
