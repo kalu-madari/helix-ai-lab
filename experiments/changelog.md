@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-30` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-07-30` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-07-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9630`
 - `2026-07-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9518`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-08-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9581`
 - `2026-08-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9548`
+- `2026-08-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
