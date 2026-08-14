@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-30` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9612`
 - `2026-07-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9625`
 - `2026-07-30` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-07-30` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-14` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9645`
 - `2026-08-14` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9512`
 - `2026-08-14` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2026-08-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9581`
