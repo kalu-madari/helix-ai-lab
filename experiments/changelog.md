@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-28` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9639`
 - `2026-07-29` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-07-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-07-29` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9615`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9619`
 - `2026-08-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9625`
 - `2026-08-14` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-08-14` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
