@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-28 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-21765) |
 | 2026-06-28 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-21772) |
 | 2026-06-28 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-21778) |
 | 2026-06-29 | protein | contact_precision@L | 0.9624 | refine dropout schedule on CAMEO validation split (pro-21797) |
@@ -122,3 +121,4 @@
 | 2026-08-13 | protein | contact_precision@L | 0.9502 | update recycle count preset for multimer evaluation (pro-23276) |
 | 2026-08-13 | scrna | silhouette_score | 0.9620 | refine ambient RNA threshold on tumor microenvironment split (scr-23285) |
 | 2026-08-13 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-23287) |
+| 2026-08-14 | protein | contact_precision@L | 0.9439 | tune MSA depth ceiling for orphan target families (pro-23311) |
