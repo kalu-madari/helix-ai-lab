@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9516`
 - `2026-07-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9586`
 - `2026-07-30` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9612`
 - `2026-07-30` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-14` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9634`
 - `2026-08-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-08-14` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9645`
+- `2026-08-14` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9512`
