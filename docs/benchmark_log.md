@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-29 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-21798) |
 | 2026-06-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-21811) |
 | 2026-06-29 | genomics | variant_f1 | 0.9633 | adjust read depth gate for amplicon hotspot panels (gen-21817) |
 | 2026-06-29 | protein | contact_precision@L | 0.9540 | tune MSA depth ceiling for orphan target families (pro-21833) |
@@ -122,3 +121,4 @@
 | 2026-08-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-23322) |
 | 2026-08-16 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-23326) |
 | 2026-08-16 | drug | pearson_r_pKd | 0.9636 | update Lipinski/Veber screening thresholds for macrocycles (dru-23329) |
+| 2026-08-16 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-23332) |
