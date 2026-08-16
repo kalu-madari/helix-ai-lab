@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-31` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-07-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9536`
 - `2026-07-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9572`
 - `2026-07-31` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-16` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-08-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9560`
 - `2026-08-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9525`
+- `2026-08-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9576`
