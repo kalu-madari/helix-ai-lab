@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9518`
 - `2026-07-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-07-30` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-07-31` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-08-14` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9614`
 - `2026-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9512`
+- `2026-08-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
