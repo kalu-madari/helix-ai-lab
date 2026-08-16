@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9572`
 - `2026-07-31` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-07-31` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9597`
 - `2026-07-31` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9525`
 - `2026-08-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9576`
 - `2026-08-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9496`
+- `2026-08-16` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
