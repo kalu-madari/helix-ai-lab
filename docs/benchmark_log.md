@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-28 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-21778) |
 | 2026-06-29 | protein | contact_precision@L | 0.9624 | refine dropout schedule on CAMEO validation split (pro-21797) |
 | 2026-06-29 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-21798) |
 | 2026-06-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-21811) |
@@ -122,3 +121,4 @@
 | 2026-08-13 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-23287) |
 | 2026-08-14 | protein | contact_precision@L | 0.9439 | tune MSA depth ceiling for orphan target families (pro-23311) |
 | 2026-08-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-23322) |
+| 2026-08-16 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-23326) |
