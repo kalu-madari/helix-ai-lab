@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-30` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-07-31` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9583`
 - `2026-07-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-07-31` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9512`
 - `2026-08-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-08-16` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9507`
+- `2026-08-16` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
