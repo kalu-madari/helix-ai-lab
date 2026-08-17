@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-30 | genomics | variant_f1 | 0.9567 | adjust read depth gate for amplicon hotspot panels (gen-21866) |
 | 2026-07-01 | protein | contact_precision@L | 0.9560 | calibrate pLDDT confidence threshold for disordered loops (pro-21875) |
 | 2026-07-02 | drug | pearson_r_pKd | 0.9612 | optimize bitmask Tanimoto screen for virtual library pass (dru-21905) |
 | 2026-07-02 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-21909) |
@@ -122,3 +121,4 @@
 | 2026-08-17 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-23352) |
 | 2026-08-17 | bio_rag | recall@10 | 0.9615 | tune BM25 k1/b saturation params for PubMed abstracts (bio-23359) |
 | 2026-08-17 | scrna | silhouette_score | 0.9609 | update HVG selection budget for atlas integration (scr-23361) |
+| 2026-08-17 | clinical | c_index | 0.9586 | adjust Brier calibration horizon to 36-month survival (cli-23372) |
