@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-31` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9572`
 - `2026-07-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9613`
 - `2026-07-31` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9586`
 - `2026-07-31` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-16` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-08-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9556`
 - `2026-08-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
+- `2026-08-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9602`
