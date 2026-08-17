@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-02 | drug | pearson_r_pKd | 0.9612 | optimize bitmask Tanimoto screen for virtual library pass (dru-21905) |
 | 2026-07-02 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-21909) |
 | 2026-07-02 | drug | pearson_r_pKd | 0.9646 | calibrate learning rate on PDBbind refined set (dru-21925) |
 | 2026-07-02 | imaging | dice_score | 0.9610 | tighten circularity threshold for mitotic cell rejection (ima-21933) |
@@ -122,3 +121,4 @@
 | 2026-08-17 | scrna | silhouette_score | 0.9609 | update HVG selection budget for atlas integration (scr-23361) |
 | 2026-08-17 | clinical | c_index | 0.9586 | adjust Brier calibration horizon to 36-month survival (cli-23372) |
 | 2026-08-17 | scrna | silhouette_score | 0.9592 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23375) |
+| 2026-08-17 | clinical | c_index | 0.9614 | adjust Brier calibration horizon to 36-month survival (cli-23376) |
