@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-06-30 | protein | contact_precision@L | 0.9569 | calibrate pLDDT confidence threshold for disordered loops (pro-21853) |
 | 2026-06-30 | genomics | variant_f1 | 0.9633 | tune k-mer window size for promoter methylation scan (gen-21861) |
 | 2026-06-30 | genomics | variant_f1 | 0.9567 | adjust read depth gate for amplicon hotspot panels (gen-21866) |
 | 2026-07-01 | protein | contact_precision@L | 0.9560 | calibrate pLDDT confidence threshold for disordered loops (pro-21875) |
@@ -122,3 +121,4 @@
 | 2026-08-16 | drug | pearson_r_pKd | 0.9647 | tune Morgan fingerprint radius for kinase scaffold split (dru-23338) |
 | 2026-08-16 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-23341) |
 | 2026-08-17 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-23352) |
+| 2026-08-17 | bio_rag | recall@10 | 0.9615 | tune BM25 k1/b saturation params for PubMed abstracts (bio-23359) |
