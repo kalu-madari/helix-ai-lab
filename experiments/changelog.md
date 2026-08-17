@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-07-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9613`
 - `2026-07-31` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9586`
 - `2026-07-31` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9564`
 - `2026-07-31` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9595`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9556`
 - `2026-08-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-08-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9602`
+- `2026-08-17` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9563`
