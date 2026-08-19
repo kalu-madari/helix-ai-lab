@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-01` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9570`
 - `2026-08-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9635`
 - `2026-08-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9504`
 - `2026-08-02` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
 - `2026-08-19` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-08-19` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9536`
+- `2026-08-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9608`
