@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-02 | drug | pearson_r_pKd | 0.9646 | calibrate learning rate on PDBbind refined set (dru-21925) |
 | 2026-07-02 | imaging | dice_score | 0.9610 | tighten circularity threshold for mitotic cell rejection (ima-21933) |
 | 2026-07-03 | imaging | dice_score | 0.9622 | tighten circularity threshold for mitotic cell rejection (ima-21947) |
 | 2026-07-03 | imaging | dice_score | 0.9626 | adjust tile overlap to eliminate boundary segmentation seams (ima-21957) |
@@ -122,3 +121,4 @@
 | 2026-08-17 | scrna | silhouette_score | 0.9592 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23375) |
 | 2026-08-17 | clinical | c_index | 0.9614 | adjust Brier calibration horizon to 36-month survival (cli-23376) |
 | 2026-08-19 | imaging | dice_score | 0.9565 | update intensity clipping quantiles for stain normalization (ima-23413) |
+| 2026-08-19 | genomics | variant_f1 | 0.9603 | tighten strand bias ceiling for low-VAF somatic calls (gen-23436) |
