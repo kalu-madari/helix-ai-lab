@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-01` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9635`
 - `2026-08-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9504`
 - `2026-08-02` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9604`
 - `2026-08-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-19` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-08-19` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9536`
 - `2026-08-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9608`
+- `2026-08-19` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9574`
