@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9646`
 - `2026-08-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-08-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9635`
 - `2026-08-03` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9572`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9552`
 - `2026-08-20` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9566`
 - `2026-08-20` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9612`
+- `2026-08-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
