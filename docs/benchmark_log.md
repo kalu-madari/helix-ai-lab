@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-03 | imaging | dice_score | 0.9622 | tighten circularity threshold for mitotic cell rejection (ima-21947) |
 | 2026-07-03 | imaging | dice_score | 0.9626 | adjust tile overlap to eliminate boundary segmentation seams (ima-21957) |
 | 2026-07-03 | genomics | variant_f1 | 0.9629 | profile Smith-Waterman banding for indel flank checks (gen-21963) |
 | 2026-07-03 | drug | pearson_r_pKd | 0.9611 | optimize bitmask Tanimoto screen for virtual library pass (dru-21964) |
@@ -122,3 +121,4 @@
 | 2026-08-19 | imaging | dice_score | 0.9565 | update intensity clipping quantiles for stain normalization (ima-23413) |
 | 2026-08-19 | genomics | variant_f1 | 0.9603 | tighten strand bias ceiling for low-VAF somatic calls (gen-23436) |
 | 2026-08-20 | imaging | dice_score | 0.9567 | benchmark 256px vs 384px patch throughput on WSI crops (ima-23453) |
+| 2026-08-20 | clinical | c_index | 0.9611 | refine minimum cohort size check for subgroup analysis (cli-23456) |
