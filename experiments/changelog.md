@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9548`
 - `2026-08-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9632`
 - `2026-08-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-08-03` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-19` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9565`
 - `2026-08-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9608`
 - `2026-08-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
+- `2026-08-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9552`
