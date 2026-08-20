@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-03 | scrna | silhouette_score | 0.9591 | adjust min_genes filter to drop empty droplets (scr-21970) |
 | 2026-07-03 | protein | contact_precision@L | 0.9578 | adjust CA distance cutoff for long-range contact recall (pro-21982) |
 | 2026-07-03 | scrna | silhouette_score | 0.9634 | tighten mitochondrial fraction cutoff for PBMC batches (scr-21984) |
 | 2026-07-04 | protein | contact_precision@L | 0.9609 | update recycle count preset for multimer evaluation (pro-21998) |
@@ -122,3 +121,4 @@
 | 2026-08-20 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-23464) |
 | 2026-08-20 | imaging | dice_score | 0.9590 | refine Otsu histogram bins for low-contrast nuclei (ima-23475) |
 | 2026-08-20 | protein | contact_precision@L | 0.9642 | refine dropout schedule on CAMEO validation split (pro-23478) |
+| 2026-08-20 | genomics | variant_f1 | 0.9636 | refine CpG observed/expected ratio cutoff (gen-23479) |
