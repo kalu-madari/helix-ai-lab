@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-08-04` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9605`
 - `2026-08-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9621`
 - `2026-08-04` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-08-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9519`
 - `2026-08-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
+- `2026-08-21` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9627`
