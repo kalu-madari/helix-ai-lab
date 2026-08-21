@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-04 | protein | contact_precision@L | 0.9609 | update recycle count preset for multimer evaluation (pro-21998) |
 | 2026-07-05 | genomics | variant_f1 | 0.9592 | tune k-mer window size for promoter methylation scan (gen-22018) |
 | 2026-07-05 | bio_rag | recall@10 | 0.9611 | benchmark token chunking latency on baseline corpus (bio-22022) |
 | 2026-07-05 | genomics | variant_f1 | 0.9591 | adjust read depth gate for amplicon hotspot panels (gen-22027) |
@@ -122,3 +121,4 @@
 | 2026-08-20 | genomics | variant_f1 | 0.9636 | refine CpG observed/expected ratio cutoff (gen-23479) |
 | 2026-08-21 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23489) |
 | 2026-08-21 | scrna | silhouette_score | 0.9566 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23492) |
+| 2026-08-21 | scrna | silhouette_score | 0.9539 | adjust min_genes filter to drop empty droplets (scr-23502) |
