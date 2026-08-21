@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9585`
 - `2026-08-04` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9622`
 - `2026-08-04` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9589`
 - `2026-08-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-20` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9646`
 - `2026-08-20` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-08-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9515`
+- `2026-08-21` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
