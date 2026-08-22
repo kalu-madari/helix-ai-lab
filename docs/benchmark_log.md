@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-05 | bio_rag | recall@10 | 0.9611 | benchmark token chunking latency on baseline corpus (bio-22022) |
 | 2026-07-05 | genomics | variant_f1 | 0.9591 | adjust read depth gate for amplicon hotspot panels (gen-22027) |
 | 2026-07-05 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-22028) |
 | 2026-07-05 | scrna | silhouette_score | 0.9634 | guard z-score scaling against zero-variance genes (scr-22035) |
@@ -122,3 +121,4 @@
 | 2026-08-21 | scrna | silhouette_score | 0.9566 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23492) |
 | 2026-08-21 | scrna | silhouette_score | 0.9539 | adjust min_genes filter to drop empty droplets (scr-23502) |
 | 2026-08-22 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-23510) |
+| 2026-08-22 | clinical | c_index | 0.9587 | re-evaluate proportional hazards residuals after scaling (cli-23528) |
