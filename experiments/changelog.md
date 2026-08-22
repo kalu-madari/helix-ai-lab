@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-04` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9621`
 - `2026-08-04` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-08-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-08-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-08-21` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9627`
 - `2026-08-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9607`
+- `2026-08-22` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
