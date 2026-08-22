@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-04` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9565`
 - `2026-08-04` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9635`
 - `2026-08-04` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9614`
 - `2026-08-04` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-22` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9495`
 - `2026-08-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9510`
 - `2026-08-22` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9648`
+- `2026-08-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9514`
