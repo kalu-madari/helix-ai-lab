@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-05 | scrna | silhouette_score | 0.9634 | guard z-score scaling against zero-variance genes (scr-22035) |
 | 2026-07-06 | scrna | silhouette_score | 0.9568 | adjust min_genes filter to drop empty droplets (scr-22049) |
 | 2026-07-07 | protein | contact_precision@L | 0.9588 | adjust CA distance cutoff for long-range contact recall (pro-22120) |
 | 2026-07-08 | scrna | silhouette_score | 0.9565 | update HVG selection budget for atlas integration (scr-22126) |
@@ -122,3 +121,4 @@
 | 2026-08-22 | clinical | c_index | 0.9587 | re-evaluate proportional hazards residuals after scaling (cli-23528) |
 | 2026-08-22 | protein | contact_precision@L | 0.9649 | calibrate pLDDT confidence threshold for disordered loops (pro-23530) |
 | 2026-08-23 | genomics | variant_f1 | 0.9629 | profile Smith-Waterman banding for indel flank checks (gen-23543) |
+| 2026-08-23 | clinical | c_index | 0.9625 | adjust Brier calibration horizon to 36-month survival (cli-23556) |
