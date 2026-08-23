@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-08 | scrna | silhouette_score | 0.9565 | update HVG selection budget for atlas integration (scr-22126) |
 | 2026-07-08 | scrna | silhouette_score | 0.9571 | update HVG selection budget for atlas integration (scr-22154) |
 | 2026-07-09 | scrna | silhouette_score | 0.9563 | refine ambient RNA threshold on tumor microenvironment split (scr-22202) |
 | 2026-07-09 | clinical | c_index | 0.9626 | refine minimum cohort size check for subgroup analysis (cli-22203) |
@@ -122,3 +121,4 @@
 | 2026-08-23 | clinical | c_index | 0.9625 | adjust Brier calibration horizon to 36-month survival (cli-23556) |
 | 2026-08-23 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-23561) |
 | 2026-08-23 | scrna | silhouette_score | 0.9635 | update HVG selection budget for atlas integration (scr-23563) |
+| 2026-08-23 | drug | pearson_r_pKd | 0.9602 | tune Morgan fingerprint radius for kinase scaffold split (dru-23565) |
