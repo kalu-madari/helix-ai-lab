@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9623`
 - `2026-08-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9610`
 - `2026-08-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9644`
 - `2026-08-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9577`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9627`
 - `2026-08-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9627`
 - `2026-08-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9634`
+- `2026-08-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9624`
