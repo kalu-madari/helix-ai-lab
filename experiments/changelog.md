@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9577`
 - `2026-08-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9649`
 - `2026-08-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-08-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9624`
 - `2026-08-23` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9539`
 - `2026-08-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2026-08-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9518`
