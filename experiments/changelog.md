@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9638`
 - `2026-08-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-08-04` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9623`
 - `2026-08-04` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-08-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-08-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9627`
+- `2026-08-23` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9627`
