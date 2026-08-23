@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-05` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9611`
 - `2026-08-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9602`
 - `2026-08-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9610`
 - `2026-08-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2026-08-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9549`
 - `2026-08-23` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9537`
+- `2026-08-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
