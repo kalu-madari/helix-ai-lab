@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9646`
 - `2026-08-05` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-08-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-08-05` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-08-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9646`
 - `2026-08-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
+- `2026-08-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9632`
