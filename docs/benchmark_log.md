@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-09 | scrna | silhouette_score | 0.9563 | refine ambient RNA threshold on tumor microenvironment split (scr-22202) |
 | 2026-07-09 | clinical | c_index | 0.9626 | refine minimum cohort size check for subgroup analysis (cli-22203) |
 | 2026-07-10 | imaging | dice_score | 0.9620 | benchmark 256px vs 384px patch throughput on WSI crops (ima-22210) |
 | 2026-07-10 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-22218) |
@@ -122,3 +121,4 @@
 | 2026-08-23 | scrna | silhouette_score | 0.9635 | update HVG selection budget for atlas integration (scr-23563) |
 | 2026-08-23 | drug | pearson_r_pKd | 0.9602 | tune Morgan fingerprint radius for kinase scaffold split (dru-23565) |
 | 2026-08-24 | drug | pearson_r_pKd | 0.9579 | adjust Huber delta for noisy BindingDB IC50 labels (dru-23598) |
+| 2026-08-24 | bio_rag | recall@10 | 0.9526 | adjust abstract chunk overlap for method-section context (bio-23599) |
