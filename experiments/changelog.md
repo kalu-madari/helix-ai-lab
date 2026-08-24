@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-08-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-08-05` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-08-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-08-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9644`
 - `2026-08-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9645`
+- `2026-08-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9619`
