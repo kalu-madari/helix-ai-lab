@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-08-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9649`
 - `2026-08-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9620`
 - `2026-08-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9582`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-08-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9523`
 - `2026-08-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9580`
+- `2026-08-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
