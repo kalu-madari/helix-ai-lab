@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9630`
 - `2026-08-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
 - `2026-08-06` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
 - `2026-08-06` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9578`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9586`
 - `2026-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-08-25` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9549`
