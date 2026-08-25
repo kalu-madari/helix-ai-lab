@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9580`
 - `2026-08-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-08-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-08-06` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9591`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-25` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9597`
 - `2026-08-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9577`
 - `2026-08-25` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9633`
+- `2026-08-25` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9645`
