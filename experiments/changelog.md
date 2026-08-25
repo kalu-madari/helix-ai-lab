@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-06` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9582`
 - `2026-08-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9630`
 - `2026-08-06` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9584`
 - `2026-08-06` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
@@ -181,4 +180,5 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9580`
 - `2026-08-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-08-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9586`
+- `2026-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
