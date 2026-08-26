@@ -1,8 +1,8 @@
 pipeline: snv_qc_filter
 min_depth: 20
-min_vaf: 0.18
-max_strand_bias: 55.0
-min_base_qual: 20
-kmer_size: 7
-cpg_window: 250
-seed: 2026
+min_vaf: 0.12
+max_strand_bias: 65.0
+min_base_qual: 25
+kmer_size: 5
+cpg_window: 200
+seed: 77

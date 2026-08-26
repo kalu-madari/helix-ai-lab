@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-07` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9638`
 - `2026-08-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-08-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9630`
 - `2026-08-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9527`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9642`
 - `2026-08-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9611`
 - `2026-08-26` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9637`
+- `2026-08-26` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
