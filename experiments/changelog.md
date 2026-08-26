@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-07` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-08-07` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9582`
 - `2026-08-07` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9645`
 - `2026-08-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-26` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-08-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9640`
 - `2026-08-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9513`
+- `2026-08-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9569`
