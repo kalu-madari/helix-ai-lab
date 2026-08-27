@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-10 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-22229) |
 | 2026-07-10 | scrna | silhouette_score | 0.9561 | adjust min_genes filter to drop empty droplets (scr-22231) |
 | 2026-07-11 | protein | contact_precision@L | 0.9595 | update recycle count preset for multimer evaluation (pro-22270) |
 | 2026-07-12 | imaging | dice_score | 0.9647 | refine Otsu histogram bins for low-contrast nuclei (ima-22285) |
@@ -122,3 +121,4 @@
 | 2026-08-24 | scrna | silhouette_score | 0.9621 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-23603) |
 | 2026-08-25 | scrna | silhouette_score | 0.9539 | adjust min_genes filter to drop empty droplets (scr-23624) |
 | 2026-08-26 | genomics | variant_f1 | 0.9644 | adjust read depth gate for amplicon hotspot panels (gen-23635) |
+| 2026-08-27 | bio_rag | recall@10 | 0.9631 | benchmark token chunking latency on baseline corpus (bio-23664) |
