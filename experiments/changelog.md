@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-07` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9494`
 - `2026-08-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-08-07` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9641`
 - `2026-08-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9538`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
 - `2026-08-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-08-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
+- `2026-08-27` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9525`
