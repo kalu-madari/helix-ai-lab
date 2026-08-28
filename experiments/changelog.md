@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9612`
 - `2026-08-10` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9648`
 - `2026-08-10` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9615`
 - `2026-08-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9427`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-08-28` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9527`
 - `2026-08-28` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9641`
+- `2026-08-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9538`
