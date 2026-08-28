@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-14 | genomics | variant_f1 | 0.9628 | tune k-mer window size for promoter methylation scan (gen-22342) |
 | 2026-07-15 | bio_rag | recall@10 | 0.9616 | expand MeSH synonym matching for oncology drug aliases (bio-22358) |
 | 2026-07-15 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-22362) |
 | 2026-07-15 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-22365) |
@@ -122,3 +121,4 @@
 | 2026-08-28 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-23735) |
 | 2026-08-28 | imaging | dice_score | 0.9614 | adjust tile overlap to eliminate boundary segmentation seams (ima-23736) |
 | 2026-08-28 | imaging | dice_score | 0.9620 | adjust tile overlap to eliminate boundary segmentation seams (ima-23741) |
+| 2026-08-28 | drug | pearson_r_pKd | 0.9580 | calibrate learning rate on PDBbind refined set (dru-23743) |
