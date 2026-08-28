@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-14 | clinical | c_index | 0.9621 | tune L2 penalty for high-dimensional gene signature Cox model (cli-22330) |
 | 2026-07-14 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-22337) |
 | 2026-07-14 | genomics | variant_f1 | 0.9628 | tune k-mer window size for promoter methylation scan (gen-22342) |
 | 2026-07-15 | bio_rag | recall@10 | 0.9616 | expand MeSH synonym matching for oncology drug aliases (bio-22358) |
@@ -122,3 +121,4 @@
 | 2026-08-28 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-23717) |
 | 2026-08-28 | protein | contact_precision@L | 0.9494 | sweep learning rate decay for evoformer lite block (pro-23727) |
 | 2026-08-28 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-23735) |
+| 2026-08-28 | imaging | dice_score | 0.9614 | adjust tile overlap to eliminate boundary segmentation seams (ima-23736) |
