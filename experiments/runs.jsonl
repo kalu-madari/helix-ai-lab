@@ -1,4 +1,3 @@
-{"run_id": "bio-22602", "date": "2026-07-21", "module": "bio_rag", "metric": "recall@10", "value": 0.9610, "seed": 1337, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "scr-22607", "date": "2026-07-21", "module": "scrna", "metric": "silhouette_score", "value": 0.9607, "seed": 101, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "scr-22609", "date": "2026-07-21", "module": "scrna", "metric": "silhouette_score", "value": 0.9616, "seed": 77, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "gen-22619", "date": "2026-07-21", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 13, "notes": "adjust read depth gate for amplicon hotspot panels"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-23681", "date": "2026-08-27", "module": "protein", "metric": "contact_precision@L", "value": 0.9443, "seed": 2025, "notes": "tune MSA depth ceiling for orphan target families"}
 {"run_id": "cli-23687", "date": "2026-08-27", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2025, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "gen-23690", "date": "2026-08-27", "module": "genomics", "metric": "variant_f1", "value": 0.9611, "seed": 21, "notes": "profile Smith-Waterman banding for indel flank checks"}
+{"run_id": "bio-23699", "date": "2026-08-28", "module": "bio_rag", "metric": "recall@10", "value": 0.9641, "seed": 7, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
