@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-13 | clinical | c_index | 0.9622 | tune L2 penalty for high-dimensional gene signature Cox model (cli-22300) |
 | 2026-07-13 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-22315) |
 | 2026-07-14 | clinical | c_index | 0.9621 | tune L2 penalty for high-dimensional gene signature Cox model (cli-22330) |
 | 2026-07-14 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-22337) |
@@ -122,3 +121,4 @@
 | 2026-08-28 | drug | pearson_r_pKd | 0.9549 | adjust Huber delta for noisy BindingDB IC50 labels (dru-23711) |
 | 2026-08-28 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-23715) |
 | 2026-08-28 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-23717) |
+| 2026-08-28 | protein | contact_precision@L | 0.9494 | sweep learning rate decay for evoformer lite block (pro-23727) |
