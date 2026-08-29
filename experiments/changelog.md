@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-10` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-08-10` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-08-10` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9467`
 - `2026-08-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9603`
 - `2026-08-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9599`
 - `2026-08-29` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9625`
+- `2026-08-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9506`
