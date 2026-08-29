@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-15 | bio_rag | recall@10 | 0.9616 | expand MeSH synonym matching for oncology drug aliases (bio-22358) |
 | 2026-07-15 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-22362) |
 | 2026-07-15 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-22365) |
 | 2026-07-15 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-22371) |
@@ -122,3 +121,4 @@
 | 2026-08-28 | imaging | dice_score | 0.9614 | adjust tile overlap to eliminate boundary segmentation seams (ima-23736) |
 | 2026-08-28 | imaging | dice_score | 0.9620 | adjust tile overlap to eliminate boundary segmentation seams (ima-23741) |
 | 2026-08-28 | drug | pearson_r_pKd | 0.9580 | calibrate learning rate on PDBbind refined set (dru-23743) |
+| 2026-08-29 | imaging | dice_score | 0.9599 | tighten circularity threshold for mitotic cell rejection (ima-23763) |
