@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-10` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9649`
 - `2026-08-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9628`
 - `2026-08-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-08-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9506`
 - `2026-08-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9582`
 - `2026-08-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9567`
+- `2026-08-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9610`
