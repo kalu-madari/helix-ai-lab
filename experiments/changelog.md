@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9611`
 - `2026-08-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9639`
 - `2026-08-11` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-08-11` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-29` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9610`
 - `2026-08-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9564`
 - `2026-08-29` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9562`
+- `2026-08-29` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9626`
