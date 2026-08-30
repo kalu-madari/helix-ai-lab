@@ -1,4 +1,3 @@
-{"run_id": "gen-22673", "date": "2026-07-25", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 101, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "pro-22674", "date": "2026-07-25", "module": "protein", "metric": "contact_precision@L", "value": 0.9577, "seed": 7, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "ima-22680", "date": "2026-07-25", "module": "imaging", "metric": "dice_score", "value": 0.9621, "seed": 21, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "cli-22682", "date": "2026-07-25", "module": "clinical", "metric": "c_index", "value": 0.9428, "seed": 2026, "notes": "adjust Brier calibration horizon to 36-month survival"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-23765", "date": "2026-08-29", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 77, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "cli-23775", "date": "2026-08-29", "module": "clinical", "metric": "c_index", "value": 0.9599, "seed": 13, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "pro-23778", "date": "2026-08-30", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2025, "notes": "sweep learning rate decay for evoformer lite block"}
+{"run_id": "cli-23779", "date": "2026-08-30", "module": "clinical", "metric": "c_index", "value": 0.9563, "seed": 7, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
