@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-11` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9600`
 - `2026-08-11` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9610`
 - `2026-08-11` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9435`
 - `2026-08-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9630`
 - `2026-08-30` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9522`
 - `2026-08-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9553`
+- `2026-08-30` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9566`
