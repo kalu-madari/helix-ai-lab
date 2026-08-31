@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-16 | clinical | c_index | 0.9639 | re-evaluate proportional hazards residuals after scaling (cli-22430) |
 | 2026-07-16 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-22436) |
 | 2026-07-17 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-22440) |
 | 2026-07-17 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-22443) |
@@ -122,3 +121,4 @@
 | 2026-08-31 | protein | contact_precision@L | 0.9610 | calibrate pLDDT confidence threshold for disordered loops (pro-23812) |
 | 2026-08-31 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-23822) |
 | 2026-08-31 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-23824) |
+| 2026-08-31 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-23826) |
