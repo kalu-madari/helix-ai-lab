@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9564`
 - `2026-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-08-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-08-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
 - `2026-08-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-08-31` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
