@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9639`
 - `2026-08-11` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9486`
 - `2026-08-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-08-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-30` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9566`
 - `2026-08-30` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9636`
 - `2026-08-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
+- `2026-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9590`
