@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-15 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-22371) |
 | 2026-07-16 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-22400) |
 | 2026-07-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-22419) |
 | 2026-07-16 | clinical | c_index | 0.9639 | re-evaluate proportional hazards residuals after scaling (cli-22430) |
@@ -122,3 +121,4 @@
 | 2026-08-29 | imaging | dice_score | 0.9599 | tighten circularity threshold for mitotic cell rejection (ima-23763) |
 | 2026-08-29 | drug | pearson_r_pKd | 0.9618 | calibrate learning rate on PDBbind refined set (dru-23766) |
 | 2026-08-29 | drug | pearson_r_pKd | 0.9588 | calibrate learning rate on PDBbind refined set (dru-23768) |
+| 2026-08-31 | protein | contact_precision@L | 0.9610 | calibrate pLDDT confidence threshold for disordered loops (pro-23812) |
