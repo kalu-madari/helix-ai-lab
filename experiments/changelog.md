@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-08-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-08-11` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9489`
 - `2026-08-11` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9590`
 - `2026-08-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9634`
 - `2026-08-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
+- `2026-08-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
