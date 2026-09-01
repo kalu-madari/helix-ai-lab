@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9614`
 - `2026-08-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-08-13` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9474`
 - `2026-08-13` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9639`
 - `2026-09-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9613`
 - `2026-09-01` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9611`
+- `2026-09-01` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9641`
