@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-13` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-08-13` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9644`
 - `2026-08-14` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9619`
 - `2026-08-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9597`
 - `2026-09-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9604`
 - `2026-09-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
+- `2026-09-01` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9602`
