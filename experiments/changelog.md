@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-08-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9632`
 - `2026-08-13` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9642`
 - `2026-08-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-08-31` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-08-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
+- `2026-09-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9639`
