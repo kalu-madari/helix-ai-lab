@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-17 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-22443) |
 | 2026-07-17 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-22448) |
 | 2026-07-17 | bio_rag | recall@10 | 0.9626 | tune BM25 k1/b saturation params for PubMed abstracts (bio-22451) |
 | 2026-07-17 | protein | contact_precision@L | 0.9629 | tune MSA depth ceiling for orphan target families (pro-22465) |
@@ -122,3 +121,4 @@
 | 2026-08-31 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-23826) |
 | 2026-08-31 | scrna | silhouette_score | 0.9637 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23828) |
 | 2026-09-01 | bio_rag | recall@10 | 0.9600 | adjust abstract chunk overlap for method-section context (bio-23863) |
+| 2026-09-01 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-23867) |
