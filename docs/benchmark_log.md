@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-17 | protein | contact_precision@L | 0.9629 | tune MSA depth ceiling for orphan target families (pro-22465) |
 | 2026-07-17 | protein | contact_precision@L | 0.9643 | sweep learning rate decay for evoformer lite block (pro-22474) |
 | 2026-07-18 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-22490) |
 | 2026-07-18 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-22501) |
@@ -122,3 +121,4 @@
 | 2026-09-01 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-23867) |
 | 2026-09-01 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-23872) |
 | 2026-09-01 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23875) |
+| 2026-09-02 | drug | pearson_r_pKd | 0.9638 | update Lipinski/Veber screening thresholds for macrocycles (dru-23879) |
