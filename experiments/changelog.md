@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-14` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-08-14` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9630`
 - `2026-08-14` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-08-14` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-09-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-09-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2026-09-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
