@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9496`
 - `2026-08-16` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-08-16` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-08-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9556`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
 - `2026-09-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-09-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2026-09-04` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9633`
