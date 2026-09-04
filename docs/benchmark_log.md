@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-18 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-22490) |
 | 2026-07-18 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-22501) |
 | 2026-07-19 | drug | pearson_r_pKd | 0.9587 | calibrate learning rate on PDBbind refined set (dru-22534) |
 | 2026-07-19 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-22538) |
@@ -122,3 +121,4 @@
 | 2026-09-01 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23875) |
 | 2026-09-02 | drug | pearson_r_pKd | 0.9638 | update Lipinski/Veber screening thresholds for macrocycles (dru-23879) |
 | 2026-09-02 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-23895) |
+| 2026-09-04 | clinical | c_index | 0.9630 | handle tied censoring timestamps in C-index numerator (cli-23922) |
