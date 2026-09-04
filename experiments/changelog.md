@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9560`
 - `2026-08-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9525`
 - `2026-08-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9576`
 - `2026-08-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9496`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-04` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-09-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-09-04` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9615`
+- `2026-09-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
