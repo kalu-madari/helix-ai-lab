@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-19 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-22538) |
 | 2026-07-20 | drug | pearson_r_pKd | 0.9644 | sweep batch size for DTI cross-attention baseline (dru-22543) |
 | 2026-07-20 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-22554) |
 | 2026-07-20 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-22555) |
@@ -122,3 +121,4 @@
 | 2026-09-04 | clinical | c_index | 0.9630 | handle tied censoring timestamps in C-index numerator (cli-23922) |
 | 2026-09-05 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-23945) |
 | 2026-09-06 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-23975) |
+| 2026-09-06 | protein | contact_precision@L | 0.9577 | refine dropout schedule on CAMEO validation split (pro-23997) |
