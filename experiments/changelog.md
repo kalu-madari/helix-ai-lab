@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-18` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9622`
 - `2026-08-18` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9482`
 - `2026-08-18` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-08-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9630`
 - `2026-09-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-09-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9634`
+- `2026-09-06` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
