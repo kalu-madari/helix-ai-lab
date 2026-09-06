@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
 - `2026-08-19` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-08-19` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9536`
 - `2026-08-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
 - `2026-09-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-09-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
+- `2026-09-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9634`
