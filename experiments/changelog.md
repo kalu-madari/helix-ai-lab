@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-17` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9593`
 - `2026-08-17` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9581`
 - `2026-08-17` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9623`
 - `2026-08-18` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9635`
 - `2026-09-06` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-09-06` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9581`
+- `2026-09-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9630`
