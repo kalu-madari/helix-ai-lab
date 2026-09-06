@@ -1,4 +1,3 @@
-{"run_id": "cli-22868", "date": "2026-07-31", "module": "clinical", "metric": "c_index", "value": 0.9519, "seed": 21, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "bio-22873", "date": "2026-07-31", "module": "bio_rag", "metric": "recall@10", "value": 0.9634, "seed": 2025, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "gen-22876", "date": "2026-07-31", "module": "genomics", "metric": "variant_f1", "value": 0.9612, "seed": 77, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "pro-22877", "date": "2026-07-31", "module": "protein", "metric": "contact_precision@L", "value": 0.9563, "seed": 42, "notes": "update recycle count preset for multimer evaluation"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-23990", "date": "2026-09-06", "module": "protein", "metric": "contact_precision@L", "value": 0.9569, "seed": 42, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "bio-23991", "date": "2026-09-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9642, "seed": 2026, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "gen-24000", "date": "2026-09-06", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2024, "notes": "profile Smith-Waterman banding for indel flank checks"}
+{"run_id": "ima-24001", "date": "2026-09-06", "module": "imaging", "metric": "dice_score", "value": 0.9649, "seed": 42, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
