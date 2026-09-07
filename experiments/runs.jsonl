@@ -1,4 +1,3 @@
-{"run_id": "cli-22882", "date": "2026-07-31", "module": "clinical", "metric": "c_index", "value": 0.9617, "seed": 2024, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "bio-22887", "date": "2026-07-31", "module": "bio_rag", "metric": "recall@10", "value": 0.9622, "seed": 13, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
 {"run_id": "gen-22888", "date": "2026-07-31", "module": "genomics", "metric": "variant_f1", "value": 0.9614, "seed": 2024, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "bio-22890", "date": "2026-07-31", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 13, "notes": "benchmark token chunking latency on baseline corpus"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-24004", "date": "2026-09-06", "module": "protein", "metric": "contact_precision@L", "value": 0.9631, "seed": 2024, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "gen-24007", "date": "2026-09-06", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2025, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "cli-24012", "date": "2026-09-07", "module": "clinical", "metric": "c_index", "value": 0.9525, "seed": 7, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
+{"run_id": "gen-24014", "date": "2026-09-07", "module": "genomics", "metric": "variant_f1", "value": 0.9616, "seed": 13, "notes": "update base quality floor for nanopore polish pass"}
