@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-20 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-22555) |
 | 2026-07-20 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-22556) |
 | 2026-07-20 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-22571) |
 | 2026-07-21 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-22611) |
@@ -122,3 +121,4 @@
 | 2026-09-06 | protein | contact_precision@L | 0.9577 | refine dropout schedule on CAMEO validation split (pro-23997) |
 | 2026-09-06 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-24003) |
 | 2026-09-07 | clinical | c_index | 0.9523 | re-evaluate proportional hazards residuals after scaling (cli-24030) |
+| 2026-09-07 | protein | contact_precision@L | 0.9635 | tune MSA depth ceiling for orphan target families (pro-24045) |
