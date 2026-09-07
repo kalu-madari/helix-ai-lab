@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-19` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9565`
 - `2026-08-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9608`
 - `2026-08-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
 - `2026-08-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9552`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9631`
 - `2026-09-07` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-09-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9636`
+- `2026-09-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
