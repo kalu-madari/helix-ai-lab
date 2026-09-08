@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9519`
 - `2026-08-21` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-08-21` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9627`
 - `2026-08-21` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-09-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-09-08` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9612`
+- `2026-09-08` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
