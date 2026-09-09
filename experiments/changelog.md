@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9634`
 - `2026-08-23` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9624`
 - `2026-08-23` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9539`
 - `2026-08-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9629`
 - `2026-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-09-09` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9646`
+- `2026-09-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9602`
