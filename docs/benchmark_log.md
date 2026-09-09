@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-21 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-22611) |
 | 2026-07-21 | clinical | c_index | 0.9532 | re-evaluate proportional hazards residuals after scaling (cli-22616) |
 | 2026-07-23 | bio_rag | recall@10 | 0.9614 | expand MeSH synonym matching for oncology drug aliases (bio-22645) |
 | 2026-07-25 | drug | pearson_r_pKd | 0.9633 | tune Morgan fingerprint radius for kinase scaffold split (dru-22665) |
@@ -122,3 +121,4 @@
 | 2026-09-07 | protein | contact_precision@L | 0.9635 | tune MSA depth ceiling for orphan target families (pro-24045) |
 | 2026-09-08 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-24055) |
 | 2026-09-08 | genomics | variant_f1 | 0.9638 | profile Smith-Waterman banding for indel flank checks (gen-24056) |
+| 2026-09-09 | scrna | silhouette_score | 0.9510 | refine ambient RNA threshold on tumor microenvironment split (scr-24109) |
