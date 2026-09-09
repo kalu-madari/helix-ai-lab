@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-23` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9539`
 - `2026-08-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-08-23` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9518`
 - `2026-08-23` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-09` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9646`
 - `2026-09-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9602`
 - `2026-09-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9638`
+- `2026-09-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9491`
