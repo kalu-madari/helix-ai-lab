@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-23 | bio_rag | recall@10 | 0.9614 | expand MeSH synonym matching for oncology drug aliases (bio-22645) |
 | 2026-07-25 | drug | pearson_r_pKd | 0.9633 | tune Morgan fingerprint radius for kinase scaffold split (dru-22665) |
 | 2026-07-25 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-22667) |
 | 2026-07-26 | drug | pearson_r_pKd | 0.9615 | sweep batch size for DTI cross-attention baseline (dru-22721) |
@@ -122,3 +121,4 @@
 | 2026-09-08 | genomics | variant_f1 | 0.9638 | profile Smith-Waterman banding for indel flank checks (gen-24056) |
 | 2026-09-09 | scrna | silhouette_score | 0.9510 | refine ambient RNA threshold on tumor microenvironment split (scr-24109) |
 | 2026-09-09 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24130) |
+| 2026-09-09 | genomics | variant_f1 | 0.9616 | refine CpG observed/expected ratio cutoff (gen-24134) |
