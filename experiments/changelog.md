@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-22` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9648`
 - `2026-08-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9514`
 - `2026-08-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9557`
 - `2026-08-22` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-09-08` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-09-09` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9587`
+- `2026-09-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9625`
