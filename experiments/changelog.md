@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-08-23` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9632`
 - `2026-08-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9639`
 - `2026-08-23` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9549`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-09-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9511`
 - `2026-09-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
+- `2026-09-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9614`
