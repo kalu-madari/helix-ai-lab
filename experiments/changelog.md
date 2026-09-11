@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-24` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9580`
 - `2026-08-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-08-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9586`
 - `2026-08-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9537`
 - `2026-09-10` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9478`
 - `2026-09-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9576`
+- `2026-09-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
