@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-25 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-22667) |
 | 2026-07-26 | drug | pearson_r_pKd | 0.9615 | sweep batch size for DTI cross-attention baseline (dru-22721) |
 | 2026-07-27 | drug | pearson_r_pKd | 0.9607 | optimize bitmask Tanimoto screen for virtual library pass (dru-22732) |
 | 2026-07-27 | clinical | c_index | 0.9434 | adjust Brier calibration horizon to 36-month survival (cli-22733) |
@@ -122,3 +121,4 @@
 | 2026-09-09 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24130) |
 | 2026-09-09 | genomics | variant_f1 | 0.9616 | refine CpG observed/expected ratio cutoff (gen-24134) |
 | 2026-09-10 | scrna | silhouette_score | 0.9478 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24145) |
+| 2026-09-11 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-24180) |
