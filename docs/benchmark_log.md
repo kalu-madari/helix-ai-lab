@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-28 | genomics | variant_f1 | 0.9647 | update base quality floor for nanopore polish pass (gen-22769) |
 | 2026-07-29 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-22786) |
 | 2026-07-29 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-22797) |
 | 2026-07-29 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-22801) |
@@ -122,3 +121,4 @@
 | 2026-09-11 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-24182) |
 | 2026-09-11 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-24186) |
 | 2026-09-12 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-24211) |
+| 2026-09-12 | scrna | silhouette_score | 0.9533 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24213) |
