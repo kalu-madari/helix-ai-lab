@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9577`
 - `2026-08-25` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9633`
 - `2026-08-25` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9645`
 - `2026-08-25` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-12` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9646`
 - `2026-09-12` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-09-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9473`
+- `2026-09-12` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9639`
