@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-08-28` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9647`
 - `2026-08-28` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-08-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-14` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9563`
 - `2026-09-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9576`
 - `2026-09-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9627`
+- `2026-09-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9591`
