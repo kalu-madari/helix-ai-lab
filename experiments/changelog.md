@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-08-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-08-27` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9525`
 - `2026-08-27` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9598`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9462`
 - `2026-09-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9478`
 - `2026-09-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
+- `2026-09-14` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9509`
