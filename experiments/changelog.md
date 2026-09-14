@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-27` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9617`
 - `2026-08-27` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9526`
 - `2026-08-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
 - `2026-08-27` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-12` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9601`
 - `2026-09-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-09-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9639`
+- `2026-09-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9462`
