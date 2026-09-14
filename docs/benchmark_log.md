@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-29 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-22801) |
 | 2026-07-30 | clinical | c_index | 0.9555 | adjust Brier calibration horizon to 36-month survival (cli-22828) |
 | 2026-07-30 | genomics | variant_f1 | 0.9636 | refine CpG observed/expected ratio cutoff (gen-22832) |
 | 2026-07-30 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-22835) |
@@ -122,3 +121,4 @@
 | 2026-09-12 | scrna | silhouette_score | 0.9533 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24213) |
 | 2026-09-14 | clinical | c_index | 0.9513 | refine minimum cohort size check for subgroup analysis (cli-24234) |
 | 2026-09-14 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-24257) |
+| 2026-09-14 | imaging | dice_score | 0.9639 | refine Otsu histogram bins for low-contrast nuclei (ima-24259) |
