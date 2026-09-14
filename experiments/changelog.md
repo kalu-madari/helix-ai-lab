@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-27` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9471`
 - `2026-08-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
 - `2026-08-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9636`
 - `2026-08-28` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9600`
 - `2026-09-14` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9594`
 - `2026-09-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9572`
+- `2026-09-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9537`
