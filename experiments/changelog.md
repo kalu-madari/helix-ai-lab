@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9538`
 - `2026-08-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9515`
 - `2026-08-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9603`
 - `2026-08-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9599`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-15` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9513`
 - `2026-09-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9536`
 - `2026-09-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
+- `2026-09-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9642`
