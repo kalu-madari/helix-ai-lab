@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-07-31 | clinical | c_index | 0.9547 | adjust Brier calibration horizon to 36-month survival (cli-22872) |
 | 2026-08-01 | protein | contact_precision@L | 0.9533 | sweep learning rate decay for evoformer lite block (pro-22897) |
 | 2026-08-01 | drug | pearson_r_pKd | 0.9586 | calibrate learning rate on PDBbind refined set (dru-22916) |
 | 2026-08-02 | clinical | c_index | 0.9613 | refine minimum cohort size check for subgroup analysis (cli-22930) |
@@ -122,3 +121,4 @@
 | 2026-09-14 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-24260) |
 | 2026-09-15 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-24286) |
 | 2026-09-15 | scrna | silhouette_score | 0.9510 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24289) |
+| 2026-09-15 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-24293) |
