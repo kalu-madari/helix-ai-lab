@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-29` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9625`
 - `2026-08-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9506`
 - `2026-08-29` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9582`
 - `2026-08-29` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9567`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
 - `2026-09-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-09-16` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9499`
+- `2026-09-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9620`
