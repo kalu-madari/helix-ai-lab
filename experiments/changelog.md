@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9564`
 - `2026-08-29` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9562`
 - `2026-08-29` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9626`
 - `2026-08-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-09-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
 - `2026-09-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2026-09-16` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
