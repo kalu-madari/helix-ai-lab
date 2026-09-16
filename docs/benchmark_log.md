@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-01 | drug | pearson_r_pKd | 0.9586 | calibrate learning rate on PDBbind refined set (dru-22916) |
 | 2026-08-02 | clinical | c_index | 0.9613 | refine minimum cohort size check for subgroup analysis (cli-22930) |
 | 2026-08-02 | imaging | dice_score | 0.9610 | refine Otsu histogram bins for low-contrast nuclei (ima-22932) |
 | 2026-08-04 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-22978) |
@@ -122,3 +121,4 @@
 | 2026-09-15 | scrna | silhouette_score | 0.9510 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24289) |
 | 2026-09-15 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-24293) |
 | 2026-09-16 | imaging | dice_score | 0.9634 | benchmark 256px vs 384px patch throughput on WSI crops (ima-24316) |
+| 2026-09-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24322) |
