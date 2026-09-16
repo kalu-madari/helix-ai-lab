@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-30` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9553`
 - `2026-08-30` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9566`
 - `2026-08-30` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9636`
 - `2026-08-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-16` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9599`
 - `2026-09-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9630`
 - `2026-09-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9630`
+- `2026-09-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
