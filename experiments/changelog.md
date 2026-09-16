@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-29` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9626`
 - `2026-08-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9600`
 - `2026-08-29` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9630`
 - `2026-08-30` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9522`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-09-16` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-09-16` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9589`
+- `2026-09-16` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9524`
