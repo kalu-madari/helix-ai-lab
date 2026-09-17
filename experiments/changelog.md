@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
 - `2026-08-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-08-31` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-17` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9628`
 - `2026-09-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-09-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9629`
+- `2026-09-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
