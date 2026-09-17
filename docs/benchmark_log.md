@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-04 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-23007) |
 | 2026-08-04 | scrna | silhouette_score | 0.9576 | guard z-score scaling against zero-variance genes (scr-23019) |
 | 2026-08-05 | drug | pearson_r_pKd | 0.9552 | calibrate learning rate on PDBbind refined set (dru-23024) |
 | 2026-08-05 | protein | contact_precision@L | 0.9632 | tune MSA depth ceiling for orphan target families (pro-23030) |
@@ -122,3 +121,4 @@
 | 2026-09-16 | imaging | dice_score | 0.9615 | tighten circularity threshold for mitotic cell rejection (ima-24338) |
 | 2026-09-17 | clinical | c_index | 0.9621 | refine minimum cohort size check for subgroup analysis (cli-24353) |
 | 2026-09-17 | imaging | dice_score | 0.9618 | tune min cell area filter for confluent brightfield frames (ima-24360) |
+| 2026-09-17 | bio_rag | recall@10 | 0.9575 | refine top-k cutoff for citation grounding verifier (bio-24364) |
