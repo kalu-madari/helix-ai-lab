@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-31` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-08-31` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-08-31` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
 - `2026-09-01` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9629`
 - `2026-09-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-09-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9610`
+- `2026-09-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9642`
