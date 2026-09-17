@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-05 | drug | pearson_r_pKd | 0.9552 | calibrate learning rate on PDBbind refined set (dru-23024) |
 | 2026-08-05 | protein | contact_precision@L | 0.9632 | tune MSA depth ceiling for orphan target families (pro-23030) |
 | 2026-08-05 | imaging | dice_score | 0.9600 | update intensity clipping quantiles for stain normalization (ima-23031) |
 | 2026-08-05 | genomics | variant_f1 | 0.9627 | tighten strand bias ceiling for low-VAF somatic calls (gen-23036) |
@@ -122,3 +121,4 @@
 | 2026-09-17 | imaging | dice_score | 0.9618 | tune min cell area filter for confluent brightfield frames (ima-24360) |
 | 2026-09-17 | bio_rag | recall@10 | 0.9575 | refine top-k cutoff for citation grounding verifier (bio-24364) |
 | 2026-09-17 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-24372) |
+| 2026-09-17 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-24382) |
