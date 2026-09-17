@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-08-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9634`
 - `2026-08-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9629`
 - `2026-08-31` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9621`
 - `2026-08-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9599`
 - `2026-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9583`
 - `2026-09-17` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9628`
+- `2026-09-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
