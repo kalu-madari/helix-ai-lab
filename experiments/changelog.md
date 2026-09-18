@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9604`
 - `2026-09-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
 - `2026-09-01` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9602`
 - `2026-09-01` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9562`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-17` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9624`
 - `2026-09-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9607`
+- `2026-09-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9620`
