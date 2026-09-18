@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-05 | protein | contact_precision@L | 0.9632 | tune MSA depth ceiling for orphan target families (pro-23030) |
 | 2026-08-05 | imaging | dice_score | 0.9600 | update intensity clipping quantiles for stain normalization (ima-23031) |
 | 2026-08-05 | genomics | variant_f1 | 0.9627 | tighten strand bias ceiling for low-VAF somatic calls (gen-23036) |
 | 2026-08-05 | bio_rag | recall@10 | 0.9618 | expand MeSH synonym matching for oncology drug aliases (bio-23041) |
@@ -122,3 +121,4 @@
 | 2026-09-17 | bio_rag | recall@10 | 0.9575 | refine top-k cutoff for citation grounding verifier (bio-24364) |
 | 2026-09-17 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-24372) |
 | 2026-09-17 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-24382) |
+| 2026-09-18 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24404) |
