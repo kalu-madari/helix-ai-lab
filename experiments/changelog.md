@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-01` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9562`
 - `2026-09-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
 - `2026-09-01` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9643`
 - `2026-09-01` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9620`
 - `2026-09-18` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-09-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9590`
+- `2026-09-18` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`

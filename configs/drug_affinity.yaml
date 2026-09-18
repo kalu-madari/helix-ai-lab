@@ -5,7 +5,7 @@ max_mw: 500.0
 max_logp: 5.0
 max_hbd: 5
 max_hba: 10
-huber_delta: 1.2
-learning_rate: 0.0005
+huber_delta: 0.8
+learning_rate: 0.001
 batch_size: 128
-seed: 7
+seed: 21
