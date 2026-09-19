@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-09-02` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-09-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-09-02` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9598`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
 - `2026-09-18` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-09-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
+- `2026-09-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9638`

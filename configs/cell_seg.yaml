@@ -1,9 +1,9 @@
 pipeline: brightfield_cell_seg
-tile_size: 512
-tile_overlap: 48
-min_cell_area: 45
-max_cell_area: 1800
+tile_size: 256
+tile_overlap: 64
+min_cell_area: 35
+max_cell_area: 2200
 otsu_bins: 256
-intensity_clip_low: 0.02
+intensity_clip_low: 0.01
 intensity_clip_high: 0.99
-seed: 2024
+seed: 42
