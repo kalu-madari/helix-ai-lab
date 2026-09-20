@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-02` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-09-02` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-09-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-09-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-19` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9574`
 - `2026-09-19` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-09-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9568`
+- `2026-09-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9648`
