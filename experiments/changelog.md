@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-02` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-09-02` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-09-02` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9639`
 - `2026-09-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-19` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-09-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9568`
 - `2026-09-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9648`
+- `2026-09-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9636`
