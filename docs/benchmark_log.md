@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-05 | genomics | variant_f1 | 0.9627 | tighten strand bias ceiling for low-VAF somatic calls (gen-23036) |
 | 2026-08-05 | bio_rag | recall@10 | 0.9618 | expand MeSH synonym matching for oncology drug aliases (bio-23041) |
 | 2026-08-06 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-23066) |
 | 2026-08-06 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-23073) |
@@ -122,3 +121,4 @@
 | 2026-09-17 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-24382) |
 | 2026-09-18 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24404) |
 | 2026-09-19 | protein | contact_precision@L | 0.9627 | adjust CA distance cutoff for long-range contact recall (pro-24417) |
+| 2026-09-20 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-24461) |
