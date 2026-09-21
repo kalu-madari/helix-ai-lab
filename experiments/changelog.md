@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
 - `2026-09-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-09-04` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-09-04` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9589`
 - `2026-09-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-09-21` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
+- `2026-09-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
