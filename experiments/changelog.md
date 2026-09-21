@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9630`
 - `2026-09-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
 - `2026-09-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9643`
 - `2026-09-05` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-09-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9649`
 - `2026-09-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9642`
+- `2026-09-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
