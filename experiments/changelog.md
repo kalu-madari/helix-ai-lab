@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-09-04` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9615`
 - `2026-09-04` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
 - `2026-09-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9645`
 - `2026-09-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9553`
 - `2026-09-21` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9589`
+- `2026-09-21` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
