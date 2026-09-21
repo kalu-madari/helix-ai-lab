@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-06 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-23066) |
 | 2026-08-06 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-23073) |
 | 2026-08-06 | protein | contact_precision@L | 0.9547 | refine dropout schedule on CAMEO validation split (pro-23081) |
 | 2026-08-06 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-23086) |
@@ -122,3 +121,4 @@
 | 2026-09-19 | protein | contact_precision@L | 0.9627 | adjust CA distance cutoff for long-range contact recall (pro-24417) |
 | 2026-09-20 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-24461) |
 | 2026-09-21 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-24479) |
+| 2026-09-21 | bio_rag | recall@10 | 0.9624 | adjust abstract chunk overlap for method-section context (bio-24490) |
