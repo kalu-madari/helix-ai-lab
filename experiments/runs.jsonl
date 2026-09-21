@@ -1,4 +1,3 @@
-{"run_id": "scr-23390", "date": "2026-08-18", "module": "scrna", "metric": "silhouette_score", "value": 0.9601, "seed": 13, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "pro-23391", "date": "2026-08-18", "module": "protein", "metric": "contact_precision@L", "value": 0.9447, "seed": 42, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "ima-23393", "date": "2026-08-18", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 21, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "scr-23398", "date": "2026-08-18", "module": "scrna", "metric": "silhouette_score", "value": 0.9575, "seed": 7, "notes": "guard z-score scaling against zero-variance genes"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-24484", "date": "2026-09-21", "module": "clinical", "metric": "c_index", "value": 0.9549, "seed": 2026, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "ima-24487", "date": "2026-09-21", "module": "imaging", "metric": "dice_score", "value": 0.9619, "seed": 21, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "pro-24488", "date": "2026-09-21", "module": "protein", "metric": "contact_precision@L", "value": 0.9632, "seed": 101, "notes": "sweep learning rate decay for evoformer lite block"}
+{"run_id": "bio-24494", "date": "2026-09-21", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2024, "notes": "benchmark token chunking latency on baseline corpus"}
