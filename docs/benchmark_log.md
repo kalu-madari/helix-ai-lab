@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-06 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-23073) |
 | 2026-08-06 | protein | contact_precision@L | 0.9547 | refine dropout schedule on CAMEO validation split (pro-23081) |
 | 2026-08-06 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-23086) |
 | 2026-08-06 | genomics | variant_f1 | 0.9628 | profile Smith-Waterman banding for indel flank checks (gen-23088) |
@@ -122,3 +121,4 @@
 | 2026-09-20 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-24461) |
 | 2026-09-21 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-24479) |
 | 2026-09-21 | bio_rag | recall@10 | 0.9624 | adjust abstract chunk overlap for method-section context (bio-24490) |
+| 2026-09-22 | bio_rag | recall@10 | 0.9606 | update hybrid rerank alpha blending MeSH + lexical score (bio-24513) |
