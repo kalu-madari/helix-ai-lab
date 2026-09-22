@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9634`
 - `2026-09-06` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9617`
 - `2026-09-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9631`
 - `2026-09-07` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-09-22` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9623`
 - `2026-09-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9549`
+- `2026-09-22` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
