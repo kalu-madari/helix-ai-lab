@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9631`
 - `2026-09-07` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-09-07` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9636`
 - `2026-09-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9549`
 - `2026-09-22` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-09-22` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9612`
+- `2026-09-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9600`
