@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-06` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-09-06` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9634`
 - `2026-09-06` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-09-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9561`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9519`
 - `2026-09-22` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9630`
 - `2026-09-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9560`
+- `2026-09-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9622`
