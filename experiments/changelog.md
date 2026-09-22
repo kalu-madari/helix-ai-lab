@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-07` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9581`
 - `2026-09-07` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-09-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9560`
 - `2026-09-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-22` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9640`
 - `2026-09-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9628`
 - `2026-09-22` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
+- `2026-09-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9605`
