@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9561`
 - `2026-09-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9622`
 - `2026-09-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-09-06` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9622`
 - `2026-09-22` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9643`
 - `2026-09-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9627`
+- `2026-09-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
