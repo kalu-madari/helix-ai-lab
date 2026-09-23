@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9545`
 - `2026-09-07` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-09-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9597`
 - `2026-09-08` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-23` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-09-23` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9573`
 - `2026-09-23` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9543`
+- `2026-09-23` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
