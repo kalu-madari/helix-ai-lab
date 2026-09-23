@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-07` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-09-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-09-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
 - `2026-09-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9545`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9605`
 - `2026-09-23` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9649`
 - `2026-09-23` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9608`
+- `2026-09-23` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
