@@ -1,4 +1,3 @@
-{"run_id": "gen-23484", "date": "2026-08-21", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 42, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-23490", "date": "2026-08-21", "module": "protein", "metric": "contact_precision@L", "value": 0.9646, "seed": 1337, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "gen-23495", "date": "2026-08-21", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 1337, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "scr-23498", "date": "2026-08-21", "module": "scrna", "metric": "silhouette_score", "value": 0.9602, "seed": 101, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-24559", "date": "2026-09-23", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 77, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "ima-24560", "date": "2026-09-23", "module": "imaging", "metric": "dice_score", "value": 0.9600, "seed": 42, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "gen-24562", "date": "2026-09-23", "module": "genomics", "metric": "variant_f1", "value": 0.9637, "seed": 1337, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "bio-24564", "date": "2026-09-23", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2026, "notes": "refine top-k cutoff for citation grounding verifier"}
