@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-09-08` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-09-09` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9587`
 - `2026-09-09` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-24` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
 - `2026-09-24` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9525`
 - `2026-09-24` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2026-09-24` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9616`
