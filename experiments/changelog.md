@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-08` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-09-08` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9612`
 - `2026-09-08` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-09-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-23` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9631`
 - `2026-09-23` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9580`
 - `2026-09-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9611`
+- `2026-09-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9618`
