@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-08` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-09-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9625`
 - `2026-09-08` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9637`
 - `2026-09-08` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9611`
 - `2026-09-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9618`
 - `2026-09-24` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-09-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9615`
