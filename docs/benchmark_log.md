@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-06 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-23086) |
 | 2026-08-06 | genomics | variant_f1 | 0.9628 | profile Smith-Waterman banding for indel flank checks (gen-23088) |
 | 2026-08-06 | scrna | silhouette_score | 0.9648 | guard z-score scaling against zero-variance genes (scr-23093) |
 | 2026-08-06 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-23094) |
@@ -122,3 +121,4 @@
 | 2026-09-21 | bio_rag | recall@10 | 0.9624 | adjust abstract chunk overlap for method-section context (bio-24490) |
 | 2026-09-22 | bio_rag | recall@10 | 0.9606 | update hybrid rerank alpha blending MeSH + lexical score (bio-24513) |
 | 2026-09-23 | scrna | silhouette_score | 0.9649 | adjust min_genes filter to drop empty droplets (scr-24558) |
+| 2026-09-24 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-24605) |
