@@ -3,5 +3,5 @@ censor_tie_epsilon: 1.0e-6
 brier_horizon_months: 36.0
 n_risk_strata: 3
 l2_penalty: 0.005
-min_cohort_size: 40
-seed: 101
+min_cohort_size: 75
+seed: 77
