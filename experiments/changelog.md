@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-09` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
 - `2026-09-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9629`
 - `2026-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9530`
 - `2026-09-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9553`
 - `2026-09-25` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
+- `2026-09-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9556`
