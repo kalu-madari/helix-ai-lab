@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-07 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-23137) |
 | 2026-08-09 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-23166) |
 | 2026-08-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23168) |
 | 2026-08-09 | imaging | dice_score | 0.9639 | adjust tile overlap to eliminate boundary segmentation seams (ima-23177) |
@@ -122,3 +121,4 @@
 | 2026-09-25 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-24618) |
 | 2026-09-25 | drug | pearson_r_pKd | 0.9637 | update Lipinski/Veber screening thresholds for macrocycles (dru-24630) |
 | 2026-09-25 | clinical | c_index | 0.9576 | refine minimum cohort size check for subgroup analysis (cli-24654) |
+| 2026-09-25 | protein | contact_precision@L | 0.9465 | adjust CA distance cutoff for long-range contact recall (pro-24656) |
