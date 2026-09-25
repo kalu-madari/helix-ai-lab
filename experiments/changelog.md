@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-09` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9583`
 - `2026-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-09-09` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-09-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9582`
 - `2026-09-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9561`
 - `2026-09-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9530`
+- `2026-09-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9553`
