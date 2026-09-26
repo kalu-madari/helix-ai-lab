@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-09` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9602`
 - `2026-09-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9638`
 - `2026-09-09` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9491`
 - `2026-09-09` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-09-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9539`
 - `2026-09-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9622`
+- `2026-09-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9549`
