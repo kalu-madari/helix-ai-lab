@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
 - `2026-09-10` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9587`
 - `2026-09-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9612`
 - `2026-09-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9593`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-09-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9594`
 - `2026-09-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2026-09-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9622`
