@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-10` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9576`
 - `2026-09-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-09-11` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9499`
 - `2026-09-11` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9431`
 - `2026-09-27` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9564`
 - `2026-09-27` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9547`
+- `2026-09-27` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9528`
