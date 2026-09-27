@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-09 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23168) |
 | 2026-08-09 | imaging | dice_score | 0.9639 | adjust tile overlap to eliminate boundary segmentation seams (ima-23177) |
 | 2026-08-10 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23202) |
 | 2026-08-11 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-23214) |
@@ -122,3 +121,4 @@
 | 2026-09-25 | clinical | c_index | 0.9576 | refine minimum cohort size check for subgroup analysis (cli-24654) |
 | 2026-09-25 | protein | contact_precision@L | 0.9465 | adjust CA distance cutoff for long-range contact recall (pro-24656) |
 | 2026-09-26 | imaging | dice_score | 0.9642 | tune min cell area filter for confluent brightfield frames (ima-24684) |
+| 2026-09-27 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-24705) |
