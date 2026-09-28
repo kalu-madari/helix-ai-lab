@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-12` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-09-12` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-09-12` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-09-12` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-28` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9493`
 - `2026-09-28` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9625`
 - `2026-09-28` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9595`
+- `2026-09-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9457`
