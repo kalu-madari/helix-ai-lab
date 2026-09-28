@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-10 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23202) |
 | 2026-08-11 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-23214) |
 | 2026-08-11 | protein | contact_precision@L | 0.9479 | sweep learning rate decay for evoformer lite block (pro-23218) |
 | 2026-08-11 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-23219) |
@@ -122,3 +121,4 @@
 | 2026-09-26 | imaging | dice_score | 0.9642 | tune min cell area filter for confluent brightfield frames (ima-24684) |
 | 2026-09-27 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-24705) |
 | 2026-09-27 | scrna | silhouette_score | 0.9642 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24729) |
+| 2026-09-28 | imaging | dice_score | 0.9591 | adjust tile overlap to eliminate boundary segmentation seams (ima-24750) |
