@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-12` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9639`
 - `2026-09-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9472`
 - `2026-09-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9480`
 - `2026-09-12` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9418`
 - `2026-09-28` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9516`
 - `2026-09-28` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9513`
+- `2026-09-28` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9493`
