@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9458`
 - `2026-09-12` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9601`
 - `2026-09-14` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-09-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9496`
 - `2026-09-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9498`
 - `2026-09-29` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9432`
+- `2026-09-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9624`
