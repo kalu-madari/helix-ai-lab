@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-14` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9639`
 - `2026-09-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9462`
 - `2026-09-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9478`
 - `2026-09-14` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-29` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9624`
 - `2026-09-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9599`
 - `2026-09-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
+- `2026-09-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9433`
