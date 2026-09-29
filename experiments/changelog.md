@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9482`
 - `2026-09-12` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-09-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9458`
 - `2026-09-12` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9619`
 - `2026-09-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9477`
 - `2026-09-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9496`
+- `2026-09-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9498`
