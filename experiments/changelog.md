@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-12` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9525`
 - `2026-09-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9482`
 - `2026-09-12` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-09-12` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9458`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9632`
 - `2026-09-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9619`
 - `2026-09-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9477`
+- `2026-09-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9496`
