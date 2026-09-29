@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-11 | bio_rag | recall@10 | 0.9633 | update hybrid rerank alpha blending MeSH + lexical score (bio-23219) |
 | 2026-08-11 | protein | contact_precision@L | 0.9488 | calibrate pLDDT confidence threshold for disordered loops (pro-23245) |
 | 2026-08-11 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-23246) |
 | 2026-08-13 | protein | contact_precision@L | 0.9502 | update recycle count preset for multimer evaluation (pro-23276) |
@@ -122,3 +121,4 @@
 | 2026-09-28 | imaging | dice_score | 0.9591 | adjust tile overlap to eliminate boundary segmentation seams (ima-24750) |
 | 2026-09-28 | clinical | c_index | 0.9407 | handle tied censoring timestamps in C-index numerator (cli-24755) |
 | 2026-09-29 | scrna | silhouette_score | 0.9619 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24768) |
+| 2026-09-29 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-24783) |
