@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-12` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-09-12` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9637`
 - `2026-09-12` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9525`
 - `2026-09-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9482`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9457`
 - `2026-09-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9487`
 - `2026-09-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9632`
+- `2026-09-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9619`
