@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9600`
 - `2026-09-14` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9594`
 - `2026-09-14` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9572`
 - `2026-09-14` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9537`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9634`
 - `2026-09-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9495`
 - `2026-09-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9604`
+- `2026-09-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9576`
