@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-11 | protein | contact_precision@L | 0.9488 | calibrate pLDDT confidence threshold for disordered loops (pro-23245) |
 | 2026-08-11 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-23246) |
 | 2026-08-13 | protein | contact_precision@L | 0.9502 | update recycle count preset for multimer evaluation (pro-23276) |
 | 2026-08-13 | scrna | silhouette_score | 0.9620 | refine ambient RNA threshold on tumor microenvironment split (scr-23285) |
@@ -122,3 +121,4 @@
 | 2026-09-28 | clinical | c_index | 0.9407 | handle tied censoring timestamps in C-index numerator (cli-24755) |
 | 2026-09-29 | scrna | silhouette_score | 0.9619 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24768) |
 | 2026-09-29 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-24783) |
+| 2026-09-30 | clinical | c_index | 0.9542 | adjust Brier calibration horizon to 36-month survival (cli-24806) |
