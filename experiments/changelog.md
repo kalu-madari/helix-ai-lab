@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-14` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-09-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9534`
 - `2026-09-14` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9600`
 - `2026-09-14` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-09-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9513`
 - `2026-09-30` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9530`
 - `2026-09-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9634`
+- `2026-09-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9495`
