@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-14 | protein | contact_precision@L | 0.9439 | tune MSA depth ceiling for orphan target families (pro-23311) |
 | 2026-08-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-23322) |
 | 2026-08-16 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-23326) |
 | 2026-08-16 | drug | pearson_r_pKd | 0.9636 | update Lipinski/Veber screening thresholds for macrocycles (dru-23329) |
@@ -122,3 +121,4 @@
 | 2026-10-01 | bio_rag | recall@10 | 0.9509 | refine top-k cutoff for citation grounding verifier (bio-24830) |
 | 2026-10-01 | scrna | silhouette_score | 0.9582 | adjust min_genes filter to drop empty droplets (scr-24834) |
 | 2026-10-01 | bio_rag | recall@10 | 0.9539 | tune BM25 k1/b saturation params for PubMed abstracts (bio-24842) |
+| 2026-10-01 | drug | pearson_r_pKd | 0.9474 | calibrate learning rate on PDBbind refined set (dru-24847) |
