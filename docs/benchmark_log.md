@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-13 | protein | contact_precision@L | 0.9502 | update recycle count preset for multimer evaluation (pro-23276) |
 | 2026-08-13 | scrna | silhouette_score | 0.9620 | refine ambient RNA threshold on tumor microenvironment split (scr-23285) |
 | 2026-08-13 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-23287) |
 | 2026-08-14 | protein | contact_precision@L | 0.9439 | tune MSA depth ceiling for orphan target families (pro-23311) |
@@ -122,3 +121,4 @@
 | 2026-09-29 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-24783) |
 | 2026-09-30 | clinical | c_index | 0.9542 | adjust Brier calibration horizon to 36-month survival (cli-24806) |
 | 2026-10-01 | drug | pearson_r_pKd | 0.9433 | calibrate learning rate on PDBbind refined set (dru-24819) |
+| 2026-10-01 | bio_rag | recall@10 | 0.9509 | refine top-k cutoff for citation grounding verifier (bio-24830) |
