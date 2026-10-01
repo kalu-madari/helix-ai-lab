@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-15` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9513`
 - `2026-09-15` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9536`
 - `2026-09-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-09-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9569`
 - `2026-10-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9576`
 - `2026-10-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9567`
+- `2026-10-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9535`
