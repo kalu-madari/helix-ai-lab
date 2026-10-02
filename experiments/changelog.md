@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-09-16` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-09-16` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9589`
 - `2026-09-16` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9524`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9624`
 - `2026-10-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9633`
 - `2026-10-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9595`
+- `2026-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
