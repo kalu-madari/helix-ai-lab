@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-16 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-23326) |
 | 2026-08-16 | drug | pearson_r_pKd | 0.9636 | update Lipinski/Veber screening thresholds for macrocycles (dru-23329) |
 | 2026-08-16 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-23332) |
 | 2026-08-16 | drug | pearson_r_pKd | 0.9647 | tune Morgan fingerprint radius for kinase scaffold split (dru-23338) |
@@ -122,3 +121,4 @@
 | 2026-10-01 | bio_rag | recall@10 | 0.9539 | tune BM25 k1/b saturation params for PubMed abstracts (bio-24842) |
 | 2026-10-01 | drug | pearson_r_pKd | 0.9474 | calibrate learning rate on PDBbind refined set (dru-24847) |
 | 2026-10-01 | imaging | dice_score | 0.9638 | tune min cell area filter for confluent brightfield frames (ima-24848) |
+| 2026-10-02 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24864) |
