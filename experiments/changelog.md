@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-09-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
 - `2026-09-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-09-16` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9607`
 - `2026-10-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9604`
 - `2026-10-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9624`
+- `2026-10-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9633`
