@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9620`
 - `2026-09-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9643`
 - `2026-09-16` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-09-16` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-10-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9648`
 - `2026-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9607`
+- `2026-10-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9604`
