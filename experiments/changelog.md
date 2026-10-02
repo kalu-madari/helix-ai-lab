@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-09-15` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9642`
 - `2026-09-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9595`
 - `2026-09-15` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9567`
 - `2026-10-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9535`
 - `2026-10-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
+- `2026-10-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9609`
