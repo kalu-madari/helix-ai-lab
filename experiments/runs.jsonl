@@ -1,4 +1,3 @@
-{"run_id": "scr-23916", "date": "2026-09-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2024, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "bio-23919", "date": "2026-09-04", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 21, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "ima-23920", "date": "2026-09-04", "module": "imaging", "metric": "dice_score", "value": 0.9621, "seed": 101, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "pro-23921", "date": "2026-09-04", "module": "protein", "metric": "contact_precision@L", "value": 0.9615, "seed": 21, "notes": "sweep learning rate decay for evoformer lite block"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-24910", "date": "2026-10-03", "module": "bio_rag", "metric": "recall@10", "value": 0.9507, "seed": 42, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "pro-24918", "date": "2026-10-03", "module": "protein", "metric": "contact_precision@L", "value": 0.9638, "seed": 7, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "gen-24919", "date": "2026-10-03", "module": "genomics", "metric": "variant_f1", "value": 0.9603, "seed": 42, "notes": "refine CpG observed/expected ratio cutoff"}
+{"run_id": "cli-24921", "date": "2026-10-03", "module": "clinical", "metric": "c_index", "value": 0.9646, "seed": 7, "notes": "adjust Brier calibration horizon to 36-month survival"}
