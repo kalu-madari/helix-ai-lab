@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-16 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-23332) |
 | 2026-08-16 | drug | pearson_r_pKd | 0.9647 | tune Morgan fingerprint radius for kinase scaffold split (dru-23338) |
 | 2026-08-16 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-23341) |
 | 2026-08-17 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-23352) |
@@ -122,3 +121,4 @@
 | 2026-10-01 | imaging | dice_score | 0.9638 | tune min cell area filter for confluent brightfield frames (ima-24848) |
 | 2026-10-02 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24864) |
 | 2026-10-02 | clinical | c_index | 0.9620 | update risk tertile stratification on held-out cohort (cli-24868) |
+| 2026-10-03 | clinical | c_index | 0.9609 | tune L2 penalty for high-dimensional gene signature Cox model (cli-24892) |
