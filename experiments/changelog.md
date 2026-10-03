@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9583`
 - `2026-09-17` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9628`
 - `2026-09-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-09-17` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9556`
 - `2026-10-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9622`
 - `2026-10-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9479`
+- `2026-10-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
