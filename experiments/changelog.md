@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9613`
 - `2026-09-17` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9624`
 - `2026-09-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9607`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-04` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9581`
 - `2026-10-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9624`
 - `2026-10-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9575`
+- `2026-10-04` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9642`
