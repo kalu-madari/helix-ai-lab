@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-17 | scrna | silhouette_score | 0.9609 | update HVG selection budget for atlas integration (scr-23361) |
 | 2026-08-17 | clinical | c_index | 0.9586 | adjust Brier calibration horizon to 36-month survival (cli-23372) |
 | 2026-08-17 | scrna | silhouette_score | 0.9592 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23375) |
 | 2026-08-17 | clinical | c_index | 0.9614 | adjust Brier calibration horizon to 36-month survival (cli-23376) |
@@ -122,3 +121,4 @@
 | 2026-10-03 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-24903) |
 | 2026-10-03 | drug | pearson_r_pKd | 0.9568 | adjust Huber delta for noisy BindingDB IC50 labels (dru-24905) |
 | 2026-10-03 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-24917) |
+| 2026-10-04 | protein | contact_precision@L | 0.9602 | tune MSA depth ceiling for orphan target families (pro-24941) |
