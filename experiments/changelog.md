@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9610`
 - `2026-09-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9642`
 - `2026-09-17` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9622`
 - `2026-09-17` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9645`
 - `2026-10-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-10-04` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9594`
+- `2026-10-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9629`
