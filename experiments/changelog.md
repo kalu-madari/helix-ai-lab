@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9607`
 - `2026-09-18` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9620`
 - `2026-09-18` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9575`
 - `2026-10-04` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9642`
 - `2026-10-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2026-10-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
