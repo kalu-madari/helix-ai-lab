@@ -1,4 +1,3 @@
-{"run_id": "ima-23942", "date": "2026-09-05", "module": "imaging", "metric": "dice_score", "value": 0.9633, "seed": 77, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-23947", "date": "2026-09-05", "module": "genomics", "metric": "variant_f1", "value": 0.9629, "seed": 2024, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "pro-23949", "date": "2026-09-05", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2025, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "pro-23954", "date": "2026-09-05", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 21, "notes": "tune MSA depth ceiling for orphan target families"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-24951", "date": "2026-10-04", "module": "genomics", "metric": "variant_f1", "value": 0.9627, "seed": 42, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "bio-24956", "date": "2026-10-05", "module": "bio_rag", "metric": "recall@10", "value": 0.9534, "seed": 13, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "cli-24958", "date": "2026-10-05", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2024, "notes": "update risk tertile stratification on held-out cohort"}
+{"run_id": "gen-24965", "date": "2026-10-05", "module": "genomics", "metric": "variant_f1", "value": 0.9616, "seed": 21, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
