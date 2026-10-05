@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-18` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-09-18` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-09-18` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-09-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-10-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9620`
 - `2026-10-05` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9631`
+- `2026-10-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
