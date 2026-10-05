@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-09-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9638`
 - `2026-09-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9607`
 - `2026-09-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-10-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-10-05` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9615`
+- `2026-10-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9592`
