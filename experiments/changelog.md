@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-19` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-09-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9568`
 - `2026-09-20` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9648`
 - `2026-09-20` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9611`
 - `2026-10-05` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9582`
 - `2026-10-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9575`
+- `2026-10-05` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9579`
