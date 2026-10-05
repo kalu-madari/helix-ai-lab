@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-17 | scrna | silhouette_score | 0.9592 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23375) |
 | 2026-08-17 | clinical | c_index | 0.9614 | adjust Brier calibration horizon to 36-month survival (cli-23376) |
 | 2026-08-19 | imaging | dice_score | 0.9565 | update intensity clipping quantiles for stain normalization (ima-23413) |
 | 2026-08-19 | genomics | variant_f1 | 0.9603 | tighten strand bias ceiling for low-VAF somatic calls (gen-23436) |
@@ -122,3 +121,4 @@
 | 2026-10-03 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-24917) |
 | 2026-10-04 | protein | contact_precision@L | 0.9602 | tune MSA depth ceiling for orphan target families (pro-24941) |
 | 2026-10-04 | protein | contact_precision@L | 0.9562 | sweep learning rate decay for evoformer lite block (pro-24945) |
+| 2026-10-05 | bio_rag | recall@10 | 0.9520 | benchmark token chunking latency on baseline corpus (bio-24954) |
