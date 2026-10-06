@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-09-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9649`
 - `2026-09-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9642`
 - `2026-09-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9594`
 - `2026-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-10-06` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
+- `2026-10-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9584`
