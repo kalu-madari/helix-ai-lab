@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-20 | clinical | c_index | 0.9611 | refine minimum cohort size check for subgroup analysis (cli-23456) |
 | 2026-08-20 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-23464) |
 | 2026-08-20 | imaging | dice_score | 0.9590 | refine Otsu histogram bins for low-contrast nuclei (ima-23475) |
 | 2026-08-20 | protein | contact_precision@L | 0.9642 | refine dropout schedule on CAMEO validation split (pro-23478) |
@@ -122,3 +121,4 @@
 | 2026-10-05 | drug | pearson_r_pKd | 0.9548 | tune Morgan fingerprint radius for kinase scaffold split (dru-24969) |
 | 2026-10-06 | clinical | c_index | 0.9588 | tune L2 penalty for high-dimensional gene signature Cox model (cli-25000) |
 | 2026-10-06 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-25014) |
+| 2026-10-06 | genomics | variant_f1 | 0.9591 | tune k-mer window size for promoter methylation scan (gen-25017) |
