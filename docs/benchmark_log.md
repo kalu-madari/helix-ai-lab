@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-20 | imaging | dice_score | 0.9567 | benchmark 256px vs 384px patch throughput on WSI crops (ima-23453) |
 | 2026-08-20 | clinical | c_index | 0.9611 | refine minimum cohort size check for subgroup analysis (cli-23456) |
 | 2026-08-20 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-23464) |
 | 2026-08-20 | imaging | dice_score | 0.9590 | refine Otsu histogram bins for low-contrast nuclei (ima-23475) |
@@ -122,3 +121,4 @@
 | 2026-10-05 | genomics | variant_f1 | 0.9647 | profile Smith-Waterman banding for indel flank checks (gen-24964) |
 | 2026-10-05 | drug | pearson_r_pKd | 0.9548 | tune Morgan fingerprint radius for kinase scaffold split (dru-24969) |
 | 2026-10-06 | clinical | c_index | 0.9588 | tune L2 penalty for high-dimensional gene signature Cox model (cli-25000) |
+| 2026-10-06 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-25014) |
