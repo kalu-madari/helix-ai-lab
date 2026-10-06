@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9577`
 - `2026-09-21` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9645`
 - `2026-09-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9645`
 - `2026-09-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9553`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9625`
 - `2026-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9633`
 - `2026-10-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9538`
+- `2026-10-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9559`
