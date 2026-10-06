@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-21` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-09-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9511`
 - `2026-09-21` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9621`
 - `2026-09-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9520`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9584`
 - `2026-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9646`
 - `2026-10-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9633`
+- `2026-10-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9627`
