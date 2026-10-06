@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-21` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-09-21` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-09-21` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-09-21` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-10-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9582`
 - `2026-10-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9594`
+- `2026-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
