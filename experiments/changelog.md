@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9519`
 - `2026-09-22` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9630`
 - `2026-09-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9560`
 - `2026-09-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9610`
 - `2026-10-07` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9629`
 - `2026-10-07` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2026-10-07` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9582`
