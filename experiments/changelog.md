@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-22` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9643`
 - `2026-09-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9627`
 - `2026-09-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-09-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9638`
 - `2026-10-07` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9627`
 - `2026-10-07` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9633`
+- `2026-10-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9623`
