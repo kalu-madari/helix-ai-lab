@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-20 | protein | contact_precision@L | 0.9642 | refine dropout schedule on CAMEO validation split (pro-23478) |
 | 2026-08-20 | genomics | variant_f1 | 0.9636 | refine CpG observed/expected ratio cutoff (gen-23479) |
 | 2026-08-21 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23489) |
 | 2026-08-21 | scrna | silhouette_score | 0.9566 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23492) |
@@ -122,3 +121,4 @@
 | 2026-10-06 | genomics | variant_f1 | 0.9591 | tune k-mer window size for promoter methylation scan (gen-25017) |
 | 2026-10-06 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-25034) |
 | 2026-10-06 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-25036) |
+| 2026-10-08 | scrna | silhouette_score | 0.9559 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25071) |
