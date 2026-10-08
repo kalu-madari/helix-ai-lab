@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-22` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9612`
 - `2026-09-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9600`
 - `2026-09-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
 - `2026-09-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9528`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9616`
 - `2026-10-08` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9635`
 - `2026-10-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9529`
+- `2026-10-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9613`
