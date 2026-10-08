@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-20 | genomics | variant_f1 | 0.9636 | refine CpG observed/expected ratio cutoff (gen-23479) |
 | 2026-08-21 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-23489) |
 | 2026-08-21 | scrna | silhouette_score | 0.9566 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23492) |
 | 2026-08-21 | scrna | silhouette_score | 0.9539 | adjust min_genes filter to drop empty droplets (scr-23502) |
@@ -122,3 +121,4 @@
 | 2026-10-06 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-25034) |
 | 2026-10-06 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-25036) |
 | 2026-10-08 | scrna | silhouette_score | 0.9559 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25071) |
+| 2026-10-08 | imaging | dice_score | 0.9567 | benchmark 256px vs 384px patch throughput on WSI crops (ima-25074) |
