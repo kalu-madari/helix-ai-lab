@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
 - `2026-09-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9528`
 - `2026-09-22` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9640`
 - `2026-09-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9529`
 - `2026-10-08` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9613`
 - `2026-10-08` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9633`
+- `2026-10-08` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
