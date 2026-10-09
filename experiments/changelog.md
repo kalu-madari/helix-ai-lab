@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-23` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
 - `2026-09-23` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9573`
 - `2026-09-23` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9543`
 - `2026-09-23` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-09` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-10-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-10-09` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9620`
