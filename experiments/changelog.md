@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9595`
 - `2026-09-23` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9599`
 - `2026-09-23` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9631`
 - `2026-09-23` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9580`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-09` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9629`
 - `2026-10-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9616`
 - `2026-10-09` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9626`
+- `2026-10-09` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9578`
