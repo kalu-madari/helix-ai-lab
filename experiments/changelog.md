@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-24` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9618`
 - `2026-09-24` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-09-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9615`
 - `2026-09-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9579`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-09` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9610`
 - `2026-10-10` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9631`
 - `2026-10-10` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
+- `2026-10-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
