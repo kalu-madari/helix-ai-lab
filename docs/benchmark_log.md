@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-21 | scrna | silhouette_score | 0.9539 | adjust min_genes filter to drop empty droplets (scr-23502) |
 | 2026-08-22 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-23510) |
 | 2026-08-22 | clinical | c_index | 0.9587 | re-evaluate proportional hazards residuals after scaling (cli-23528) |
 | 2026-08-22 | protein | contact_precision@L | 0.9649 | calibrate pLDDT confidence threshold for disordered loops (pro-23530) |
@@ -122,3 +121,4 @@
 | 2026-10-08 | imaging | dice_score | 0.9567 | benchmark 256px vs 384px patch throughput on WSI crops (ima-25074) |
 | 2026-10-09 | drug | pearson_r_pKd | 0.9643 | optimize bitmask Tanimoto screen for virtual library pass (dru-25114) |
 | 2026-10-09 | imaging | dice_score | 0.9597 | benchmark 256px vs 384px patch throughput on WSI crops (ima-25132) |
+| 2026-10-10 | bio_rag | recall@10 | 0.9600 | adjust abstract chunk overlap for method-section context (bio-25136) |
