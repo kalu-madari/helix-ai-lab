@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9615`
 - `2026-09-24` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9579`
 - `2026-09-24` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9630`
 - `2026-09-24` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9525`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-10` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-10-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-10-10` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-10-10` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9595`
