@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-24` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-09-24` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9616`
 - `2026-09-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9582`
 - `2026-09-25` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9561`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-10` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9631`
 - `2026-10-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9604`
 - `2026-10-10` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9610`
+- `2026-10-10` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9602`
