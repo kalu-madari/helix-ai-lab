@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9608`
 - `2026-09-26` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9526`
 - `2026-09-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-09-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
 - `2026-10-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9627`
 - `2026-10-11` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9608`
+- `2026-10-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9631`
