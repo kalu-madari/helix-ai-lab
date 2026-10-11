@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-25` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9622`
 - `2026-09-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9549`
 - `2026-09-26` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-09-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9496`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-11` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9599`
 - `2026-10-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9643`
 - `2026-10-11` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9616`
+- `2026-10-11` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
