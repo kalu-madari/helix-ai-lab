@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-09-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9622`
 - `2026-09-26` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9600`
 - `2026-09-26` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-10-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9641`
 - `2026-10-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9646`
+- `2026-10-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9606`
