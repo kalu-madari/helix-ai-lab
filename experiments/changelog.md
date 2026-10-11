@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-26` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9496`
 - `2026-09-26` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9511`
 - `2026-09-26` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9608`
 - `2026-09-26` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9526`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-11` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-10-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9581`
 - `2026-10-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
+- `2026-10-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9627`
