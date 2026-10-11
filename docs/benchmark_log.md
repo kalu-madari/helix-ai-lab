@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-22 | protein | contact_precision@L | 0.9649 | calibrate pLDDT confidence threshold for disordered loops (pro-23530) |
 | 2026-08-23 | genomics | variant_f1 | 0.9629 | profile Smith-Waterman banding for indel flank checks (gen-23543) |
 | 2026-08-23 | clinical | c_index | 0.9625 | adjust Brier calibration horizon to 36-month survival (cli-23556) |
 | 2026-08-23 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-23561) |
@@ -122,3 +121,4 @@
 | 2026-10-10 | bio_rag | recall@10 | 0.9600 | adjust abstract chunk overlap for method-section context (bio-25136) |
 | 2026-10-10 | genomics | variant_f1 | 0.9611 | tune k-mer window size for promoter methylation scan (gen-25150) |
 | 2026-10-10 | clinical | c_index | 0.9571 | handle tied censoring timestamps in C-index numerator (cli-25161) |
+| 2026-10-11 | scrna | silhouette_score | 0.9640 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25191) |
