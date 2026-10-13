@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9431`
 - `2026-09-27` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9600`
 - `2026-09-28` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-09-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9418`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-10-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9645`
 - `2026-10-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-10-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9647`
