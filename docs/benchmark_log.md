@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-23 | scrna | silhouette_score | 0.9635 | update HVG selection budget for atlas integration (scr-23563) |
 | 2026-08-23 | drug | pearson_r_pKd | 0.9602 | tune Morgan fingerprint radius for kinase scaffold split (dru-23565) |
 | 2026-08-24 | drug | pearson_r_pKd | 0.9579 | adjust Huber delta for noisy BindingDB IC50 labels (dru-23598) |
 | 2026-08-24 | bio_rag | recall@10 | 0.9526 | adjust abstract chunk overlap for method-section context (bio-23599) |
@@ -122,3 +121,4 @@
 | 2026-10-13 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-25210) |
 | 2026-10-13 | clinical | c_index | 0.9588 | adjust Brier calibration horizon to 36-month survival (cli-25214) |
 | 2026-10-13 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-25218) |
+| 2026-10-13 | drug | pearson_r_pKd | 0.9521 | sweep batch size for DTI cross-attention baseline (dru-25235) |
