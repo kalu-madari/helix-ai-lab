@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-27` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-09-27` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9435`
 - `2026-09-27` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9639`
 - `2026-09-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9431`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9559`
 - `2026-10-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
+- `2026-10-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
