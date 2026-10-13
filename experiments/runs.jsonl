@@ -1,4 +1,3 @@
-{"run_id": "ima-24162", "date": "2026-09-11", "module": "imaging", "metric": "dice_score", "value": 0.9624, "seed": 2025, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "bio-24165", "date": "2026-09-11", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 13, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "pro-24167", "date": "2026-09-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9598, "seed": 1337, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "pro-24171", "date": "2026-09-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9570, "seed": 2025, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
@@ -248,3 +247,4 @@
 {"run_id": "scr-25239", "date": "2026-10-13", "module": "scrna", "metric": "silhouette_score", "value": 0.9611, "seed": 42, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "gen-25244", "date": "2026-10-13", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 2024, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "scr-25246", "date": "2026-10-13", "module": "scrna", "metric": "silhouette_score", "value": 0.9632, "seed": 13, "notes": "update HVG selection budget for atlas integration"}
+{"run_id": "gen-25252", "date": "2026-10-13", "module": "genomics", "metric": "variant_f1", "value": 0.9638, "seed": 77, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
