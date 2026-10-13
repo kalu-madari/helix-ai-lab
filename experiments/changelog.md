@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-28` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9418`
 - `2026-09-28` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9516`
 - `2026-09-28` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9513`
 - `2026-09-28` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9493`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9647`
 - `2026-10-13` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-10-13` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
+- `2026-10-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9632`
