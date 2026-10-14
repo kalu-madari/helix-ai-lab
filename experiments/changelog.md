@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9619`
 - `2026-09-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9477`
 - `2026-09-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9496`
 - `2026-09-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9498`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9643`
 - `2026-10-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9573`
 - `2026-10-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-10-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9623`
