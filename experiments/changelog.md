@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-28` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9625`
 - `2026-09-28` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9595`
 - `2026-09-28` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9457`
 - `2026-09-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9487`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-10-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9613`
+- `2026-10-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9621`
