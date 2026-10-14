@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-29` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9487`
 - `2026-09-29` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9632`
 - `2026-09-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9619`
 - `2026-09-29` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9477`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9621`
 - `2026-10-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9591`
 - `2026-10-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9643`
+- `2026-10-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9573`
