@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9604`
 - `2026-09-30` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9576`
 - `2026-09-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9568`
 - `2026-09-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9523`
 - `2026-10-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9582`
 - `2026-10-15` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9642`
+- `2026-10-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
