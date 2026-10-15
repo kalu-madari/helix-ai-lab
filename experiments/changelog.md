@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9617`
 - `2026-09-30` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9531`
 - `2026-09-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9614`
 - `2026-09-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9609`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-10-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9569`
 - `2026-10-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9605`
+- `2026-10-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
