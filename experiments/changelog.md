@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-30` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9531`
 - `2026-09-30` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9614`
 - `2026-09-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9609`
 - `2026-10-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9462`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9569`
 - `2026-10-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9605`
 - `2026-10-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
+- `2026-10-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9570`
