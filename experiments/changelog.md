@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9433`
 - `2026-09-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-09-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9513`
 - `2026-09-30` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9530`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9612`
 - `2026-10-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
 - `2026-10-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
+- `2026-10-15` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9619`
