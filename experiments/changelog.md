@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-30` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9609`
 - `2026-10-01` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9462`
 - `2026-10-01` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9484`
 - `2026-10-01` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9569`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
 - `2026-10-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9570`
 - `2026-10-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9621`
+- `2026-10-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9597`
