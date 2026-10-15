@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-29` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9599`
 - `2026-09-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-09-29` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9433`
 - `2026-09-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9634`
 - `2026-10-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-10-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9612`
+- `2026-10-15` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9618`
