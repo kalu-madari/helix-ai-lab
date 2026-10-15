@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-09-30` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9530`
 - `2026-09-30` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9634`
 - `2026-09-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9495`
 - `2026-09-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-15` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9619`
 - `2026-10-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9618`
 - `2026-10-15` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
+- `2026-10-15` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9523`
