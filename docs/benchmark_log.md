@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-24 | bio_rag | recall@10 | 0.9526 | adjust abstract chunk overlap for method-section context (bio-23599) |
 | 2026-08-24 | scrna | silhouette_score | 0.9621 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-23603) |
 | 2026-08-25 | scrna | silhouette_score | 0.9539 | adjust min_genes filter to drop empty droplets (scr-23624) |
 | 2026-08-26 | genomics | variant_f1 | 0.9644 | adjust read depth gate for amplicon hotspot panels (gen-23635) |
@@ -122,3 +121,4 @@
 | 2026-10-13 | drug | pearson_r_pKd | 0.9521 | sweep batch size for DTI cross-attention baseline (dru-25235) |
 | 2026-10-14 | imaging | dice_score | 0.9605 | tighten circularity threshold for mitotic cell rejection (ima-25265) |
 | 2026-10-15 | bio_rag | recall@10 | 0.9595 | benchmark token chunking latency on baseline corpus (bio-25308) |
+| 2026-10-16 | protein | contact_precision@L | 0.9588 | sweep learning rate decay for evoformer lite block (pro-25327) |
