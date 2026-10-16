@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9607`
 - `2026-10-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9604`
 - `2026-10-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9624`
 - `2026-10-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9633`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-10-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
+- `2026-10-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9511`
