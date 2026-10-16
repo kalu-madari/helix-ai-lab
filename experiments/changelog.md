@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-02` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9604`
 - `2026-10-02` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9624`
 - `2026-10-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9633`
 - `2026-10-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9595`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9511`
+- `2026-10-16` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9578`
