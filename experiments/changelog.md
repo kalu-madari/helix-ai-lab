@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9535`
 - `2026-10-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
 - `2026-10-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9609`
 - `2026-10-02` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9572`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-15` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-10-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9594`
 - `2026-10-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2026-10-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9518`
