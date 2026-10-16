@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-25 | scrna | silhouette_score | 0.9539 | adjust min_genes filter to drop empty droplets (scr-23624) |
 | 2026-08-26 | genomics | variant_f1 | 0.9644 | adjust read depth gate for amplicon hotspot panels (gen-23635) |
 | 2026-08-27 | bio_rag | recall@10 | 0.9631 | benchmark token chunking latency on baseline corpus (bio-23664) |
 | 2026-08-28 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-23706) |
@@ -122,3 +121,4 @@
 | 2026-10-15 | bio_rag | recall@10 | 0.9595 | benchmark token chunking latency on baseline corpus (bio-25308) |
 | 2026-10-16 | protein | contact_precision@L | 0.9588 | sweep learning rate decay for evoformer lite block (pro-25327) |
 | 2026-10-16 | scrna | silhouette_score | 0.9617 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25331) |
+| 2026-10-16 | bio_rag | recall@10 | 0.9508 | expand MeSH synonym matching for oncology drug aliases (bio-25336) |
