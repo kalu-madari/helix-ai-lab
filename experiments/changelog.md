@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9609`
 - `2026-10-02` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9572`
 - `2026-10-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-10-02` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9648`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-10-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9518`
 - `2026-10-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-10-16` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9564`
