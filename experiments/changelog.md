@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-01` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9576`
 - `2026-10-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9567`
 - `2026-10-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9535`
 - `2026-10-01` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9584`
 - `2026-10-15` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9648`
 - `2026-10-15` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
+- `2026-10-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9594`
