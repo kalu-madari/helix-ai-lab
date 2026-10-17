@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-28 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-23735) |
 | 2026-08-28 | imaging | dice_score | 0.9614 | adjust tile overlap to eliminate boundary segmentation seams (ima-23736) |
 | 2026-08-28 | imaging | dice_score | 0.9620 | adjust tile overlap to eliminate boundary segmentation seams (ima-23741) |
 | 2026-08-28 | drug | pearson_r_pKd | 0.9580 | calibrate learning rate on PDBbind refined set (dru-23743) |
@@ -122,3 +121,4 @@
 | 2026-10-17 | drug | pearson_r_pKd | 0.9637 | tune Morgan fingerprint radius for kinase scaffold split (dru-25379) |
 | 2026-10-17 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-25381) |
 | 2026-10-17 | bio_rag | recall@10 | 0.9536 | benchmark token chunking latency on baseline corpus (bio-25391) |
+| 2026-10-17 | scrna | silhouette_score | 0.9618 | refine ambient RNA threshold on tumor microenvironment split (scr-25395) |
