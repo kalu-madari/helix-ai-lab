@@ -1,4 +1,3 @@
-{"run_id": "dru-24274", "date": "2026-09-15", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 2026, "notes": "tune Morgan fingerprint radius for kinase scaffold split"}
 {"run_id": "pro-24278", "date": "2026-09-15", "module": "protein", "metric": "contact_precision@L", "value": 0.9625, "seed": 7, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "scr-24280", "date": "2026-09-15", "module": "scrna", "metric": "silhouette_score", "value": 0.9548, "seed": 2026, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "scr-24282", "date": "2026-09-15", "module": "scrna", "metric": "silhouette_score", "value": 0.9554, "seed": 2025, "notes": "guard z-score scaling against zero-variance genes"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-25366", "date": "2026-10-17", "module": "bio_rag", "metric": "recall@10", "value": 0.9563, "seed": 2026, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "ima-25369", "date": "2026-10-17", "module": "imaging", "metric": "dice_score", "value": 0.9621, "seed": 1337, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "scr-25370", "date": "2026-10-17", "module": "scrna", "metric": "silhouette_score", "value": 0.9631, "seed": 2024, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
+{"run_id": "dru-25375", "date": "2026-10-17", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 2026, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
