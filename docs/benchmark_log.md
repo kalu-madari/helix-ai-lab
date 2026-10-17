@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-28 | drug | pearson_r_pKd | 0.9549 | adjust Huber delta for noisy BindingDB IC50 labels (dru-23711) |
 | 2026-08-28 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-23715) |
 | 2026-08-28 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-23717) |
 | 2026-08-28 | protein | contact_precision@L | 0.9494 | sweep learning rate decay for evoformer lite block (pro-23727) |
@@ -122,3 +121,4 @@
 | 2026-10-16 | protein | contact_precision@L | 0.9630 | sweep learning rate decay for evoformer lite block (pro-25355) |
 | 2026-10-16 | imaging | dice_score | 0.9637 | benchmark 256px vs 384px patch throughput on WSI crops (ima-25362) |
 | 2026-10-17 | imaging | dice_score | 0.9603 | tune min cell area filter for confluent brightfield frames (ima-25364) |
+| 2026-10-17 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-25371) |
