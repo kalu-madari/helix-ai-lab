@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-02` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9633`
 - `2026-10-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9595`
 - `2026-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-10-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9514`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9511`
 - `2026-10-16` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9578`
 - `2026-10-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9600`
+- `2026-10-17` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9528`
