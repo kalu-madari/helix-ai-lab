@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-10-02` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9514`
 - `2026-10-02` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9528`
 - `2026-10-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9600`
 - `2026-10-17` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9528`
 - `2026-10-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9612`
+- `2026-10-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
