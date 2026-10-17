@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-28 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-23717) |
 | 2026-08-28 | protein | contact_precision@L | 0.9494 | sweep learning rate decay for evoformer lite block (pro-23727) |
 | 2026-08-28 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-23735) |
 | 2026-08-28 | imaging | dice_score | 0.9614 | adjust tile overlap to eliminate boundary segmentation seams (ima-23736) |
@@ -122,3 +121,4 @@
 | 2026-10-17 | imaging | dice_score | 0.9603 | tune min cell area filter for confluent brightfield frames (ima-25364) |
 | 2026-10-17 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-25371) |
 | 2026-10-17 | drug | pearson_r_pKd | 0.9637 | tune Morgan fingerprint radius for kinase scaffold split (dru-25379) |
+| 2026-10-17 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-25381) |
