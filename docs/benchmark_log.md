@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-28 | drug | pearson_r_pKd | 0.9580 | calibrate learning rate on PDBbind refined set (dru-23743) |
 | 2026-08-29 | imaging | dice_score | 0.9599 | tighten circularity threshold for mitotic cell rejection (ima-23763) |
 | 2026-08-29 | drug | pearson_r_pKd | 0.9618 | calibrate learning rate on PDBbind refined set (dru-23766) |
 | 2026-08-29 | drug | pearson_r_pKd | 0.9588 | calibrate learning rate on PDBbind refined set (dru-23768) |
@@ -122,3 +121,4 @@
 | 2026-10-17 | scrna | silhouette_score | 0.9618 | refine ambient RNA threshold on tumor microenvironment split (scr-25395) |
 | 2026-10-17 | protein | contact_precision@L | 0.9639 | update recycle count preset for multimer evaluation (pro-25397) |
 | 2026-10-18 | bio_rag | recall@10 | 0.9601 | benchmark token chunking latency on baseline corpus (bio-25423) |
+| 2026-10-18 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-25427) |
