@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-03` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9479`
 - `2026-10-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-10-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
 - `2026-10-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-17` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-10-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9645`
 - `2026-10-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9563`
+- `2026-10-18` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
