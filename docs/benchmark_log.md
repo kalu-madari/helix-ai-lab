@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-29 | drug | pearson_r_pKd | 0.9618 | calibrate learning rate on PDBbind refined set (dru-23766) |
 | 2026-08-29 | drug | pearson_r_pKd | 0.9588 | calibrate learning rate on PDBbind refined set (dru-23768) |
 | 2026-08-31 | protein | contact_precision@L | 0.9610 | calibrate pLDDT confidence threshold for disordered loops (pro-23812) |
 | 2026-08-31 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-23822) |
@@ -122,3 +121,4 @@
 | 2026-10-18 | bio_rag | recall@10 | 0.9601 | benchmark token chunking latency on baseline corpus (bio-25423) |
 | 2026-10-18 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-25427) |
 | 2026-10-19 | drug | pearson_r_pKd | 0.9594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-25446) |
+| 2026-10-19 | clinical | c_index | 0.9571 | re-evaluate proportional hazards residuals after scaling (cli-25454) |
