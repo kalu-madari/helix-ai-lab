@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-05` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9503`
 - `2026-10-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-10-05` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9620`
 - `2026-10-05` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9631`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-19` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9642`
 - `2026-10-19` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9615`
 - `2026-10-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9641`
+- `2026-10-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9592`
