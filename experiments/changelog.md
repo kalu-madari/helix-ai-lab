@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-05` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9631`
 - `2026-10-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-10-05` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9615`
 - `2026-10-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9592`
 - `2026-10-19` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9618`
 - `2026-10-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9523`
+- `2026-10-19` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9620`
