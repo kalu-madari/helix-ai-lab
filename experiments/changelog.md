@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9624`
 - `2026-10-04` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9575`
 - `2026-10-04` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9642`
 - `2026-10-04` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-18` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-10-19` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9611`
 - `2026-10-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9583`
+- `2026-10-19` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9564`
