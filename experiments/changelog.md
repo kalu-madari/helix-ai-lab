@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-05` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9579`
 - `2026-10-05` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9566`
 - `2026-10-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9600`
 - `2026-10-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-20` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9606`
 - `2026-10-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9585`
 - `2026-10-20` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9593`
+- `2026-10-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9614`
