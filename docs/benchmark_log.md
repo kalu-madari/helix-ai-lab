@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-31 | protein | contact_precision@L | 0.9610 | calibrate pLDDT confidence threshold for disordered loops (pro-23812) |
 | 2026-08-31 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-23822) |
 | 2026-08-31 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-23824) |
 | 2026-08-31 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-23826) |
@@ -122,3 +121,4 @@
 | 2026-10-19 | drug | pearson_r_pKd | 0.9594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-25446) |
 | 2026-10-19 | clinical | c_index | 0.9571 | re-evaluate proportional hazards residuals after scaling (cli-25454) |
 | 2026-10-19 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-25457) |
+| 2026-10-20 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-25465) |
