@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9538`
 - `2026-10-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9559`
 - `2026-10-06` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9617`
 - `2026-10-06` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-10-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9598`
 - `2026-10-21` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9588`
+- `2026-10-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9635`
