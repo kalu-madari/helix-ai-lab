@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9625`
 - `2026-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9633`
 - `2026-10-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9538`
 - `2026-10-06` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9559`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-20` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9614`
 - `2026-10-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9592`
 - `2026-10-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
+- `2026-10-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9598`
