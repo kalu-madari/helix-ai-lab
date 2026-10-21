@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-01 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-23867) |
 | 2026-09-01 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-23872) |
 | 2026-09-01 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23875) |
 | 2026-09-02 | drug | pearson_r_pKd | 0.9638 | update Lipinski/Veber screening thresholds for macrocycles (dru-23879) |
@@ -122,3 +121,4 @@
 | 2026-10-21 | genomics | variant_f1 | 0.9602 | tune k-mer window size for promoter methylation scan (gen-25506) |
 | 2026-10-21 | scrna | silhouette_score | 0.9607 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25513) |
 | 2026-10-21 | drug | pearson_r_pKd | 0.9591 | sweep batch size for DTI cross-attention baseline (dru-25520) |
+| 2026-10-21 | scrna | silhouette_score | 0.9638 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25522) |
