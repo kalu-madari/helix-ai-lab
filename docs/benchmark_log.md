@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-08-31 | scrna | silhouette_score | 0.9637 | tighten mitochondrial fraction cutoff for PBMC batches (scr-23828) |
 | 2026-09-01 | bio_rag | recall@10 | 0.9600 | adjust abstract chunk overlap for method-section context (bio-23863) |
 | 2026-09-01 | drug | pearson_r_pKd | 0.9613 | sweep batch size for DTI cross-attention baseline (dru-23867) |
 | 2026-09-01 | drug | pearson_r_pKd | 0.9650 | update Lipinski/Veber screening thresholds for macrocycles (dru-23872) |
@@ -122,3 +121,4 @@
 | 2026-10-20 | genomics | variant_f1 | 0.9623 | tighten strand bias ceiling for low-VAF somatic calls (gen-25467) |
 | 2026-10-20 | protein | contact_precision@L | 0.9644 | sweep learning rate decay for evoformer lite block (pro-25473) |
 | 2026-10-21 | genomics | variant_f1 | 0.9602 | tune k-mer window size for promoter methylation scan (gen-25506) |
+| 2026-10-21 | scrna | silhouette_score | 0.9607 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25513) |
