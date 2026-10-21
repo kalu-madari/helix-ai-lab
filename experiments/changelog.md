@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-06` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-10-06` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-10-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9582`
 - `2026-10-06` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9594`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-21` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9635`
 - `2026-10-21` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9647`
 - `2026-10-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2026-10-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9585`
