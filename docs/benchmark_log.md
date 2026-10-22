@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-02 | drug | pearson_r_pKd | 0.9638 | update Lipinski/Veber screening thresholds for macrocycles (dru-23879) |
 | 2026-09-02 | drug | pearson_r_pKd | 0.9650 | optimize bitmask Tanimoto screen for virtual library pass (dru-23895) |
 | 2026-09-04 | clinical | c_index | 0.9630 | handle tied censoring timestamps in C-index numerator (cli-23922) |
 | 2026-09-05 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-23945) |
@@ -122,3 +121,4 @@
 | 2026-10-21 | scrna | silhouette_score | 0.9638 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25522) |
 | 2026-10-22 | drug | pearson_r_pKd | 0.9645 | tune Morgan fingerprint radius for kinase scaffold split (dru-25533) |
 | 2026-10-22 | clinical | c_index | 0.9647 | tune L2 penalty for high-dimensional gene signature Cox model (cli-25538) |
+| 2026-10-22 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-25539) |
