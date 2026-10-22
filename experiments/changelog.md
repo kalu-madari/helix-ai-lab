@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-06` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9584`
 - `2026-10-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9646`
 - `2026-10-06` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9633`
 - `2026-10-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9599`
 - `2026-10-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-10-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9587`
+- `2026-10-22` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9645`
