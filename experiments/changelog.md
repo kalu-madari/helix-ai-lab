@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-08` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-10-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9616`
 - `2026-10-08` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9635`
 - `2026-10-08` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9529`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9638`
 - `2026-10-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9640`
 - `2026-10-23` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9644`
+- `2026-10-23` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9583`
