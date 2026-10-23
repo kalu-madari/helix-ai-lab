@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-07` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-07` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9582`
 - `2026-10-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9638`
 - `2026-10-07` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-10-22` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-10-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9642`
+- `2026-10-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
