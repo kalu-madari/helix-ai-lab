@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-09` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-10-09` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-10-09` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9620`
 - `2026-10-09` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9642`
 - `2026-10-24` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-10-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2026-10-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
