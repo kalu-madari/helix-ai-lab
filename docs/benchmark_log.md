@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-06 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-23975) |
 | 2026-09-06 | protein | contact_precision@L | 0.9577 | refine dropout schedule on CAMEO validation split (pro-23997) |
 | 2026-09-06 | bio_rag | recall@10 | 0.9650 | tune BM25 k1/b saturation params for PubMed abstracts (bio-24003) |
 | 2026-09-07 | clinical | c_index | 0.9523 | re-evaluate proportional hazards residuals after scaling (cli-24030) |
@@ -122,3 +121,4 @@
 | 2026-10-25 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-25602) |
 | 2026-10-25 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-25610) |
 | 2026-10-25 | bio_rag | recall@10 | 0.9590 | expand MeSH synonym matching for oncology drug aliases (bio-25616) |
+| 2026-10-25 | protein | contact_precision@L | 0.9645 | refine dropout schedule on CAMEO validation split (pro-25626) |
