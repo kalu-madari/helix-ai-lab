@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-10` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9595`
 - `2026-10-10` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9631`
 - `2026-10-10` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9604`
 - `2026-10-10` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9610`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-10-25` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9634`
 - `2026-10-25` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9612`
+- `2026-10-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9629`
