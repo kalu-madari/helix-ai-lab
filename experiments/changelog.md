@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-09` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9629`
 - `2026-10-09` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9616`
 - `2026-10-09` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9626`
 - `2026-10-09` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9578`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-10-24` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9630`
 - `2026-10-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
+- `2026-10-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
