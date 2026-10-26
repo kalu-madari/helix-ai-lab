@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-11` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9627`
 - `2026-10-11` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9616`
 - `2026-10-11` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-10-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9641`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9608`
 - `2026-10-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
 - `2026-10-26` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9640`
+- `2026-10-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9482`
