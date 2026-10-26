@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-11` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-10-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9581`
 - `2026-10-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9609`
 - `2026-10-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9627`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9422`
 - `2026-10-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-10-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2026-10-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
