@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-11` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-10-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9641`
 - `2026-10-11` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-10-11` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9599`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-26` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9640`
 - `2026-10-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9482`
 - `2026-10-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9605`
+- `2026-10-26` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9636`
