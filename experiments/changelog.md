@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-11` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9627`
 - `2026-10-11` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9608`
 - `2026-10-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9631`
 - `2026-10-11` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9425`
 - `2026-10-26` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
+- `2026-10-27` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
