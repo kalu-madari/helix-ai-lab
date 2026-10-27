@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9626`
 - `2026-10-13` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9562`
 - `2026-10-13` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9600`
 - `2026-10-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9559`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9593`
 - `2026-10-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-10-27` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9589`
+- `2026-10-27` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9570`
