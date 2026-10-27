@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9641`
 - `2026-10-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9646`
 - `2026-10-11` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9606`
 - `2026-10-11` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9586`
 - `2026-10-27` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9449`
 - `2026-10-27` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9636`
+- `2026-10-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9638`
