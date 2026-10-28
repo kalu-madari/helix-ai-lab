@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-10-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-10-13` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9645`
 - `2026-10-13` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-10-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9612`
 - `2026-10-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
+- `2026-10-28` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9630`
