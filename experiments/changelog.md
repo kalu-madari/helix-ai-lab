@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-13` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9559`
 - `2026-10-13` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-13` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-10-13` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-27` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9570`
 - `2026-10-28` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9538`
 - `2026-10-28` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-10-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9612`
