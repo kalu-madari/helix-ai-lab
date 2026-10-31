@@ -1,4 +1,3 @@
-{"run_id": "cli-24682", "date": "2026-09-26", "module": "clinical", "metric": "c_index", "value": 0.9456, "seed": 7, "notes": "update risk tertile stratification on held-out cohort"}
 {"run_id": "cli-24683", "date": "2026-09-26", "module": "clinical", "metric": "c_index", "value": 0.9431, "seed": 42, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "scr-24687", "date": "2026-09-26", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2025, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "scr-24691", "date": "2026-09-26", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 101, "notes": "update HVG selection budget for atlas integration"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-25782", "date": "2026-10-31", "module": "imaging", "metric": "dice_score", "value": 0.9568, "seed": 13, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "pro-25784", "date": "2026-10-31", "module": "protein", "metric": "contact_precision@L", "value": 0.9611, "seed": 101, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "cli-25786", "date": "2026-10-31", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 1337, "notes": "update risk tertile stratification on held-out cohort"}
+{"run_id": "bio-25788", "date": "2026-10-31", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2025, "notes": "benchmark token chunking latency on baseline corpus"}
