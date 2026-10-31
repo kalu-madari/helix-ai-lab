@@ -1,4 +1,3 @@
-{"run_id": "cli-24658", "date": "2026-09-26", "module": "clinical", "metric": "c_index", "value": 0.9541, "seed": 1337, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "gen-24661", "date": "2026-09-26", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 13, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "pro-24665", "date": "2026-09-26", "module": "protein", "metric": "contact_precision@L", "value": 0.9443, "seed": 2024, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "pro-24671", "date": "2026-09-26", "module": "protein", "metric": "contact_precision@L", "value": 0.9546, "seed": 2026, "notes": "sweep learning rate decay for evoformer lite block"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-25759", "date": "2026-10-28", "module": "imaging", "metric": "dice_score", "value": 0.9602, "seed": 101, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "cli-25761", "date": "2026-10-31", "module": "clinical", "metric": "c_index", "value": 0.9620, "seed": 77, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "gen-25769", "date": "2026-10-31", "module": "genomics", "metric": "variant_f1", "value": 0.9501, "seed": 2024, "notes": "update base quality floor for nanopore polish pass"}
+{"run_id": "pro-25773", "date": "2026-10-31", "module": "protein", "metric": "contact_precision@L", "value": 0.9609, "seed": 2025, "notes": "update recycle count preset for multimer evaluation"}
