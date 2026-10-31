@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-13` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-10-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9632`
 - `2026-10-13` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-10-14` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-31` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9511`
 - `2026-10-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-10-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9620`
+- `2026-10-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9587`
