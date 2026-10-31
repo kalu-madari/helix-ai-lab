@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-14` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9613`
 - `2026-10-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9621`
 - `2026-10-14` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9591`
 - `2026-10-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9643`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-31` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9606`
 - `2026-10-31` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-10-31` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
+- `2026-10-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9539`
