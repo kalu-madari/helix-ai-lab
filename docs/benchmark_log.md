@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-09 | scrna | silhouette_score | 0.9510 | refine ambient RNA threshold on tumor microenvironment split (scr-24109) |
 | 2026-09-09 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24130) |
 | 2026-09-09 | genomics | variant_f1 | 0.9616 | refine CpG observed/expected ratio cutoff (gen-24134) |
 | 2026-09-10 | scrna | silhouette_score | 0.9478 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24145) |
@@ -122,3 +121,4 @@
 | 2026-10-31 | bio_rag | recall@10 | 0.9622 | refine top-k cutoff for citation grounding verifier (bio-25772) |
 | 2026-11-01 | genomics | variant_f1 | 0.9537 | profile Smith-Waterman banding for indel flank checks (gen-25798) |
 | 2026-11-01 | drug | pearson_r_pKd | 0.9556 | update Lipinski/Veber screening thresholds for macrocycles (dru-25799) |
+| 2026-11-01 | clinical | c_index | 0.9630 | adjust Brier calibration horizon to 36-month survival (cli-25810) |
