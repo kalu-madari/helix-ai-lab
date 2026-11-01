@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-08 | genomics | variant_f1 | 0.9638 | profile Smith-Waterman banding for indel flank checks (gen-24056) |
 | 2026-09-09 | scrna | silhouette_score | 0.9510 | refine ambient RNA threshold on tumor microenvironment split (scr-24109) |
 | 2026-09-09 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24130) |
 | 2026-09-09 | genomics | variant_f1 | 0.9616 | refine CpG observed/expected ratio cutoff (gen-24134) |
@@ -122,3 +121,4 @@
 | 2026-10-28 | drug | pearson_r_pKd | 0.9563 | calibrate learning rate on PDBbind refined set (dru-25736) |
 | 2026-10-31 | bio_rag | recall@10 | 0.9622 | refine top-k cutoff for citation grounding verifier (bio-25772) |
 | 2026-11-01 | genomics | variant_f1 | 0.9537 | profile Smith-Waterman banding for indel flank checks (gen-25798) |
+| 2026-11-01 | drug | pearson_r_pKd | 0.9556 | update Lipinski/Veber screening thresholds for macrocycles (dru-25799) |
