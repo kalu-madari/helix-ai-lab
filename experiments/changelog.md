@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-10-15` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9569`
 - `2026-10-15` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9605`
 - `2026-10-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9644`
 - `2026-11-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9612`
 - `2026-11-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
+- `2026-11-01` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
