@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-14` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-10-14` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9634`
 - `2026-10-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-10-15` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-01` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9565`
 - `2026-11-01` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9593`
 - `2026-11-01` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-11-01` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9540`
