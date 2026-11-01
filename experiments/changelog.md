@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-14` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9643`
 - `2026-10-14` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9573`
 - `2026-10-14` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-10-14` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9623`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-10-31` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9539`
 - `2026-11-01` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-11-01` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
+- `2026-11-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
