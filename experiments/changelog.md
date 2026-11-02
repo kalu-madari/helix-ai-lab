@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9594`
 - `2026-10-16` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-10-16` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9518`
 - `2026-10-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-02` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9615`
 - `2026-11-02` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-11-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
+- `2026-11-02` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9648`
