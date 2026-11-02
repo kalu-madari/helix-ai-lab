@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-15` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9570`
 - `2026-10-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9621`
 - `2026-10-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9597`
 - `2026-10-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9584`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9561`
 - `2026-11-01` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-11-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9648`
+- `2026-11-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9639`
