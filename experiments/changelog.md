@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-10-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9511`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9627`
 - `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
 - `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9620`
+- `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9606`
