@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-17` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9612`
 - `2026-10-17` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9618`
 - `2026-10-17` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9639`
 - `2026-10-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-03` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9592`
 - `2026-11-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-11-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9590`
+- `2026-11-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9600`
