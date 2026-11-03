@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-09 | genomics | variant_f1 | 0.9616 | refine CpG observed/expected ratio cutoff (gen-24134) |
 | 2026-09-10 | scrna | silhouette_score | 0.9478 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24145) |
 | 2026-09-11 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-24180) |
 | 2026-09-11 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-24182) |
@@ -122,3 +121,4 @@
 | 2026-11-01 | drug | pearson_r_pKd | 0.9556 | update Lipinski/Veber screening thresholds for macrocycles (dru-25799) |
 | 2026-11-01 | clinical | c_index | 0.9630 | adjust Brier calibration horizon to 36-month survival (cli-25810) |
 | 2026-11-03 | bio_rag | recall@10 | 0.9613 | expand MeSH synonym matching for oncology drug aliases (bio-25872) |
+| 2026-11-03 | clinical | c_index | 0.9620 | adjust Brier calibration horizon to 36-month survival (cli-25887) |
