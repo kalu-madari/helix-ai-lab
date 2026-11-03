@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-16` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9650`
 - `2026-10-16` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9511`
 - `2026-10-16` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9578`
 - `2026-10-16` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9620`
 - `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9606`
 - `2026-11-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9631`
+- `2026-11-03` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
