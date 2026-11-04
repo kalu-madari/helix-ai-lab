@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-18` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9623`
 - `2026-10-18` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9523`
 - `2026-10-18` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-10-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-04` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9582`
 - `2026-11-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-11-04` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9628`
+- `2026-11-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
