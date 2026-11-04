@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-18` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-10-19` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9611`
 - `2026-10-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9583`
 - `2026-10-19` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9564`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9612`
 - `2026-11-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9614`
 - `2026-11-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9619`
+- `2026-11-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9621`
