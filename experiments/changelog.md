@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9599`
 - `2026-10-17` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9648`
 - `2026-10-17` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-10-17` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-03` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9589`
 - `2026-11-03` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9591`
 - `2026-11-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9599`
+- `2026-11-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9555`
