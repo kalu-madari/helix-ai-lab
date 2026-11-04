@@ -1,4 +1,3 @@
-{"run_id": "cli-24786", "date": "2026-09-29", "module": "clinical", "metric": "c_index", "value": 0.9525, "seed": 101, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "pro-24788", "date": "2026-09-29", "module": "protein", "metric": "contact_precision@L", "value": 0.9594, "seed": 77, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "bio-24789", "date": "2026-09-29", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 1337, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "dru-24796", "date": "2026-09-30", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9457, "seed": 42, "notes": "tune Morgan fingerprint radius for kinase scaffold split"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-25909", "date": "2026-11-04", "module": "protein", "metric": "contact_precision@L", "value": 0.9577, "seed": 101, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "gen-25911", "date": "2026-11-04", "module": "genomics", "metric": "variant_f1", "value": 0.9634, "seed": 1337, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "scr-25912", "date": "2026-11-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9622, "seed": 21, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
+{"run_id": "cli-25914", "date": "2026-11-04", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 42, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
