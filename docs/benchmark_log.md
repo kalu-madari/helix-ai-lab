@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-12 | scrna | silhouette_score | 0.9533 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24213) |
 | 2026-09-14 | clinical | c_index | 0.9513 | refine minimum cohort size check for subgroup analysis (cli-24234) |
 | 2026-09-14 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-24257) |
 | 2026-09-14 | imaging | dice_score | 0.9639 | refine Otsu histogram bins for low-contrast nuclei (ima-24259) |
@@ -122,3 +121,4 @@
 | 2026-11-05 | drug | pearson_r_pKd | 0.9598 | optimize bitmask Tanimoto screen for virtual library pass (dru-25954) |
 | 2026-11-05 | clinical | c_index | 0.9640 | handle tied censoring timestamps in C-index numerator (cli-25957) |
 | 2026-11-05 | bio_rag | recall@10 | 0.9591 | expand MeSH synonym matching for oncology drug aliases (bio-25963) |
+| 2026-11-05 | protein | contact_precision@L | 0.9638 | sweep learning rate decay for evoformer lite block (pro-25969) |
