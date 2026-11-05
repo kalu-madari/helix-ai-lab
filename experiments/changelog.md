@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9523`
 - `2026-10-19` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9620`
 - `2026-10-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9548`
 - `2026-10-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9647`
 - `2026-11-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9611`
 - `2026-11-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9575`
+- `2026-11-05` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9646`
