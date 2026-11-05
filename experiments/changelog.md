@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-10-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9560`
 - `2026-10-20` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9617`
 - `2026-10-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9583`
 - `2026-11-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9646`
 - `2026-11-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
+- `2026-11-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9640`
