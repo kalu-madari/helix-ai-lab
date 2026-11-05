@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-11 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-24182) |
 | 2026-09-11 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-24186) |
 | 2026-09-12 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-24211) |
 | 2026-09-12 | scrna | silhouette_score | 0.9533 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24213) |
@@ -122,3 +121,4 @@
 | 2026-11-03 | clinical | c_index | 0.9620 | adjust Brier calibration horizon to 36-month survival (cli-25887) |
 | 2026-11-04 | scrna | silhouette_score | 0.9613 | adjust min_genes filter to drop empty droplets (scr-25903) |
 | 2026-11-04 | drug | pearson_r_pKd | 0.9588 | tune Morgan fingerprint radius for kinase scaffold split (dru-25928) |
+| 2026-11-05 | drug | pearson_r_pKd | 0.9598 | optimize bitmask Tanimoto screen for virtual library pass (dru-25954) |
