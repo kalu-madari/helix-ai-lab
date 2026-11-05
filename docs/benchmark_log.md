@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-11 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-24186) |
 | 2026-09-12 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-24211) |
 | 2026-09-12 | scrna | silhouette_score | 0.9533 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24213) |
 | 2026-09-14 | clinical | c_index | 0.9513 | refine minimum cohort size check for subgroup analysis (cli-24234) |
@@ -122,3 +121,4 @@
 | 2026-11-04 | scrna | silhouette_score | 0.9613 | adjust min_genes filter to drop empty droplets (scr-25903) |
 | 2026-11-04 | drug | pearson_r_pKd | 0.9588 | tune Morgan fingerprint radius for kinase scaffold split (dru-25928) |
 | 2026-11-05 | drug | pearson_r_pKd | 0.9598 | optimize bitmask Tanimoto screen for virtual library pass (dru-25954) |
+| 2026-11-05 | clinical | c_index | 0.9640 | handle tied censoring timestamps in C-index numerator (cli-25957) |
