@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9601`
 - `2026-10-20` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9650`
 - `2026-10-20` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9606`
 - `2026-10-20` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9585`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9640`
 - `2026-11-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9635`
 - `2026-11-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
+- `2026-11-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
