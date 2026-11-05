@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-19` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9548`
 - `2026-10-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9590`
 - `2026-10-20` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-10-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9560`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9575`
 - `2026-11-05` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9646`
 - `2026-11-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9583`
+- `2026-11-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9646`
