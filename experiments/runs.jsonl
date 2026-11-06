@@ -1,4 +1,3 @@
-{"run_id": "scr-24872", "date": "2026-10-02", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2026, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "gen-24879", "date": "2026-10-02", "module": "genomics", "metric": "variant_f1", "value": 0.9566, "seed": 42, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-24882", "date": "2026-10-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9642, "seed": 2024, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "cli-24897", "date": "2026-10-03", "module": "clinical", "metric": "c_index", "value": 0.9631, "seed": 42, "notes": "re-evaluate proportional hazards residuals after scaling"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-26007", "date": "2026-11-06", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 42, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "ima-26009", "date": "2026-11-06", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "ima-26012", "date": "2026-11-06", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 101, "notes": "tune min cell area filter for confluent brightfield frames"}
+{"run_id": "scr-26017", "date": "2026-11-06", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 1337, "notes": "guard z-score scaling against zero-variance genes"}
