@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9592`
 - `2026-10-20` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
 - `2026-10-21` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9598`
 - `2026-10-21` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9588`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-11-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9602`
 - `2026-11-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2026-11-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9614`
