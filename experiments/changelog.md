@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-21` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9632`
 - `2026-10-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9599`
 - `2026-10-22` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-10-22` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9587`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9626`
 - `2026-11-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9636`
 - `2026-11-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9618`
+- `2026-11-06` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9578`
