@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-14 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-24257) |
 | 2026-09-14 | imaging | dice_score | 0.9639 | refine Otsu histogram bins for low-contrast nuclei (ima-24259) |
 | 2026-09-14 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-24260) |
 | 2026-09-15 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-24286) |
@@ -122,3 +121,4 @@
 | 2026-11-05 | bio_rag | recall@10 | 0.9591 | expand MeSH synonym matching for oncology drug aliases (bio-25963) |
 | 2026-11-05 | protein | contact_precision@L | 0.9638 | sweep learning rate decay for evoformer lite block (pro-25969) |
 | 2026-11-06 | genomics | variant_f1 | 0.9630 | adjust read depth gate for amplicon hotspot panels (gen-25988) |
+| 2026-11-06 | drug | pearson_r_pKd | 0.9594 | tune Morgan fingerprint radius for kinase scaffold split (dru-25996) |
