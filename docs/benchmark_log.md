@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-14 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-24260) |
 | 2026-09-15 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-24286) |
 | 2026-09-15 | scrna | silhouette_score | 0.9510 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24289) |
 | 2026-09-15 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-24293) |
@@ -122,3 +121,4 @@
 | 2026-11-06 | genomics | variant_f1 | 0.9630 | adjust read depth gate for amplicon hotspot panels (gen-25988) |
 | 2026-11-06 | drug | pearson_r_pKd | 0.9594 | tune Morgan fingerprint radius for kinase scaffold split (dru-25996) |
 | 2026-11-06 | scrna | silhouette_score | 0.9640 | update HVG selection budget for atlas integration (scr-26018) |
+| 2026-11-06 | bio_rag | recall@10 | 0.9573 | refine top-k cutoff for citation grounding verifier (bio-26024) |
