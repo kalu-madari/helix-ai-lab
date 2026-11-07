@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9638`
 - `2026-10-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9640`
 - `2026-10-23` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9644`
 - `2026-10-23` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9573`
 - `2026-11-07` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9510`
 - `2026-11-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9499`
+- `2026-11-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9511`
