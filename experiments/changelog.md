@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9623`
 - `2026-10-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-10-22` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-10-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9642`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9635`
 - `2026-11-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9533`
 - `2026-11-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9599`
+- `2026-11-07` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9644`
