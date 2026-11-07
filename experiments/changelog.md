@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-22` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-10-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9642`
 - `2026-10-23` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-10-23` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9599`
 - `2026-11-07` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9644`
 - `2026-11-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9538`
+- `2026-11-07` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
