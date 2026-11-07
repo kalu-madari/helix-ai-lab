@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-23` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-10-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9638`
 - `2026-10-23` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9640`
 - `2026-10-23` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9644`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-07` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-11-07` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9573`
 - `2026-11-07` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9510`
+- `2026-11-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9499`
