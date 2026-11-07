@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9624`
 - `2026-10-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-10-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9623`
 - `2026-10-22` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9628`
 - `2026-11-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9613`
 - `2026-11-07` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9635`
+- `2026-11-07` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9533`
