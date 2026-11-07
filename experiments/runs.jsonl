@@ -1,4 +1,3 @@
-{"run_id": "pro-24882", "date": "2026-10-02", "module": "protein", "metric": "contact_precision@L", "value": 0.9642, "seed": 2024, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "cli-24897", "date": "2026-10-03", "module": "clinical", "metric": "c_index", "value": 0.9631, "seed": 42, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "cli-24898", "date": "2026-10-03", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 2024, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "pro-24902", "date": "2026-10-03", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 13, "notes": "adjust CA distance cutoff for long-range contact recall"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-26012", "date": "2026-11-06", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 101, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "scr-26017", "date": "2026-11-06", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 1337, "notes": "guard z-score scaling against zero-variance genes"}
 {"run_id": "gen-26030", "date": "2026-11-07", "module": "genomics", "metric": "variant_f1", "value": 0.9571, "seed": 2025, "notes": "update base quality floor for nanopore polish pass"}
+{"run_id": "dru-26033", "date": "2026-11-07", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9599, "seed": 101, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
