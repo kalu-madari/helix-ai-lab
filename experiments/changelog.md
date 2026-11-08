@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-10-24` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9650`
 - `2026-10-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9615`
 - `2026-10-24` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9616`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-08` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-11-08` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-11-08` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9546`
+- `2026-11-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9493`
