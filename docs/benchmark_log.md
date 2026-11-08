@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-16 | imaging | dice_score | 0.9634 | benchmark 256px vs 384px patch throughput on WSI crops (ima-24316) |
 | 2026-09-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24322) |
 | 2026-09-16 | imaging | dice_score | 0.9615 | tighten circularity threshold for mitotic cell rejection (ima-24338) |
 | 2026-09-17 | clinical | c_index | 0.9621 | refine minimum cohort size check for subgroup analysis (cli-24353) |
@@ -122,3 +121,4 @@
 | 2026-11-07 | bio_rag | recall@10 | 0.9621 | adjust abstract chunk overlap for method-section context (bio-26031) |
 | 2026-11-07 | imaging | dice_score | 0.9628 | refine Otsu histogram bins for low-contrast nuclei (ima-26043) |
 | 2026-11-08 | drug | pearson_r_pKd | 0.9613 | update Lipinski/Veber screening thresholds for macrocycles (dru-26074) |
+| 2026-11-08 | protein | contact_precision@L | 0.9463 | adjust CA distance cutoff for long-range contact recall (pro-26075) |
