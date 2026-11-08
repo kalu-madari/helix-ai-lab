@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-10-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-10-24` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9623`
 - `2026-10-24` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9587`
 - `2026-11-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9491`
 - `2026-11-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9583`
+- `2026-11-08` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9640`
