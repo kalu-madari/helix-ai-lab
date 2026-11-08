@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-15 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-24293) |
 | 2026-09-16 | imaging | dice_score | 0.9634 | benchmark 256px vs 384px patch throughput on WSI crops (ima-24316) |
 | 2026-09-16 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24322) |
 | 2026-09-16 | imaging | dice_score | 0.9615 | tighten circularity threshold for mitotic cell rejection (ima-24338) |
@@ -122,3 +121,4 @@
 | 2026-11-06 | bio_rag | recall@10 | 0.9573 | refine top-k cutoff for citation grounding verifier (bio-26024) |
 | 2026-11-07 | bio_rag | recall@10 | 0.9621 | adjust abstract chunk overlap for method-section context (bio-26031) |
 | 2026-11-07 | imaging | dice_score | 0.9628 | refine Otsu histogram bins for low-contrast nuclei (ima-26043) |
+| 2026-11-08 | drug | pearson_r_pKd | 0.9613 | update Lipinski/Veber screening thresholds for macrocycles (dru-26074) |
