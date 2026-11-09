@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-17 | clinical | c_index | 0.9621 | refine minimum cohort size check for subgroup analysis (cli-24353) |
 | 2026-09-17 | imaging | dice_score | 0.9618 | tune min cell area filter for confluent brightfield frames (ima-24360) |
 | 2026-09-17 | bio_rag | recall@10 | 0.9575 | refine top-k cutoff for citation grounding verifier (bio-24364) |
 | 2026-09-17 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-24372) |
@@ -122,3 +121,4 @@
 | 2026-11-08 | protein | contact_precision@L | 0.9463 | adjust CA distance cutoff for long-range contact recall (pro-26075) |
 | 2026-11-09 | bio_rag | recall@10 | 0.9641 | refine top-k cutoff for citation grounding verifier (bio-26112) |
 | 2026-11-09 | imaging | dice_score | 0.9595 | refine Otsu histogram bins for low-contrast nuclei (ima-26116) |
+| 2026-11-09 | imaging | dice_score | 0.9607 | tune min cell area filter for confluent brightfield frames (ima-26117) |
