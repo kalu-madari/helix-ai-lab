@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-24` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9616`
 - `2026-10-24` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9642`
 - `2026-10-24` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-10-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-08` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9493`
 - `2026-11-08` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-11-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9474`
+- `2026-11-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9515`
