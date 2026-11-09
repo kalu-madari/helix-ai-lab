@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-10-24` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9630`
 - `2026-10-25` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
 - `2026-10-25` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9631`
 - `2026-11-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9507`
 - `2026-11-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9521`
+- `2026-11-09` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9650`
