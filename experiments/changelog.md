@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-24` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-10-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-10-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-10-24` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9630`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9474`
 - `2026-11-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9515`
 - `2026-11-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9631`
+- `2026-11-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9507`
