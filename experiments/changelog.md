@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-25` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9514`
 - `2026-10-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9542`
 - `2026-10-26` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9644`
 - `2026-10-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-11-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9606`
 - `2026-11-10` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9633`
+- `2026-11-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
