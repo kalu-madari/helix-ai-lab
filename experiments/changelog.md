@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-25` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9612`
 - `2026-10-25` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9629`
 - `2026-10-25` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9514`
 - `2026-10-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9542`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-10` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9587`
 - `2026-11-10` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9639`
 - `2026-11-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
+- `2026-11-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9606`
