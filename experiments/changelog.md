@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-25` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-10-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9625`
 - `2026-10-25` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-10-25` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-11-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9600`
 - `2026-11-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9613`
+- `2026-11-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9579`
