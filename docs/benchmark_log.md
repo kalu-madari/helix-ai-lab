@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-17 | clinical | c_index | 0.9650 | re-evaluate proportional hazards residuals after scaling (cli-24372) |
 | 2026-09-17 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-24382) |
 | 2026-09-18 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24404) |
 | 2026-09-19 | protein | contact_precision@L | 0.9627 | adjust CA distance cutoff for long-range contact recall (pro-24417) |
@@ -122,3 +121,4 @@
 | 2026-11-09 | imaging | dice_score | 0.9607 | tune min cell area filter for confluent brightfield frames (ima-26117) |
 | 2026-11-10 | bio_rag | recall@10 | 0.9588 | update hybrid rerank alpha blending MeSH + lexical score (bio-26138) |
 | 2026-11-10 | bio_rag | recall@10 | 0.9592 | adjust abstract chunk overlap for method-section context (bio-26144) |
+| 2026-11-11 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-26166) |
