@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-26` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9635`
 - `2026-10-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9627`
 - `2026-10-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9422`
 - `2026-10-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
 - `2026-11-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9622`
 - `2026-11-11` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9645`
+- `2026-11-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9612`
