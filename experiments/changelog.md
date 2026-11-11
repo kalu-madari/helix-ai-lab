@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9608`
 - `2026-10-26` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9634`
 - `2026-10-26` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9640`
 - `2026-10-26` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9482`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
 - `2026-11-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9582`
 - `2026-11-10` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9601`
+- `2026-11-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9632`
