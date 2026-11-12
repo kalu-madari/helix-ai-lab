@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-18 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24404) |
 | 2026-09-19 | protein | contact_precision@L | 0.9627 | adjust CA distance cutoff for long-range contact recall (pro-24417) |
 | 2026-09-20 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-24461) |
 | 2026-09-21 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-24479) |
@@ -122,3 +121,4 @@
 | 2026-11-10 | bio_rag | recall@10 | 0.9592 | adjust abstract chunk overlap for method-section context (bio-26144) |
 | 2026-11-11 | drug | pearson_r_pKd | 0.9650 | sweep batch size for DTI cross-attention baseline (dru-26166) |
 | 2026-11-11 | scrna | silhouette_score | 0.9630 | adjust min_genes filter to drop empty droplets (scr-26178) |
+| 2026-11-12 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-26202) |
