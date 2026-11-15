@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-27` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9449`
 - `2026-10-27` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9636`
 - `2026-10-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9638`
 - `2026-10-27` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9479`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-12` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-11-12` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9456`
 - `2026-11-12` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
+- `2026-11-15` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9618`
