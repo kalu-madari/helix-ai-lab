@@ -3,7 +3,6 @@
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
 - `2026-10-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
-- `2026-10-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-10-27` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-10-27` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9593`
 - `2026-10-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9606`
 - `2026-11-15` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9615`
 - `2026-11-15` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9648`
+- `2026-11-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
