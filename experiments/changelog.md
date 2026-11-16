@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-28` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9612`
 - `2026-10-28` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9612`
 - `2026-10-28` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9630`
 - `2026-10-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9620`
 - `2026-11-16` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9582`
 - `2026-11-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9576`
+- `2026-11-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9646`
