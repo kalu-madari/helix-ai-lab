@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-22 | bio_rag | recall@10 | 0.9606 | update hybrid rerank alpha blending MeSH + lexical score (bio-24513) |
 | 2026-09-23 | scrna | silhouette_score | 0.9649 | adjust min_genes filter to drop empty droplets (scr-24558) |
 | 2026-09-24 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-24605) |
 | 2026-09-24 | clinical | c_index | 0.9596 | adjust Brier calibration horizon to 36-month survival (cli-24606) |
@@ -122,3 +121,4 @@
 | 2026-11-16 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-26240) |
 | 2026-11-16 | bio_rag | recall@10 | 0.9616 | tune BM25 k1/b saturation params for PubMed abstracts (bio-26241) |
 | 2026-11-16 | clinical | c_index | 0.9610 | update risk tertile stratification on held-out cohort (cli-26250) |
+| 2026-11-16 | genomics | variant_f1 | 0.9624 | refine CpG observed/expected ratio cutoff (gen-26253) |
