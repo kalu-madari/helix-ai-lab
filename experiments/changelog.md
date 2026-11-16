@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-10-27` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9589`
 - `2026-10-27` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9570`
 - `2026-10-28` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9538`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-15` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-11-16` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-11-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9408`
+- `2026-11-16` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
