@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-20 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-24461) |
 | 2026-09-21 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-24479) |
 | 2026-09-21 | bio_rag | recall@10 | 0.9624 | adjust abstract chunk overlap for method-section context (bio-24490) |
 | 2026-09-22 | bio_rag | recall@10 | 0.9606 | update hybrid rerank alpha blending MeSH + lexical score (bio-24513) |
@@ -122,3 +121,4 @@
 | 2026-11-11 | scrna | silhouette_score | 0.9630 | adjust min_genes filter to drop empty droplets (scr-26178) |
 | 2026-11-12 | scrna | silhouette_score | 0.9650 | refine ambient RNA threshold on tumor microenvironment split (scr-26202) |
 | 2026-11-15 | imaging | dice_score | 0.9650 | tighten circularity threshold for mitotic cell rejection (ima-26221) |
+| 2026-11-16 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-26240) |
