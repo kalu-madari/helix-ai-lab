@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-24 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-24605) |
 | 2026-09-24 | clinical | c_index | 0.9596 | adjust Brier calibration horizon to 36-month survival (cli-24606) |
 | 2026-09-24 | imaging | dice_score | 0.9650 | tune min cell area filter for confluent brightfield frames (ima-24608) |
 | 2026-09-25 | genomics | variant_f1 | 0.9650 | tune k-mer window size for promoter methylation scan (gen-24618) |
@@ -122,3 +121,4 @@
 | 2026-11-16 | clinical | c_index | 0.9610 | update risk tertile stratification on held-out cohort (cli-26250) |
 | 2026-11-16 | genomics | variant_f1 | 0.9624 | refine CpG observed/expected ratio cutoff (gen-26253) |
 | 2026-11-16 | bio_rag | recall@10 | 0.9636 | adjust abstract chunk overlap for method-section context (bio-26259) |
+| 2026-11-17 | clinical | c_index | 0.9601 | tune L2 penalty for high-dimensional gene signature Cox model (cli-26266) |
