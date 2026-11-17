@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-31` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9511`
 - `2026-10-31` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
 - `2026-10-31` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9620`
 - `2026-10-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9587`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9628`
 - `2026-11-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9608`
 - `2026-11-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9583`
+- `2026-11-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9390`
