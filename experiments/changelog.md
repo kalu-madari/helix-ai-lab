@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-31` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9587`
 - `2026-10-31` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9606`
 - `2026-10-31` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-10-31` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9390`
 - `2026-11-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9362`
 - `2026-11-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9638`
+- `2026-11-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9606`
