@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-10-28` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9630`
 - `2026-10-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9590`
 - `2026-10-31` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9641`
 - `2026-10-31` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9511`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9576`
 - `2026-11-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9646`
 - `2026-11-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9641`
+- `2026-11-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9628`
