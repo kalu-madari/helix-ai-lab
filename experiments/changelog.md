@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-01` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9630`
 - `2026-11-01` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9598`
 - `2026-11-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9644`
 - `2026-11-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9612`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-19` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-11-19` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9564`
 - `2026-11-19` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9532`
+- `2026-11-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9623`
