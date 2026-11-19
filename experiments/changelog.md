@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9561`
 - `2026-11-01` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-11-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9648`
 - `2026-11-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9618`
 - `2026-11-19` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9630`
 - `2026-11-19` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2026-11-19` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9620`
