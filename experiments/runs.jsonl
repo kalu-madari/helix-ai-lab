@@ -1,4 +1,3 @@
-{"run_id": "scr-25328", "date": "2026-10-16", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 42, "notes": "adjust min_genes filter to drop empty droplets"}
 {"run_id": "ima-25332", "date": "2026-10-16", "module": "imaging", "metric": "dice_score", "value": 0.9629, "seed": 101, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "bio-25334", "date": "2026-10-16", "module": "bio_rag", "metric": "recall@10", "value": 0.9533, "seed": 77, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "ima-25338", "date": "2026-10-16", "module": "imaging", "metric": "dice_score", "value": 0.9643, "seed": 7, "notes": "tighten circularity threshold for mitotic cell rejection"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-26350", "date": "2026-11-19", "module": "protein", "metric": "contact_precision@L", "value": 0.9546, "seed": 2024, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "ima-26351", "date": "2026-11-19", "module": "imaging", "metric": "dice_score", "value": 0.9609, "seed": 1337, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
 {"run_id": "scr-26353", "date": "2026-11-19", "module": "scrna", "metric": "silhouette_score", "value": 0.9618, "seed": 2025, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
+{"run_id": "ima-26356", "date": "2026-11-19", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 2024, "notes": "tighten circularity threshold for mitotic cell rejection"}
