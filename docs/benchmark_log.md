@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-25 | drug | pearson_r_pKd | 0.9637 | update Lipinski/Veber screening thresholds for macrocycles (dru-24630) |
 | 2026-09-25 | clinical | c_index | 0.9576 | refine minimum cohort size check for subgroup analysis (cli-24654) |
 | 2026-09-25 | protein | contact_precision@L | 0.9465 | adjust CA distance cutoff for long-range contact recall (pro-24656) |
 | 2026-09-26 | imaging | dice_score | 0.9642 | tune min cell area filter for confluent brightfield frames (ima-24684) |
@@ -122,3 +121,4 @@
 | 2026-11-18 | bio_rag | recall@10 | 0.9650 | refine top-k cutoff for citation grounding verifier (bio-26294) |
 | 2026-11-18 | scrna | silhouette_score | 0.9640 | refine ambient RNA threshold on tumor microenvironment split (scr-26333) |
 | 2026-11-19 | bio_rag | recall@10 | 0.9628 | tune BM25 k1/b saturation params for PubMed abstracts (bio-26343) |
+| 2026-11-19 | clinical | c_index | 0.9536 | re-evaluate proportional hazards residuals after scaling (cli-26360) |
