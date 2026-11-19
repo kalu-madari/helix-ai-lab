@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9612`
 - `2026-11-01` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-11-01` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-11-01` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9561`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9623`
 - `2026-11-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9575`
 - `2026-11-19` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
+- `2026-11-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9618`
