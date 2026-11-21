@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-03` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9599`
 - `2026-11-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9555`
 - `2026-11-04` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-11-04` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9539`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9631`
 - `2026-11-21` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9622`
 - `2026-11-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-11-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
