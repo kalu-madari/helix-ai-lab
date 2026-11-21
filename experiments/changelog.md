@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
 - `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9620`
 - `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9606`
 - `2026-11-03` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9631`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-20` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9614`
 - `2026-11-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9627`
 - `2026-11-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9644`
+- `2026-11-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
