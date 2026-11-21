@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-02` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9627`
 - `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
 - `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9620`
 - `2026-11-03` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-20` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9650`
 - `2026-11-20` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9614`
 - `2026-11-20` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9627`
+- `2026-11-21` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9644`
