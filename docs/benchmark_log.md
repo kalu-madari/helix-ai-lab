@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-25 | protein | contact_precision@L | 0.9465 | adjust CA distance cutoff for long-range contact recall (pro-24656) |
 | 2026-09-26 | imaging | dice_score | 0.9642 | tune min cell area filter for confluent brightfield frames (ima-24684) |
 | 2026-09-27 | imaging | dice_score | 0.9650 | update intensity clipping quantiles for stain normalization (ima-24705) |
 | 2026-09-27 | scrna | silhouette_score | 0.9642 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24729) |
@@ -122,3 +121,4 @@
 | 2026-11-19 | bio_rag | recall@10 | 0.9628 | tune BM25 k1/b saturation params for PubMed abstracts (bio-26343) |
 | 2026-11-19 | clinical | c_index | 0.9536 | re-evaluate proportional hazards residuals after scaling (cli-26360) |
 | 2026-11-20 | imaging | dice_score | 0.9454 | benchmark 256px vs 384px patch throughput on WSI crops (ima-26410) |
+| 2026-11-21 | imaging | dice_score | 0.9496 | refine Otsu histogram bins for low-contrast nuclei (ima-26418) |
