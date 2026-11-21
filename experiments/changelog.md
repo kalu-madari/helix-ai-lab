@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-03` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9520`
 - `2026-11-03` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9592`
 - `2026-11-03` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-11-03` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9590`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-21` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9620`
 - `2026-11-21` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9589`
 - `2026-11-21` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9473`
+- `2026-11-21` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9636`
