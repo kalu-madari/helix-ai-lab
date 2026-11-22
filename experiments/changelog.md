@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9614`
 - `2026-11-04` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9612`
 - `2026-11-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9614`
 - `2026-11-04` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9619`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-11-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-11-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9647`
+- `2026-11-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
