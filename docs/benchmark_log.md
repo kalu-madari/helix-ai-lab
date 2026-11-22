@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-27 | scrna | silhouette_score | 0.9642 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-24729) |
 | 2026-09-28 | imaging | dice_score | 0.9591 | adjust tile overlap to eliminate boundary segmentation seams (ima-24750) |
 | 2026-09-28 | clinical | c_index | 0.9407 | handle tied censoring timestamps in C-index numerator (cli-24755) |
 | 2026-09-29 | scrna | silhouette_score | 0.9619 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24768) |
@@ -122,3 +121,4 @@
 | 2026-11-21 | imaging | dice_score | 0.9496 | refine Otsu histogram bins for low-contrast nuclei (ima-26418) |
 | 2026-11-21 | scrna | silhouette_score | 0.9602 | refine ambient RNA threshold on tumor microenvironment split (scr-26440) |
 | 2026-11-21 | bio_rag | recall@10 | 0.9640 | benchmark token chunking latency on baseline corpus (bio-26449) |
+| 2026-11-22 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-26476) |
