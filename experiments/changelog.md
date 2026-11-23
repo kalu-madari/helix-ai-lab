@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9621`
 - `2026-11-05` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9596`
 - `2026-11-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-11-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9637`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9625`
 - `2026-11-22` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
 - `2026-11-22` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9514`
+- `2026-11-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9639`
