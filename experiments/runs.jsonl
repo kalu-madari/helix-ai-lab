@@ -1,4 +1,3 @@
-{"run_id": "gen-25444", "date": "2026-10-19", "module": "genomics", "metric": "variant_f1", "value": 0.9638, "seed": 101, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "dru-25445", "date": "2026-10-19", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9630, "seed": 21, "notes": "calibrate learning rate on PDBbind refined set"}
 {"run_id": "gen-25452", "date": "2026-10-19", "module": "genomics", "metric": "variant_f1", "value": 0.9592, "seed": 1337, "notes": "adjust read depth gate for amplicon hotspot panels"}
 {"run_id": "pro-25456", "date": "2026-10-19", "module": "protein", "metric": "contact_precision@L", "value": 0.9637, "seed": 13, "notes": "adjust CA distance cutoff for long-range contact recall"}
@@ -248,3 +247,4 @@
 {"run_id": "cli-26477", "date": "2026-11-22", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 77, "notes": "handle tied censoring timestamps in C-index numerator"}
 {"run_id": "ima-26481", "date": "2026-11-23", "module": "imaging", "metric": "dice_score", "value": 0.9551, "seed": 1337, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "dru-26485", "date": "2026-11-23", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 13, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
+{"run_id": "scr-26489", "date": "2026-11-23", "module": "scrna", "metric": "silhouette_score", "value": 0.9585, "seed": 2026, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
