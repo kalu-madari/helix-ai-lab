@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9637`
 - `2026-11-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-11-05` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9551`
 - `2026-11-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9574`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-23` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9639`
 - `2026-11-23` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
 - `2026-11-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9603`
+- `2026-11-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9589`
