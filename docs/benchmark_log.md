@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-09-28 | clinical | c_index | 0.9407 | handle tied censoring timestamps in C-index numerator (cli-24755) |
 | 2026-09-29 | scrna | silhouette_score | 0.9619 | tighten mitochondrial fraction cutoff for PBMC batches (scr-24768) |
 | 2026-09-29 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-24783) |
 | 2026-09-30 | clinical | c_index | 0.9542 | adjust Brier calibration horizon to 36-month survival (cli-24806) |
@@ -122,3 +121,4 @@
 | 2026-11-21 | bio_rag | recall@10 | 0.9640 | benchmark token chunking latency on baseline corpus (bio-26449) |
 | 2026-11-22 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-26476) |
 | 2026-11-23 | protein | contact_precision@L | 0.9565 | sweep learning rate decay for evoformer lite block (pro-26487) |
+| 2026-11-23 | genomics | variant_f1 | 0.9608 | profile Smith-Waterman banding for indel flank checks (gen-26501) |
