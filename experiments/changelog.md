@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9611`
 - `2026-11-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9575`
 - `2026-11-05` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9646`
 - `2026-11-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-23` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9625`
 - `2026-11-24` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9633`
 - `2026-11-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9568`
+- `2026-11-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9570`
