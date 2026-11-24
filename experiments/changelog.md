@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-11-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9640`
 - `2026-11-05` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9635`
 - `2026-11-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9559`
 - `2026-11-24` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9566`
 - `2026-11-24` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9614`
+- `2026-11-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9625`
