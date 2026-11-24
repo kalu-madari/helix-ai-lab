@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-05` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9574`
 - `2026-11-05` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9647`
 - `2026-11-05` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9611`
 - `2026-11-05` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9575`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-23` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9589`
 - `2026-11-23` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9641`
 - `2026-11-23` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9625`
+- `2026-11-24` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9633`
