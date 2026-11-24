@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-05` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9646`
 - `2026-11-05` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9583`
 - `2026-11-05` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9646`
 - `2026-11-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9568`
 - `2026-11-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9570`
 - `2026-11-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9568`
+- `2026-11-24` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9559`
