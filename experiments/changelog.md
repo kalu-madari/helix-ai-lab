@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-05` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-11-05` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-11-06` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9614`
 - `2026-11-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-11-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9640`
 - `2026-11-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9571`
+- `2026-11-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
