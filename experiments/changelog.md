@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-11-06` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9602`
 - `2026-11-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-11-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-25` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-11-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9574`
 - `2026-11-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9613`
+- `2026-11-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
