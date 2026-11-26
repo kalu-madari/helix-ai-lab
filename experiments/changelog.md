@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-06` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9636`
 - `2026-11-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9618`
 - `2026-11-06` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9578`
 - `2026-11-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-26` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9577`
 - `2026-11-26` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9614`
 - `2026-11-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9604`
+- `2026-11-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
