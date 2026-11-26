@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-06` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9578`
 - `2026-11-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-11-06` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9628`
 - `2026-11-07` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9604`
 - `2026-11-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-11-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9647`
+- `2026-11-26` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
