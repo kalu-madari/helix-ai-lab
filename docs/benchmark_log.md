@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-01 | bio_rag | recall@10 | 0.9539 | tune BM25 k1/b saturation params for PubMed abstracts (bio-24842) |
 | 2026-10-01 | drug | pearson_r_pKd | 0.9474 | calibrate learning rate on PDBbind refined set (dru-24847) |
 | 2026-10-01 | imaging | dice_score | 0.9638 | tune min cell area filter for confluent brightfield frames (ima-24848) |
 | 2026-10-02 | imaging | dice_score | 0.9650 | adjust tile overlap to eliminate boundary segmentation seams (ima-24864) |
@@ -122,3 +121,4 @@
 | 2026-11-26 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-26564) |
 | 2026-11-26 | clinical | c_index | 0.9634 | refine minimum cohort size check for subgroup analysis (cli-26567) |
 | 2026-11-26 | drug | pearson_r_pKd | 0.9597 | optimize bitmask Tanimoto screen for virtual library pass (dru-26568) |
+| 2026-11-26 | drug | pearson_r_pKd | 0.9634 | tune Morgan fingerprint radius for kinase scaffold split (dru-26584) |
