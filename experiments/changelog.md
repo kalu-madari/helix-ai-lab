@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-06` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9598`
 - `2026-11-06` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9567`
 - `2026-11-06` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9611`
 - `2026-11-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-25` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-11-26` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9650`
 - `2026-11-26` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9606`
+- `2026-11-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9609`
