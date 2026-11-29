@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-02 | clinical | c_index | 0.9620 | update risk tertile stratification on held-out cohort (cli-24868) |
 | 2026-10-03 | clinical | c_index | 0.9609 | tune L2 penalty for high-dimensional gene signature Cox model (cli-24892) |
 | 2026-10-03 | imaging | dice_score | 0.9650 | benchmark 256px vs 384px patch throughput on WSI crops (ima-24896) |
 | 2026-10-03 | protein | contact_precision@L | 0.9650 | update recycle count preset for multimer evaluation (pro-24903) |
@@ -122,3 +121,4 @@
 | 2026-11-27 | drug | pearson_r_pKd | 0.9624 | adjust Huber delta for noisy BindingDB IC50 labels (dru-26628) |
 | 2026-11-29 | bio_rag | recall@10 | 0.9627 | tune BM25 k1/b saturation params for PubMed abstracts (bio-26672) |
 | 2026-11-29 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-26676) |
+| 2026-11-29 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-26678) |
