@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-07` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9511`
 - `2026-11-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9587`
 - `2026-11-07` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9491`
 - `2026-11-07` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9583`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-11-29` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9647`
 - `2026-11-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
+- `2026-11-29` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9650`
