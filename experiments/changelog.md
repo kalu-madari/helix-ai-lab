@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-09` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9474`
 - `2026-11-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9515`
 - `2026-11-09` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9631`
 - `2026-11-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9507`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-30` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9562`
 - `2026-11-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9577`
 - `2026-11-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
+- `2026-11-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9529`
