@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-09` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9512`
 - `2026-11-09` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9527`
 - `2026-11-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-11-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9600`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-11-30` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9568`
 - `2026-12-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-12-01` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9493`
+- `2026-12-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9624`
