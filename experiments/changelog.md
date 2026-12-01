@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-10` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-11-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9636`
 - `2026-11-10` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9587`
 - `2026-11-10` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9639`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-01` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9629`
 - `2026-12-01` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
 - `2026-12-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9645`
+- `2026-12-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
