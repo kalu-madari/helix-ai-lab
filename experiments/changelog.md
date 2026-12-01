@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9613`
 - `2026-11-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9579`
 - `2026-11-10` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-11-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-01` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9435`
 - `2026-12-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9612`
 - `2026-12-01` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9629`
+- `2026-12-01` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
