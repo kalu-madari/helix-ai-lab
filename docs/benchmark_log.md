@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-03 | drug | pearson_r_pKd | 0.9568 | adjust Huber delta for noisy BindingDB IC50 labels (dru-24905) |
 | 2026-10-03 | clinical | c_index | 0.9650 | adjust Brier calibration horizon to 36-month survival (cli-24917) |
 | 2026-10-04 | protein | contact_precision@L | 0.9602 | tune MSA depth ceiling for orphan target families (pro-24941) |
 | 2026-10-04 | protein | contact_precision@L | 0.9562 | sweep learning rate decay for evoformer lite block (pro-24945) |
@@ -122,3 +121,4 @@
 | 2026-11-30 | protein | contact_precision@L | 0.9610 | refine dropout schedule on CAMEO validation split (pro-26693) |
 | 2026-11-30 | protein | contact_precision@L | 0.9561 | adjust CA distance cutoff for long-range contact recall (pro-26698) |
 | 2026-12-01 | protein | contact_precision@L | 0.9617 | refine dropout schedule on CAMEO validation split (pro-26713) |
+| 2026-12-01 | bio_rag | recall@10 | 0.9454 | update hybrid rerank alpha blending MeSH + lexical score (bio-26728) |
