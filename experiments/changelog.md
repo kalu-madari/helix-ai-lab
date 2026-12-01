@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-09` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-11-10` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9600`
 - `2026-11-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9613`
 - `2026-11-10` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9579`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-01` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9493`
 - `2026-12-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9624`
 - `2026-12-01` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9435`
+- `2026-12-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9612`
