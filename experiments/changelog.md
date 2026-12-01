@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-10` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9587`
 - `2026-11-10` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9639`
 - `2026-11-10` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9650`
 - `2026-11-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9606`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9645`
 - `2026-12-01` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-12-01` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9448`
+- `2026-12-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9647`
