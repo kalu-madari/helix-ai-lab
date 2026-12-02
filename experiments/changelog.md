@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9612`
 - `2026-11-11` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9554`
 - `2026-11-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9618`
 - `2026-11-12` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9565`
 - `2026-12-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9613`
 - `2026-12-02` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9606`
+- `2026-12-02` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9557`
