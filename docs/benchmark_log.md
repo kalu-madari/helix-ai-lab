@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-04 | protein | contact_precision@L | 0.9562 | sweep learning rate decay for evoformer lite block (pro-24945) |
 | 2026-10-05 | bio_rag | recall@10 | 0.9520 | benchmark token chunking latency on baseline corpus (bio-24954) |
 | 2026-10-05 | genomics | variant_f1 | 0.9647 | profile Smith-Waterman banding for indel flank checks (gen-24964) |
 | 2026-10-05 | drug | pearson_r_pKd | 0.9548 | tune Morgan fingerprint radius for kinase scaffold split (dru-24969) |
@@ -122,3 +121,4 @@
 | 2026-12-01 | bio_rag | recall@10 | 0.9454 | update hybrid rerank alpha blending MeSH + lexical score (bio-26728) |
 | 2026-12-01 | imaging | dice_score | 0.9618 | tighten circularity threshold for mitotic cell rejection (ima-26729) |
 | 2026-12-01 | protein | contact_precision@L | 0.9631 | sweep learning rate decay for evoformer lite block (pro-26741) |
+| 2026-12-02 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-26747) |
