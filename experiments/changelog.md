@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-11` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9603`
 - `2026-11-11` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9642`
 - `2026-11-11` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
 - `2026-11-11` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9622`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-02` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9576`
 - `2026-12-02` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9588`
 - `2026-12-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
+- `2026-12-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9615`
