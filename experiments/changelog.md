@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9583`
 - `2026-11-10` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9582`
 - `2026-11-10` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9601`
 - `2026-11-11` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9632`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-02` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-12-02` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9424`
 - `2026-12-02` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9426`
+- `2026-12-02` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9595`
