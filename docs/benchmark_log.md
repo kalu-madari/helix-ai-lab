@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-06 | clinical | c_index | 0.9588 | tune L2 penalty for high-dimensional gene signature Cox model (cli-25000) |
 | 2026-10-06 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-25014) |
 | 2026-10-06 | genomics | variant_f1 | 0.9591 | tune k-mer window size for promoter methylation scan (gen-25017) |
 | 2026-10-06 | drug | pearson_r_pKd | 0.9650 | calibrate learning rate on PDBbind refined set (dru-25034) |
@@ -122,3 +121,4 @@
 | 2026-12-02 | clinical | c_index | 0.9636 | tune L2 penalty for high-dimensional gene signature Cox model (cli-26754) |
 | 2026-12-02 | clinical | c_index | 0.9638 | update risk tertile stratification on held-out cohort (cli-26766) |
 | 2026-12-02 | bio_rag | recall@10 | 0.9455 | benchmark token chunking latency on baseline corpus (bio-26777) |
+| 2026-12-03 | clinical | c_index | 0.9631 | refine minimum cohort size check for subgroup analysis (cli-26802) |
