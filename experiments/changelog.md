@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9646`
 - `2026-11-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9641`
 - `2026-11-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9628`
 - `2026-11-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9571`
 - `2026-12-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9586`
 - `2026-12-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9623`
+- `2026-12-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9597`
