@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9628`
 - `2026-11-17` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9608`
 - `2026-11-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9583`
 - `2026-11-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9390`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9623`
 - `2026-12-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9597`
 - `2026-12-04` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9616`
+- `2026-12-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9588`
