@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9576`
 - `2026-11-16` (`scrna`): tighten mitochondrial fraction cutoff for PBMC batches — `silhouette_score=0.9646`
 - `2026-11-17` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9641`
 - `2026-11-17` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9628`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-04` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9522`
 - `2026-12-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9571`
 - `2026-12-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9586`
+- `2026-12-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9623`
