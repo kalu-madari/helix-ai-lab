@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-16` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9408`
 - `2026-11-16` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-11-16` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-11-16` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9620`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-04` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9633`
 - `2026-12-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-12-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9482`
+- `2026-12-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9604`
