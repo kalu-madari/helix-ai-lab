@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9606`
 - `2026-11-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-11-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9374`
 - `2026-11-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9582`
 - `2026-12-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9562`
 - `2026-12-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9615`
+- `2026-12-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9586`
