@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-17` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9362`
 - `2026-11-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9638`
 - `2026-11-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9606`
 - `2026-11-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9569`
 - `2026-12-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9594`
 - `2026-12-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9582`
+- `2026-12-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9562`
