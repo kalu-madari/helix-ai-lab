@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-18` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9577`
 - `2026-11-18` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-11-18` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-11-18` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9624`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-05` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-12-05` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
 - `2026-12-05` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
+- `2026-12-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
