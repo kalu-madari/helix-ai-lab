@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-18` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9650`
 - `2026-11-18` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9605`
 - `2026-11-18` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9606`
 - `2026-11-18` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9640`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9586`
 - `2026-12-05` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9579`
 - `2026-12-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9633`
+- `2026-12-05` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9603`
