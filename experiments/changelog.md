@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-18` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9489`
 - `2026-11-18` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9544`
 - `2026-11-18` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9594`
 - `2026-11-18` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9558`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-05` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-12-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9617`
 - `2026-12-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9630`
+- `2026-12-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9585`
