@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-17` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9638`
 - `2026-11-17` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9606`
 - `2026-11-17` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-11-17` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9374`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9594`
 - `2026-12-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9582`
 - `2026-12-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9562`
+- `2026-12-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9615`
