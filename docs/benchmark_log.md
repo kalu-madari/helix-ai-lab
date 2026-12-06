@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-09 | imaging | dice_score | 0.9597 | benchmark 256px vs 384px patch throughput on WSI crops (ima-25132) |
 | 2026-10-10 | bio_rag | recall@10 | 0.9600 | adjust abstract chunk overlap for method-section context (bio-25136) |
 | 2026-10-10 | genomics | variant_f1 | 0.9611 | tune k-mer window size for promoter methylation scan (gen-25150) |
 | 2026-10-10 | clinical | c_index | 0.9571 | handle tied censoring timestamps in C-index numerator (cli-25161) |
@@ -122,3 +121,4 @@
 | 2026-12-06 | drug | pearson_r_pKd | 0.9608 | tune Morgan fingerprint radius for kinase scaffold split (dru-26914) |
 | 2026-12-06 | drug | pearson_r_pKd | 0.9597 | tune Morgan fingerprint radius for kinase scaffold split (dru-26917) |
 | 2026-12-06 | protein | contact_precision@L | 0.9646 | update recycle count preset for multimer evaluation (pro-26926) |
+| 2026-12-06 | imaging | dice_score | 0.9557 | refine Otsu histogram bins for low-contrast nuclei (ima-26927) |
