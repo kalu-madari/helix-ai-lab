@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-19` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9623`
 - `2026-11-19` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9575`
 - `2026-11-19` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
 - `2026-11-19` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9618`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-06` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9607`
 - `2026-12-06` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9585`
 - `2026-12-06` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9578`
+- `2026-12-06` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9606`
