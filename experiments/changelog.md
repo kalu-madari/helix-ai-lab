@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-19` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9630`
 - `2026-11-19` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-11-19` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9620`
 - `2026-11-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-06` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9610`
 - `2026-12-06` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9644`
 - `2026-12-06` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9583`
+- `2026-12-06` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
