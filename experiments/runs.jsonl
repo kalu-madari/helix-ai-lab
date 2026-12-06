@@ -1,4 +1,3 @@
-{"run_id": "cli-25914", "date": "2026-11-04", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 42, "notes": "tune L2 penalty for high-dimensional gene signature Cox model"}
 {"run_id": "bio-25919", "date": "2026-11-04", "module": "bio_rag", "metric": "recall@10", "value": 0.9617, "seed": 2026, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "scr-25923", "date": "2026-11-04", "module": "scrna", "metric": "silhouette_score", "value": 0.9602, "seed": 13, "notes": "tighten mitochondrial fraction cutoff for PBMC batches"}
 {"run_id": "cli-25929", "date": "2026-11-04", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 7, "notes": "handle tied censoring timestamps in C-index numerator"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-26911", "date": "2026-12-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 13, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
 {"run_id": "ima-26913", "date": "2026-12-06", "module": "imaging", "metric": "dice_score", "value": 0.9566, "seed": 1337, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "gen-26921", "date": "2026-12-06", "module": "genomics", "metric": "variant_f1", "value": 0.9591, "seed": 7, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
+{"run_id": "bio-26925", "date": "2026-12-06", "module": "bio_rag", "metric": "recall@10", "value": 0.9610, "seed": 13, "notes": "refine top-k cutoff for citation grounding verifier"}
