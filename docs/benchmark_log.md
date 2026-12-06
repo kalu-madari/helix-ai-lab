@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-06 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-25036) |
 | 2026-10-08 | scrna | silhouette_score | 0.9559 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25071) |
 | 2026-10-08 | imaging | dice_score | 0.9567 | benchmark 256px vs 384px patch throughput on WSI crops (ima-25074) |
 | 2026-10-09 | drug | pearson_r_pKd | 0.9643 | optimize bitmask Tanimoto screen for virtual library pass (dru-25114) |
@@ -122,3 +121,4 @@
 | 2026-12-03 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-26807) |
 | 2026-12-04 | scrna | silhouette_score | 0.9647 | refine ambient RNA threshold on tumor microenvironment split (scr-26843) |
 | 2026-12-05 | clinical | c_index | 0.9637 | tune L2 penalty for high-dimensional gene signature Cox model (cli-26881) |
+| 2026-12-06 | bio_rag | recall@10 | 0.9640 | expand MeSH synonym matching for oncology drug aliases (bio-26902) |
