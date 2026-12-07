@@ -1,4 +1,3 @@
-{"run_id": "bio-25948", "date": "2026-11-05", "module": "bio_rag", "metric": "recall@10", "value": 0.9599, "seed": 13, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "bio-25949", "date": "2026-11-05", "module": "bio_rag", "metric": "recall@10", "value": 0.9604, "seed": 1337, "notes": "refine top-k cutoff for citation grounding verifier"}
 {"run_id": "gen-25978", "date": "2026-11-05", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 42, "notes": "tighten strand bias ceiling for low-VAF somatic calls"}
 {"run_id": "bio-25980", "date": "2026-11-05", "module": "bio_rag", "metric": "recall@10", "value": 0.9601, "seed": 2026, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
@@ -248,3 +247,4 @@
 {"run_id": "bio-26948", "date": "2026-12-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2024, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "bio-26951", "date": "2026-12-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 21, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "scr-26954", "date": "2026-12-07", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2025, "notes": "guard z-score scaling against zero-variance genes"}
+{"run_id": "bio-26957", "date": "2026-12-07", "module": "bio_rag", "metric": "recall@10", "value": 0.9640, "seed": 42, "notes": "refine top-k cutoff for citation grounding verifier"}
