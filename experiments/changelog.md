@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-20` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9612`
 - `2026-11-20` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9595`
 - `2026-11-20` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9633`
 - `2026-11-20` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9649`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-07` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9649`
 - `2026-12-07` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9612`
 - `2026-12-07` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2026-12-07` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9632`
