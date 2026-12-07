@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-11-21` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
 - `2026-11-21` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9620`
 - `2026-11-21` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9589`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-07` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-12-07` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9608`
 - `2026-12-07` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
+- `2026-12-07` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9608`
