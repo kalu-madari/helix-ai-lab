@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-10 | clinical | c_index | 0.9571 | handle tied censoring timestamps in C-index numerator (cli-25161) |
 | 2026-10-11 | scrna | silhouette_score | 0.9640 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25191) |
 | 2026-10-13 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-25210) |
 | 2026-10-13 | clinical | c_index | 0.9588 | adjust Brier calibration horizon to 36-month survival (cli-25214) |
@@ -122,3 +121,4 @@
 | 2026-12-06 | imaging | dice_score | 0.9557 | refine Otsu histogram bins for low-contrast nuclei (ima-26927) |
 | 2026-12-06 | bio_rag | recall@10 | 0.9630 | tune BM25 k1/b saturation params for PubMed abstracts (bio-26934) |
 | 2026-12-07 | bio_rag | recall@10 | 0.9628 | refine top-k cutoff for citation grounding verifier (bio-26941) |
+| 2026-12-07 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-26945) |
