@@ -1,4 +1,3 @@
-{"run_id": "cli-26007", "date": "2026-11-06", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 42, "notes": "re-evaluate proportional hazards residuals after scaling"}
 {"run_id": "ima-26009", "date": "2026-11-06", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 7, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "ima-26012", "date": "2026-11-06", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 101, "notes": "tune min cell area filter for confluent brightfield frames"}
 {"run_id": "scr-26017", "date": "2026-11-06", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 1337, "notes": "guard z-score scaling against zero-variance genes"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-26977", "date": "2026-12-07", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 21, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "scr-26995", "date": "2026-12-08", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 7, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "ima-26999", "date": "2026-12-08", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 13, "notes": "update intensity clipping quantiles for stain normalization"}
+{"run_id": "dru-27007", "date": "2026-12-08", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 13, "notes": "sweep batch size for DTI cross-attention baseline"}
