@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-11 | scrna | silhouette_score | 0.9640 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25191) |
 | 2026-10-13 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-25210) |
 | 2026-10-13 | clinical | c_index | 0.9588 | adjust Brier calibration horizon to 36-month survival (cli-25214) |
 | 2026-10-13 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-25218) |
@@ -122,3 +121,4 @@
 | 2026-12-06 | bio_rag | recall@10 | 0.9630 | tune BM25 k1/b saturation params for PubMed abstracts (bio-26934) |
 | 2026-12-07 | bio_rag | recall@10 | 0.9628 | refine top-k cutoff for citation grounding verifier (bio-26941) |
 | 2026-12-07 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-26945) |
+| 2026-12-09 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-27022) |
