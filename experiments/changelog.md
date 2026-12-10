@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-11-22` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
 - `2026-11-22` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9647`
 - `2026-11-22` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-12-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9635`
 - `2026-12-10` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
+- `2026-12-10` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9649`
