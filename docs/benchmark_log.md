@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-13 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-25218) |
 | 2026-10-13 | drug | pearson_r_pKd | 0.9521 | sweep batch size for DTI cross-attention baseline (dru-25235) |
 | 2026-10-14 | imaging | dice_score | 0.9605 | tighten circularity threshold for mitotic cell rejection (ima-25265) |
 | 2026-10-15 | bio_rag | recall@10 | 0.9595 | benchmark token chunking latency on baseline corpus (bio-25308) |
@@ -122,3 +121,4 @@
 | 2026-12-09 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-27022) |
 | 2026-12-10 | scrna | silhouette_score | 0.9607 | tighten mitochondrial fraction cutoff for PBMC batches (scr-27044) |
 | 2026-12-10 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-27049) |
+| 2026-12-10 | genomics | variant_f1 | 0.9650 | refine CpG observed/expected ratio cutoff (gen-27050) |
