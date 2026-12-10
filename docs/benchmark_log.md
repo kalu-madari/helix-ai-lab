@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-13 | clinical | c_index | 0.9588 | adjust Brier calibration horizon to 36-month survival (cli-25214) |
 | 2026-10-13 | bio_rag | recall@10 | 0.9650 | expand MeSH synonym matching for oncology drug aliases (bio-25218) |
 | 2026-10-13 | drug | pearson_r_pKd | 0.9521 | sweep batch size for DTI cross-attention baseline (dru-25235) |
 | 2026-10-14 | imaging | dice_score | 0.9605 | tighten circularity threshold for mitotic cell rejection (ima-25265) |
@@ -122,3 +121,4 @@
 | 2026-12-07 | scrna | silhouette_score | 0.9650 | adjust min_genes filter to drop empty droplets (scr-26945) |
 | 2026-12-09 | clinical | c_index | 0.9650 | refine minimum cohort size check for subgroup analysis (cli-27022) |
 | 2026-12-10 | scrna | silhouette_score | 0.9607 | tighten mitochondrial fraction cutoff for PBMC batches (scr-27044) |
+| 2026-12-10 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-27049) |
