@@ -1,4 +1,3 @@
-{"run_id": "bio-26114", "date": "2026-11-09", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 1337, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "ima-26120", "date": "2026-11-09", "module": "imaging", "metric": "dice_score", "value": 0.9611, "seed": 42, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "pro-26123", "date": "2026-11-09", "module": "protein", "metric": "contact_precision@L", "value": 0.9592, "seed": 2024, "notes": "refine dropout schedule on CAMEO validation split"}
 {"run_id": "bio-26124", "date": "2026-11-09", "module": "bio_rag", "metric": "recall@10", "value": 0.9616, "seed": 2025, "notes": "benchmark token chunking latency on baseline corpus"}
@@ -248,3 +247,4 @@
 {"run_id": "pro-27069", "date": "2026-12-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 2024, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "ima-27070", "date": "2026-12-11", "module": "imaging", "metric": "dice_score", "value": 0.9650, "seed": 42, "notes": "adjust tile overlap to eliminate boundary segmentation seams"}
 {"run_id": "pro-27076", "date": "2026-12-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9610, "seed": 2024, "notes": "update recycle count preset for multimer evaluation"}
+{"run_id": "pro-27077", "date": "2026-12-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9590, "seed": 42, "notes": "update recycle count preset for multimer evaluation"}
