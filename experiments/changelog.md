@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9625`
 - `2026-11-25` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-11-25` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9640`
 - `2026-11-25` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9571`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
 - `2026-12-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9643`
 - `2026-12-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-12-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9621`
