@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-16 | protein | contact_precision@L | 0.9588 | sweep learning rate decay for evoformer lite block (pro-25327) |
 | 2026-10-16 | scrna | silhouette_score | 0.9617 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25331) |
 | 2026-10-16 | bio_rag | recall@10 | 0.9508 | expand MeSH synonym matching for oncology drug aliases (bio-25336) |
 | 2026-10-16 | protein | contact_precision@L | 0.9630 | sweep learning rate decay for evoformer lite block (pro-25355) |
@@ -122,3 +121,4 @@
 | 2026-12-11 | scrna | silhouette_score | 0.9650 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-27068) |
 | 2026-12-11 | imaging | dice_score | 0.9643 | tighten circularity threshold for mitotic cell rejection (ima-27091) |
 | 2026-12-12 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-27100) |
+| 2026-12-12 | genomics | variant_f1 | 0.9578 | profile Smith-Waterman banding for indel flank checks (gen-27118) |
