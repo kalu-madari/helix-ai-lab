@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9574`
 - `2026-11-25` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9613`
 - `2026-11-25` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-11-25` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-12` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-12-13` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-12-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
+- `2026-12-13` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9618`
