@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-26` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9609`
 - `2026-11-26` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9615`
 - `2026-11-26` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9577`
 - `2026-11-26` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9614`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-13` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-12-13` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9624`
 - `2026-12-13` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9599`
+- `2026-12-13` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9579`
