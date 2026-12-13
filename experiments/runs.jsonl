@@ -1,4 +1,3 @@
-{"run_id": "cli-26155", "date": "2026-11-10", "module": "clinical", "metric": "c_index", "value": 0.9629, "seed": 7, "notes": "adjust Brier calibration horizon to 36-month survival"}
 {"run_id": "pro-26159", "date": "2026-11-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 21, "notes": "adjust CA distance cutoff for long-range contact recall"}
 {"run_id": "pro-26160", "date": "2026-11-11", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 13, "notes": "update recycle count preset for multimer evaluation"}
 {"run_id": "cli-26161", "date": "2026-11-11", "module": "clinical", "metric": "c_index", "value": 0.9591, "seed": 2024, "notes": "handle tied censoring timestamps in C-index numerator"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-27119", "date": "2026-12-12", "module": "genomics", "metric": "variant_f1", "value": 0.9623, "seed": 42, "notes": "profile Smith-Waterman banding for indel flank checks"}
 {"run_id": "scr-27123", "date": "2026-12-13", "module": "scrna", "metric": "silhouette_score", "value": 0.9643, "seed": 2024, "notes": "update HVG selection budget for atlas integration"}
 {"run_id": "dru-27133", "date": "2026-12-13", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9546, "seed": 2026, "notes": "tune Morgan fingerprint radius for kinase scaffold split"}
+{"run_id": "ima-27138", "date": "2026-12-13", "module": "imaging", "metric": "dice_score", "value": 0.9610, "seed": 21, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
