@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-26` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9614`
 - `2026-11-26` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9604`
 - `2026-11-26` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
 - `2026-11-26` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-13` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9579`
 - `2026-12-13` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-12-14` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
+- `2026-12-14` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9641`
