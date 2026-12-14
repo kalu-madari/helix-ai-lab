@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-16 | protein | contact_precision@L | 0.9630 | sweep learning rate decay for evoformer lite block (pro-25355) |
 | 2026-10-16 | imaging | dice_score | 0.9637 | benchmark 256px vs 384px patch throughput on WSI crops (ima-25362) |
 | 2026-10-17 | imaging | dice_score | 0.9603 | tune min cell area filter for confluent brightfield frames (ima-25364) |
 | 2026-10-17 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-25371) |
@@ -122,3 +121,4 @@
 | 2026-12-12 | genomics | variant_f1 | 0.9578 | profile Smith-Waterman banding for indel flank checks (gen-27118) |
 | 2026-12-13 | genomics | variant_f1 | 0.9650 | profile Smith-Waterman banding for indel flank checks (gen-27127) |
 | 2026-12-14 | bio_rag | recall@10 | 0.9650 | update hybrid rerank alpha blending MeSH + lexical score (bio-27175) |
+| 2026-12-14 | clinical | c_index | 0.9625 | update risk tertile stratification on held-out cohort (cli-27176) |
