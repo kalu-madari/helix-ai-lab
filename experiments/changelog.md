@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-27` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9625`
 - `2026-11-27` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9649`
 - `2026-11-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9650`
 - `2026-11-29` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9647`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-15` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-12-15` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9628`
 - `2026-12-15` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
+- `2026-12-15` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9650`
