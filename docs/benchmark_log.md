@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-17 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-25381) |
 | 2026-10-17 | bio_rag | recall@10 | 0.9536 | benchmark token chunking latency on baseline corpus (bio-25391) |
 | 2026-10-17 | scrna | silhouette_score | 0.9618 | refine ambient RNA threshold on tumor microenvironment split (scr-25395) |
 | 2026-10-17 | protein | contact_precision@L | 0.9639 | update recycle count preset for multimer evaluation (pro-25397) |
@@ -122,3 +121,4 @@
 | 2026-12-15 | drug | pearson_r_pKd | 0.9641 | adjust Huber delta for noisy BindingDB IC50 labels (dru-27213) |
 | 2026-12-16 | scrna | silhouette_score | 0.9600 | guard z-score scaling against zero-variance genes (scr-27239) |
 | 2026-12-16 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-27242) |
+| 2026-12-16 | imaging | dice_score | 0.9626 | refine Otsu histogram bins for low-contrast nuclei (ima-27250) |
