@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-11-30` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9612`
 - `2026-11-30` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9562`
 - `2026-11-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9577`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9644`
 - `2026-12-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-12-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
+- `2026-12-16` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9605`
