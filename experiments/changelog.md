@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-29` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9625`
 - `2026-11-29` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9637`
 - `2026-11-30` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9650`
 - `2026-11-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9616`
 - `2026-12-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9630`
 - `2026-12-16` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9646`
+- `2026-12-16` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9644`
