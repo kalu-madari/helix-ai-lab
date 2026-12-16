@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-17 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-25371) |
 | 2026-10-17 | drug | pearson_r_pKd | 0.9637 | tune Morgan fingerprint radius for kinase scaffold split (dru-25379) |
 | 2026-10-17 | drug | pearson_r_pKd | 0.9650 | adjust Huber delta for noisy BindingDB IC50 labels (dru-25381) |
 | 2026-10-17 | bio_rag | recall@10 | 0.9536 | benchmark token chunking latency on baseline corpus (bio-25391) |
@@ -122,3 +121,4 @@
 | 2026-12-14 | clinical | c_index | 0.9625 | update risk tertile stratification on held-out cohort (cli-27176) |
 | 2026-12-15 | protein | contact_precision@L | 0.9614 | adjust CA distance cutoff for long-range contact recall (pro-27196) |
 | 2026-12-15 | drug | pearson_r_pKd | 0.9641 | adjust Huber delta for noisy BindingDB IC50 labels (dru-27213) |
+| 2026-12-16 | scrna | silhouette_score | 0.9600 | guard z-score scaling against zero-variance genes (scr-27239) |
