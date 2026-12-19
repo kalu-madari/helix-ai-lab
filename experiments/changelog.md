@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-11-30` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
 - `2026-11-30` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9529`
 - `2026-11-30` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-11-30` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9625`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-16` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-12-16` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-12-19` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9612`
+- `2026-12-19` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9550`
