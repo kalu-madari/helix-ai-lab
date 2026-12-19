@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-01` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9624`
 - `2026-12-01` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9435`
 - `2026-12-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9612`
 - `2026-12-01` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9629`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-19` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9568`
 - `2026-12-19` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9650`
 - `2026-12-19` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
+- `2026-12-19` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9580`
