@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-01` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9612`
 - `2026-12-01` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9629`
 - `2026-12-01` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9624`
 - `2026-12-01` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-19` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-12-19` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9580`
 - `2026-12-19` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9644`
+- `2026-12-19` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
