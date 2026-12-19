@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-17 | scrna | silhouette_score | 0.9618 | refine ambient RNA threshold on tumor microenvironment split (scr-25395) |
 | 2026-10-17 | protein | contact_precision@L | 0.9639 | update recycle count preset for multimer evaluation (pro-25397) |
 | 2026-10-18 | bio_rag | recall@10 | 0.9601 | benchmark token chunking latency on baseline corpus (bio-25423) |
 | 2026-10-18 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-25427) |
@@ -122,3 +121,4 @@
 | 2026-12-16 | protein | contact_precision@L | 0.9650 | refine dropout schedule on CAMEO validation split (pro-27242) |
 | 2026-12-16 | imaging | dice_score | 0.9626 | refine Otsu histogram bins for low-contrast nuclei (ima-27250) |
 | 2026-12-16 | protein | contact_precision@L | 0.9650 | sweep learning rate decay for evoformer lite block (pro-27255) |
+| 2026-12-19 | imaging | dice_score | 0.9604 | tune min cell area filter for confluent brightfield frames (ima-27266) |
