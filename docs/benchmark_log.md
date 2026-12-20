@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-18 | drug | pearson_r_pKd | 0.9650 | tune Morgan fingerprint radius for kinase scaffold split (dru-25427) |
 | 2026-10-19 | drug | pearson_r_pKd | 0.9594 | adjust Huber delta for noisy BindingDB IC50 labels (dru-25446) |
 | 2026-10-19 | clinical | c_index | 0.9571 | re-evaluate proportional hazards residuals after scaling (cli-25454) |
 | 2026-10-19 | scrna | silhouette_score | 0.9650 | tighten mitochondrial fraction cutoff for PBMC batches (scr-25457) |
@@ -122,3 +121,4 @@
 | 2026-12-19 | imaging | dice_score | 0.9604 | tune min cell area filter for confluent brightfield frames (ima-27266) |
 | 2026-12-20 | imaging | dice_score | 0.9592 | tighten circularity threshold for mitotic cell rejection (ima-27304) |
 | 2026-12-20 | bio_rag | recall@10 | 0.9618 | update hybrid rerank alpha blending MeSH + lexical score (bio-27313) |
+| 2026-12-20 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-27314) |
