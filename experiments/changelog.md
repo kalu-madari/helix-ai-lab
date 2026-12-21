@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-02` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9648`
 - `2026-12-02` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9615`
 - `2026-12-02` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-12-02` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9565`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-21` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
 - `2026-12-21` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9606`
 - `2026-12-21` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9618`
+- `2026-12-21` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9580`
