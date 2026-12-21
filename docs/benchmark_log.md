@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-20 | protein | contact_precision@L | 0.9650 | calibrate pLDDT confidence threshold for disordered loops (pro-25465) |
 | 2026-10-20 | genomics | variant_f1 | 0.9623 | tighten strand bias ceiling for low-VAF somatic calls (gen-25467) |
 | 2026-10-20 | protein | contact_precision@L | 0.9644 | sweep learning rate decay for evoformer lite block (pro-25473) |
 | 2026-10-21 | genomics | variant_f1 | 0.9602 | tune k-mer window size for promoter methylation scan (gen-25506) |
@@ -122,3 +121,4 @@
 | 2026-12-21 | clinical | c_index | 0.9638 | adjust Brier calibration horizon to 36-month survival (cli-27323) |
 | 2026-12-21 | bio_rag | recall@10 | 0.9573 | adjust abstract chunk overlap for method-section context (bio-27325) |
 | 2026-12-21 | drug | pearson_r_pKd | 0.9585 | adjust Huber delta for noisy BindingDB IC50 labels (dru-27342) |
+| 2026-12-21 | imaging | dice_score | 0.9605 | refine Otsu histogram bins for low-contrast nuclei (ima-27343) |
