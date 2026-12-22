@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9592`
 - `2026-12-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9636`
 - `2026-12-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9629`
 - `2026-12-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-22` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
 - `2026-12-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9571`
 - `2026-12-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9649`
+- `2026-12-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9616`
