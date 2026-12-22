@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-20 | protein | contact_precision@L | 0.9644 | sweep learning rate decay for evoformer lite block (pro-25473) |
 | 2026-10-21 | genomics | variant_f1 | 0.9602 | tune k-mer window size for promoter methylation scan (gen-25506) |
 | 2026-10-21 | scrna | silhouette_score | 0.9607 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25513) |
 | 2026-10-21 | drug | pearson_r_pKd | 0.9591 | sweep batch size for DTI cross-attention baseline (dru-25520) |
@@ -122,3 +121,4 @@
 | 2026-12-21 | drug | pearson_r_pKd | 0.9585 | adjust Huber delta for noisy BindingDB IC50 labels (dru-27342) |
 | 2026-12-21 | imaging | dice_score | 0.9605 | refine Otsu histogram bins for low-contrast nuclei (ima-27343) |
 | 2026-12-22 | clinical | c_index | 0.9616 | re-evaluate proportional hazards residuals after scaling (cli-27357) |
+| 2026-12-22 | protein | contact_precision@L | 0.9650 | adjust CA distance cutoff for long-range contact recall (pro-27372) |
