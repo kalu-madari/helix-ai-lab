@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-03` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9629`
 - `2026-12-03` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9636`
 - `2026-12-03` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9616`
 - `2026-12-03` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9649`
 - `2026-12-22` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9616`
 - `2026-12-22` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9578`
+- `2026-12-22` (`bio_rag`): adjust abstract chunk overlap for method-section context — `recall@10=0.9588`
