@@ -1,4 +1,3 @@
-{"run_id": "ima-26394", "date": "2026-11-20", "module": "imaging", "metric": "dice_score", "value": 0.9599, "seed": 2026, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "bio-26397", "date": "2026-11-20", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2024, "notes": "benchmark token chunking latency on baseline corpus"}
 {"run_id": "bio-26402", "date": "2026-11-20", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 21, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "bio-26409", "date": "2026-11-20", "module": "bio_rag", "metric": "recall@10", "value": 0.9582, "seed": 7, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-27355", "date": "2026-12-22", "module": "imaging", "metric": "dice_score", "value": 0.9597, "seed": 2025, "notes": "update intensity clipping quantiles for stain normalization"}
 {"run_id": "cli-27360", "date": "2026-12-22", "module": "clinical", "metric": "c_index", "value": 0.9650, "seed": 7, "notes": "refine minimum cohort size check for subgroup analysis"}
 {"run_id": "gen-27363", "date": "2026-12-22", "module": "genomics", "metric": "variant_f1", "value": 0.9629, "seed": 2026, "notes": "tune k-mer window size for promoter methylation scan"}
+{"run_id": "pro-27367", "date": "2026-12-22", "module": "protein", "metric": "contact_precision@L", "value": 0.9605, "seed": 7, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
