@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-04` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9650`
 - `2026-12-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9482`
 - `2026-12-04` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9604`
 - `2026-12-04` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9604`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9569`
 - `2026-12-22` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9647`
 - `2026-12-22` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9597`
+- `2026-12-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9579`
