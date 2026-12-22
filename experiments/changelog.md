@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-03` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9495`
 - `2026-12-03` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9646`
 - `2026-12-03` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9592`
 - `2026-12-03` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9636`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9638`
 - `2026-12-22` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9603`
 - `2026-12-22` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9605`
+- `2026-12-22` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9571`
