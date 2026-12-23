@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9569`
 - `2026-12-04` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9594`
 - `2026-12-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9582`
 - `2026-12-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9562`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-23` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9646`
 - `2026-12-23` (`imaging`): benchmark 256px vs 384px patch throughput on WSI crops — `dice_score=0.9585`
 - `2026-12-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
+- `2026-12-23` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
