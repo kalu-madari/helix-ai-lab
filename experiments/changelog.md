@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9597`
 - `2026-12-04` (`imaging`): adjust tile overlap to eliminate boundary segmentation seams — `dice_score=0.9616`
 - `2026-12-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9588`
 - `2026-12-04` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9569`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-23` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9634`
 - `2026-12-23` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9640`
 - `2026-12-23` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9650`
+- `2026-12-23` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9646`
