@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9571`
 - `2026-12-04` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9586`
 - `2026-12-04` (`protein`): calibrate pLDDT confidence threshold for disordered loops — `contact_precision@L=0.9623`
 - `2026-12-04` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-22` (`bio_rag`): update hybrid rerank alpha blending MeSH + lexical score — `recall@10=0.9650`
 - `2026-12-22` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-12-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
+- `2026-12-23` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9634`
