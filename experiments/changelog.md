@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-04` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9582`
 - `2026-12-05` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9562`
 - `2026-12-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9615`
 - `2026-12-05` (`clinical`): tune L2 penalty for high-dimensional gene signature Cox model — `c_index=0.9586`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-23` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-12-23` (`genomics`): tighten strand bias ceiling for low-VAF somatic calls — `variant_f1=0.9650`
 - `2026-12-23` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9552`
+- `2026-12-23` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9650`
