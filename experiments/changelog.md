@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-05` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9630`
 - `2026-12-05` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9585`
 - `2026-12-05` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-12-05` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-24` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9644`
 - `2026-12-24` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-12-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9634`
+- `2026-12-24` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9570`
