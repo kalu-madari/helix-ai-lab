@@ -1,4 +1,3 @@
-{"run_id": "dru-26485", "date": "2026-11-23", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 13, "notes": "optimize bitmask Tanimoto screen for virtual library pass"}
 {"run_id": "scr-26489", "date": "2026-11-23", "module": "scrna", "metric": "silhouette_score", "value": 0.9585, "seed": 2026, "notes": "refine ambient RNA threshold on tumor microenvironment split"}
 {"run_id": "ima-26491", "date": "2026-11-23", "module": "imaging", "metric": "dice_score", "value": 0.9560, "seed": 42, "notes": "tighten circularity threshold for mitotic cell rejection"}
 {"run_id": "ima-26493", "date": "2026-11-23", "module": "imaging", "metric": "dice_score", "value": 0.9537, "seed": 13, "notes": "benchmark 256px vs 384px patch throughput on WSI crops"}
@@ -248,3 +247,4 @@
 {"run_id": "dru-27439", "date": "2026-12-23", "module": "drug", "metric": "pearson_r_pKd", "value": 0.9650, "seed": 1337, "notes": "adjust Huber delta for noisy BindingDB IC50 labels"}
 {"run_id": "gen-27447", "date": "2026-12-24", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 1337, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "pro-27448", "date": "2026-12-24", "module": "protein", "metric": "contact_precision@L", "value": 0.9635, "seed": 21, "notes": "refine dropout schedule on CAMEO validation split"}
+{"run_id": "scr-27457", "date": "2026-12-24", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 2026, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
