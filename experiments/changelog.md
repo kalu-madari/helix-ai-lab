@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-05` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9633`
 - `2026-12-05` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9603`
 - `2026-12-05` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9650`
 - `2026-12-05` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9617`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-23` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-12-23` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-12-24` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9650`
+- `2026-12-24` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9647`
