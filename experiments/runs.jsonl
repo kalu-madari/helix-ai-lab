@@ -1,4 +1,3 @@
-{"run_id": "bio-26494", "date": "2026-11-23", "module": "bio_rag", "metric": "recall@10", "value": 0.9641, "seed": 7, "notes": "expand MeSH synonym matching for oncology drug aliases"}
 {"run_id": "gen-26495", "date": "2026-11-23", "module": "genomics", "metric": "variant_f1", "value": 0.9630, "seed": 42, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "gen-26496", "date": "2026-11-23", "module": "genomics", "metric": "variant_f1", "value": 0.9643, "seed": 1337, "notes": "tune k-mer window size for promoter methylation scan"}
 {"run_id": "pro-26498", "date": "2026-11-23", "module": "protein", "metric": "contact_precision@L", "value": 0.9575, "seed": 1337, "notes": "update recycle count preset for multimer evaluation"}
@@ -248,3 +247,4 @@
 {"run_id": "gen-27460", "date": "2026-12-24", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 101, "notes": "update base quality floor for nanopore polish pass"}
 {"run_id": "pro-27472", "date": "2026-12-24", "module": "protein", "metric": "contact_precision@L", "value": 0.9625, "seed": 13, "notes": "sweep learning rate decay for evoformer lite block"}
 {"run_id": "bio-27475", "date": "2026-12-24", "module": "bio_rag", "metric": "recall@10", "value": 0.9586, "seed": 21, "notes": "tune BM25 k1/b saturation params for PubMed abstracts"}
+{"run_id": "gen-27476", "date": "2026-12-24", "module": "genomics", "metric": "variant_f1", "value": 0.9650, "seed": 101, "notes": "refine CpG observed/expected ratio cutoff"}
