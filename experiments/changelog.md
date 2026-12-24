@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-05` (`scrna`): tune CPM target sum for sparse ATAC/RNA co-assays — `silhouette_score=0.9650`
 - `2026-12-05` (`drug`): optimize bitmask Tanimoto screen for virtual library pass — `pearson_r_pKd=0.9608`
 - `2026-12-05` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-12-05` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-24` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9634`
 - `2026-12-24` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9570`
 - `2026-12-24` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9650`
+- `2026-12-24` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9646`
