@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-21 | scrna | silhouette_score | 0.9638 | tune CPM target sum for sparse ATAC/RNA co-assays (scr-25522) |
 | 2026-10-22 | drug | pearson_r_pKd | 0.9645 | tune Morgan fingerprint radius for kinase scaffold split (dru-25533) |
 | 2026-10-22 | clinical | c_index | 0.9647 | tune L2 penalty for high-dimensional gene signature Cox model (cli-25538) |
 | 2026-10-22 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-25539) |
@@ -122,3 +121,4 @@
 | 2026-12-23 | scrna | silhouette_score | 0.9553 | update HVG selection budget for atlas integration (scr-27412) |
 | 2026-12-23 | clinical | c_index | 0.9650 | update risk tertile stratification on held-out cohort (cli-27433) |
 | 2026-12-24 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-27452) |
+| 2026-12-25 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-27487) |
