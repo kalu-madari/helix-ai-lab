@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-22 | clinical | c_index | 0.9647 | tune L2 penalty for high-dimensional gene signature Cox model (cli-25538) |
 | 2026-10-22 | clinical | c_index | 0.9650 | tune L2 penalty for high-dimensional gene signature Cox model (cli-25539) |
 | 2026-10-25 | genomics | variant_f1 | 0.9650 | update base quality floor for nanopore polish pass (gen-25602) |
 | 2026-10-25 | clinical | c_index | 0.9650 | handle tied censoring timestamps in C-index numerator (cli-25610) |
@@ -122,3 +121,4 @@
 | 2026-12-24 | bio_rag | recall@10 | 0.9650 | adjust abstract chunk overlap for method-section context (bio-27452) |
 | 2026-12-25 | genomics | variant_f1 | 0.9650 | tighten strand bias ceiling for low-VAF somatic calls (gen-27487) |
 | 2026-12-25 | scrna | silhouette_score | 0.9610 | guard z-score scaling against zero-variance genes (scr-27508) |
+| 2026-12-26 | scrna | silhouette_score | 0.9650 | update HVG selection budget for atlas integration (scr-27527) |
