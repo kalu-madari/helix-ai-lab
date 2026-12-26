@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-07` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-12-07` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9632`
 - `2026-12-07` (`clinical`): adjust Brier calibration horizon to 36-month survival — `c_index=0.9637`
 - `2026-12-07` (`protein`): tune MSA depth ceiling for orphan target families — `contact_precision@L=0.9613`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-26` (`protein`): refine dropout schedule on CAMEO validation split — `contact_precision@L=0.9605`
 - `2026-12-26` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-12-26` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9613`
+- `2026-12-26` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9650`
