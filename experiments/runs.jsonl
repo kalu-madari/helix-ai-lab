@@ -1,4 +1,3 @@
-{"run_id": "scr-26618", "date": "2026-11-27", "module": "scrna", "metric": "silhouette_score", "value": 0.9650, "seed": 7, "notes": "tune CPM target sum for sparse ATAC/RNA co-assays"}
 {"run_id": "pro-26620", "date": "2026-11-27", "module": "protein", "metric": "contact_precision@L", "value": 0.9650, "seed": 13, "notes": "calibrate pLDDT confidence threshold for disordered loops"}
 {"run_id": "bio-26621", "date": "2026-11-27", "module": "bio_rag", "metric": "recall@10", "value": 0.9620, "seed": 2024, "notes": "adjust abstract chunk overlap for method-section context"}
 {"run_id": "ima-26622", "date": "2026-11-27", "module": "imaging", "metric": "dice_score", "value": 0.9629, "seed": 13, "notes": "tighten circularity threshold for mitotic cell rejection"}
@@ -248,3 +247,4 @@
 {"run_id": "ima-27559", "date": "2026-12-27", "module": "imaging", "metric": "dice_score", "value": 0.9615, "seed": 101, "notes": "refine Otsu histogram bins for low-contrast nuclei"}
 {"run_id": "gen-27560", "date": "2026-12-27", "module": "genomics", "metric": "variant_f1", "value": 0.9633, "seed": 21, "notes": "refine CpG observed/expected ratio cutoff"}
 {"run_id": "pro-27561", "date": "2026-12-27", "module": "protein", "metric": "contact_precision@L", "value": 0.9624, "seed": 42, "notes": "sweep learning rate decay for evoformer lite block"}
+{"run_id": "bio-27563", "date": "2026-12-27", "module": "bio_rag", "metric": "recall@10", "value": 0.9650, "seed": 2025, "notes": "update hybrid rerank alpha blending MeSH + lexical score"}
