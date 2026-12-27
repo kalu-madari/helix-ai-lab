@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-25 | protein | contact_precision@L | 0.9645 | refine dropout schedule on CAMEO validation split (pro-25626) |
 | 2026-10-26 | clinical | c_index | 0.9641 | re-evaluate proportional hazards residuals after scaling (cli-25668) |
 | 2026-10-26 | bio_rag | recall@10 | 0.9424 | adjust abstract chunk overlap for method-section context (bio-25683) |
 | 2026-10-28 | drug | pearson_r_pKd | 0.9563 | calibrate learning rate on PDBbind refined set (dru-25736) |
@@ -122,3 +121,4 @@
 | 2026-12-26 | protein | contact_precision@L | 0.9573 | tune MSA depth ceiling for orphan target families (pro-27535) |
 | 2026-12-27 | scrna | silhouette_score | 0.9650 | guard z-score scaling against zero-variance genes (scr-27562) |
 | 2026-12-27 | protein | contact_precision@L | 0.9622 | sweep learning rate decay for evoformer lite block (pro-27565) |
+| 2026-12-27 | clinical | c_index | 0.9581 | adjust Brier calibration horizon to 36-month survival (cli-27574) |
