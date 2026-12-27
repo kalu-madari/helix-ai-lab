@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-08` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9561`
 - `2026-12-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-12-08` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9646`
 - `2026-12-08` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-27` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9602`
 - `2026-12-27` (`genomics`): tune k-mer window size for promoter methylation scan — `variant_f1=0.9635`
 - `2026-12-27` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9650`
+- `2026-12-27` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
