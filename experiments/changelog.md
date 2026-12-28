@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-09` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9639`
 - `2026-12-09` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9650`
 - `2026-12-09` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
 - `2026-12-10` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9635`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-28` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9650`
 - `2026-12-28` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9650`
 - `2026-12-28` (`genomics`): adjust read depth gate for amplicon hotspot panels — `variant_f1=0.9650`
+- `2026-12-28` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9625`
