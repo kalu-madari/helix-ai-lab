@@ -2,7 +2,6 @@
 
 | Date | Module | Metric | Score | Notes |
 |---|---|---|---|---|
-| 2026-10-31 | bio_rag | recall@10 | 0.9622 | refine top-k cutoff for citation grounding verifier (bio-25772) |
 | 2026-11-01 | genomics | variant_f1 | 0.9537 | profile Smith-Waterman banding for indel flank checks (gen-25798) |
 | 2026-11-01 | drug | pearson_r_pKd | 0.9556 | update Lipinski/Veber screening thresholds for macrocycles (dru-25799) |
 | 2026-11-01 | clinical | c_index | 0.9630 | adjust Brier calibration horizon to 36-month survival (cli-25810) |
@@ -122,3 +121,4 @@
 | 2026-12-28 | imaging | dice_score | 0.9650 | refine Otsu histogram bins for low-contrast nuclei (ima-27601) |
 | 2026-12-29 | genomics | variant_f1 | 0.9586 | tune k-mer window size for promoter methylation scan (gen-27656) |
 | 2026-12-29 | bio_rag | recall@10 | 0.9650 | benchmark token chunking latency on baseline corpus (bio-27667) |
+| 2026-12-29 | imaging | dice_score | 0.9619 | tighten circularity threshold for mitotic cell rejection (ima-27668) |
