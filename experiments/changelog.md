@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-11` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9637`
 - `2026-12-11` (`bio_rag`): benchmark token chunking latency on baseline corpus — `recall@10=0.9592`
 - `2026-12-11` (`drug`): adjust Huber delta for noisy BindingDB IC50 labels — `pearson_r_pKd=0.9604`
 - `2026-12-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9597`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-29` (`scrna`): adjust min_genes filter to drop empty droplets — `silhouette_score=0.9650`
 - `2026-12-29` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9650`
 - `2026-12-29` (`protein`): sweep learning rate decay for evoformer lite block — `contact_precision@L=0.9598`
+- `2026-12-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
