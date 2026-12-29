@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-12` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9647`
 - `2026-12-12` (`drug`): calibrate learning rate on PDBbind refined set — `pearson_r_pKd=0.9543`
 - `2026-12-12` (`bio_rag`): expand MeSH synonym matching for oncology drug aliases — `recall@10=0.9586`
 - `2026-12-12` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9650`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-29` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9650`
 - `2026-12-29` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9650`
 - `2026-12-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9614`
+- `2026-12-29` (`bio_rag`): tune BM25 k1/b saturation params for PubMed abstracts — `recall@10=0.9644`
