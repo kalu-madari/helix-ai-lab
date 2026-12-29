@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-11` (`drug`): update Lipinski/Veber screening thresholds for macrocycles — `pearson_r_pKd=0.9597`
 - `2026-12-11` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9650`
 - `2026-12-11` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9625`
 - `2026-12-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9634`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-29` (`protein`): adjust CA distance cutoff for long-range contact recall — `contact_precision@L=0.9650`
 - `2026-12-29` (`protein`): update recycle count preset for multimer evaluation — `contact_precision@L=0.9638`
 - `2026-12-29` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9587`
+- `2026-12-29` (`bio_rag`): refine top-k cutoff for citation grounding verifier — `recall@10=0.9629`
