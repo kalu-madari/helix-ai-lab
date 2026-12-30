@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
 - `2026-12-12` (`scrna`): refine ambient RNA threshold on tumor microenvironment split — `silhouette_score=0.9650`
 - `2026-12-13` (`scrna`): guard z-score scaling against zero-variance genes — `silhouette_score=0.9650`
 - `2026-12-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-30` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
 - `2026-12-30` (`drug`): tune Morgan fingerprint radius for kinase scaffold split — `pearson_r_pKd=0.9575`
 - `2026-12-30` (`genomics`): refine CpG observed/expected ratio cutoff — `variant_f1=0.9638`
+- `2026-12-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9517`
