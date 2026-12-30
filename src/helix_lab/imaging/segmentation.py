@@ -24,7 +24,7 @@ def otsu_threshold(pixels: Sequence[float], n_bins: int = DEFAULT_BINS) -> float
     sum_bg = 0.0
     w_bg = 0.0
     best_var = -1.0
-    best_idx = 0
+    best_indices = [0]
     for i, h in enumerate(hist):
         w_bg += h
         if w_bg == 0:
@@ -36,7 +36,10 @@ def otsu_threshold(pixels: Sequence[float], n_bins: int = DEFAULT_BINS) -> float
         mu_bg = sum_bg / w_bg
         mu_fg = (sum_all - sum_bg) / w_fg
         var_between = w_bg * w_fg * (mu_bg - mu_fg) ** 2
-        if var_between > best_var:
+        if var_between > best_var + 1e-12:
             best_var = var_between
-            best_idx = i
+            best_indices = [i]
+        elif abs(var_between - best_var) <= 1e-12:
+            best_indices.append(i)
+    best_idx = sum(best_indices) / len(best_indices)
     return pmin + (best_idx / (n_bins - 1)) * (pmax - pmin)
