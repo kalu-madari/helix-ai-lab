@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-12` (`imaging`): refine Otsu histogram bins for low-contrast nuclei — `dice_score=0.9643`
 - `2026-12-12` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9650`
 - `2026-12-12` (`imaging`): update intensity clipping quantiles for stain normalization — `dice_score=0.9621`
 - `2026-12-12` (`clinical`): update risk tertile stratification on held-out cohort — `c_index=0.9611`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9577`
 - `2026-12-30` (`genomics`): profile Smith-Waterman banding for indel flank checks — `variant_f1=0.9625`
 - `2026-12-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9507`
+- `2026-12-30` (`imaging`): tune min cell area filter for confluent brightfield frames — `dice_score=0.9650`
