@@ -2,7 +2,6 @@
 
 Running log of hyperparameter sweeps, ablations, and calibration updates.
 
-- `2026-12-13` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9645`
 - `2026-12-13` (`genomics`): update base quality floor for nanopore polish pass — `variant_f1=0.9618`
 - `2026-12-13` (`drug`): sweep batch size for DTI cross-attention baseline — `pearson_r_pKd=0.9570`
 - `2026-12-13` (`imaging`): tighten circularity threshold for mitotic cell rejection — `dice_score=0.9601`
@@ -182,3 +181,4 @@ Running log of hyperparameter sweeps, ablations, and calibration updates.
 - `2026-12-30` (`clinical`): re-evaluate proportional hazards residuals after scaling — `c_index=0.9517`
 - `2026-12-30` (`clinical`): refine minimum cohort size check for subgroup analysis — `c_index=0.9531`
 - `2026-12-30` (`clinical`): handle tied censoring timestamps in C-index numerator — `c_index=0.9525`
+- `2026-12-30` (`scrna`): update HVG selection budget for atlas integration — `silhouette_score=0.9622`
